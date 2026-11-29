@@ -27,4 +27,4 @@ turnin   703
 note Run to Loch Modan.
 accept   2500 {via=crosszone}
 fly Menethil Harbor @33.9,51.0,1432 {npc=Thorgrum Borrelson}
-note Take the boat from Menethil Harbor to Theramore.
+note Take the boat from Menethil Harbor to Theramore. @67.5,51.3,1445

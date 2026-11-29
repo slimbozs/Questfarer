@@ -150,27 +150,28 @@ QF:RegisterGuide({
         { accept = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39, qlevel = 20 }, -- Undead_Barrens.route:146
         { turnin = 821, title = "Chen's Empty Keg", npc = "Brewmaster Drohn", x = 62.3, y = 38.4 }, -- Undead_Barrens.route:147
         { turnin = 1491, title = "Smart Drinks", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6 }, -- Undead_Barrens.route:148
-        { turnin = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6 }, -- Undead_Barrens.route:149
-        { turnin = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6 }, -- Undead_Barrens.route:150
-        { turnin = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Undead_Barrens.route:151
-        { accept = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 20, pre = { 852 } }, -- Undead_Barrens.route:152
-        { complete = 4021, title = "Counterattack!", text = "Collect Piece of Krom'zar's Banner (Krom'zar's Banner).", x = 44.5, y = 28.1 }, -- Undead_Barrens.route:153
-        { turnin = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Undead_Barrens.route:154
-        { complete = 876, title = "Serena Bloodfeather", text = "Collect Serena's Head (Serena Bloodfeather).", x = 39.2, y = 12.2, targets = { "Serena Bloodfeather" } }, -- Undead_Barrens.route:155
-        { turnin = 876, title = "Serena Bloodfeather", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Undead_Barrens.route:156
-        { complete = 891, title = "The Guns of Northwatch", text = "Kill Captain Fairmount. Kill Cannoneer Whessan. Kill Cannoneer Smythe. Collect Theramore Medal (Theramore Marine, Theramore Preserver).", x = 61.7, y = 54.6, targets = { "Captain Fairmount", "Cannoneer Whessan", "Cannoneer Smythe" }, area = { 61.8, 54.7, 61.8, 55, 62.8, 56.5, 62.5, 52.6, 61.9, 52.4 } }, -- Undead_Barrens.route:157
-        { turnin = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39 }, -- Undead_Barrens.route:158
-        { accept = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21 }, -- Undead_Barrens.route:159
-        { complete = 878, title = "Tribes at War", text = "Kill Bristleback Water Seeker. Kill Bristleback Thornweaver. Kill Bristleback Geomancer.", x = 52.1, y = 55.2, targets = { "Bristleback Water Seeker", "Bristleback Thornweaver", "Bristleback Geomancer" }, area = { 51.7, 55.2, 51.4, 54.8, 53.1, 54.8, 51.4, 57.6, 52.6, 52.4, 47.7, 52.8, 47.2, 53.8, 45.1, 55.3, 44.8, 54.2, 45.5, 51.6 } }, -- Undead_Barrens.route:160
-        { turnin = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Undead_Barrens.route:161
-        { accept = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21, pre = { 878 } }, -- Undead_Barrens.route:162
-        { complete = 5052, title = "Blood Shards of Agamaggan", text = "Collect Blood Shard (Bristleback Hunter, Bristleback Water Seeker, Copper Vein, Tin Vein).", x = 44.9, y = 53.2, targets = { "Bristleback Hunter", "Oasis Snapjaw", "Bristleback Geomancer" }, area = { 44.9, 53.7, 45.1, 53.7, 44.5, 52.3, 45.2, 51.7, 45.1, 55.3, 43.5, 55.2, 47.7, 52.8, 43.2, 48.9, 50.7, 54.7, 43.5, 47.3 } }, -- Undead_Barrens.route:163
-        { turnin = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Undead_Barrens.route:164
-        { level = 21, text = "Kill Thunderhead and Thunderhawk Cloudscraper here until level 21 (the shared route's next quests need it).", x = 44.1, y = 61.2 }, -- Undead_Barrens.route:167
-        { hearth = "Crossroads" }, -- Undead_Barrens.route:170
-        { note = "Run to Durotar." }, -- Undead_Barrens.route:171
-        { getfp = "Orgrimmar", npc = "Doras", map = 1454, x = 45.1, y = 63.9 }, -- Undead_Barrens.route:172
-        { note = "Take the zeppelin from Orgrimmar to Undercity (the zeppelin tower outside Orgrimmar's front gate)." }, -- Undead_Barrens.route:173
-        { note = "Run to Hillsbrad Foothills, through Silverpine Forest." }, -- Undead_Barrens.route:174
+        { fly = "Crossroads", npc = "Bragok", x = 63.1, y = 37.2 }, -- Undead_Barrens.route:149
+        { turnin = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6 }, -- Undead_Barrens.route:150
+        { turnin = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6 }, -- Undead_Barrens.route:151
+        { turnin = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Undead_Barrens.route:152
+        { accept = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 20, pre = { 852 } }, -- Undead_Barrens.route:153
+        { complete = 4021, title = "Counterattack!", text = "Collect Piece of Krom'zar's Banner (Krom'zar's Banner).", x = 44.5, y = 28.1 }, -- Undead_Barrens.route:154
+        { turnin = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Undead_Barrens.route:155
+        { complete = 876, title = "Serena Bloodfeather", text = "Collect Serena's Head (Serena Bloodfeather).", x = 39.2, y = 12.2, targets = { "Serena Bloodfeather" } }, -- Undead_Barrens.route:156
+        { turnin = 876, title = "Serena Bloodfeather", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Undead_Barrens.route:157
+        { complete = 891, title = "The Guns of Northwatch", text = "Kill Captain Fairmount. Kill Cannoneer Whessan. Kill Cannoneer Smythe. Collect Theramore Medal (Theramore Marine, Theramore Preserver).", x = 61.7, y = 54.6, targets = { "Captain Fairmount", "Cannoneer Whessan", "Cannoneer Smythe" }, area = { 61.8, 54.7, 61.8, 55, 62.8, 56.5, 62.5, 52.6, 61.9, 52.4 } }, -- Undead_Barrens.route:158
+        { turnin = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39 }, -- Undead_Barrens.route:159
+        { accept = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21 }, -- Undead_Barrens.route:160
+        { complete = 878, title = "Tribes at War", text = "Kill Bristleback Water Seeker. Kill Bristleback Thornweaver. Kill Bristleback Geomancer.", x = 52.1, y = 55.2, targets = { "Bristleback Water Seeker", "Bristleback Thornweaver", "Bristleback Geomancer" }, area = { 51.7, 55.2, 51.4, 54.8, 53.1, 54.8, 51.4, 57.6, 52.6, 52.4, 47.7, 52.8, 47.2, 53.8, 45.1, 55.3, 44.8, 54.2, 45.5, 51.6 } }, -- Undead_Barrens.route:161
+        { turnin = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Undead_Barrens.route:162
+        { accept = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21, pre = { 878 } }, -- Undead_Barrens.route:163
+        { complete = 5052, title = "Blood Shards of Agamaggan", text = "Collect Blood Shard (Bristleback Hunter, Bristleback Water Seeker, Copper Vein, Tin Vein).", x = 44.9, y = 53.2, targets = { "Bristleback Hunter", "Oasis Snapjaw", "Bristleback Geomancer" }, area = { 44.9, 53.7, 45.1, 53.7, 44.5, 52.3, 45.2, 51.7, 45.1, 55.3, 43.5, 55.2, 47.7, 52.8, 43.2, 48.9, 50.7, 54.7, 43.5, 47.3 } }, -- Undead_Barrens.route:164
+        { turnin = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Undead_Barrens.route:165
+        { level = 21, text = "Kill Thunderhead and Thunderhawk Cloudscraper here until level 21 (the shared route's next quests need it).", x = 44.1, y = 61.2 }, -- Undead_Barrens.route:168
+        { hearth = "Crossroads" }, -- Undead_Barrens.route:171
+        { note = "Run to Durotar." }, -- Undead_Barrens.route:172
+        { getfp = "Orgrimmar", npc = "Doras", map = 1454, x = 45.1, y = 63.9 }, -- Undead_Barrens.route:173
+        { note = "Take the zeppelin from Orgrimmar to Undercity (the zeppelin tower outside Orgrimmar's front gate)." }, -- Undead_Barrens.route:174
+        { note = "Run to Hillsbrad Foothills, through Silverpine Forest." }, -- Undead_Barrens.route:175
     },
 })

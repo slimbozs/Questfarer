@@ -9,12 +9,13 @@ faction Alliance
 levels 58 60
 map 1447
 
+accept   89015
 level 59 @61.8,71.6 | Kill Makrinni Razorclaw and Storm Bay Oracle here until level 59 (nothing beats grinding now).
 
-accept   89015
 complete 89015 @80.4,91.3
 turnin   89015
 
 # The last level: grinding is faster than travelling to new quests
-note Head to Mount Hyjal: nothing here gives good XP at your level any more.
+fly Everlook @11.9,77.6 {npc=Jarrodenus} || Nothing here gives good XP at your level any more, so on to Mount Hyjal.
+note Run south through Winterspring and Darkwhisper Gorge to Mount Hyjal.
 level 60 @66.4,77.6,2482 | Kill Fungal Bloom here until level 60 (the end of the route).

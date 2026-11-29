@@ -29,6 +29,6 @@ turnin   485
 hearth Aerie Peak
 accept   2990 {via=crosszone}
 fly Menethil Harbor @11.1,46.1 {npc=Guthrum Thunderfist}
-note Take the boat from Menethil Harbor to Theramore.
+note Take the boat from Menethil Harbor to Theramore. @67.5,51.3,1445
 turnin   623 {via=crosszone}
 fly Gadgetzan @67.5,51.3,1445 {npc=Baldruc}

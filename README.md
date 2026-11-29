@@ -27,7 +27,7 @@ Install it with the CurseForge app from [CurseForge](https://www.curseforge.com/
 newest zip from [Releases](https://github.com/slimbozs/Questfarer/releases).
 
 1. Close the game.
-2. Unzip it and put the `Questfarer` folder in `World of Warcraft\_forever_\Interface\AddOns\`
+2. Unzip it and put both folders, `Questfarer` and `Questfarer_Nav`, in `World of Warcraft\_forever_\Interface\AddOns\`
    (the folder name of your game version may differ).
 3. Start the game and check that Questfarer is turned on in the AddOns list.
 
@@ -56,6 +56,8 @@ Questfarer is free and always will be. If it saves you time and you want to say 
 GPLv3, see [LICENSE.md](LICENSE.md). Quest, NPC, object and item data comes from
 [QuestieDB](https://github.com/Questie/QuestieDB) under the GPLv3 terms it allows. Questfarer is not made by or
 affiliated with the Questie team. Class spell lists come from
-[What's Training?](https://www.curseforge.com/wow/addons/whats-training) by Sveng (MIT).
+[What's Training?](https://www.curseforge.com/wow/addons/whats-training) by Sveng (MIT). Walking, flight and boat
+routes come from [Shortest Path Forever](https://github.com/cjber/shortest-path-forever) by cjber (GPLv3), shipped as
+the Questfarer_Nav folder; see its NOTICE.md and THIRD_PARTY.md.
 
 Made by ORF Studio.

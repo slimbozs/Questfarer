@@ -35,7 +35,7 @@ QF:RegisterGuide({
         { complete = 95120, title = "WANTED: Old Rot-Chum", text = "Collect Rot-Covered Harpoon (Old Rot-Chum).", x = 76.9, y = 73.2, optional = { 95120 }, elite = true, targets = { "Old Rot-Chum" }, area = { 77.3, 73.3, 77.5, 72.5, 77.3, 71.9, 77.8, 71.9, 75.9, 75.2, 74.7, 74.5, 76.9, 69.9, 78.1, 69.7, 74.5, 69.9, 75.2, 77.6 } }, -- Alliance_Riverglades6.route:30
         { turnin = 95120, title = "WANTED: Old Rot-Chum", npc = "Wharfmaster Whizzbuzz", x = 79.5, y = 52.7, optional = { 95120 } }, -- Alliance_Riverglades6.route:31
         { fly = "Southshore", npc = "Gretchen Mayberry", x = 60.6, y = 81.5 }, -- Alliance_Riverglades6.route:34
-        { note = "Take the boat from Southshore to Auberdine.", map = 1424, x = 50.7, y = 70.4, tip = "The ship is reported to sail Auberdine, Menethil Harbor, Southshore, then back to Auberdine. If none leaves here for Auberdine, fly to Menethil Harbor and take the boat there." }, -- Alliance_Riverglades6.route:35
+        { note = "Take the boat from Southshore to Auberdine.", map = 1439, x = 36.3, y = 45.6, tip = "The ship is reported to sail Auberdine, Menethil Harbor, Southshore, then back to Auberdine. If none leaves here for Auberdine, fly to Menethil Harbor and take the boat there." }, -- Alliance_Riverglades6.route:35
         { fly = "Astranaar", npc = "Caylais Moonfeather", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Riverglades6.route:36
         { note = "Run to Azshara." }, -- Alliance_Riverglades6.route:37
     },

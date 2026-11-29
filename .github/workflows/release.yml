@@ -33,7 +33,18 @@ jobs:
           echo "VERSION=$version" >> "$GITHUB_ENV"
 
       - name: Build the zip
-        run: zip -r -X "Questfarer-$VERSION.zip" Questfarer
+        run: |
+          zip -r -X "Questfarer-$VERSION.zip" Questfarer Questfarer_Nav
+          # both folders must be in it, and CurseForge refuses very large files
+          for toc in Questfarer/Questfarer.toc Questfarer_Nav/Questfarer_Nav.toc; do
+            unzip -l "Questfarer-$VERSION.zip" "$toc" > /dev/null || { echo "$toc is missing from the zip"; exit 1; }
+          done
+          size=$(stat -c %s "Questfarer-$VERSION.zip")
+          echo "Zip size: $((size / 1024 / 1024)) MB"
+          if [ "$size" -gt $((60 * 1024 * 1024)) ]; then
+            echo "The zip is over 60 MB"
+            exit 1
+          fi
 
       - name: Attach the zip to the release
         run: gh release upload "$TAG" "Questfarer-$VERSION.zip" --clobber

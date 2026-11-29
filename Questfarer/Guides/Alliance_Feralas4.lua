@@ -27,7 +27,7 @@ QF:RegisterGuide({
         { turnin = 92858, title = "WANTED: Ohk'zi", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, optional = { 92858 } }, -- Alliance_Feralas4.route:22
         { hearth = "Talrendis Point" }, -- Alliance_Feralas4.route:25
         { fly = "Auberdine", npc = "Jarrodenus", map = 1447, x = 11.9, y = 77.6 }, -- Alliance_Feralas4.route:26
-        { note = "Take the boat from Auberdine to Stormwind Harbor." }, -- Alliance_Feralas4.route:27
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Feralas4.route:27
         { train = "Stormwind" }, -- Alliance_Feralas4.route:28
         { turnin = 7791, title = "A Donation of Wool", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7 }, -- Alliance_Feralas4.route:29
         { turnin = 7793, title = "A Donation of Silk", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7 }, -- Alliance_Feralas4.route:30

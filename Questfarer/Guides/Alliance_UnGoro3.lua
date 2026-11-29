@@ -32,7 +32,7 @@ QF:RegisterGuide({
         { turnin = 4491, title = "A Little Help From My Friends", npc = "Spraggle Frock", x = 43.6, y = 8.5 }, -- Alliance_UnGoro3.route:28
         { turnin = 4285, title = "The Northern Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Alliance_UnGoro3.route:29
         { fly = "Theramore", npc = "Gryfe", x = 45.2, y = 5.8 }, -- Alliance_UnGoro3.route:32
-        { note = "Take the boat from Theramore to Menethil Harbor." }, -- Alliance_UnGoro3.route:33
+        { note = "Take the boat from Theramore to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_UnGoro3.route:33
         { fly = "Southshore", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_UnGoro3.route:34
         { note = "Run to Western Plaguelands, through Alterac Mountains." }, -- Alliance_UnGoro3.route:35
     },

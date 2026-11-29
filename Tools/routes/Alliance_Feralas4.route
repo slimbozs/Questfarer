@@ -24,7 +24,7 @@ turnin   92858
 # On to Searing Gorge (the best zone from here)
 hearth Talrendis Point
 fly Auberdine @11.9,77.6,1447 {npc=Jarrodenus}
-note Take the boat from Auberdine to Stormwind Harbor.
+note Take the boat from Auberdine to Stormwind Harbor. @71.3,72.2,1453
 train Stormwind
 turnin   7791 {via=crosszone}
 turnin   7793 {via=crosszone}

@@ -36,4 +36,4 @@ turnin   1032
 # On to Hillsbrad Foothills (the best zone from here)
 hearth Astranaar
 fly Auberdine @34.4,48.0 {npc=Daelyshia}
-note Take the boat from Auberdine and stay aboard past Menethil Harbor until Southshore. || The ship is reported to sail Auberdine, Menethil Harbor, Southshore. If it turns back at Menethil Harbor, get off there and run through Arathi Highlands to Hillsbrad Foothills.
+note Take the boat from Auberdine and stay aboard past Menethil Harbor until Southshore. @49.3,52.3,1424 || The ship is reported to sail Auberdine, Menethil Harbor, Southshore. If it turns back at Menethil Harbor, get off there and run through Arathi Highlands to Hillsbrad Foothills.

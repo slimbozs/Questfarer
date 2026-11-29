@@ -60,7 +60,7 @@ QF:RegisterGuide({
         { accept = 1204, title = "Mudrock Soup and Bugs", npc = "Morgan Stern", x = 66.3, y = 45.5, qlevel = 38 }, -- Alliance_Dustwallow.route:56
         { complete = 1204, title = "Mudrock Soup and Bugs", text = "Collect Forked Mudrock Tongue (Mudrock Tortoise, Mudrock Spikeshell).", x = 59.8, y = 53.3, area = { 59.4, 53.2, 60.4, 53.6, 60, 52.2, 59.4, 52.2, 59.8, 55, 61.4, 55.2, 57.4, 51.6, 59.4, 49.8, 60.6, 57.6, 57.4, 49.6 } }, -- Alliance_Dustwallow.route:57
         { turnin = 1204, title = "Mudrock Soup and Bugs", npc = "Morgan Stern", x = 66.3, y = 45.5 }, -- Alliance_Dustwallow.route:58
-        { note = "Take the boat from Theramore to Menethil Harbor." }, -- Alliance_Dustwallow.route:61
+        { note = "Take the boat from Theramore to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Dustwallow.route:61
         { fly = "Lakeshire", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Dustwallow.route:62
         { note = "Run to Riverglades." }, -- Alliance_Dustwallow.route:63
     },

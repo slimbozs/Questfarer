@@ -24,7 +24,7 @@ QF:RegisterGuide({
         { turnin = 5157, title = "Collection of the Corrupt Water", npc = "Greta Mosshoof", x = 51.2, y = 82.1 }, -- Alliance_Felwood2.route:19
         { note = "Run to Ashenvale." }, -- Alliance_Felwood2.route:22
         { fly = "Auberdine", npc = "Daelyshia", map = 1440, x = 34.4, y = 48 }, -- Alliance_Felwood2.route:23
-        { note = "Take the boat from Auberdine to Menethil Harbor." }, -- Alliance_Felwood2.route:24
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Felwood2.route:24
         { fly = "Morgan's Vigil", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Felwood2.route:25
     },
 })

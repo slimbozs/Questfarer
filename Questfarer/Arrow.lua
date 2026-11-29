@@ -209,7 +209,25 @@ function Arrow:Update()
     end
     self:SetClickable(true)
     local dist, bearing
-    -- checkpoint on the way comes first
+    -- the navigation engine's route comes first, Questfarer's own checkpoints when it has none
+    local nm, nx, ny, navLabel, left
+    if QF.Nav then nm, nx, ny, navLabel, left = QF.Nav:Next() end
+    if nm then
+        dist, bearing = vectorTo(nm, nx, ny)
+    end
+    if dist then
+        self.label:SetText(navLabel or shortLabel(step))
+        self.dial:SetAlpha(1)
+        local facing = playerFacing()
+        if facing then tex:SetRotation(bearing - facing) end
+        tint(tex, GOLD)
+        if left and left >= 60 then
+            self:SetDistance(("%d min"):format(math.floor(left / 60 + 0.5)))
+        else
+            self:SetDistance(("%d yd"):format(dist))
+        end
+        return
+    end
     local cc, cx, cy, cpLabel
     if QF.Paths then cc, cx, cy, cpLabel = QF.Paths:Next(step) end
     if cc then

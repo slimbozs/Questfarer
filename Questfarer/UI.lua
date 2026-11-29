@@ -573,7 +573,10 @@ function UI:RefreshDistance()
     local step = QF:CurrentStep()
     if not (self.frame and step) then return end
     local coords, yards = QF:StepLocation(step)
-    local away = yards and ("%d yd"):format(math.floor(yards + 0.5)) or ""
+    -- with a route, its rides and the time left say more than coordinates and yards
+    local route, left
+    if QF.Nav then route, left = QF.Nav:Summary() end
+    local away = left or yards and ("%d yd"):format(math.floor(yards + 0.5)) or ""
     if QF.db.collapsed then
         self.line.dist:SetText(away)
         return
@@ -581,6 +584,6 @@ function UI:RefreshDistance()
     local parts = {}
     if step.npc then table.insert(parts, step.npc) end
     if coords then table.insert(parts, coords) end
-    self.card.loc:SetText(table.concat(parts, "   "))
+    self.card.loc:SetText(route or table.concat(parts, "   "))
     self.card.dist:SetText(away)
 end

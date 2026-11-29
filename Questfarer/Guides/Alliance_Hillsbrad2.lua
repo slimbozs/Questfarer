@@ -27,7 +27,7 @@ QF:RegisterGuide({
         { turnin = 565, title = "Bartolo's Yeti Fur Cloak", npc = "Bartolo Ginsetti", x = 49.4, y = 55.5 }, -- Alliance_Hillsbrad2.route:24
         { turnin = 505, title = "Syndicate Assassins", npc = "Magistrate Henry Maleb", x = 48.1, y = 59.1 }, -- Alliance_Hillsbrad2.route:25
         { turnin = 564, title = "Costly Menace", npc = "Darren Malvew", x = 52.4, y = 56 }, -- Alliance_Hillsbrad2.route:26
-        { note = "Take the boat from Southshore to Auberdine.", x = 50.7, y = 70.4, tip = "The ship is reported to sail Auberdine, Menethil Harbor, Southshore, then back to Auberdine. If none leaves here for Auberdine, fly to Menethil Harbor and take the boat there." }, -- Alliance_Hillsbrad2.route:29
+        { note = "Take the boat from Southshore to Auberdine.", map = 1439, x = 36.3, y = 45.6, tip = "The ship is reported to sail Auberdine, Menethil Harbor, Southshore, then back to Auberdine. If none leaves here for Auberdine, fly to Menethil Harbor and take the boat there." }, -- Alliance_Hillsbrad2.route:29
         { fly = "Astranaar", npc = "Caylais Moonfeather", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Hillsbrad2.route:30
         { note = "Run to Desolace, through Stonetalon Mountains." }, -- Alliance_Hillsbrad2.route:31
     },

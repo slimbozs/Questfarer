@@ -25,7 +25,7 @@ QF:RegisterGuide({
         { fly = "Stormwind", npc = "Gyll", map = 1434, x = 27.5, y = 77.8 }, -- Alliance_Riverglades4.route:23
         { train = "Stormwind" }, -- Alliance_Riverglades4.route:24
         { note = "From level 40 you can learn riding and buy your first mount, if you have the gold.", tip = "Your First Horse (Katie Hunter, Elwynn Forest), Your First Riding Ram (Veron Amberstill, Dun Morogh), Your First Mechanostrider (Milli Featherwhistle, Dun Morogh), Your First Feline Friend (Lelanai, Darnassus) and Your First Riding Galestrider (Genn Fairweather, Zephras Isle) start at level 40." }, -- Alliance_Riverglades4.route:25
-        { note = "Take the boat from Stormwind Harbor to Auberdine." }, -- Alliance_Riverglades4.route:26
+        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Riverglades4.route:26
         { fly = "Nijel's Point", npc = "Caylais Moonfeather", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Riverglades4.route:27
         { note = "Run to Feralas." }, -- Alliance_Riverglades4.route:28
     },

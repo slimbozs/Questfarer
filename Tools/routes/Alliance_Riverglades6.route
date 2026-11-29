@@ -32,6 +32,6 @@ turnin   95120
 
 # On to Azshara (the best zone from here)
 fly Southshore @60.6,81.5 {npc=Gretchen Mayberry}
-note Take the boat from Southshore to Auberdine. @50.7,70.4,1424 || The ship is reported to sail Auberdine, Menethil Harbor, Southshore, then back to Auberdine. If none leaves here for Auberdine, fly to Menethil Harbor and take the boat there.
+note Take the boat from Southshore to Auberdine. @36.3,45.6,1439 || The ship is reported to sail Auberdine, Menethil Harbor, Southshore, then back to Auberdine. If none leaves here for Auberdine, fly to Menethil Harbor and take the boat there.
 fly Astranaar @36.3,45.6,1439 {npc=Caylais Moonfeather}
 note Run to Azshara.

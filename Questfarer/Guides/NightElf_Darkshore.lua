@@ -97,7 +97,7 @@ QF:RegisterGuide({
         { turnin = 4731, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:93
         { turnin = 4732, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:94
         { turnin = 4733, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:95
-        { note = "Take the boat from Auberdine to Menethil Harbor." }, -- NightElf_Darkshore.route:98
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- NightElf_Darkshore.route:98
         { getfp = "Menethil Harbor", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- NightElf_Darkshore.route:99
         { note = "Run to Loch Modan." }, -- NightElf_Darkshore.route:100
     },

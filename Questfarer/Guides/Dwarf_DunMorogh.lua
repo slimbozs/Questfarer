@@ -100,6 +100,6 @@ QF:RegisterGuide({
         { note = "Run to Stormwind, through Ironforge (take the Deeprun Tram to Stormwind)." }, -- Dwarf_DunMorogh.route:98
         { train = "Stormwind" }, -- Dwarf_DunMorogh.route:99
         { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Dwarf_DunMorogh.route:100
-        { note = "Take the boat from Stormwind Harbor to Auberdine." }, -- Dwarf_DunMorogh.route:101
+        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Dwarf_DunMorogh.route:101
     },
 })

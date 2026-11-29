@@ -30,7 +30,51 @@ local function selectGossipOptionByIcon(icon, pattern)
     return false
 end
 
+-- A quest the guide sends you for that its giver doesn't offer is passed over, so the guide doesn't wait for it
+
+local function listed(step, offered)
+    for _, q in ipairs(offered) do
+        if (step.qid and q.id == step.qid) or (step.qtitle and q.title == step.qtitle) then return true end
+    end
+    return false
+end
+
+-- offered: { { id, title }... } from the giver's window, empty when it went straight to its goods
+function QF:CheckOffered(offered)
+    local step = self:CurrentStep()
+    if not (step and step.type == "accept" and step.npc) then return end
+    local npc = UnitName("npc")
+    if (issecretvalue and issecretvalue(npc)) or npc ~= step.npc then return end
+    local key = step.qid or step.qtitle
+    if not key or listed(step, offered) then return end
+    if self:IsTurnedIn(step.qid, step.qtitle) or self:FindInLog(step.qid, step.qtitle) then return end
+    self.char.unoffered = self.char.unoffered or {}
+    self.char.unoffered[key] = true
+    self:Print(("%s doesn't offer \"%s\" to you, most likely you've done it or what it leads to. Skipping it.")
+        :format(npc, self:QuestTitle(step.qid, step.qtitle)))
+    self:RequestUpdate()
+end
+
+local function gossipOffered()
+    local offered = {}
+    for _, q in ipairs(C_GossipInfo.GetAvailableQuests and C_GossipInfo.GetAvailableQuests() or {}) do
+        table.insert(offered, { id = q.questID, title = q.title })
+    end
+    return offered
+end
+
+local function greetingOffered()
+    local offered = {}
+    for i = 1, GetNumAvailableQuests() do
+        local id = GetAvailableQuestInfo and select(5, GetAvailableQuestInfo(i))
+        table.insert(offered, { id = id, title = GetAvailableTitle(i) })
+    end
+    return offered
+end
+
 QF:On("GOSSIP_SHOW", function(self)
+    self.talkedTo = UnitGUID("npc")
+    self:CheckOffered(gossipOffered())
     if paused() then return end
 
     if self.db.autoTurnin and C_GossipInfo.GetActiveQuests then
@@ -66,6 +110,8 @@ end)
 -- Quest greeting (older NPC window with a quest list)
 
 QF:On("QUEST_GREETING", function(self)
+    self.talkedTo = UnitGUID("npc")
+    self:CheckOffered(greetingOffered())
     if paused() then return end
     if self.db.autoTurnin then
         for i = 1, GetNumActiveQuests() do
@@ -96,6 +142,7 @@ end)
 
 QF:On("QUEST_DETAIL", function(self)
     local id, title = GetQuestID(), GetTitleText()
+    if self.char.unoffered and id then self.char.unoffered[id] = nil end
     if self.db.debug then
         local map = C_Map.GetBestMapForUnit("player")
         local pos = map and C_Map.GetPlayerMapPosition(map, "player")
@@ -259,6 +306,7 @@ end
 
 QF:On("TRAINER_SHOW", function(self)
     self.trainerOpen = true
+    self.classTrainer = not (IsTradeskillTrainer and IsTradeskillTrainer())
     local skip = paused() -- read Shift now, not 0.3s later
     -- give the list time to fill
     C_Timer.After(0.3, function()
@@ -275,5 +323,21 @@ end)
 
 QF:On("TRAINER_CLOSED", function(self)
     self.trainerOpen = false
+    -- you've seen what's new and picked what you wanted
+    if self.classTrainer then
+        self.char.lastTrainLevel = UnitLevel("player")
+        self.classTrainer = nil
+    end
     self:RequestUpdate()
+end)
+
+-- a giver who also sells goes straight to them when it has nothing for you
+QF:On("MERCHANT_SHOW", function(self)
+    local guid = UnitGUID("npc")
+    if not guid or (issecretvalue and issecretvalue(guid)) then return end
+    if guid ~= self.talkedTo then self:CheckOffered({}) end
+end)
+
+QF:On("MERCHANT_CLOSED", function(self)
+    self.talkedTo = nil
 end)

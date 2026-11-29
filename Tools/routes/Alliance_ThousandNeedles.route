@@ -28,4 +28,4 @@ turnin   1104
 # On to Stranglethorn Vale (the best zone from here)
 note Run to the Barrens.
 getfp Ratchet @63.1,37.2,1413 {npc=Bragok}
-note Take the boat from Ratchet to Booty Bay.
+note Take the boat from Ratchet to Booty Bay. @27.5,77.8,1434

@@ -80,6 +80,7 @@ turnin   892
 accept   888
 complete 888 @63.1,49.4
 turnin   888
+fly Crossroads @63.1,37.2 {npc=Bragok}
 accept   875
 turnin   872
 turnin   3281
@@ -101,6 +102,7 @@ accept   851
 level 17 @51.5,30.3 | Kill what is around here until level 17 (the next quests need it).
 accept   868
 accept   6541
+fly Ratchet @51.5,30.3 {npc=Devrak}
 accept   865
 turnin   902
 accept   3921
@@ -130,6 +132,7 @@ level 18 @60.8,4.0 | Kill what is around here until level 18 (the next quests ne
 turnin   3922
 accept   852
 turnin   875
+fly Ratchet @51.5,30.3 {npc=Devrak}
 accept   821
 turnin   1491
 turnin   896
@@ -138,12 +141,14 @@ turnin   852
 accept   4021
 complete 4021 @44.5,28.1
 turnin   4021
+fly Ratchet @51.5,30.3 {npc=Devrak}
 turnin   821
 complete 868 @47.1,70.9
 turnin   868
 level 19 @44.8,33.4 | Kill Savannah Prowler and Sunscale Screecher here until level 19 (the next quests need it).
 accept   899
 accept   95774
+fly Ratchet @51.5,30.3 {npc=Devrak}
 accept   891
 complete 891, 95774 @61.3,54.5
 turnin   891

@@ -38,30 +38,31 @@ QF:RegisterGuide({
         { accept = 160, title = "Note to the Mayor", npc = "Abercrombie", x = 28.1, y = 31.5, qlevel = 30, pre = { 134 } }, -- Alliance_Duskwood2.route:33
         { turnin = 230, title = "Sven's Camp", npc = "Sven Yorgen", x = 7.8, y = 34.1 }, -- Alliance_Duskwood2.route:34
         { accept = 262, title = "The Shadowy Figure", npc = "Sven Yorgen", x = 7.8, y = 34.1, qlevel = 25, pre = { 230 } }, -- Alliance_Duskwood2.route:35
-        { turnin = 160, title = "Note to the Mayor", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4 }, -- Alliance_Duskwood2.route:36
-        { accept = 251, title = "Translate Abercrombie's Note", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4, qlevel = 30, pre = { 160 } }, -- Alliance_Duskwood2.route:37
-        { turnin = 251, title = "Translate Abercrombie's Note", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood2.route:38
-        { accept = 401, title = "Wait for Sirra to Finish", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 30, pre = { 251 } }, -- Alliance_Duskwood2.route:39
-        { turnin = 401, title = "Wait for Sirra to Finish", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood2.route:40
-        { accept = 252, title = "Translation to Ello", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 30, pre = { 401 } }, -- Alliance_Duskwood2.route:41
-        { turnin = 252, title = "Translation to Ello", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4 }, -- Alliance_Duskwood2.route:42
-        { turnin = 262, title = "The Shadowy Figure", npc = "Madame Eva", x = 75.8, y = 45.3 }, -- Alliance_Duskwood2.route:43
-        { accept = 265, title = "The Shadowy Search Continues", npc = "Madame Eva", x = 75.8, y = 45.3, qlevel = 25, pre = { 262 } }, -- Alliance_Duskwood2.route:44
-        { turnin = 265, title = "The Shadowy Search Continues", npc = "Clerk Daltry", x = 72.5, y = 46.9 }, -- Alliance_Duskwood2.route:45
-        { accept = 266, title = "Inquire at the Inn", npc = "Clerk Daltry", x = 72.5, y = 46.9, qlevel = 25, pre = { 265 } }, -- Alliance_Duskwood2.route:46
-        { accept = 67, title = "The Legend of Stalvan", npc = "Clerk Daltry", x = 72.5, y = 46.9, qlevel = 28, pre = { 66 } }, -- Alliance_Duskwood2.route:47
-        { turnin = 266, title = "Inquire at the Inn", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5 }, -- Alliance_Duskwood2.route:48
-        { accept = 453, title = "Finding the Shadowy Figure", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5, qlevel = 25, pre = { 266 } }, -- Alliance_Duskwood2.route:49
-        { turnin = 453, title = "Finding the Shadowy Figure", npc = "Jitters", x = 18.4, y = 56.4 }, -- Alliance_Duskwood2.route:50
-        { accept = 268, title = "Return to Sven", npc = "Jitters", x = 18.4, y = 56.4, qlevel = 25, pre = { 453 } }, -- Alliance_Duskwood2.route:51
-        { turnin = 268, title = "Return to Sven", npc = "Sven Yorgen", x = 7.8, y = 34.1 }, -- Alliance_Duskwood2.route:52
-        { note = "Run to Westfall." }, -- Alliance_Duskwood2.route:55
-        { turnin = 67, title = "The Legend of Stalvan", npc = "Old Footlocker", map = 1436, x = 41.5, y = 66.7 }, -- Alliance_Duskwood2.route:56
-        { accept = 68, title = "The Legend of Stalvan", npc = "Old Footlocker", map = 1436, x = 41.5, y = 66.7, qlevel = 28, pre = { 67 } }, -- Alliance_Duskwood2.route:57
-        { complete = 174, title = "Look To The Stars", text = "Collect Bronze Tube (Box of Assorted Parts, Box of Assorted Parts).", map = 1436, x = 41.3, y = 66.4 }, -- Alliance_Duskwood2.route:58
-        { fly = "Stormwind", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- Alliance_Duskwood2.route:59
-        { train = "Stormwind" }, -- Alliance_Duskwood2.route:60
-        { note = "Take the boat from Stormwind Harbor to Auberdine." }, -- Alliance_Duskwood2.route:61
-        { note = "Run to Ashenvale." }, -- Alliance_Duskwood2.route:62
+        { fly = "Darkshire", npc = "Thor", map = 1436, x = 56.5, y = 52.6, tip = "Sentinel Hill is a short run west from Sven's camp, quicker than running through Duskwood." }, -- Alliance_Duskwood2.route:36
+        { turnin = 160, title = "Note to the Mayor", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4 }, -- Alliance_Duskwood2.route:37
+        { accept = 251, title = "Translate Abercrombie's Note", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4, qlevel = 30, pre = { 160 } }, -- Alliance_Duskwood2.route:38
+        { turnin = 251, title = "Translate Abercrombie's Note", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood2.route:39
+        { accept = 401, title = "Wait for Sirra to Finish", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 30, pre = { 251 } }, -- Alliance_Duskwood2.route:40
+        { turnin = 401, title = "Wait for Sirra to Finish", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood2.route:41
+        { accept = 252, title = "Translation to Ello", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 30, pre = { 401 } }, -- Alliance_Duskwood2.route:42
+        { turnin = 252, title = "Translation to Ello", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4 }, -- Alliance_Duskwood2.route:43
+        { turnin = 262, title = "The Shadowy Figure", npc = "Madame Eva", x = 75.8, y = 45.3 }, -- Alliance_Duskwood2.route:44
+        { accept = 265, title = "The Shadowy Search Continues", npc = "Madame Eva", x = 75.8, y = 45.3, qlevel = 25, pre = { 262 } }, -- Alliance_Duskwood2.route:45
+        { turnin = 265, title = "The Shadowy Search Continues", npc = "Clerk Daltry", x = 72.5, y = 46.9 }, -- Alliance_Duskwood2.route:46
+        { accept = 266, title = "Inquire at the Inn", npc = "Clerk Daltry", x = 72.5, y = 46.9, qlevel = 25, pre = { 265 } }, -- Alliance_Duskwood2.route:47
+        { accept = 67, title = "The Legend of Stalvan", npc = "Clerk Daltry", x = 72.5, y = 46.9, qlevel = 28, pre = { 66 } }, -- Alliance_Duskwood2.route:48
+        { turnin = 266, title = "Inquire at the Inn", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5 }, -- Alliance_Duskwood2.route:49
+        { accept = 453, title = "Finding the Shadowy Figure", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5, qlevel = 25, pre = { 266 } }, -- Alliance_Duskwood2.route:50
+        { turnin = 453, title = "Finding the Shadowy Figure", npc = "Jitters", x = 18.4, y = 56.4 }, -- Alliance_Duskwood2.route:51
+        { accept = 268, title = "Return to Sven", npc = "Jitters", x = 18.4, y = 56.4, qlevel = 25, pre = { 453 } }, -- Alliance_Duskwood2.route:52
+        { turnin = 268, title = "Return to Sven", npc = "Sven Yorgen", x = 7.8, y = 34.1 }, -- Alliance_Duskwood2.route:53
+        { note = "Run to Westfall." }, -- Alliance_Duskwood2.route:56
+        { turnin = 67, title = "The Legend of Stalvan", npc = "Old Footlocker", map = 1436, x = 41.5, y = 66.7 }, -- Alliance_Duskwood2.route:57
+        { accept = 68, title = "The Legend of Stalvan", npc = "Old Footlocker", map = 1436, x = 41.5, y = 66.7, qlevel = 28, pre = { 67 } }, -- Alliance_Duskwood2.route:58
+        { complete = 174, title = "Look To The Stars", text = "Collect Bronze Tube (Box of Assorted Parts, Box of Assorted Parts).", map = 1436, x = 41.3, y = 66.4 }, -- Alliance_Duskwood2.route:59
+        { fly = "Stormwind", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- Alliance_Duskwood2.route:60
+        { train = "Stormwind" }, -- Alliance_Duskwood2.route:61
+        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:62
+        { note = "Run to Ashenvale." }, -- Alliance_Duskwood2.route:63
     },
 })

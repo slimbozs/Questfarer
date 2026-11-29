@@ -27,7 +27,7 @@ QF:RegisterGuide({
         { accept = 8285, title = "The Deserter", npc = "Geologist Larksbane", x = 49.7, y = 37.5, qlevel = 59, pre = { 8284 } }, -- Alliance_Silithus2.route:22
         { turnin = 8285, title = "The Deserter", npc = "Hermit Ortell", x = 67.2, y = 69.8 }, -- Alliance_Silithus2.route:23
         { fly = "Theramore", npc = "Cloud Skydancer", x = 50.6, y = 34.5 }, -- Alliance_Silithus2.route:26
-        { note = "Take the boat from Theramore to Menethil Harbor." }, -- Alliance_Silithus2.route:27
+        { note = "Take the boat from Theramore to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Silithus2.route:27
         { fly = "Morgan's Vigil", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Silithus2.route:28
     },
 })

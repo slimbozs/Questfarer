@@ -31,7 +31,7 @@ QF:RegisterGuide({
         { complete = 1398, title = "Driftwood", text = "Collect Sundried Driftwood.", x = 85.7, y = 83.4, area = { 84.6, 83.8, 86.2, 85, 86.3, 81.5, 84.8, 87.7, 87.5, 78.1, 82.3, 92.3, 89.8, 74.1, 90.7, 72.4 } }, -- Alliance_Swamp.route:26
         { turnin = 1398, title = "Driftwood", npc = "Watcher Biggs", x = 26.7, y = 59.8 }, -- Alliance_Swamp.route:27
         { hearth = "Booty Bay" }, -- Alliance_Swamp.route:30
-        { note = "Take the boat from Booty Bay to Ratchet." }, -- Alliance_Swamp.route:31
+        { note = "Take the boat from Booty Bay to Ratchet.", map = 1413, x = 63.1, y = 37.2 }, -- Alliance_Swamp.route:31
         { note = "Run to Dustwallow Marsh." }, -- Alliance_Swamp.route:32
     },
 })

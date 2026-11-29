@@ -1,0 +1,127 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+	<!-- The addon's map pins are its own frames on the map canvas (UI/Canvas.lua), so no template here inherits the
+	     map's pin templates or names a mixin: the pools put the mixins on. Each keeps the art of the stock pin it stands
+	     in for (BaseHighlightableMapPoiPinTemplate in SharedMapPoiTemplates.xml): a texture and its added highlight. -->
+	<Frame name="ShortestPathForeverDockPinTemplate" virtual="true">
+		<Layers>
+			<Layer level="ARTWORK">
+				<Texture parentKey="Texture">
+					<Anchors>
+						<Anchor point="CENTER"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+			<Layer level="HIGHLIGHT">
+				<Texture parentKey="HighlightTexture" alphaMode="ADD" alpha="0.4" hidden="true">
+					<Anchors>
+						<Anchor point="CENTER"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+		</Layers>
+	</Frame>
+	<Frame name="ShortestPathForeverServicePinTemplate" virtual="true">
+		<Layers>
+			<Layer level="ARTWORK">
+				<Texture parentKey="Texture">
+					<Anchors>
+						<Anchor point="CENTER"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+			<Layer level="HIGHLIGHT">
+				<Texture parentKey="HighlightTexture" alphaMode="ADD" alpha="0.4" hidden="true">
+					<Anchors>
+						<Anchor point="CENTER"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+		</Layers>
+	</Frame>
+	<Frame name="ShortestPathForeverPortalPinTemplate" virtual="true">
+		<Layers>
+			<Layer level="ARTWORK">
+				<Texture parentKey="Texture">
+					<Anchors>
+						<Anchor point="CENTER"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+			<Layer level="HIGHLIGHT">
+				<Texture parentKey="HighlightTexture" alphaMode="ADD" alpha="0.4" hidden="true">
+					<Anchors>
+						<Anchor point="CENTER"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+		</Layers>
+	</Frame>
+	<!-- The stock flight point's art (FlightPointPinTemplate): the node, its highlight, and the marker it wears while
+	     super-tracked (SuperTrackableMapPinTemplate). -->
+	<Frame name="ShortestPathForeverFlightPinTemplate" virtual="true">
+		<Layers>
+			<Layer level="ARTWORK">
+				<Texture parentKey="Texture">
+					<Anchors>
+						<Anchor point="CENTER"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+			<Layer level="ARTWORK" textureSubLevel="7">
+				<!-- art-ok: the addon's own square pin at the stock super-track marker's 20 by 20 -->
+				<Texture parentKey="SuperTrackMarker" file="Interface\AddOns\Questfarer_Nav\media\Pin" hidden="true">
+					<Size x="20" y="20"/>
+					<Anchors>
+						<Anchor point="CENTER" relativePoint="BOTTOMRIGHT" x="-4" y="4"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+			<Layer level="HIGHLIGHT">
+				<Texture parentKey="HighlightTexture" alphaMode="ADD" alpha="0.4" hidden="true">
+					<Anchors>
+						<Anchor point="CENTER"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+		</Layers>
+	</Frame>
+	<Frame name="ShortestPathForeverGoalPinTemplate" virtual="true">
+		<Layers>
+			<!-- A numbered stop of a multi-stop journey wears the addon's own numbered marker (StopPin.lua). Above 25
+			     it is the map's own quest button (POIButtonTemplate in Blizzard_POIButton): its brown disc and gold
+			     ring, with the number in the font. A shadow of the disc stays opaque under it, so a faded later stop
+			     still hides the POI beneath. A stop whose caller said what stands there wears that mark as a badge over
+			     the marker's lower right; a lone one shows the mark alone, and a lone destination the waypoint pin. -->
+			<Layer level="BACKGROUND">
+				<!-- art-ok: the 32 by 32 quest button at its own size -->
+				<Texture parentKey="Disc" atlas="UI-QuestPoi-QuestNumber" hidden="true">
+					<Size x="32" y="32"/>
+					<Anchors>
+						<Anchor point="CENTER"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+			<Layer level="ARTWORK">
+				<Texture parentKey="Texture" setAllPoints="true"/>
+				<!-- art-ok: the 32 by 32 quest button at its own size -->
+				<Texture parentKey="Button" atlas="UI-QuestPoi-QuestNumber" hidden="true">
+					<Size x="32" y="32"/>
+					<Anchors>
+						<Anchor point="CENTER"/>
+					</Anchors>
+				</Texture>
+			</Layer>
+			<Layer level="OVERLAY" textureSubLevel="1">
+				<Texture parentKey="Icon" hidden="true"/>
+				<!-- The map's floor arrow, drawn at the pin's upper right for a stop above or below the terrain
+				     (StopPin.lua). -->
+				<Texture parentKey="Arrow" hidden="true"/>
+			</Layer>
+			<!-- The goal pin's own art again, with the stock highlight's ADD blend, shown while the pointer is over it
+			     (UI/Canvas.lua SetHighlighted). -->
+			<Layer level="HIGHLIGHT">
+				<Texture parentKey="HighlightTexture" alphaMode="ADD" alpha="0.4" hidden="true"/>
+			</Layer>
+		</Layers>
+	</Frame>
+</Ui>

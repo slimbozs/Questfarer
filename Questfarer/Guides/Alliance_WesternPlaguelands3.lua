@@ -37,7 +37,7 @@ QF:RegisterGuide({
         { accept = 5223, title = "Return to Chillwind Camp", npc = "Scourge Cauldron", x = 53, y = 65.6, qlevel = 55, pre = { 5222 } }, -- Alliance_WesternPlaguelands3.route:32
         { turnin = 5223, title = "Return to Chillwind Camp", npc = "High Priestess MacDonnell", x = 43, y = 84.5 }, -- Alliance_WesternPlaguelands3.route:33
         { fly = "Menethil Harbor", npc = "Bibilfaz Featherwhistle", x = 42.9, y = 85.1 }, -- Alliance_WesternPlaguelands3.route:36
-        { note = "Take the boat from Menethil Harbor to Theramore." }, -- Alliance_WesternPlaguelands3.route:37
+        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_WesternPlaguelands3.route:37
         { fly = "Cenarion Hold", npc = "Baldruc", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_WesternPlaguelands3.route:38
     },
 })

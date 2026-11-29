@@ -23,7 +23,7 @@ QF:RegisterGuide({
         { turnin = 86611, title = "Stag Lord's Bauble", npc = "Golhine the Hooded", x = 61.9, y = 24.5 }, -- Alliance_Felwood.route:18
         { turnin = 8462, title = "Speak to Nafien", npc = "Nafien", x = 64.8, y = 8.1 }, -- Alliance_Felwood.route:19
         { fly = "Auberdine", npc = "Mishellena", x = 62.5, y = 24.2 }, -- Alliance_Felwood.route:22
-        { note = "Take the boat from Auberdine to Menethil Harbor." }, -- Alliance_Felwood.route:23
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Felwood.route:23
         { fly = "Farholde Keep", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Felwood.route:24
         { note = "Run to Blasted Lands, through Swamp of Sorrows." }, -- Alliance_Felwood.route:25
     },

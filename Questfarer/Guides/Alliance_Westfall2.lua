@@ -65,6 +65,6 @@ QF:RegisterGuide({
         { hearth = "Sentinel Hill" }, -- Alliance_Westfall2.route:64
         { fly = "Stormwind", npc = "Thor", x = 56.5, y = 52.6 }, -- Alliance_Westfall2.route:65
         { train = "Stormwind" }, -- Alliance_Westfall2.route:66
-        { note = "Take the boat from Stormwind Harbor to Auberdine." }, -- Alliance_Westfall2.route:67
+        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Westfall2.route:67
     },
 })

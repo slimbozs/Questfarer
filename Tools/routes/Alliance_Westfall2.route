@@ -64,4 +64,4 @@ turnin   103
 hearth Sentinel Hill
 fly Stormwind @56.5,52.6 {npc=Thor}
 train Stormwind
-note Take the boat from Stormwind Harbor to Auberdine.
+note Take the boat from Stormwind Harbor to Auberdine. @36.3,45.6,1439

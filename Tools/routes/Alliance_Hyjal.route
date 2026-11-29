@@ -32,6 +32,7 @@ complete 96674 @13.5,52.2
 turnin   96674
 complete 95027 @30.0,78.5
 accept   91755
+getfp Tainted Foothills @55.0,82.8 {npc=Bluebell}
 complete 91755 @57.8,78.0
 turnin   91755
 accept   91883
@@ -46,5 +47,5 @@ turnin   95027
 # On to Western Plaguelands (the best zone from here)
 note Run to Felwood, through Winterspring.
 fly Auberdine @62.5,24.2,1448 {npc=Mishellena}
-note Take the boat from Auberdine to Menethil Harbor.
+note Take the boat from Auberdine to Menethil Harbor. @9.5,59.7,1437
 fly Chillwind Camp @9.5,59.7,1437 {npc=Shellei Brondir}

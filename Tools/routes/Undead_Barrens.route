@@ -146,6 +146,7 @@ complete 899 @45.0,53.3
 accept   891
 turnin   821
 turnin   1491
+fly Crossroads @63.1,37.2 {npc=Bragok}
 turnin   899
 turnin   95774
 turnin   852

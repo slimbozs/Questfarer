@@ -44,9 +44,16 @@ local function spellName(id)
     return name or ("Spell #" .. id), rank
 end
 
+-- the spell list has a few old ranks (Elune's Grace 2-5) this client doesn't have
+local function exists(id)
+    if not (C_Spell and C_Spell.DoesSpellExist) then return true end
+    return C_Spell.DoesSpellExist(id) and true or false
+end
+
 -- ignores level
 local function trainable(spell)
     if WT.PetAbilityIds and WT.PetAbilityIds[spell.id] then return false end
+    if not exists(spell.id) then return false end
     if knowsOrBetter(spell.id) then return false end
     if spell.requiredTalentId and not knows(spell.requiredTalentId) then return false end
     if spell.requiredIds then
@@ -90,7 +97,8 @@ function QF:GetUpcomingSpells()
         if spells and #spells > 0 then
             local list = {}
             for _, spell in ipairs(spells) do
-                if not (WT.PetAbilityIds and WT.PetAbilityIds[spell.id]) and not spell.requiredTalentId then
+                if not (WT.PetAbilityIds and WT.PetAbilityIds[spell.id]) and not spell.requiredTalentId
+                    and exists(spell.id) then
                     local name, rank = spellName(spell.id)
                     table.insert(list, { id = spell.id, level = lvl, cost = spell.cost or 0, name = name, rank = rank })
                 end

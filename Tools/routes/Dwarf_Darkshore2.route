@@ -65,7 +65,7 @@ turnin   993
 
 # On to the shared Alliance route: Alliance 16-19 Westfall (part 2)
 hearth Auberdine
-note Take the boat from Auberdine to Stormwind Harbor.
+note Take the boat from Auberdine to Stormwind Harbor. @71.3,72.2,1453
 train Stormwind
 note Run to Westfall, through Elwynn Forest.
 getfp Sentinel Hill @56.5,52.6,1436 {npc=Thor}

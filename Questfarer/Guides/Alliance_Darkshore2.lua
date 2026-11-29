@@ -72,6 +72,6 @@ QF:RegisterGuide({
         { turnin = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3 }, -- Alliance_Darkshore2.route:69
         { turnin = 98013, title = "Swelling Forces", npc = "Arbal", x = 43.6, y = 76.4 }, -- Alliance_Darkshore2.route:70
         { turnin = 993, title = "A Lost Master", npc = "Volcor", x = 45, y = 85.3 }, -- Alliance_Darkshore2.route:71
-        { note = "Take the boat from Auberdine to Menethil Harbor.", x = 32.4, y = 43.8 }, -- Alliance_Darkshore2.route:74
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Darkshore2.route:74
     },
 })

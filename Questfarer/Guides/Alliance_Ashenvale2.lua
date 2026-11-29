@@ -38,6 +38,6 @@ QF:RegisterGuide({
         { turnin = 1032, title = "Satyr Slaying!", npc = "Illiyana", x = 21.7, y = 53.3 }, -- Alliance_Ashenvale2.route:34
         { hearth = "Astranaar" }, -- Alliance_Ashenvale2.route:37
         { fly = "Auberdine", npc = "Daelyshia", x = 34.4, y = 48 }, -- Alliance_Ashenvale2.route:38
-        { note = "Take the boat from Auberdine and stay aboard past Menethil Harbor until Southshore.", tip = "The ship is reported to sail Auberdine, Menethil Harbor, Southshore. If it turns back at Menethil Harbor, get off there and run through Arathi Highlands to Hillsbrad Foothills." }, -- Alliance_Ashenvale2.route:39
+        { note = "Take the boat from Auberdine and stay aboard past Menethil Harbor until Southshore.", map = 1424, x = 49.3, y = 52.3, tip = "The ship is reported to sail Auberdine, Menethil Harbor, Southshore. If it turns back at Menethil Harbor, get off there and run through Arathi Highlands to Hillsbrad Foothills." }, -- Alliance_Ashenvale2.route:39
     },
 })

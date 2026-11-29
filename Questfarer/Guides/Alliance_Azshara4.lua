@@ -13,11 +13,12 @@ QF:RegisterGuide({
     maxLevel = 60,
     map = 1447,
     steps = {
-        { level = 59, text = "Kill Makrinni Razorclaw and Storm Bay Oracle here until level 59 (nothing beats grinding now).", x = 61.8, y = 71.6 }, -- Alliance_Azshara4.route:12
-        { accept = 89015, title = "Deadliest Catch", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, qlevel = 56, optional = { 89015 }, elite = true }, -- Alliance_Azshara4.route:14
+        { accept = 89015, title = "Deadliest Catch", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, qlevel = 56, optional = { 89015 }, elite = true }, -- Alliance_Azshara4.route:12
+        { level = 59, text = "Kill Makrinni Razorclaw and Storm Bay Oracle here until level 59 (nothing beats grinding now).", x = 61.8, y = 71.6 }, -- Alliance_Azshara4.route:13
         { complete = 89015, title = "Deadliest Catch", text = "Collect Mammoth Shark Steak (Mammoth Shark, Ravenous Shark).", x = 80.4, y = 91.3, optional = { 89015 }, elite = true, targets = { "Mammoth Shark" }, area = { 81.2, 91.1, 79.6, 91.5, 78.1, 94.6, 81.2, 80.9 } }, -- Alliance_Azshara4.route:15
         { turnin = 89015, title = "Deadliest Catch", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, optional = { 89015 } }, -- Alliance_Azshara4.route:16
-        { note = "Head to Mount Hyjal: nothing here gives good XP at your level any more." }, -- Alliance_Azshara4.route:19
-        { level = 60, text = "Kill Fungal Bloom here until level 60 (the end of the route).", map = 2482, x = 66.4, y = 77.6 }, -- Alliance_Azshara4.route:20
+        { fly = "Everlook", npc = "Jarrodenus", x = 11.9, y = 77.6, tip = "Nothing here gives good XP at your level any more, so on to Mount Hyjal." }, -- Alliance_Azshara4.route:19
+        { note = "Run south through Winterspring and Darkwhisper Gorge to Mount Hyjal." }, -- Alliance_Azshara4.route:20
+        { level = 60, text = "Kill Fungal Bloom here until level 60 (the end of the route).", map = 2482, x = 66.4, y = 77.6 }, -- Alliance_Azshara4.route:21
     },
 })

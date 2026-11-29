@@ -67,6 +67,6 @@ QF:RegisterGuide({
         { turnin = 258, title = "A Hunter's Challenge", npc = "Daryl the Youngling", x = 83.5, y = 65.5 }, -- NightElf_LochModan.route:63
         { hearth = "Thelsamar" }, -- NightElf_LochModan.route:66
         { note = "Run to Wetlands." }, -- NightElf_LochModan.route:67
-        { note = "Take the boat from Menethil Harbor and stay aboard past Southshore until Auberdine.", tip = "The ship is reported to call at Southshore on the way. Stay on it. If it ends its trip there, take the next boat from Southshore to Auberdine." }, -- NightElf_LochModan.route:68
+        { note = "Take the boat from Menethil Harbor and stay aboard past Southshore until Auberdine.", map = 1439, x = 36.3, y = 45.6, tip = "The ship is reported to call at Southshore on the way. Stay on it. If it ends its trip there, take the next boat from Southshore to Auberdine." }, -- NightElf_LochModan.route:68
     },
 })

@@ -34,6 +34,6 @@ QF:RegisterGuide({
         { hearth = "Goldshire" }, -- Alliance_Westfall.route:37
         { note = "Run to Stormwind." }, -- Alliance_Westfall.route:38
         { train = "Stormwind" }, -- Alliance_Westfall.route:39
-        { note = "Take the boat from Stormwind Harbor to Auberdine." }, -- Alliance_Westfall.route:40
+        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Westfall.route:40
     },
 })

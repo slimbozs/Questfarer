@@ -26,5 +26,5 @@ turnin   5845
 # On to Silithus (the best zone from here)
 hearth Light's Hope Chapel
 fly Menethil Harbor @71.8,49.6 {npc=Khaelyn Steelwing}
-note Take the boat from Menethil Harbor to Theramore.
+note Take the boat from Menethil Harbor to Theramore. @67.5,51.3,1445
 fly Cenarion Hold @67.5,51.3,1445 {npc=Baldruc}

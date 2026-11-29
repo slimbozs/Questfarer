@@ -22,6 +22,15 @@ local TYPE_LABEL = {
 }
 QF.TYPE_LABEL = TYPE_LABEL
 
+-- travel notes finish themselves on arrival: a walk at the place, a boat or zeppelin once you're off it
+local TRAVEL = { { "^Run ", 40 }, { "^Head to ", 40 }, { "^Take the ", 300 } }
+
+local function travelRadius(text)
+    for _, t in ipairs(TRAVEL) do
+        if text and text:find(t[1]) then return t[2] end
+    end
+end
+
 local function Q(title)
     return "|cffffd100" .. tostring(title) .. "|r"
 end
@@ -117,8 +126,13 @@ function QF:IsStepDone(step)
     elseif t == "go" then
         local d = self:DistanceTo(step)
         return d ~= nil and d <= (step.radius or 15)
+    elseif t == "note" then
+        local radius = travelRadius(step.text)
+        local target = radius and self.Nav and self.Nav:NoteTarget(step)
+        local d = target and self:DistanceTo(target)
+        return d ~= nil and d <= radius
     end
-    -- getfp, hearth, note: done via events or by hand
+    -- getfp, hearth and other notes: done via events or by hand
     return false
 end
 
@@ -127,6 +141,10 @@ function QF:StepText(step)
     local label = TYPE_LABEL[t] or ""
     if step.text and t ~= "complete" and t ~= "level" and t ~= "go" then
         -- custom text replaces the default, except where it describes the objective
+        if t == "note" and self.Nav and self.Nav:Active() then
+            -- the routes may fly or sail you there
+            return label .. " " .. step.text:gsub("^Run to ", "Travel to ")
+        end
         return label .. " " .. step.text
     end
     if t == "accept" then
@@ -140,10 +158,11 @@ function QF:StepText(step)
         end
         return label .. " " .. table.concat(names, " + ")
     elseif t == "train" then
+        local word = "|cffcc77fftrain|r"
         if step.npc then
-            return label .. " new spells at " .. step.npc
+            return "Good time to " .. word .. " spells at " .. step.npc
         end
-        return label .. " new spells at your class trainer"
+        return "Good time to " .. word .. " spells at your class trainer"
     elseif t == "getfp" then
         return label .. ": get the flight path in " .. Q(step.getfp) .. (step.npc and (" (" .. step.npc .. ")") or "")
     elseif t == "fly" then
@@ -196,7 +215,7 @@ function QF:StepRows(step)
                 local objs = C_QuestLog.GetQuestObjectives(id)
                 if objs then
                     for _, o in ipairs(objs) do
-                        if o.text and o.text ~= "" then add(o.text, o.finished and true or false) end
+                        if o.text and o.text ~= "" then add(o.text, self:ObjectiveDone(o)) end
                     end
                 end
             elseif not skipped and not self:IsTurnedIn(q.id, q.title) and not self:PassedOptional(step, q.id, q.title) then
@@ -227,7 +246,9 @@ function QF:StepRows(step)
             end
         end
         if self.trainerOpen then
-            add("|cff00ff00Trainer open - click \"Train all\".|r")
+            add("|cff00ff00Pick the spells you want. The guide moves on when you close the trainer.|r")
+        elseif list and #list > 0 then
+            add("|cffccccccOnly learn what you'll use if gold is tight.|r")
         end
     elseif t == "fly" then
         add("|cffccccccTalk to the flight master, the flight is picked automatically.|r")

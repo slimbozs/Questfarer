@@ -32,6 +32,7 @@ turnin   4127
 accept   4129
 turnin   4129
 turnin   95219 {via=crosszone}
+getfp Feathermoon @30.2,43.3 {npc=Fyldren Moonfeather}
 accept   4130
 turnin   4130
 accept   4131

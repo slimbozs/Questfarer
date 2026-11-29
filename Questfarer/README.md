@@ -26,18 +26,18 @@ It is **off** until you turn on "Collect data to share" (settings window, Data p
 ## Installation
 
 1. Close the game.
-2. Unzip the file and copy the `Questfarer` folder to:
+2. Unzip the file and copy both folders, `Questfarer` and `Questfarer_Nav`, to:
 
    ```
-   World of Warcraft\_forever_\Interface\AddOns\Questfarer
+   World of Warcraft\_forever_\Interface\AddOns\
    ```
 
-   The folder name must be exactly `Questfarer` (same as the `.toc` file), with the `.toc` file directly inside
-   it, not in an extra folder.
+   The folder names must stay exactly `Questfarer` and `Questfarer_Nav` (same as their `.toc` files), with each
+   `.toc` file directly inside its folder, not in an extra folder. `Questfarer_Nav` works out the arrow's routes.
 3. Start the game and make sure Questfarer is ticked in the AddOns list on the character screen.
 
-When updating, delete the old `Questfarer` folder first and restart the game fully (a `/reload` doesn't pick up
-new files). Your settings and progress are kept.
+When updating, delete the old `Questfarer` and `Questfarer_Nav` folders first and restart the game fully
+(a `/reload` doesn't pick up new files). Your settings and progress are kept.
 
 Questfarer was called ForeverGuide up to 0.7.0. If you have a `ForeverGuide` folder in AddOns, delete it. The old
 settings don't carry over, but the guide finds your place again from your quests and level, and `/fg` still works.

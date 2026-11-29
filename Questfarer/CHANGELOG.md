@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.9.6-beta
+
+- **Smart routes.** The arrow now follows real walking paths, flights and boats to each step, worked out by
+  Questfarer Navigation (Shortest Path Forever by cjber, GPLv3). It comes as a second folder, `Questfarer_Nav`:
+  install both. Turn it off on the Navigation page to get Questfarer's own checkpoints back.
+- The arrow points at the flight master or the dock until you are on your way, and the guide card shows the
+  route's flights and boats and the time left.
+- The route is drawn on the world map as dots flowing towards the step (Navigation page, "Route line on the map").
+- Travel notes like "Run to Ashenvale" or "Take the boat to Menethil Harbor" now tick themselves when you arrive.
+- Boat steps point at where the boat lands, and a few routes fly instead of running the long way.
+- A quest its giver doesn't offer you (done before, or a breadcrumb to something you've done) is now skipped
+  with a message instead of holding up the guide.
+- Training steps say "Good time to train" and let you pick the spells you want; the guide moves on when you close
+  the trainer. Old spell ranks this client doesn't have are no longer listed.
+- Item objectives now tick as soon as the item is in your bags, even when the quest log is slow to count it
+  (Look To The Stars).
+- New flight path steps at Feathermoon, Tainted Foothills and Summit of Eternity, and Deadliest Catch (Azshara) is
+  taken as you land instead of on a trip back.
+- Questfarer has an icon in the addon list. The unused light theme switch is gone.
+
 ## 0.9.5-beta
 
 - Quests that start from a rare's drop (Assassin's Contract, The Moss-twined Heart, The Demon Scarred Cloak,

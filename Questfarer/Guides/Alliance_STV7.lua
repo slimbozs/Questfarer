@@ -26,7 +26,7 @@ QF:RegisterGuide({
         { turnin = 193, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, optional = { 193 } }, -- Alliance_STV7.route:22
         { note = "Run to Duskwood." }, -- Alliance_STV7.route:25
         { fly = "Menethil Harbor", npc = "Felicia Maline", map = 1431, x = 77.5, y = 44.3 }, -- Alliance_STV7.route:26
-        { note = "Take the boat from Menethil Harbor to Theramore." }, -- Alliance_STV7.route:27
+        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_STV7.route:27
         { fly = "Thalanaar", npc = "Baldruc", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_STV7.route:28
     },
 })

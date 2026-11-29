@@ -30,6 +30,6 @@ QF:RegisterGuide({
         { note = "Run to Loch Modan." }, -- Alliance_Badlands2.route:27
         { accept = 2500, title = "Badlands Reagent Run", npc = "Ghak Healtouch", map = 1432, x = 37.1, y = 49.4, qlevel = 39 }, -- Alliance_Badlands2.route:28
         { fly = "Menethil Harbor", npc = "Thorgrum Borrelson", map = 1432, x = 33.9, y = 51 }, -- Alliance_Badlands2.route:29
-        { note = "Take the boat from Menethil Harbor to Theramore." }, -- Alliance_Badlands2.route:30
+        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_Badlands2.route:30
     },
 })

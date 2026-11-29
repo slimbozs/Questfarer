@@ -54,7 +54,6 @@ local DEFAULTS = {
     scale = 1,
     width = 340,
     alpha = 0.92,
-    theme = "dark",        -- or "light"
     upcoming = 2,          -- steps listed under the current one
     rpPopups = true,       -- journal notes above the guide window
     collapsed = false,
@@ -326,7 +325,19 @@ function QF:IsTurnedIn(questID, title)
         if self.char.doneIds[questID] then return true end
     end
     if title and self.char.doneTitles[title:lower()] then return true end
-    return false
+    -- its giver didn't offer it: done before, or a breadcrumb to something you've done
+    local unoffered = self.char.unoffered
+    return unoffered ~= nil and (unoffered[questID or false] or unoffered[title or false]) == true
+end
+
+local getItemCount = (C_Item and C_Item.GetItemCount) or GetItemCount
+
+-- Forever can leave a looted item's objective at 0/1, the bags know better
+function QF:ObjectiveDone(o)
+    if o.finished then return true end
+    if o.type ~= "item" or not o.numRequired or not o.text then return false end
+    local name = o.text:match("^(.-):%s*%d+%s*/%s*%d+$") or o.text:match("^%d+%s*/%s*%d+%s+(.+)$")
+    return name ~= nil and getItemCount(name) >= o.numRequired
 end
 
 function QF:IsQuestObjectivesDone(questID, title)
@@ -338,7 +349,7 @@ function QF:IsQuestObjectivesDone(questID, title)
     local objs = C_QuestLog.GetQuestObjectives and C_QuestLog.GetQuestObjectives(id)
     if objs and #objs > 0 then
         for _, o in ipairs(objs) do
-            if not o.finished then return false end
+            if not self:ObjectiveDone(o) then return false end
         end
         return true
     end
@@ -557,7 +568,6 @@ QF:On("ADDON_LOADED", function(self, _, name)
     QuestfarerCharDB = copyDefaults(QuestfarerCharDB or {}, CHAR_DEFAULTS)
     self.db = QuestfarerDB
     self.char = QuestfarerCharDB
-    self.W.SetTheme(self.db.theme)
 end)
 
 QF:On("PLAYER_LOGIN", function(self)
@@ -620,6 +630,7 @@ QF:On("QUEST_TURNED_IN", function(self, _, questID)
 end)
 
 QF:On("QUEST_REMOVED", function(self) self:RequestUpdate() end)
+QF:On("BAG_UPDATE_DELAYED", function(self) self:RequestUpdate() end)
 QF:On("UNIT_QUEST_LOG_CHANGED", function(self) self:RequestUpdate() end)
 
 QF:On("PLAYER_LEVEL_UP", function(self, _, level)

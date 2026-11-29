@@ -24,5 +24,5 @@ turnin   193
 # On to Feralas (the best zone from here)
 note Run to Duskwood.
 fly Menethil Harbor @77.5,44.3,1431 {npc=Felicia Maline}
-note Take the boat from Menethil Harbor to Theramore.
+note Take the boat from Menethil Harbor to Theramore. @67.5,51.3,1445
 fly Thalanaar @67.5,51.3,1445 {npc=Baldruc}

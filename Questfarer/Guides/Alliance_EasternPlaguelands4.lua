@@ -27,7 +27,7 @@ QF:RegisterGuide({
         { turnin = 5845, title = "Of Lost Honor", npc = "Tirion Fordring", x = 5.2, y = 35.6 }, -- Alliance_EasternPlaguelands4.route:24
         { hearth = "Light's Hope Chapel" }, -- Alliance_EasternPlaguelands4.route:27
         { fly = "Menethil Harbor", npc = "Khaelyn Steelwing", x = 71.8, y = 49.6 }, -- Alliance_EasternPlaguelands4.route:28
-        { note = "Take the boat from Menethil Harbor to Theramore." }, -- Alliance_EasternPlaguelands4.route:29
+        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_EasternPlaguelands4.route:29
         { fly = "Cenarion Hold", npc = "Baldruc", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_EasternPlaguelands4.route:30
     },
 })

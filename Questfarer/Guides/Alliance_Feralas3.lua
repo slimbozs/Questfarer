@@ -25,7 +25,7 @@ QF:RegisterGuide({
         { hearth = "Gadgetzan" }, -- Alliance_Feralas3.route:22
         { turnin = 2741, title = "The Super Egg-O-Matic", npc = "Egg-O-Matic", map = 1446, x = 52.4, y = 27 }, -- Alliance_Feralas3.route:23
         { fly = "Theramore", npc = "Bera Stonehammer", map = 1446, x = 51, y = 29.3 }, -- Alliance_Feralas3.route:24
-        { note = "Take the boat from Theramore to Menethil Harbor." }, -- Alliance_Feralas3.route:25
+        { note = "Take the boat from Theramore to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Feralas3.route:25
         { fly = "Farholde Keep", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Feralas3.route:26
     },
 })

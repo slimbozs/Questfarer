@@ -31,7 +31,7 @@ QF:RegisterGuide({
         { hearth = "Aerie Peak" }, -- Alliance_Hinterlands.route:29
         { accept = 2990, title = "Thadius Grimshade", npc = "Gryphon Master Talonaxe", x = 9.8, y = 44.5, qlevel = 47, pre = { 2989 } }, -- Alliance_Hinterlands.route:30
         { fly = "Menethil Harbor", npc = "Guthrum Thunderfist", x = 11.1, y = 46.1 }, -- Alliance_Hinterlands.route:31
-        { note = "Take the boat from Menethil Harbor to Theramore." }, -- Alliance_Hinterlands.route:32
+        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_Hinterlands.route:32
         { turnin = 623, title = "Akiris by the Bundle", npc = "Privateer Groy", map = 1445, x = 68.8, y = 53.2 }, -- Alliance_Hinterlands.route:33
         { fly = "Gadgetzan", npc = "Baldruc", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_Hinterlands.route:34
     },

@@ -108,7 +108,7 @@ QF:RegisterGuide({
         { complete = 963, title = "For Love Eternal", text = "Collect Anaya's Pendant (Anaya Dawnrunner).", x = 41.8, y = 60.7 }, -- Dwarf_Darkshore.route:105
         { turnin = 2138, title = "Cleansing of the Infected", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- Dwarf_Darkshore.route:106
         { turnin = 963, title = "For Love Eternal", npc = "Cerellean Whiteclaw", x = 35.7, y = 43.7 }, -- Dwarf_Darkshore.route:107
-        { note = "Take the boat from Auberdine to Menethil Harbor." }, -- Dwarf_Darkshore.route:110
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Dwarf_Darkshore.route:110
         { getfp = "Menethil Harbor", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Dwarf_Darkshore.route:111
         { note = "Run to Loch Modan." }, -- Dwarf_Darkshore.route:112
     },

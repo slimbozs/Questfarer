@@ -55,12 +55,13 @@ QF:RegisterGuide({
         { turnin = 6442, title = "Naga at the Zoram Strand", npc = "Marukai", x = 11.7, y = 34.9 }, -- Horde_Ashenvale.route:51
         { turnin = 6563, title = "The Essence of Aku'Mai", npc = "Je'neu Sancrea", x = 11.6, y = 34.3 }, -- Horde_Ashenvale.route:52
         { turnin = 6462, title = "Troll Charm", npc = "Mitsuwa", x = 11.7, y = 34.9 }, -- Horde_Ashenvale.route:53
-        { turnin = 25, title = "Stonetalon Standstill", npc = "Mastok Wrilehiss", x = 73.7, y = 60 }, -- Horde_Ashenvale.route:54
-        { turnin = 6482, title = "Freedom to Ruul", npc = "Yama Snowhoof", x = 74.1, y = 60.9 }, -- Horde_Ashenvale.route:55
-        { turnin = 23, title = "Ursangous's Paw", npc = "Senani Thunderheart", x = 73.8, y = 61.5 }, -- Horde_Ashenvale.route:56
-        { turnin = 24, title = "Shadumbra's Head", npc = "Senani Thunderheart", x = 73.8, y = 61.5 }, -- Horde_Ashenvale.route:57
-        { accept = 247, title = "The Hunt Completed", npc = "Senani Thunderheart", x = 73.8, y = 61.5, qlevel = 30, preall = { 2, 23, 24 } }, -- Horde_Ashenvale.route:58
-        { turnin = 247, title = "The Hunt Completed", npc = "Senani Thunderheart", x = 73.8, y = 61.5 }, -- Horde_Ashenvale.route:59
-        { hearth = "Sun Rock Retreat" }, -- Horde_Ashenvale.route:62
+        { fly = "Splintertree Post", npc = "Andruk", x = 12.2, y = 33.8 }, -- Horde_Ashenvale.route:54
+        { turnin = 25, title = "Stonetalon Standstill", npc = "Mastok Wrilehiss", x = 73.7, y = 60 }, -- Horde_Ashenvale.route:55
+        { turnin = 6482, title = "Freedom to Ruul", npc = "Yama Snowhoof", x = 74.1, y = 60.9 }, -- Horde_Ashenvale.route:56
+        { turnin = 23, title = "Ursangous's Paw", npc = "Senani Thunderheart", x = 73.8, y = 61.5 }, -- Horde_Ashenvale.route:57
+        { turnin = 24, title = "Shadumbra's Head", npc = "Senani Thunderheart", x = 73.8, y = 61.5 }, -- Horde_Ashenvale.route:58
+        { accept = 247, title = "The Hunt Completed", npc = "Senani Thunderheart", x = 73.8, y = 61.5, qlevel = 30, preall = { 2, 23, 24 } }, -- Horde_Ashenvale.route:59
+        { turnin = 247, title = "The Hunt Completed", npc = "Senani Thunderheart", x = 73.8, y = 61.5 }, -- Horde_Ashenvale.route:60
+        { hearth = "Sun Rock Retreat" }, -- Horde_Ashenvale.route:63
     },
 })

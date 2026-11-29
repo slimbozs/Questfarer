@@ -26,6 +26,6 @@ turnin   505
 turnin   564
 
 # On to Desolace (the best zone from here)
-note Take the boat from Southshore to Auberdine. @50.7,70.4,1424 || The ship is reported to sail Auberdine, Menethil Harbor, Southshore, then back to Auberdine. If none leaves here for Auberdine, fly to Menethil Harbor and take the boat there.
+note Take the boat from Southshore to Auberdine. @36.3,45.6,1439 || The ship is reported to sail Auberdine, Menethil Harbor, Southshore, then back to Auberdine. If none leaves here for Auberdine, fly to Menethil Harbor and take the boat there.
 fly Astranaar @36.3,45.6,1439 {npc=Caylais Moonfeather}
 note Run to Desolace, through Stonetalon Mountains.

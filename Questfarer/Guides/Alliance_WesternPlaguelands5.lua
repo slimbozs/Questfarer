@@ -33,7 +33,7 @@ QF:RegisterGuide({
         { turnin = 5237, title = "Mission Accomplished!", npc = "Commander Ashlam Valorfist", x = 42.7, y = 84 }, -- Alliance_WesternPlaguelands5.route:28
         { turnin = 6389, title = "A Plague Upon Thee", npc = "Nathaniel Dumah", x = 43.4, y = 84.8 }, -- Alliance_WesternPlaguelands5.route:29
         { fly = "Menethil Harbor", npc = "Bibilfaz Featherwhistle", x = 42.9, y = 85.1 }, -- Alliance_WesternPlaguelands5.route:32
-        { note = "Take the boat from Menethil Harbor to Theramore." }, -- Alliance_WesternPlaguelands5.route:33
+        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_WesternPlaguelands5.route:33
         { fly = "Cenarion Hold", npc = "Baldruc", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_WesternPlaguelands5.route:34
     },
 })

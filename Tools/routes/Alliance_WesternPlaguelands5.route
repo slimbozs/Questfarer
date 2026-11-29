@@ -30,5 +30,5 @@ turnin   6389
 
 # On to Silithus (the best zone from here)
 fly Menethil Harbor @42.9,85.1 {npc=Bibilfaz Featherwhistle}
-note Take the boat from Menethil Harbor to Theramore.
+note Take the boat from Menethil Harbor to Theramore. @67.5,51.3,1445
 fly Cenarion Hold @67.5,51.3,1445 {npc=Baldruc}

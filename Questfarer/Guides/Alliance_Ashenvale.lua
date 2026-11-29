@@ -79,7 +79,7 @@ QF:RegisterGuide({
         { turnin = 1030, title = "Raene's Cleansing", npc = "Krolg", x = 50.8, y = 75.1 }, -- Alliance_Ashenvale.route:75
         { hearth = "Astranaar" }, -- Alliance_Ashenvale.route:78
         { fly = "Auberdine", npc = "Daelyshia", x = 34.4, y = 48 }, -- Alliance_Ashenvale.route:79
-        { note = "Take the boat from Auberdine to Stormwind Harbor." }, -- Alliance_Ashenvale.route:80
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Ashenvale.route:80
         { train = "Stormwind" }, -- Alliance_Ashenvale.route:81
         { accept = 7791, title = "A Donation of Wool", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7, qlevel = 60 }, -- Alliance_Ashenvale.route:82
         { accept = 7793, title = "A Donation of Silk", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7, qlevel = 60 }, -- Alliance_Ashenvale.route:83

@@ -75,6 +75,6 @@ QF:RegisterGuide({
         { hearth = "Thelsamar" }, -- Dwarf_LochModan.route:73
         { fly = "Stormwind", npc = "Thorgrum Borrelson", x = 33.9, y = 51 }, -- Dwarf_LochModan.route:74
         { train = "Stormwind" }, -- Dwarf_LochModan.route:75
-        { note = "Take the boat from Stormwind Harbor to Auberdine." }, -- Dwarf_LochModan.route:76
+        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Dwarf_LochModan.route:76
     },
 })

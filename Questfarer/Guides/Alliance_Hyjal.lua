@@ -34,19 +34,20 @@ QF:RegisterGuide({
         { turnin = 96674, title = "Ewe Wandered Off", npc = "Mirt", x = 15.9, y = 52.7 }, -- Alliance_Hyjal.route:32
         { complete = 95027, title = "Feathers in Flight", text = "Collect Hyjal Owl Feather (Hyjal Owl, Tainted Hyjal Owl).", x = 30, y = 78.5, targets = { "Hyjal Owl", "Tainted Hyjal Owl" }, area = { 30.1, 78.4, 29.6, 78.8, 30.3, 80.3, 29.6, 80.3, 31.5, 77.1, 28.1, 77.4, 27.3, 77.8, 32.8, 77.1, 33, 77.8, 26.9, 77.4 } }, -- Alliance_Hyjal.route:33
         { accept = 91755, title = "Leaves to Ligatures", npc = "Hyacinth", x = 54, y = 84.4, qlevel = 56 }, -- Alliance_Hyjal.route:34
-        { complete = 91755, title = "Leaves to Ligatures", text = "Collect Verdant Leaves (Tainted Shrubbery).", x = 57.8, y = 78, targets = { "Tainted Shrubbery" }, area = { 57.8, 78, 57.3, 78.4, 58, 77.4, 57.3, 77.2, 57.6, 80, 57, 80, 57.8, 75, 55.2, 82.6, 58.2, 72.3, 60.3, 71.9 } }, -- Alliance_Hyjal.route:35
-        { turnin = 91755, title = "Leaves to Ligatures", npc = "Hyacinth", x = 54, y = 84.4 }, -- Alliance_Hyjal.route:36
-        { accept = 91883, title = "Spear of the Skylord", npc = "Skylord Omnuron", x = 54.3, y = 64, qlevel = 59 }, -- Alliance_Hyjal.route:37
-        { accept = 92594, title = "Kindling, Kinda", npc = "Kaylaena Springwhisper", x = 60.1, y = 61.2, qlevel = 56 }, -- Alliance_Hyjal.route:38
-        { turnin = 96796, title = "Woods Workshop", npc = "Kaylaena Springwhisper", x = 60.1, y = 61.2 }, -- Alliance_Hyjal.route:39
-        { complete = 92594, title = "Kindling, Kinda", text = "Kill Tainted Shrubbery.", x = 62.9, y = 69, targets = { "Tainted Shrubbery" }, area = { 63.1, 68.8, 62.1, 68.8, 64.1, 70.1, 63.4, 67.2, 61.3, 67.5, 61, 70.3, 65.5, 68.7, 65.2, 70.9, 59.7, 69.6, 59.4, 70.1 } }, -- Alliance_Hyjal.route:40
-        { turnin = 92594, title = "Kindling, Kinda", npc = "Kaylaena Springwhisper", x = 60.1, y = 61.2 }, -- Alliance_Hyjal.route:41
-        { complete = 91883, title = "Spear of the Skylord", text = "Collect Omnuron's Spear (Zarrat Wormwing, Searshrike Wormwing).", x = 49.3, y = 57.4, targets = { "Zarrat Wormwing" }, area = { 49.3, 57.5, 49.9, 57.9, 50.5, 57.6, 50.7, 56.5, 47.4, 57.4, 47.3, 57.9, 48.8, 55, 51, 60.2, 46.9, 54.9, 52.8, 58.5 } }, -- Alliance_Hyjal.route:42
-        { turnin = 91883, title = "Spear of the Skylord", npc = "Skylord Omnuron", x = 54.3, y = 64 }, -- Alliance_Hyjal.route:43
-        { turnin = 95027, title = "Feathers in Flight", npc = "Hnaz Blunderflame", x = 15.6, y = 50 }, -- Alliance_Hyjal.route:44
-        { note = "Run to Felwood, through Winterspring." }, -- Alliance_Hyjal.route:47
-        { fly = "Auberdine", npc = "Mishellena", map = 1448, x = 62.5, y = 24.2 }, -- Alliance_Hyjal.route:48
-        { note = "Take the boat from Auberdine to Menethil Harbor." }, -- Alliance_Hyjal.route:49
-        { fly = "Chillwind Camp", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Hyjal.route:50
+        { getfp = "Tainted Foothills", npc = "Bluebell", x = 55, y = 82.8 }, -- Alliance_Hyjal.route:35
+        { complete = 91755, title = "Leaves to Ligatures", text = "Collect Verdant Leaves (Tainted Shrubbery).", x = 57.8, y = 78, targets = { "Tainted Shrubbery" }, area = { 57.8, 78, 57.3, 78.4, 58, 77.4, 57.3, 77.2, 57.6, 80, 57, 80, 57.8, 75, 55.2, 82.6, 58.2, 72.3, 60.3, 71.9 } }, -- Alliance_Hyjal.route:36
+        { turnin = 91755, title = "Leaves to Ligatures", npc = "Hyacinth", x = 54, y = 84.4 }, -- Alliance_Hyjal.route:37
+        { accept = 91883, title = "Spear of the Skylord", npc = "Skylord Omnuron", x = 54.3, y = 64, qlevel = 59 }, -- Alliance_Hyjal.route:38
+        { accept = 92594, title = "Kindling, Kinda", npc = "Kaylaena Springwhisper", x = 60.1, y = 61.2, qlevel = 56 }, -- Alliance_Hyjal.route:39
+        { turnin = 96796, title = "Woods Workshop", npc = "Kaylaena Springwhisper", x = 60.1, y = 61.2 }, -- Alliance_Hyjal.route:40
+        { complete = 92594, title = "Kindling, Kinda", text = "Kill Tainted Shrubbery.", x = 62.9, y = 69, targets = { "Tainted Shrubbery" }, area = { 63.1, 68.8, 62.1, 68.8, 64.1, 70.1, 63.4, 67.2, 61.3, 67.5, 61, 70.3, 65.5, 68.7, 65.2, 70.9, 59.7, 69.6, 59.4, 70.1 } }, -- Alliance_Hyjal.route:41
+        { turnin = 92594, title = "Kindling, Kinda", npc = "Kaylaena Springwhisper", x = 60.1, y = 61.2 }, -- Alliance_Hyjal.route:42
+        { complete = 91883, title = "Spear of the Skylord", text = "Collect Omnuron's Spear (Zarrat Wormwing, Searshrike Wormwing).", x = 49.3, y = 57.4, targets = { "Zarrat Wormwing" }, area = { 49.3, 57.5, 49.9, 57.9, 50.5, 57.6, 50.7, 56.5, 47.4, 57.4, 47.3, 57.9, 48.8, 55, 51, 60.2, 46.9, 54.9, 52.8, 58.5 } }, -- Alliance_Hyjal.route:43
+        { turnin = 91883, title = "Spear of the Skylord", npc = "Skylord Omnuron", x = 54.3, y = 64 }, -- Alliance_Hyjal.route:44
+        { turnin = 95027, title = "Feathers in Flight", npc = "Hnaz Blunderflame", x = 15.6, y = 50 }, -- Alliance_Hyjal.route:45
+        { note = "Run to Felwood, through Winterspring." }, -- Alliance_Hyjal.route:48
+        { fly = "Auberdine", npc = "Mishellena", map = 1448, x = 62.5, y = 24.2 }, -- Alliance_Hyjal.route:49
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Hyjal.route:50
+        { fly = "Chillwind Camp", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Hyjal.route:51
     },
 })

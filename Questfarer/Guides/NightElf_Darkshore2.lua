@@ -61,7 +61,7 @@ QF:RegisterGuide({
         { turnin = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", x = 38.3, y = 43 }, -- NightElf_Darkshore2.route:57
         { turnin = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- NightElf_Darkshore2.route:58
         { hearth = "Auberdine" }, -- NightElf_Darkshore2.route:61
-        { note = "Take the boat from Auberdine to Stormwind Harbor." }, -- NightElf_Darkshore2.route:62
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 71.3, y = 72.2 }, -- NightElf_Darkshore2.route:62
         { train = "Stormwind" }, -- NightElf_Darkshore2.route:63
         { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- NightElf_Darkshore2.route:64
         { note = "Run to Westfall, through Elwynn Forest." }, -- NightElf_Darkshore2.route:65

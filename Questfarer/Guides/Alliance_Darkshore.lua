@@ -82,7 +82,7 @@ QF:RegisterGuide({
         { turnin = 1002, title = "Buzzbox 323", npc = "Buzzbox 323", x = 51.3, y = 24.6 }, -- Alliance_Darkshore.route:79
         { turnin = 965, title = "The Tower of Althalaxx", npc = "Balthule Shadowstrike", x = 55, y = 24.9 }, -- Alliance_Darkshore.route:80
         { hearth = "Auberdine" }, -- Alliance_Darkshore.route:83
-        { note = "Take the boat from Auberdine to Menethil Harbor." }, -- Alliance_Darkshore.route:84
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Darkshore.route:84
         { getfp = "Menethil Harbor", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Darkshore.route:85
         { note = "Run to Loch Modan." }, -- Alliance_Darkshore.route:86
     },

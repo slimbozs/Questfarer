@@ -268,6 +268,14 @@ local function buildAutomationPage(page)
 end
 
 local function buildNavigationPage(page)
+    page:Section("Routes")
+    page:Toggle("nav", "Smart routes",
+        "The arrow follows real walking paths, flights and boats to each step, worked out by Questfarer Navigation " ..
+        "(Shortest Path Forever by cjber). Off: the arrow uses Questfarer's own checkpoints, as before.")
+    page:Toggle("navLine", "Route line on the map",
+        "Draws the route on the world map as dots flowing towards the step.")
+    page:Block(function() return { QF.Nav:Status() } end)
+
     page:Section("Showing the way")
     page:Toggle("arrow", "Guide arrow",
         "On-screen arrow that points to the current step, with the distance. Drag it to move it (/qf arrow).")
@@ -352,14 +360,6 @@ local function positionRow(page, label, desc, which)
 end
 
 local function buildAppearancePage(page)
-    page:Section("Theme")
-    page:Add(W.Switch(page.frame, CONTENT_W, "Light theme",
-        "Parchment and brown ink instead of dark leather. Shows after a reload.",
-        function() return QF.db.theme == "light" end,
-        function(v) QF.db.theme = v and "light" or "dark" end))
-    local reload = page:Row("Reload interface", "Puts a theme change into effect.")
-    reload:AddButton(W.Button(reload, "Reload", 96, 24, function() ReloadUI() end))
-
     page:Section("Guide window")
     page:Add(W.Switch(page.frame, CONTENT_W, "Show guide window", "Same as typing /qf.",
         function() return QF.db.shown end,
@@ -545,6 +545,8 @@ local function buildAboutPage(page)
     page:Section("Credits")
     page:Note("Quest, NPC, object and item data: |cffffd100QuestieDB|r, used under the GNU GPL v3.")
     page:Note("Class spell lists: |cffffd100WhatsTraining|r (What's Training?) by Sveng, used under the MIT License.")
+    page:Note("Routes: |cffffd100Shortest Path Forever|r by cjber, shipped as Questfarer Navigation under the " ..
+        "GPLv3. Its own sources are listed in Questfarer_Nav/THIRD_PARTY.md.")
 
     page:Section("Licence")
     page:Note("Questfarer is free software under the GNU General Public License v3. You may share and change it, " ..

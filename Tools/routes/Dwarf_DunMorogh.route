@@ -98,4 +98,4 @@ train Kharanos
 note Run to Stormwind, through Ironforge (take the Deeprun Tram to Stormwind).
 train Stormwind
 getfp Stormwind @71.3,72.2,1453 {npc=Dungar Longdrink}
-note Take the boat from Stormwind Harbor to Auberdine.
+note Take the boat from Stormwind Harbor to Auberdine. @36.3,45.6,1439

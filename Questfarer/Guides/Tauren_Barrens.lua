@@ -84,87 +84,92 @@ QF:RegisterGuide({
         { accept = 888, title = "Stolen Booty", npc = "Gazlowe", x = 62.7, y = 36.2, qlevel = 16, pre = { 892 } }, -- Tauren_Barrens.route:80
         { complete = 888, title = "Stolen Booty", text = "Collect Shipment of Boots (Drizzlik's Emporium). Collect Telescopic Lens (Fragile - Do Not Drop).", x = 63.1, y = 49.4 }, -- Tauren_Barrens.route:81
         { turnin = 888, title = "Stolen Booty", npc = "Gazlowe", x = 62.7, y = 36.2 }, -- Tauren_Barrens.route:82
-        { accept = 875, title = "Harpy Lieutenants", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9, qlevel = 16, pre = { 867 } }, -- Tauren_Barrens.route:83
-        { turnin = 872, title = "The Disruption Ends", npc = "Thork", x = 51.5, y = 30.9 }, -- Tauren_Barrens.route:84
-        { turnin = 3281, title = "Stolen Silver", npc = "Gazrog", x = 51.9, y = 30.3 }, -- Tauren_Barrens.route:85
-        { turnin = 877, title = "The Stagnant Oasis", npc = "Tonga Runetotem", x = 52.3, y = 31.9 }, -- Tauren_Barrens.route:86
-        { accept = 880, title = "Altered Beings", npc = "Tonga Runetotem", x = 52.3, y = 31.9, qlevel = 16, pre = { 877 } }, -- Tauren_Barrens.route:87
-        { complete = 880, title = "Altered Beings", text = "Collect Altered Snapjaw Shell (Oasis Snapjaw, Oasis Snapjaw Hatchling).", x = 47.1, y = 35.8, tip = "Elite nearby, well above you: Boahn (20), Trigore the Lasher (19). Keep an eye out.", targets = { "Oasis Snapjaw" }, area = { 46.2, 38.3, 47.6, 39.5, 47.4, 40, 48, 40, 55, 42.2, 55.1, 43 } }, -- Tauren_Barrens.route:88
-        { turnin = 880, title = "Altered Beings", npc = "Tonga Runetotem", x = 52.3, y = 31.9 }, -- Tauren_Barrens.route:89
-        { turnin = 894, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Tauren_Barrens.route:90
-        { accept = 900, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 14, pre = { 894 } }, -- Tauren_Barrens.route:91
-        { complete = 900, title = "Samophlange", text = "Use Shut off Main Control Valve. Use Shut off Fuel Control Valve. Use Shut off Regulator Valve.", x = 52.3, y = 11.5, tip = "Close off the Fuel Control Valve, the Regulator Valve and the Main Control Valve then use the control console again." }, -- Tauren_Barrens.route:92
-        { turnin = 900, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Tauren_Barrens.route:93
-        { accept = 901, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 14, pre = { 900 } }, -- Tauren_Barrens.route:94
-        { complete = 901, title = "Samophlange", text = "Collect Console Key (Tinkerer Sniggles).", x = 52.8, y = 10.4, tip = "Get the Console Key from Tinkerer Sniggles to use on the control console.", targets = { "Tinkerer Sniggles" } }, -- Tauren_Barrens.route:95
-        { turnin = 901, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Tauren_Barrens.route:96
-        { accept = 902, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 16, pre = { 901 } }, -- Tauren_Barrens.route:97
-        { accept = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5, qlevel = 18 }, -- Tauren_Barrens.route:98
-        { accept = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18 }, -- Tauren_Barrens.route:99
-        { accept = 851, title = "Verog the Dervish", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 18, pre = { 850 } }, -- Tauren_Barrens.route:100
-        { level = 17, text = "Kill what is around here until level 17 (the next quests need it).", x = 51.5, y = 30.3 }, -- Tauren_Barrens.route:101
-        { accept = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6, qlevel = 22 }, -- Tauren_Barrens.route:102
-        { accept = 6541, title = "Report to Kadrak", npc = "Thork", x = 51.5, y = 30.9, qlevel = 19 }, -- Tauren_Barrens.route:103
-        { accept = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18 }, -- Tauren_Barrens.route:104
-        { turnin = 902, title = "Samophlange", npc = "Sputtervalve", x = 63, y = 37.2 }, -- Tauren_Barrens.route:105
-        { accept = 3921, title = "Wenikee Boltbucket", npc = "Sputtervalve", x = 63, y = 37.2, qlevel = 14, pre = { 902 } }, -- Tauren_Barrens.route:106
-        { accept = 896, title = "Miner's Fortune", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5, qlevel = 18 }, -- Tauren_Barrens.route:107
-        { complete = { 865, 95494 }, titles = { "Raptor Horns", "Bruised Pride and Lion Hides" }, text = "Collect Intact Raptor Horn (Sunscale Scytheclaw, Ishamuhale). Collect Savannah Lion Hide (Savannah Patriarch, Savannah Matriarch).", x = 61.2, y = 32.6, tip = "Elite nearby, well above you: Humar the Pridelord (23). Keep an eye out.", targets = { "Sunscale Scytheclaw", "Ishamuhale", "Takk the Leaper" }, area = { 61.6, 32.7, 61.7, 32.4, 59.5, 32, 62.8, 33.5 } }, -- Tauren_Barrens.route:108
-        { turnin = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6 }, -- Tauren_Barrens.route:109
-        { accept = 1491, title = "Smart Drinks", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18, pre = { 865 } }, -- Tauren_Barrens.route:110
-        { complete = 851, title = "Verog the Dervish", text = "Collect Verog's Head (Verog the Dervish).", x = 53.1, y = 41.7, targets = { "Verog the Dervish" } }, -- Tauren_Barrens.route:111
-        { complete = 1491, title = "Smart Drinks", text = "Collect Wailing Essence (Devouring Ectoplasm, Evolving Ectoplasm).", x = 47.8, y = 33.3, tip = "Elite nearby, well above you: Boahn (20). Keep an eye out.", targets = { "Devouring Ectoplasm" }, area = { 47.6, 33, 48.2, 32.2, 46, 33.9 } }, -- Tauren_Barrens.route:112
-        { turnin = 851, title = "Verog the Dervish", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Tauren_Barrens.route:113
-        { turnin = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2 }, -- Tauren_Barrens.route:114
-        { accept = 95495, title = "The Hermit Tanner", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18, preall = { 95494, 95507 } }, -- Tauren_Barrens.route:115
-        { turnin = 95495, title = "The Hermit Tanner", npc = "Walton", x = 42, y = 11.4 }, -- Tauren_Barrens.route:116
-        { accept = 95621, title = "Trouble in the Valley", npc = "Walton", x = 42, y = 11.4, qlevel = 18, pre = { 95495 } }, -- Tauren_Barrens.route:117
-        { complete = { 875, 95621 }, titles = { "Harpy Lieutenants", "Trouble in the Valley" }, text = "Collect Harpy Lieutenant Ring (Witchwing Slayer). Collect Benedict's Orders (Corporal Adamore).", x = 38.9, y = 14.5, targets = { "Witchwing Slayer" }, area = { 38.9, 14.3, 38.8, 15.1, 40.1, 15.3, 37.2, 15.7, 39, 12.3, 38.5, 17.5 } }, -- Tauren_Barrens.route:118
-        { turnin = 95621, title = "Trouble in the Valley", npc = "Walton", x = 42, y = 11.4 }, -- Tauren_Barrens.route:119
-        { accept = 95508, title = "Unwelcome Guests", npc = "Walton", x = 42, y = 11.4, qlevel = 18, pre = { 95621 } }, -- Tauren_Barrens.route:120
-        { complete = 95508, title = "Unwelcome Guests", text = "Kill Terry Longdrink.", x = 41.9, y = 11.4, targets = { "Terry Longdrink" } }, -- Tauren_Barrens.route:121
-        { turnin = 95508, title = "Unwelcome Guests", npc = "Walton", x = 42, y = 11.4 }, -- Tauren_Barrens.route:122
-        { turnin = 3921, title = "Wenikee Boltbucket", npc = "Wenikee Boltbucket", x = 49, y = 11.2 }, -- Tauren_Barrens.route:123
-        { accept = 3922, title = "Nugget Slugs", npc = "Wenikee Boltbucket", x = 49, y = 11.2, qlevel = 15, pre = { 3921 } }, -- Tauren_Barrens.route:124
-        { turnin = 6541, title = "Report to Kadrak", npc = "Kadrak", x = 48.1, y = 5.4 }, -- Tauren_Barrens.route:125
-        { complete = { 858, 3922 }, titles = { "Ignition", "Nugget Slugs" }, text = "Collect Ignition Key (Supervisor Lugwizzle). Collect Nugget Slug (Tool Bucket).", x = 56.3, y = 8.3, tip = "Elite nearby, well above you: Taskmaster Fizzule (30). Keep an eye out.", targets = { "Supervisor Lugwizzle" }, area = { 56.4, 8.1, 56.3, 7.2 } }, -- Tauren_Barrens.route:126
-        { turnin = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5 }, -- Tauren_Barrens.route:127
-        { complete = 896, title = "Miner's Fortune", text = "Collect Cats Eye Emerald (Venture Co. Enforcer, Venture Co. Overseer).", x = 60.8, y = 4, targets = { "Venture Co. Enforcer", "Venture Co. Overseer", "Boss Copperplug" }, area = { 60.8, 3.8, 60, 4.1, 61.1, 5.1 } }, -- Tauren_Barrens.route:128
-        { level = 18, text = "Kill what is around here until level 18 (the next quests need it).", x = 60.8, y = 4 }, -- Tauren_Barrens.route:129
-        { turnin = 3922, title = "Nugget Slugs", npc = "Wenikee Boltbucket", x = 49, y = 11.2 }, -- Tauren_Barrens.route:130
-        { accept = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 19, pre = { 851 } }, -- Tauren_Barrens.route:131
-        { turnin = 875, title = "Harpy Lieutenants", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Tauren_Barrens.route:132
-        { accept = 821, title = "Chen's Empty Keg", npc = "Brewmaster Drohn", x = 62.3, y = 38.4, qlevel = 15, pre = { 819 } }, -- Tauren_Barrens.route:133
-        { turnin = 1491, title = "Smart Drinks", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6 }, -- Tauren_Barrens.route:134
-        { turnin = 896, title = "Miner's Fortune", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5 }, -- Tauren_Barrens.route:135
-        { complete = { 821, 852 }, titles = { "Chen's Empty Keg", "Hezrul Bloodmark" }, text = "Collect Savannah Lion Tusk (Savannah Patriarch, Savannah Highmane). Collect Plainstrider Kidney (Greater Plainstrider, Ornery Plainstrider). Collect Thunder Lizard Horn (Stormhide, Thunderhead). Collect Hezrul's Head (Hezrul Bloodmark).", x = 46.1, y = 40.9, targets = { "Savannah Prowler", "Savannah Huntress", "Savannah Matriarch" }, area = { 46, 41.1, 45.8, 43.3, 43.6, 39.4, 48.2, 38.5, 47, 37.7, 47.6, 44.1, 43.6, 44.4, 48.3, 37.1, 45.2, 45.3, 44.9, 35.9 } }, -- Tauren_Barrens.route:136
-        { turnin = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Tauren_Barrens.route:137
-        { accept = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 20, pre = { 852 } }, -- Tauren_Barrens.route:138
-        { complete = 4021, title = "Counterattack!", text = "Collect Piece of Krom'zar's Banner (Krom'zar's Banner).", x = 44.5, y = 28.1 }, -- Tauren_Barrens.route:139
-        { turnin = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Tauren_Barrens.route:140
-        { turnin = 821, title = "Chen's Empty Keg", npc = "Brewmaster Drohn", x = 62.3, y = 38.4 }, -- Tauren_Barrens.route:141
-        { complete = 868, title = "Egg Hunt", text = "Collect Silithid Egg (Silithid Mound).", x = 47.1, y = 70.9, items = { 5059 }, area = { 47.3, 70.4, 47.8, 70.9, 47.5, 69.8, 48.6, 69.8, 44.9, 69.4, 44.2, 71.5 } }, -- Tauren_Barrens.route:142
-        { turnin = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6 }, -- Tauren_Barrens.route:143
-        { level = 19, text = "Kill Savannah Prowler and Sunscale Screecher here until level 19 (the next quests need it).", x = 44.8, y = 33.4 }, -- Tauren_Barrens.route:144
-        { accept = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20 }, -- Tauren_Barrens.route:145
-        { accept = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20, pre = { 4921 } }, -- Tauren_Barrens.route:146
-        { accept = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39, qlevel = 20 }, -- Tauren_Barrens.route:147
-        { complete = { 891, 95774 }, titles = { "The Guns of Northwatch", "Her Name Is Olgra" }, text = "Kill Captain Fairmount. Kill Cannoneer Whessan. Kill Cannoneer Smythe. Collect Theramore Medal (Theramore Marine, Theramore Preserver). Collect Olgra's Adornments (Razormane Raider).", x = 61.3, y = 54.5, targets = { "Captain Fairmount", "Cannoneer Whessan", "Cannoneer Smythe" }, area = { 61.6, 54.8, 61.6, 55.1, 61.9, 52.4, 62.5, 52.6, 62.8, 56.5, 53.4, 51.3, 52.1, 54, 53.1, 49.9, 52.4, 50.2, 50.9, 55.8 } }, -- Tauren_Barrens.route:148
-        { turnin = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39 }, -- Tauren_Barrens.route:149
-        { complete = 899, title = "Consumed by Hatred", text = "Collect Bristleback Quilboar Tusk (Bristleback Hunter, Bristleback Water Seeker).", x = 45, y = 53.3, targets = { "Bristleback Hunter", "Bristleback Geomancer", "Bristleback Water Seeker" }, area = { 44.9, 53.7, 45.1, 53.7, 44.5, 52.3, 45.2, 51.7, 45.1, 55.3, 43.5, 55.2, 47.7, 52.8, 43.2, 48.9, 50.7, 54.7, 50.7, 55.2 } }, -- Tauren_Barrens.route:150
-        { turnin = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6 }, -- Tauren_Barrens.route:151
-        { turnin = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6 }, -- Tauren_Barrens.route:152
-        { accept = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21 }, -- Tauren_Barrens.route:153
-        { complete = 878, title = "Tribes at War", text = "Kill Bristleback Water Seeker. Kill Bristleback Thornweaver. Kill Bristleback Geomancer.", x = 52.1, y = 55.2, targets = { "Bristleback Water Seeker", "Bristleback Thornweaver", "Bristleback Geomancer" }, area = { 51.7, 55.2, 51.4, 54.8, 53.1, 54.8, 51.4, 57.6, 52.6, 52.4, 47.7, 52.8, 47.2, 53.8, 45.1, 55.3, 44.8, 54.2, 45.5, 51.6 } }, -- Tauren_Barrens.route:154
-        { turnin = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Tauren_Barrens.route:155
-        { accept = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21, pre = { 878 } }, -- Tauren_Barrens.route:156
-        { complete = 5052, title = "Blood Shards of Agamaggan", text = "Collect Blood Shard (Bristleback Hunter, Bristleback Water Seeker, Copper Vein, Tin Vein).", x = 44.9, y = 53.2, targets = { "Bristleback Hunter", "Oasis Snapjaw", "Bristleback Geomancer" }, area = { 44.9, 53.7, 45.1, 53.7, 44.5, 52.3, 45.2, 51.7, 45.1, 55.3, 43.5, 55.2, 47.7, 52.8, 43.2, 48.9, 50.7, 54.7, 43.5, 47.3 } }, -- Tauren_Barrens.route:157
-        { turnin = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Tauren_Barrens.route:158
-        { level = 21, text = "Kill Thunderhead and Thunderhawk Cloudscraper here until level 21 (the shared route's next quests need it).", x = 44.1, y = 61.2 }, -- Tauren_Barrens.route:161
-        { hearth = "Crossroads" }, -- Tauren_Barrens.route:164
-        { note = "Run to Durotar." }, -- Tauren_Barrens.route:165
-        { getfp = "Orgrimmar", npc = "Doras", map = 1454, x = 45.1, y = 63.9 }, -- Tauren_Barrens.route:166
-        { note = "Take the zeppelin from Orgrimmar to Undercity (the zeppelin tower outside Orgrimmar's front gate)." }, -- Tauren_Barrens.route:167
-        { note = "Run to Hillsbrad Foothills, through Silverpine Forest." }, -- Tauren_Barrens.route:168
+        { fly = "Crossroads", npc = "Bragok", x = 63.1, y = 37.2 }, -- Tauren_Barrens.route:83
+        { accept = 875, title = "Harpy Lieutenants", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9, qlevel = 16, pre = { 867 } }, -- Tauren_Barrens.route:84
+        { turnin = 872, title = "The Disruption Ends", npc = "Thork", x = 51.5, y = 30.9 }, -- Tauren_Barrens.route:85
+        { turnin = 3281, title = "Stolen Silver", npc = "Gazrog", x = 51.9, y = 30.3 }, -- Tauren_Barrens.route:86
+        { turnin = 877, title = "The Stagnant Oasis", npc = "Tonga Runetotem", x = 52.3, y = 31.9 }, -- Tauren_Barrens.route:87
+        { accept = 880, title = "Altered Beings", npc = "Tonga Runetotem", x = 52.3, y = 31.9, qlevel = 16, pre = { 877 } }, -- Tauren_Barrens.route:88
+        { complete = 880, title = "Altered Beings", text = "Collect Altered Snapjaw Shell (Oasis Snapjaw, Oasis Snapjaw Hatchling).", x = 47.1, y = 35.8, tip = "Elite nearby, well above you: Boahn (20), Trigore the Lasher (19). Keep an eye out.", targets = { "Oasis Snapjaw" }, area = { 46.2, 38.3, 47.6, 39.5, 47.4, 40, 48, 40, 55, 42.2, 55.1, 43 } }, -- Tauren_Barrens.route:89
+        { turnin = 880, title = "Altered Beings", npc = "Tonga Runetotem", x = 52.3, y = 31.9 }, -- Tauren_Barrens.route:90
+        { turnin = 894, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Tauren_Barrens.route:91
+        { accept = 900, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 14, pre = { 894 } }, -- Tauren_Barrens.route:92
+        { complete = 900, title = "Samophlange", text = "Use Shut off Main Control Valve. Use Shut off Fuel Control Valve. Use Shut off Regulator Valve.", x = 52.3, y = 11.5, tip = "Close off the Fuel Control Valve, the Regulator Valve and the Main Control Valve then use the control console again." }, -- Tauren_Barrens.route:93
+        { turnin = 900, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Tauren_Barrens.route:94
+        { accept = 901, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 14, pre = { 900 } }, -- Tauren_Barrens.route:95
+        { complete = 901, title = "Samophlange", text = "Collect Console Key (Tinkerer Sniggles).", x = 52.8, y = 10.4, tip = "Get the Console Key from Tinkerer Sniggles to use on the control console.", targets = { "Tinkerer Sniggles" } }, -- Tauren_Barrens.route:96
+        { turnin = 901, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Tauren_Barrens.route:97
+        { accept = 902, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 16, pre = { 901 } }, -- Tauren_Barrens.route:98
+        { accept = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5, qlevel = 18 }, -- Tauren_Barrens.route:99
+        { accept = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18 }, -- Tauren_Barrens.route:100
+        { accept = 851, title = "Verog the Dervish", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 18, pre = { 850 } }, -- Tauren_Barrens.route:101
+        { level = 17, text = "Kill what is around here until level 17 (the next quests need it).", x = 51.5, y = 30.3 }, -- Tauren_Barrens.route:102
+        { accept = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6, qlevel = 22 }, -- Tauren_Barrens.route:103
+        { accept = 6541, title = "Report to Kadrak", npc = "Thork", x = 51.5, y = 30.9, qlevel = 19 }, -- Tauren_Barrens.route:104
+        { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Tauren_Barrens.route:105
+        { accept = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18 }, -- Tauren_Barrens.route:106
+        { turnin = 902, title = "Samophlange", npc = "Sputtervalve", x = 63, y = 37.2 }, -- Tauren_Barrens.route:107
+        { accept = 3921, title = "Wenikee Boltbucket", npc = "Sputtervalve", x = 63, y = 37.2, qlevel = 14, pre = { 902 } }, -- Tauren_Barrens.route:108
+        { accept = 896, title = "Miner's Fortune", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5, qlevel = 18 }, -- Tauren_Barrens.route:109
+        { complete = { 865, 95494 }, titles = { "Raptor Horns", "Bruised Pride and Lion Hides" }, text = "Collect Intact Raptor Horn (Sunscale Scytheclaw, Ishamuhale). Collect Savannah Lion Hide (Savannah Patriarch, Savannah Matriarch).", x = 61.2, y = 32.6, tip = "Elite nearby, well above you: Humar the Pridelord (23). Keep an eye out.", targets = { "Sunscale Scytheclaw", "Ishamuhale", "Takk the Leaper" }, area = { 61.6, 32.7, 61.7, 32.4, 59.5, 32, 62.8, 33.5 } }, -- Tauren_Barrens.route:110
+        { turnin = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6 }, -- Tauren_Barrens.route:111
+        { accept = 1491, title = "Smart Drinks", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18, pre = { 865 } }, -- Tauren_Barrens.route:112
+        { complete = 851, title = "Verog the Dervish", text = "Collect Verog's Head (Verog the Dervish).", x = 53.1, y = 41.7, targets = { "Verog the Dervish" } }, -- Tauren_Barrens.route:113
+        { complete = 1491, title = "Smart Drinks", text = "Collect Wailing Essence (Devouring Ectoplasm, Evolving Ectoplasm).", x = 47.8, y = 33.3, tip = "Elite nearby, well above you: Boahn (20). Keep an eye out.", targets = { "Devouring Ectoplasm" }, area = { 47.6, 33, 48.2, 32.2, 46, 33.9 } }, -- Tauren_Barrens.route:114
+        { turnin = 851, title = "Verog the Dervish", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Tauren_Barrens.route:115
+        { turnin = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2 }, -- Tauren_Barrens.route:116
+        { accept = 95495, title = "The Hermit Tanner", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18, preall = { 95494, 95507 } }, -- Tauren_Barrens.route:117
+        { turnin = 95495, title = "The Hermit Tanner", npc = "Walton", x = 42, y = 11.4 }, -- Tauren_Barrens.route:118
+        { accept = 95621, title = "Trouble in the Valley", npc = "Walton", x = 42, y = 11.4, qlevel = 18, pre = { 95495 } }, -- Tauren_Barrens.route:119
+        { complete = { 875, 95621 }, titles = { "Harpy Lieutenants", "Trouble in the Valley" }, text = "Collect Harpy Lieutenant Ring (Witchwing Slayer). Collect Benedict's Orders (Corporal Adamore).", x = 38.9, y = 14.5, targets = { "Witchwing Slayer" }, area = { 38.9, 14.3, 38.8, 15.1, 40.1, 15.3, 37.2, 15.7, 39, 12.3, 38.5, 17.5 } }, -- Tauren_Barrens.route:120
+        { turnin = 95621, title = "Trouble in the Valley", npc = "Walton", x = 42, y = 11.4 }, -- Tauren_Barrens.route:121
+        { accept = 95508, title = "Unwelcome Guests", npc = "Walton", x = 42, y = 11.4, qlevel = 18, pre = { 95621 } }, -- Tauren_Barrens.route:122
+        { complete = 95508, title = "Unwelcome Guests", text = "Kill Terry Longdrink.", x = 41.9, y = 11.4, targets = { "Terry Longdrink" } }, -- Tauren_Barrens.route:123
+        { turnin = 95508, title = "Unwelcome Guests", npc = "Walton", x = 42, y = 11.4 }, -- Tauren_Barrens.route:124
+        { turnin = 3921, title = "Wenikee Boltbucket", npc = "Wenikee Boltbucket", x = 49, y = 11.2 }, -- Tauren_Barrens.route:125
+        { accept = 3922, title = "Nugget Slugs", npc = "Wenikee Boltbucket", x = 49, y = 11.2, qlevel = 15, pre = { 3921 } }, -- Tauren_Barrens.route:126
+        { turnin = 6541, title = "Report to Kadrak", npc = "Kadrak", x = 48.1, y = 5.4 }, -- Tauren_Barrens.route:127
+        { complete = { 858, 3922 }, titles = { "Ignition", "Nugget Slugs" }, text = "Collect Ignition Key (Supervisor Lugwizzle). Collect Nugget Slug (Tool Bucket).", x = 56.3, y = 8.3, tip = "Elite nearby, well above you: Taskmaster Fizzule (30). Keep an eye out.", targets = { "Supervisor Lugwizzle" }, area = { 56.4, 8.1, 56.3, 7.2 } }, -- Tauren_Barrens.route:128
+        { turnin = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5 }, -- Tauren_Barrens.route:129
+        { complete = 896, title = "Miner's Fortune", text = "Collect Cats Eye Emerald (Venture Co. Enforcer, Venture Co. Overseer).", x = 60.8, y = 4, targets = { "Venture Co. Enforcer", "Venture Co. Overseer", "Boss Copperplug" }, area = { 60.8, 3.8, 60, 4.1, 61.1, 5.1 } }, -- Tauren_Barrens.route:130
+        { level = 18, text = "Kill what is around here until level 18 (the next quests need it).", x = 60.8, y = 4 }, -- Tauren_Barrens.route:131
+        { turnin = 3922, title = "Nugget Slugs", npc = "Wenikee Boltbucket", x = 49, y = 11.2 }, -- Tauren_Barrens.route:132
+        { accept = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 19, pre = { 851 } }, -- Tauren_Barrens.route:133
+        { turnin = 875, title = "Harpy Lieutenants", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Tauren_Barrens.route:134
+        { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Tauren_Barrens.route:135
+        { accept = 821, title = "Chen's Empty Keg", npc = "Brewmaster Drohn", x = 62.3, y = 38.4, qlevel = 15, pre = { 819 } }, -- Tauren_Barrens.route:136
+        { turnin = 1491, title = "Smart Drinks", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6 }, -- Tauren_Barrens.route:137
+        { turnin = 896, title = "Miner's Fortune", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5 }, -- Tauren_Barrens.route:138
+        { complete = { 821, 852 }, titles = { "Chen's Empty Keg", "Hezrul Bloodmark" }, text = "Collect Savannah Lion Tusk (Savannah Patriarch, Savannah Highmane). Collect Plainstrider Kidney (Greater Plainstrider, Ornery Plainstrider). Collect Thunder Lizard Horn (Stormhide, Thunderhead). Collect Hezrul's Head (Hezrul Bloodmark).", x = 46.1, y = 40.9, targets = { "Savannah Prowler", "Savannah Huntress", "Savannah Matriarch" }, area = { 46, 41.1, 45.8, 43.3, 43.6, 39.4, 48.2, 38.5, 47, 37.7, 47.6, 44.1, 43.6, 44.4, 48.3, 37.1, 45.2, 45.3, 44.9, 35.9 } }, -- Tauren_Barrens.route:139
+        { turnin = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Tauren_Barrens.route:140
+        { accept = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 20, pre = { 852 } }, -- Tauren_Barrens.route:141
+        { complete = 4021, title = "Counterattack!", text = "Collect Piece of Krom'zar's Banner (Krom'zar's Banner).", x = 44.5, y = 28.1 }, -- Tauren_Barrens.route:142
+        { turnin = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Tauren_Barrens.route:143
+        { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Tauren_Barrens.route:144
+        { turnin = 821, title = "Chen's Empty Keg", npc = "Brewmaster Drohn", x = 62.3, y = 38.4 }, -- Tauren_Barrens.route:145
+        { complete = 868, title = "Egg Hunt", text = "Collect Silithid Egg (Silithid Mound).", x = 47.1, y = 70.9, items = { 5059 }, area = { 47.3, 70.4, 47.8, 70.9, 47.5, 69.8, 48.6, 69.8, 44.9, 69.4, 44.2, 71.5 } }, -- Tauren_Barrens.route:146
+        { turnin = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6 }, -- Tauren_Barrens.route:147
+        { level = 19, text = "Kill Savannah Prowler and Sunscale Screecher here until level 19 (the next quests need it).", x = 44.8, y = 33.4 }, -- Tauren_Barrens.route:148
+        { accept = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20 }, -- Tauren_Barrens.route:149
+        { accept = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20, pre = { 4921 } }, -- Tauren_Barrens.route:150
+        { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Tauren_Barrens.route:151
+        { accept = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39, qlevel = 20 }, -- Tauren_Barrens.route:152
+        { complete = { 891, 95774 }, titles = { "The Guns of Northwatch", "Her Name Is Olgra" }, text = "Kill Captain Fairmount. Kill Cannoneer Whessan. Kill Cannoneer Smythe. Collect Theramore Medal (Theramore Marine, Theramore Preserver). Collect Olgra's Adornments (Razormane Raider).", x = 61.3, y = 54.5, targets = { "Captain Fairmount", "Cannoneer Whessan", "Cannoneer Smythe" }, area = { 61.6, 54.8, 61.6, 55.1, 61.9, 52.4, 62.5, 52.6, 62.8, 56.5, 53.4, 51.3, 52.1, 54, 53.1, 49.9, 52.4, 50.2, 50.9, 55.8 } }, -- Tauren_Barrens.route:153
+        { turnin = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39 }, -- Tauren_Barrens.route:154
+        { complete = 899, title = "Consumed by Hatred", text = "Collect Bristleback Quilboar Tusk (Bristleback Hunter, Bristleback Water Seeker).", x = 45, y = 53.3, targets = { "Bristleback Hunter", "Bristleback Geomancer", "Bristleback Water Seeker" }, area = { 44.9, 53.7, 45.1, 53.7, 44.5, 52.3, 45.2, 51.7, 45.1, 55.3, 43.5, 55.2, 47.7, 52.8, 43.2, 48.9, 50.7, 54.7, 50.7, 55.2 } }, -- Tauren_Barrens.route:155
+        { turnin = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6 }, -- Tauren_Barrens.route:156
+        { turnin = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6 }, -- Tauren_Barrens.route:157
+        { accept = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21 }, -- Tauren_Barrens.route:158
+        { complete = 878, title = "Tribes at War", text = "Kill Bristleback Water Seeker. Kill Bristleback Thornweaver. Kill Bristleback Geomancer.", x = 52.1, y = 55.2, targets = { "Bristleback Water Seeker", "Bristleback Thornweaver", "Bristleback Geomancer" }, area = { 51.7, 55.2, 51.4, 54.8, 53.1, 54.8, 51.4, 57.6, 52.6, 52.4, 47.7, 52.8, 47.2, 53.8, 45.1, 55.3, 44.8, 54.2, 45.5, 51.6 } }, -- Tauren_Barrens.route:159
+        { turnin = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Tauren_Barrens.route:160
+        { accept = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21, pre = { 878 } }, -- Tauren_Barrens.route:161
+        { complete = 5052, title = "Blood Shards of Agamaggan", text = "Collect Blood Shard (Bristleback Hunter, Bristleback Water Seeker, Copper Vein, Tin Vein).", x = 44.9, y = 53.2, targets = { "Bristleback Hunter", "Oasis Snapjaw", "Bristleback Geomancer" }, area = { 44.9, 53.7, 45.1, 53.7, 44.5, 52.3, 45.2, 51.7, 45.1, 55.3, 43.5, 55.2, 47.7, 52.8, 43.2, 48.9, 50.7, 54.7, 43.5, 47.3 } }, -- Tauren_Barrens.route:162
+        { turnin = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Tauren_Barrens.route:163
+        { level = 21, text = "Kill Thunderhead and Thunderhawk Cloudscraper here until level 21 (the shared route's next quests need it).", x = 44.1, y = 61.2 }, -- Tauren_Barrens.route:166
+        { hearth = "Crossroads" }, -- Tauren_Barrens.route:169
+        { note = "Run to Durotar." }, -- Tauren_Barrens.route:170
+        { getfp = "Orgrimmar", npc = "Doras", map = 1454, x = 45.1, y = 63.9 }, -- Tauren_Barrens.route:171
+        { note = "Take the zeppelin from Orgrimmar to Undercity (the zeppelin tower outside Orgrimmar's front gate)." }, -- Tauren_Barrens.route:172
+        { note = "Run to Hillsbrad Foothills, through Silverpine Forest." }, -- Tauren_Barrens.route:173
     },
 })

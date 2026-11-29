@@ -18,6 +18,6 @@ QF:RegisterGuide({
         { complete = 98205, title = "Whelps are the Worst!", text = "Kill Searing Hatchling. Kill Searing Whelp.", x = 44.7, y = 81.2, targets = { "Searing Hatchling", "Searing Whelp" }, area = { 44.6, 81.2, 44.2, 82.6, 46.2, 81.2, 44.8, 79, 45.4, 83.4, 45.6, 79, 42.4, 81.8, 42.4, 82.8, 47.6, 82, 42.4, 79 } }, -- Alliance_Dustwallow3.route:13
         { turnin = 98205, title = "Whelps are the Worst!", npc = "Drazzit Dripvalve", x = 41, y = 75.7 }, -- Alliance_Dustwallow3.route:14
         { note = "Run to the Barrens." }, -- Alliance_Dustwallow3.route:17
-        { note = "Take the boat from Ratchet to Booty Bay." }, -- Alliance_Dustwallow3.route:18
+        { note = "Take the boat from Ratchet to Booty Bay.", map = 1434, x = 27.5, y = 77.8 }, -- Alliance_Dustwallow3.route:18
     },
 })

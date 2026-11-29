@@ -34,6 +34,6 @@ QF:RegisterGuide({
         { turnin = 97530, title = "Dunemaul Dues", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9 }, -- Alliance_Tanaris3.route:30
         { fly = "Theramore", npc = "Bera Stonehammer", x = 51, y = 29.3 }, -- Alliance_Tanaris3.route:33
         { note = "Run to the Barrens." }, -- Alliance_Tanaris3.route:34
-        { note = "Take the boat from Ratchet to Booty Bay." }, -- Alliance_Tanaris3.route:35
+        { note = "Take the boat from Ratchet to Booty Bay.", map = 1434, x = 27.5, y = 77.8 }, -- Alliance_Tanaris3.route:35
     },
 })

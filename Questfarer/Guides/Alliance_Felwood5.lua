@@ -25,7 +25,7 @@ QF:RegisterGuide({
         { turnin = 5385, title = "The Remains of Trey Lightforge", npc = "Jessir Moonbow", x = 51.4, y = 82 }, -- Alliance_Felwood5.route:20
         { note = "Run to Ashenvale." }, -- Alliance_Felwood5.route:23
         { fly = "Auberdine", npc = "Daelyshia", map = 1440, x = 34.4, y = 48 }, -- Alliance_Felwood5.route:24
-        { note = "Take the boat from Auberdine to Menethil Harbor." }, -- Alliance_Felwood5.route:25
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Felwood5.route:25
         { fly = "Morgan's Vigil", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Felwood5.route:26
     },
 })

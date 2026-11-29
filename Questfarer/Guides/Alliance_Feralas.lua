@@ -37,13 +37,14 @@ QF:RegisterGuide({
         { accept = 4129, title = "The Knife Revealed", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 44, pre = { 4127 } }, -- Alliance_Feralas.route:32
         { turnin = 4129, title = "The Knife Revealed", npc = "Quintis Jonespyre", x = 32.5, y = 43.8 }, -- Alliance_Feralas.route:33
         { turnin = 95219, title = "From Port to Port", npc = "Mardrack Greenwell", x = 31, y = 43.1 }, -- Alliance_Feralas.route:34
-        { accept = 4130, title = "Psychometric Reading", npc = "Quintis Jonespyre", x = 32.5, y = 43.8, qlevel = 44, pre = { 4129 } }, -- Alliance_Feralas.route:35
-        { turnin = 4130, title = "Psychometric Reading", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:36
-        { accept = 4131, title = "The Woodpaw Gnolls", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 44, pre = { 4130 } }, -- Alliance_Feralas.route:37
-        { turnin = 4131, title = "The Woodpaw Gnolls", npc = "Large Leather Backpacks", x = 73.3, y = 56.3 }, -- Alliance_Feralas.route:38
-        { accept = 4281, title = "Thalanaar Delivery", text = "Loot the Undelivered Parcel (Large Leather Backpacks) and use it to start the quest", x = 73.3, y = 56.3, qlevel = 44, pre = { 4131 }, items = { 11463 } }, -- Alliance_Feralas.route:39
-        { getfp = "Thalanaar", npc = "Thyssiana", x = 89.5, y = 45.9 }, -- Alliance_Feralas.route:40
-        { turnin = 4281, title = "Thalanaar Delivery", npc = "Falfindel Waywarder", x = 89.6, y = 46.6 }, -- Alliance_Feralas.route:41
-        { note = "Run to Tanaris, through Thousand Needles." }, -- Alliance_Feralas.route:44
+        { getfp = "Feathermoon", npc = "Fyldren Moonfeather", x = 30.2, y = 43.3 }, -- Alliance_Feralas.route:35
+        { accept = 4130, title = "Psychometric Reading", npc = "Quintis Jonespyre", x = 32.5, y = 43.8, qlevel = 44, pre = { 4129 } }, -- Alliance_Feralas.route:36
+        { turnin = 4130, title = "Psychometric Reading", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:37
+        { accept = 4131, title = "The Woodpaw Gnolls", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 44, pre = { 4130 } }, -- Alliance_Feralas.route:38
+        { turnin = 4131, title = "The Woodpaw Gnolls", npc = "Large Leather Backpacks", x = 73.3, y = 56.3 }, -- Alliance_Feralas.route:39
+        { accept = 4281, title = "Thalanaar Delivery", text = "Loot the Undelivered Parcel (Large Leather Backpacks) and use it to start the quest", x = 73.3, y = 56.3, qlevel = 44, pre = { 4131 }, items = { 11463 } }, -- Alliance_Feralas.route:40
+        { getfp = "Thalanaar", npc = "Thyssiana", x = 89.5, y = 45.9 }, -- Alliance_Feralas.route:41
+        { turnin = 4281, title = "Thalanaar Delivery", npc = "Falfindel Waywarder", x = 89.6, y = 46.6 }, -- Alliance_Feralas.route:42
+        { note = "Run to Tanaris, through Thousand Needles." }, -- Alliance_Feralas.route:45
     },
 })

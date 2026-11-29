@@ -26,5 +26,5 @@ turnin   261
 
 # On to Riverglades (the best zone from here)
 fly Auberdine @64.7,10.5 {npc=Baritanas Skyriver}
-note Take the boat from Auberdine to Menethil Harbor.
+note Take the boat from Auberdine to Menethil Harbor. @9.5,59.7,1437
 fly Farholde Keep @9.5,59.7,1437 {npc=Shellei Brondir}

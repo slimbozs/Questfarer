@@ -96,4 +96,4 @@ train Dolanaar
 getfp Rut'theran Village @58.4,94.0 {npc=Vesprystus} || Take the portal in Darnassus (or the path down) to Rut'theran Village.
 
 # On to Darkshore (the best zone from here)
-note Take the boat from Rut'theran Village to Auberdine.
+note Take the boat from Rut'theran Village to Auberdine. @36.3,45.6,1439

@@ -27,7 +27,7 @@ QF:RegisterGuide({
         { turnin = 6134, title = "Ghost-o-plasm Round Up", npc = "Hornizz Brimbuzzle", x = 47.8, y = 61.8 }, -- Alliance_Desolace2.route:24
         { turnin = 261, title = "Down the Scarlet Path", npc = "Brother Anton", x = 66.5, y = 7.9 }, -- Alliance_Desolace2.route:25
         { fly = "Auberdine", npc = "Baritanas Skyriver", x = 64.7, y = 10.5 }, -- Alliance_Desolace2.route:28
-        { note = "Take the boat from Auberdine to Menethil Harbor." }, -- Alliance_Desolace2.route:29
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Desolace2.route:29
         { fly = "Farholde Keep", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Desolace2.route:30
     },
 })

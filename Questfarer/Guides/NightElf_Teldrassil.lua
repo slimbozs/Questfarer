@@ -97,6 +97,6 @@ QF:RegisterGuide({
         { level = 11, text = "Kill Gnarlpine Warrior and Gnarlpine Defender here until level 11 (the first Darkshore quests need it).", x = 50.9, y = 62 }, -- NightElf_Teldrassil.route:94
         { train = "Dolanaar" }, -- NightElf_Teldrassil.route:95
         { getfp = "Rut'theran Village", npc = "Vesprystus", x = 58.4, y = 94, tip = "Take the portal in Darnassus (or the path down) to Rut'theran Village." }, -- NightElf_Teldrassil.route:96
-        { note = "Take the boat from Rut'theran Village to Auberdine." }, -- NightElf_Teldrassil.route:99
+        { note = "Take the boat from Rut'theran Village to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- NightElf_Teldrassil.route:99
     },
 })

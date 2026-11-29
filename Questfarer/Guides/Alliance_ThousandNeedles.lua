@@ -31,6 +31,6 @@ QF:RegisterGuide({
         { turnin = 1104, title = "Salt Flat Venom", npc = "Fizzle Brassbolts", x = 78.1, y = 77.1 }, -- Alliance_ThousandNeedles.route:26
         { note = "Run to the Barrens." }, -- Alliance_ThousandNeedles.route:29
         { getfp = "Ratchet", npc = "Bragok", map = 1413, x = 63.1, y = 37.2 }, -- Alliance_ThousandNeedles.route:30
-        { note = "Take the boat from Ratchet to Booty Bay." }, -- Alliance_ThousandNeedles.route:31
+        { note = "Take the boat from Ratchet to Booty Bay.", map = 1434, x = 27.5, y = 77.8 }, -- Alliance_ThousandNeedles.route:31
     },
 })

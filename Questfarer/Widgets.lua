@@ -6,9 +6,8 @@ local QF = ns.QF
 local W = {}
 QF.W = W
 
--- dark is worn leather with a bronze rim, light is parchment with brown ink. Both seal in red wax.
-local THEMES = {}
-THEMES.dark = {
+-- worn leather with a bronze rim, sealed in red wax. Modules keep a reference to this table.
+W.colors = {
     bg = { 0.105, 0.085, 0.065 },
     header = { 0.075, 0.06, 0.045 },
     surface = { 0.15, 0.12, 0.09 },
@@ -41,63 +40,8 @@ THEMES.dark = {
     inner = { 0.50, 0.38, 0.22 },
     shade = { 0, 0, 0 },
 }
-THEMES.light = {
-    bg = { 0.914, 0.863, 0.737 },
-    header = { 0.87, 0.81, 0.66 },
-    surface = { 0.94, 0.90, 0.80 },
-    surfaceHover = { 0.89, 0.83, 0.69 },
-    selected = { 0.84, 0.76, 0.58 },
-    border = { 0.72, 0.62, 0.45 },
-    frame = { 0.43, 0.33, 0.196 },
-    accent = { 0.54, 0.165, 0.11 },
-    accentHover = { 0.66, 0.22, 0.15 },
-    gold = { 0.30, 0.20, 0.09 },
-    text = { 0.227, 0.165, 0.086 },
-    muted = { 0.43, 0.33, 0.196 },
-    button = { 0.90, 0.84, 0.70 },
-    buttonHover = { 0.85, 0.77, 0.60 },
-    off = { 0.80, 0.72, 0.56 },
-    purple = { 0.36, 0.22, 0.48 },
-    purpleHover = { 0.46, 0.30, 0.58 },
-    danger = { 0.62, 0.18, 0.12 },
-    dangerHover = { 0.74, 0.25, 0.17 },
-    good = { 0.25, 0.45, 0.20 },
-    -- the dark leather band the headers sit on
-    leather = { 0.27, 0.18, 0.10 },
-    leatherHover = { 0.38, 0.26, 0.15 },
-    leatherText = { 0.96, 0.91, 0.79 },
-    leatherMuted = { 0.80, 0.70, 0.53 },
-    headerFrom = { 0.40, 0.17, 0.10 },
-    headerTo = { 0.24, 0.18, 0.11 },
-    highlight = { 1, 0.98, 0.90 },
-    rim = { 0.27, 0.18, 0.10 },
-    inner = { 1, 0.98, 0.90 },
-    shade = { 0.43, 0.33, 0.196 },
-}
 
--- filled by W.SetTheme, modules keep a reference to this table
-W.colors = {}
 local C = W.colors
-local inked
-
--- colour codes written for dark chat, swapped for ink colours that read on parchment
-local INK = {
-    ffd100 = "7a3b12", ffd700 = "8a6212", ffff00 = "8a6212", ffcc66 = "8a6212",
-    ffffff = "2a1d0e", cccccc = "5a4630",
-    ["999999"] = "7a6a55", ["888888"] = "7a6a55", ["9aa0aa"] = "7a6a55", c7c7cf = "6a6a70",
-    ["00ff00"] = "3f6b1f", ["33ff33"] = "3f6b1f", ["55dd55"] = "3f6b1f", ["66ff77"] = "3f6b1f",
-    ff6666 = "9b2418", ff4444 = "9b2418", ff9933 = "a5541a", eda55f = "8a4a20",
-    ["66ccff"] = "2f5f7a", ["99ccff"] = "2f5f7a", ["33ccff"] = "2f5f7a", ["66ffcc"] = "2f6e5e",
-    cc77ff = "5e3a7e", d8c8ff = "5e3a7e",
-}
-
-function W.Ink(s)
-    if not inked or type(s) ~= "string" then return s end
-    return (s:gsub("|c[fF][fF](%x%x%x%x%x%x)", function(h)
-        local ink = INK[h:lower()]
-        return ink and ("|cff" .. ink) or nil
-    end))
-end
 
 function W.Color(tex, c, a)
     tex:SetColorTexture(c[1], c[2], c[3], a or 1)
@@ -305,8 +249,6 @@ function W.Text(parent, template, c, size)
         local font, _, flags = s:GetFont()
         if font then s:SetFont(font, size, flags) end
     end
-    local setText = s.SetText
-    function s:SetText(t) setText(self, W.Ink(t)) end
     return s
 end
 
@@ -1026,23 +968,14 @@ local STEP_STYLES = {
     go = { color = { 0.24, 0.30, 0.45 }, label = "Travel", short = "Go", shape = "square" },
     note = { color = { 0.40, 0.34, 0.26 }, label = "Note", short = "Note", shape = "ring" },
 }
-for _, style in pairs(STEP_STYLES) do style.base = { unpack(style.color) } end
-
--- set before any frame is made, a change shows after a reload
-function W.SetTheme(name)
-    local dark = name ~= "light"
-    for k, c in pairs(THEMES[dark and "dark" or "light"]) do C[k] = c end
-    inked = not dark
-    -- step colours are ink on parchment, lighter on leather
-    for _, style in pairs(STEP_STYLES) do
-        for i = 1, 3 do
-            local v = style.base[i]
-            style.color[i] = dark and v + (1 - v) * 0.4 or v
-        end
-        style.hex = W.Hex(style.color)
+-- lightened to read on leather
+for _, style in pairs(STEP_STYLES) do
+    for i = 1, 3 do
+        local v = style.color[i]
+        style.color[i] = v + (1 - v) * 0.4
     end
+    style.hex = W.Hex(style.color)
 end
-W.SetTheme("dark")
 
 function W.StepStyle(stepType)
     return STEP_STYLES[stepType] or STEP_STYLES.note

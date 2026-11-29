@@ -107,6 +107,6 @@ turnin   2138
 turnin   963
 
 # On to Loch Modan (the best zone from here)
-note Take the boat from Auberdine to Menethil Harbor.
+note Take the boat from Auberdine to Menethil Harbor. @9.5,59.7,1437
 getfp Menethil Harbor @9.5,59.7,1437 {npc=Shellei Brondir}
 note Run to Loch Modan.

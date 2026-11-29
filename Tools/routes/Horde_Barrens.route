@@ -43,6 +43,7 @@ accept   3281
 turnin   872
 turnin   845
 accept   903
+fly Ratchet @51.5,30.3 {npc=Devrak}
 accept   895
 turnin   1492
 complete 887, 903 @62.6,43.4
@@ -65,6 +66,7 @@ turnin   848
 accept   868
 turnin   3281
 turnin   903
+fly Ratchet @51.5,30.3 {npc=Devrak}
 accept   865
 turnin   887
 turnin   895
@@ -79,6 +81,7 @@ complete 888, 865 @56.3,51.3
 turnin   865
 accept   1491
 turnin   888
+fly Crossroads @63.1,37.2 {npc=Bragok}
 complete 1491 @47.8,33.3
 accept   819 @43.8,12.2
 accept   95494
@@ -130,6 +133,7 @@ complete 4021 @44.5,28.1
 turnin   4021
 complete 875 @38.8,14.8
 turnin   875
+fly Ratchet @51.5,30.3 {npc=Devrak}
 accept   891
 turnin   819
 turnin   1491
