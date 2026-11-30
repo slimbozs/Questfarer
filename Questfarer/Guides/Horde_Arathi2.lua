@@ -16,7 +16,7 @@ QF:RegisterGuide({
     steps = {
         { accept = 677, title = "Call to Arms", npc = "Drum Fel", x = 74.2, y = 33.9, qlevel = 32 }, -- Horde_Arathi2.route:12
         { accept = 97539, title = "Silky Sutures", npc = "Doctor Gregory Victor", x = 73.4, y = 36.9, qlevel = 36 }, -- Horde_Arathi2.route:13
-        { complete = { 677, 97539 }, titles = { "Call to Arms", "Silky Sutures" }, text = "Kill Witherbark Axe Thrower. Kill Witherbark Headhunter. Kill Witherbark Witch Doctor. Collect Surgical Spidersilk (Plains Creeper, Giant Plains Creeper).", x = 61.3, y = 66.6, targets = { "Witherbark Axe Thrower", "Witherbark Headhunter", "Witherbark Witch Doctor" }, area = { 61.5, 65.9, 59.8, 65.8, 62.8, 67.6, 63.5, 67.1, 60.5, 64.5, 59.9, 68.5, 61.7, 69, 58.8, 64.6, 65.2, 67.6, 57.4, 65 } }, -- Horde_Arathi2.route:14
+        { complete = { 677, 97539 }, titles = { "Call to Arms", "Silky Sutures" }, text = "Kill Witherbark Axe Thrower. Kill Witherbark Headhunter. Kill Witherbark Witch Doctor. Collect Surgical Spidersilk (Plains Creeper, Giant Plains Creeper).", x = 61.3, y = 66.6, spots = { { 63.6, 72.3 }, { 59.6, 65.7 } }, targets = { "Witherbark Axe Thrower", "Witherbark Headhunter", "Witherbark Witch Doctor" }, area = { 61.5, 65.9, 59.8, 65.8, 62.8, 67.6, 63.5, 67.1, 60.5, 64.5, 59.9, 68.5, 61.7, 69, 58.8, 64.6, 65.2, 67.6, 57.4, 65 } }, -- Horde_Arathi2.route:14
         { turnin = 97539, title = "Silky Sutures", npc = "Doctor Gregory Victor", x = 73.4, y = 36.9 }, -- Horde_Arathi2.route:15
         { turnin = 677, title = "Call to Arms", npc = "Drum Fel", x = 74.2, y = 33.9 }, -- Horde_Arathi2.route:16
         { note = "Run to Badlands, through Wetlands, Loch Modan." }, -- Horde_Arathi2.route:19

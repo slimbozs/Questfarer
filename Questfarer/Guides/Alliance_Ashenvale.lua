@@ -48,10 +48,10 @@ QF:RegisterGuide({
         { complete = 98417, title = "Vengeful Trail", text = "Collect Vine-Wrapped Scroll (Kurothel's Knapsack).", x = 81.2, y = 49.8, area = { 81.3, 50.3, 81.7, 49.2 } }, -- Alliance_Ashenvale.route:44
         { turnin = 1021, title = "Vile Satyr! Dryads in Danger!", npc = "Anilia", x = 78.3, y = 44.8 }, -- Alliance_Ashenvale.route:45
         { turnin = 98417, title = "Vengeful Trail", npc = "Maseara Autumnmoon", x = 86.2, y = 45.9 }, -- Alliance_Ashenvale.route:46
-        { complete = { 1011, 1027 }, titles = { "Forsaken Diseases", "Raene's Cleansing" }, text = "Collect Bottle of Disease. Collect Iron Pommel (Rusty Chest).", x = 74.8, y = 72.6, area = { 75.3, 72.2, 74.4, 73.4, 75.9, 73.5, 74.4, 70.2, 74.7, 75.4, 75.9, 70, 77.7, 72.6, 74.8, 69.6, 71, 73.8, 78.3, 69.7 } }, -- Alliance_Ashenvale.route:47
+        { complete = { 1011, 1027 }, titles = { "Forsaken Diseases", "Raene's Cleansing" }, text = "Collect Bottle of Disease. Collect Iron Pommel (Rusty Chest).", x = 74.8, y = 72.6, spots = { { 75.3, 72 }, { 72.3, 75.3 } }, area = { 75.3, 72.2, 74.4, 73.4, 75.9, 73.5, 74.4, 70.2, 74.7, 75.4, 75.9, 70, 77.7, 72.6, 74.8, 69.6, 71, 73.8, 78.3, 69.7 } }, -- Alliance_Ashenvale.route:47
         { turnin = 1011, title = "Forsaken Diseases", npc = "Kayneth Stillwind", x = 85.2, y = 44.7 }, -- Alliance_Ashenvale.route:48
         { accept = 1012, title = "Insane Druids", npc = "Kayneth Stillwind", x = 85.2, y = 44.7, qlevel = 32, pre = { 1011 } }, -- Alliance_Ashenvale.route:49
-        { complete = 1012, title = "Insane Druids", text = "Kill Taneel Darkwood. Kill Uthil Mooncall. Kill Mavoris Cloudsbreak.", x = 76.7, y = 73.6, targets = { "Taneel Darkwood", "Uthil Mooncall", "Mavoris Cloudsbreak" }, area = { 77.2, 74, 78, 72.7 } }, -- Alliance_Ashenvale.route:50
+        { complete = 1012, title = "Insane Druids", text = "Kill Taneel Darkwood. Kill Uthil Mooncall. Kill Mavoris Cloudsbreak.", x = 75.1, y = 74.2, tip = "The three druids are inside the barrow den: the arrow takes you to the entrance first. Pull one at a time.", via = { { 75.9, 75.4 } }, targets = { "Taneel Darkwood", "Uthil Mooncall", "Mavoris Cloudsbreak" }, area = { 75, 74.2, 78, 72.7 } }, -- Alliance_Ashenvale.route:50
         { turnin = 1012, title = "Insane Druids", npc = "Kayneth Stillwind", x = 85.2, y = 44.7 }, -- Alliance_Ashenvale.route:51
         { turnin = 1027, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2 }, -- Alliance_Ashenvale.route:52
         { accept = 1028, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2, qlevel = 28, pre = { 1027 } }, -- Alliance_Ashenvale.route:53
@@ -68,7 +68,7 @@ QF:RegisterGuide({
         { accept = 1020, title = "Orendil's Cure", npc = "Orendil Broadleaf", x = 26.4, y = 38.6, qlevel = 20, pre = { 1010 } }, -- Alliance_Ashenvale.route:64
         { turnin = 1020, title = "Orendil's Cure", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8 }, -- Alliance_Ashenvale.route:65
         { accept = 1033, title = "Elune's Tear", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8, qlevel = 22, pre = { 1020 } }, -- Alliance_Ashenvale.route:66
-        { complete = { 1022, 1033 }, titles = { "The Howling Vale", "Elune's Tear" }, text = "Use View the Tome of Mel'Thandris. Collect Elune's Tear.", x = 46.8, y = 45.6, area = { 46.6, 46, 50.5, 39.1 } }, -- Alliance_Ashenvale.route:67
+        { complete = { 1022, 1033 }, titles = { "The Howling Vale", "Elune's Tear" }, text = "Use View the Tome of Mel'Thandris. Collect Elune's Tear.", x = 46.8, y = 45.6, spots = { { 50.5, 39.1 }, { 46.4, 46.4 } }, area = { 46.6, 46, 50.5, 39.1 } }, -- Alliance_Ashenvale.route:67
         { turnin = 1033, title = "Elune's Tear", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8 }, -- Alliance_Ashenvale.route:68
         { accept = 1034, title = "The Ruins of Stardust", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8, qlevel = 23, pre = { 1033 } }, -- Alliance_Ashenvale.route:69
         { complete = 1034, title = "The Ruins of Stardust", text = "Collect Handful of Stardust (Stardust Covered Bush).", x = 33.3, y = 67.8, area = { 33.3, 68, 33.3, 67.2 } }, -- Alliance_Ashenvale.route:70

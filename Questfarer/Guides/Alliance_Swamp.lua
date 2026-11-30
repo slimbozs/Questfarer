@@ -23,7 +23,7 @@ QF:RegisterGuide({
         { turnin = 1396, title = "Encroaching Wildlife", npc = "Watcher Biggs", x = 26.7, y = 59.8 }, -- Alliance_Swamp.route:18
         { accept = 1421, title = "The Lost Caravan", npc = "Watcher Biggs", x = 26.7, y = 59.8, qlevel = 35, pre = { 1396 } }, -- Alliance_Swamp.route:19
         { complete = 93430, title = "Taking the Bait Back", text = "Collect Lucky Lure (Lost One Fisherman).", x = 55, y = 30.4, targets = { "Lost One Fisherman" }, area = { 54.8, 30, 53.7, 30.6, 56.6, 30.7, 56.8, 27.3, 50.6, 32.3, 60, 28.2, 48.7, 30.4, 44, 31.3 } }, -- Alliance_Swamp.route:20
-        { complete = { 1389, 1421 }, titles = { "Draenethyst Crystals", "The Lost Caravan" }, text = "Collect Draenethyst Crystal (Draenethyst Crystals). Collect Wizards' Reagents (Caravan Chest).", x = 63.9, y = 22.4, area = { 64.8, 22.7, 62.1, 22.4, 62.3, 23.6, 65.4, 20.4, 64.5, 18.3, 57.4, 24.9, 55.7, 28.9, 55.1, 30.1 } }, -- Alliance_Swamp.route:21
+        { complete = { 1389, 1421 }, titles = { "Draenethyst Crystals", "The Lost Caravan" }, text = "Collect Draenethyst Crystal (Draenethyst Crystals). Collect Wizards' Reagents (Caravan Chest).", x = 63.9, y = 22.4, spots = { { 63.9, 22.4 }, { 64.5, 18.3 } }, area = { 64.8, 22.7, 62.1, 22.4, 62.3, 23.6, 65.4, 20.4, 64.5, 18.3, 57.4, 24.9, 55.7, 28.9, 55.1, 30.1 } }, -- Alliance_Swamp.route:21
         { turnin = 93430, title = "Taking the Bait Back", npc = "Pelluk", x = 26.5, y = 30.4 }, -- Alliance_Swamp.route:22
         { turnin = 1389, title = "Draenethyst Crystals", npc = "Magtoor", x = 26, y = 31.4 }, -- Alliance_Swamp.route:23
         { turnin = 1421, title = "The Lost Caravan", npc = "Watcher Biggs", x = 26.7, y = 59.8 }, -- Alliance_Swamp.route:24

@@ -337,7 +337,9 @@ local function buildHelpersPage(page)
     page:Section("Suggestions")
     page:Toggle("rewardHint", "Best reward to sell",
         "Marks the quest reward that sells to a vendor for the most. You still pick it yourself (/qf reward).")
-    page:Toggle("talentHint", "Talent suggestions", "Shows where your next talent point could go. You spend it yourself.")
+    if QF.Talents:HasPlan() then
+        page:Toggle("talentHint", "Talent suggestions", "Shows where your next talent point could go. You spend it yourself.")
+    end
     page:Toggle("gearHint", "Gear upgrades", "Marks the best quest reward for your class and offers upgrades from your bags. A rough estimate.")
     local ignored = page:Row("Ignored gear", "")
     ignored:AddButton(W.ConfirmButton(ignored, "Clear", 96, 24, function()
@@ -439,8 +441,10 @@ local function buildCharacterPage(page)
     list:Update()
     page:Add(list)
 
-    page:Section("Talent plan")
-    page:Block(function() return QF.Talents:Lines() end, true)
+    if QF.Talents:HasPlan() then
+        page:Section("Talent plan")
+        page:Block(function() return QF.Talents:Lines() end, true)
+    end
 
     page:Section("Trainable spells")
     page:Block(function() return QF:TrainableLines() end, true)
@@ -637,7 +641,7 @@ local PAGES = {
     { id = "appearance", label = "Appearance", build = buildAppearancePage,
         sub = "How the guide window looks and where things are." },
     { id = "character", label = "Character", build = buildCharacterPage,
-        sub = "Level times, class quests, talents and spells for this character." },
+        sub = "Level times, class quests and spells for this character." },
     { id = "journal", label = "Journal", build = buildJournalPage,
         sub = "The important days of this character's road, newest first." },
     { id = "travels", label = "Travels", build = buildTravelsPage,

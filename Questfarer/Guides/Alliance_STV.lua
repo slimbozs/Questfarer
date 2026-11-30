@@ -20,7 +20,7 @@ QF:RegisterGuide({
         { turnin = 583, title = "Welcome to the Jungle", npc = "Hemet Nesingwary", x = 35.7, y = 10.8 }, -- Alliance_STV.route:16
         { accept = 185, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6, qlevel = 31, pre = { 583 } }, -- Alliance_STV.route:17
         { accept = 190, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, qlevel = 31, pre = { 583 } }, -- Alliance_STV.route:18
-        { complete = { 185, 190 }, titles = { "Tiger Mastery", "Panther Mastery" }, text = "Kill Young Stranglethorn Tiger. Kill Young Panther.", x = 36.2, y = 11.5, targets = { "Young Stranglethorn Tiger", "Young Panther" }, area = { 35.6, 12.1, 35.4, 12.6, 37.8, 12.8, 34.1, 11.3, 34.6, 13.6, 33.4, 9.9, 37.3, 8.2, 35.1, 15.1, 32.4, 9.6, 36.1, 7.2 } }, -- Alliance_STV.route:19
+        { complete = { 185, 190 }, titles = { "Tiger Mastery", "Panther Mastery" }, text = "Kill Young Stranglethorn Tiger. Kill Young Panther.", x = 36.2, y = 11.5, spots = { { 35.5, 12.7 }, { 41.8, 11.6 } }, targets = { "Young Stranglethorn Tiger", "Young Panther" }, area = { 35.6, 12.1, 35.4, 12.6, 37.8, 12.8, 34.1, 11.3, 34.6, 13.6, 33.4, 9.9, 37.3, 8.2, 35.1, 15.1, 32.4, 9.6, 36.1, 7.2 } }, -- Alliance_STV.route:19
         { turnin = 185, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6 }, -- Alliance_STV.route:20
         { turnin = 190, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6 }, -- Alliance_STV.route:21
         { accept = 191, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, qlevel = 33, pre = { 190 } }, -- Alliance_STV.route:22
@@ -33,7 +33,7 @@ QF:RegisterGuide({
         { turnin = 191, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6 }, -- Alliance_STV.route:29
         { turnin = 186, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6 }, -- Alliance_STV.route:30
         { accept = 97420, title = "Reduce, Reuse, Reconcile", npc = "Gnaz Blunderflame", x = 51, y = 35.2, qlevel = 36 }, -- Alliance_STV.route:31
-        { complete = { 203, 97420 }, titles = { "The Second Rebellion", "Reduce, Reuse, Reconcile" }, text = "Kill Kurzen Jungle Fighter. Collect Drum of Crude Oil (Venture Co. Mechanic).", x = 44.3, y = 12.6, targets = { "Kurzen Jungle Fighter", "Venture Co. Mechanic" }, area = { 44.5, 11.5, 45.3, 11.3, 46.2, 12.6, 44.6, 10, 45, 8.4, 42, 18.3, 42.6, 18.6 } }, -- Alliance_STV.route:32
+        { complete = { 203, 97420 }, titles = { "The Second Rebellion", "Reduce, Reuse, Reconcile" }, text = "Kill Kurzen Jungle Fighter. Collect Drum of Crude Oil (Venture Co. Mechanic).", x = 44.3, y = 12.6, spots = { { 44.9, 10.3 }, { 42.6, 18.8 } }, targets = { "Kurzen Jungle Fighter", "Venture Co. Mechanic" }, area = { 44.5, 11.5, 45.3, 11.3, 46.2, 12.6, 44.6, 10, 45, 8.4, 42, 18.3, 42.6, 18.6 } }, -- Alliance_STV.route:32
         { turnin = 203, title = "The Second Rebellion", npc = "Sergeant Yohwa", x = 38, y = 3.3 }, -- Alliance_STV.route:33
         { turnin = 97420, title = "Reduce, Reuse, Reconcile", npc = "Gnaz Blunderflame", x = 51, y = 35.2 }, -- Alliance_STV.route:34
         { note = "Run to Duskwood." }, -- Alliance_STV.route:37

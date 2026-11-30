@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- A step for two quests no longer stops when you never got one of them. It says so and goes on with the other.
+- When one quest of a shared step is done, the arrow moves on to where the other one is.
+- With your hearthstone still cooling down, the hearth step sends the arrow to the inn instead.
+- Insane Druids (Ashenvale) leads you to the barrow den's entrance first.
+- Talent suggestions are hidden, since this client can't read your talents.
+- Fixed "Quest #1033" in a chat message, and a message at login that sent you back for a quest the guide leaves out.
+
 ## 0.9.6-beta
 
 - **Smart routes.** The arrow now follows real walking paths, flights and boats to each step, worked out by

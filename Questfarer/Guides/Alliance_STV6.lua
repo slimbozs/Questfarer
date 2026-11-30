@@ -16,7 +16,7 @@ QF:RegisterGuide({
     steps = {
         { accept = 621, title = "Zanzil's Secret", npc = "Crank Fizzlebub", x = 27.1, y = 77.2, qlevel = 44 }, -- Alliance_STV6.route:12
         { accept = 609, title = "Voodoo Dues", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 44, pre = { 607 } }, -- Alliance_STV6.route:13
-        { complete = { 609, 621 }, titles = { "Voodoo Dues", "Zanzil's Secret" }, text = "Collect Maury's Clubbed Foot (Maury \"Club Foot\" Wilkins). Collect Jon-Jon's Golden Spyglass (Jon-Jon the Crow). Collect Chucky's Huge Ring (Chucky \"Ten Thumbs\"). Collect Zanzil's Mixture (Zanzil Zombie, Zanzil Hunter).", x = 38, y = 55.9, targets = { "Maury \"Club Foot\" Wilkins", "Jon-Jon the Crow", "Chucky \"Ten Thumbs\"" }, area = { 38.7, 56.6, 38.9, 57.6, 40.1, 58, 41.3, 57, 35, 52.1, 34.9, 51.8 } }, -- Alliance_STV6.route:14
+        { complete = { 609, 621 }, titles = { "Voodoo Dues", "Zanzil's Secret" }, text = "Collect Maury's Clubbed Foot (Maury \"Club Foot\" Wilkins). Collect Jon-Jon's Golden Spyglass (Jon-Jon the Crow). Collect Chucky's Huge Ring (Chucky \"Ten Thumbs\"). Collect Zanzil's Mixture (Zanzil Zombie, Zanzil Hunter).", x = 38, y = 55.9, spots = { { 35.1, 51.6 }, { 39.7, 58.2 } }, targets = { "Maury \"Club Foot\" Wilkins", "Jon-Jon the Crow", "Chucky \"Ten Thumbs\"" }, area = { 38.7, 56.6, 38.9, 57.6, 40.1, 58, 41.3, 57, 35, 52.1, 34.9, 51.8 } }, -- Alliance_STV6.route:14
         { turnin = 609, title = "Voodoo Dues", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1 }, -- Alliance_STV6.route:15
         { turnin = 621, title = "Zanzil's Secret", npc = "Crank Fizzlebub", x = 27.1, y = 77.2 }, -- Alliance_STV6.route:16
         { fly = "Farholde Keep", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV6.route:19

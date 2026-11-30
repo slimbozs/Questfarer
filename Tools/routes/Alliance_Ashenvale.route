@@ -47,7 +47,7 @@ turnin   98417
 complete 1011, 1027 @74.8,72.6
 turnin   1011
 accept   1012
-complete 1012 @76.7,73.6
+complete 1012 @75.1,74.2 {cp=75.9,75.4} || The three druids are inside the barrow den: the arrow takes you to the entrance first. Pull one at a time.
 turnin   1012
 turnin   1027
 accept   1028

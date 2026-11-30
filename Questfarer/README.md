@@ -75,8 +75,6 @@ settings don't carry over, but the guide finds your place again from your quests
 - **Vendors**: opening a vendor sells your gray items and repairs your gear. It never buys anything for you.
   Hold **Shift** while opening the vendor to skip both. Each part can be turned off in the settings.
 - **Full bags and quest log**: a bar in the guide window warns you before you run out of room.
-- **Talent suggestions**: a bar shows where your next talent point could go, from one solo leveling plan per class.
-  You spend the point yourself. `/qf talents` lists the plan. Talents that don't exist on Forever are skipped.
 - **Gear upgrades**: the best quest reward for your class is marked "UP", and a bar offers upgrades from your bags
   (click to equip, right-click to ignore). This is a rough estimate from one stat weighting per class.
 - **Leveling times**: the addon measures how long each level takes, not counting time spent away from the keyboard.
@@ -117,9 +115,9 @@ its position and the last page. Actions that can't be undone ask you to click a 
 | **Guide** | Current guide, step and progress; previous/next step, Find my step, Fix skipped step, Restart guide; a searchable list of the guides you can use |
 | **Automation** | Accept quests, turn in quests, dialogue options, flights, train all, sell gray items, repair |
 | **Navigation** | Guide arrow, checkpoints, step numbers on the map, Blizzard map pin, objective areas; skip the current checkpoint; learned paths and resetting them |
-| **Helpers** | Quest item and target buttons with their key bindings; full bags warning, trainer reminder, best reward, talent suggestions, gear upgrades; clear ignored gear |
+| **Helpers** | Quest item and target buttons with their key bindings; full bags warning, trainer reminder, best reward, gear upgrades; clear ignored gear |
 | **Appearance** | Show, lock and collapse the window; size, width, opacity, upcoming steps; reset the position of the guide window, the arrow and the item buttons |
-| **Character** | Level times, talent plan, trainable spells; your class quests (start, stop, hide, show again) |
+| **Character** | Level times, trainable spells; your class quests (start, stop, hide, show again) |
 | **Journal** | Journal notes on or off; the important days of the road, newest first |
 | **Travels** | Days, time, miles, flights, flight paths, hearthstones, quests, lands, dungeons and deaths; the seals |
 | **Data** | Recorder, debug messages, recorded stats, combat log at login, sharing your data (collect, export, delete), your position, map bounds; reset all settings to their defaults |
@@ -142,7 +140,6 @@ Everything here is also in the settings window.
 | `/qf class [nr\|stop]` | list your class quests, start one, or stop and go back to the route |
 | `/qf time` | how long your levels have taken |
 | `/qf journal` | open the travel journal |
-| `/qf talents` | your talent plan |
 | `/qf cp` | skip the arrow's current checkpoint |
 | `/qf paths [reset]` | learned zone crossings and paths (reset forgets them) |
 | `/qf guides`, `/qf load <nr>` | list guides / switch to one and stay in it |

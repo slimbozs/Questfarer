@@ -16,7 +16,7 @@ QF:RegisterGuide({
     steps = {
         { accept = 1322, title = "The Black Shield", npc = "Do'gol", x = 36.5, y = 30.8, qlevel = 37, pre = { 1321 } }, -- Horde_Dustwallow2.route:12
         { accept = 1177, title = "Hungry!", npc = "Mudcrush Durtfeet", x = 35.1, y = 38.3, qlevel = 36 }, -- Horde_Dustwallow2.route:13
-        { complete = { 1177, 1322 }, titles = { "Hungry!", "The Black Shield" }, text = "Collect Mirefin Head (Mirefin Oracle, Mirefin Coastrunner). Collect Acidic Venom Sac (Darkfang Lurker, Darkfang Creeper).", x = 57.3, y = 19.6, targets = { "Mirefin Warrior", "Mirefin Murloc", "Mirefin Coastrunner" }, area = { 57.6, 20, 57.8, 19.4, 57.4, 20.2, 56.4, 19.4, 58.4, 16.8, 57, 22.6, 57.6, 22.6, 57.5, 16.6, 55, 16.3, 61.6, 19 } }, -- Horde_Dustwallow2.route:14
+        { complete = { 1177, 1322 }, titles = { "Hungry!", "The Black Shield" }, text = "Collect Mirefin Head (Mirefin Oracle, Mirefin Coastrunner). Collect Acidic Venom Sac (Darkfang Lurker, Darkfang Creeper).", x = 57.3, y = 19.6, spots = { { 56.7, 15.7 }, { 58.3, 21.2 } }, targets = { "Mirefin Warrior", "Mirefin Murloc", "Mirefin Coastrunner" }, area = { 57.6, 20, 57.8, 19.4, 57.4, 20.2, 56.4, 19.4, 58.4, 16.8, 57, 22.6, 57.6, 22.6, 57.5, 16.6, 55, 16.3, 61.6, 19 } }, -- Horde_Dustwallow2.route:14
         { turnin = 1322, title = "The Black Shield", npc = "Do'gol", x = 36.5, y = 30.8 }, -- Horde_Dustwallow2.route:15
         { accept = 1323, title = "The Black Shield", npc = "Do'gol", x = 36.5, y = 30.8, qlevel = 37, pre = { 1322 } }, -- Horde_Dustwallow2.route:16
         { turnin = 1323, title = "The Black Shield", npc = "Krog", x = 36.4, y = 31.9 }, -- Horde_Dustwallow2.route:17

@@ -153,6 +153,11 @@ QF:AddBar({
     end,
 })
 
+-- false when this client or class has no plan, then the settings leave talents out
+function T:HasPlan()
+    return PLANS[QF.player.class] ~= nil and supported() and true or false
+end
+
 -- /qf talents, also shown in the settings window
 function T:Lines()
     local plan = PLANS[QF.player.class]

@@ -20,7 +20,7 @@ QF:RegisterGuide({
         { accept = 93788, title = "Borrowed Blades", npc = "Kreza Darkthorn", x = 59.9, y = 46, qlevel = 38 }, -- Horde_Riverglades.route:16
         { accept = 96103, title = "A Feast for Buzzards", npc = "Picked Carcass", x = 61.6, y = 58.8, qlevel = 38 }, -- Horde_Riverglades.route:17
         { turnin = 96103, title = "A Feast for Buzzards", npc = "Neza Bloodsnout", x = 60.5, y = 47.9 }, -- Horde_Riverglades.route:18
-        { complete = { 93786, 93788 }, titles = { "A Message in Blood", "Borrowed Blades" }, text = "Kill Meadowsbrook Farmhand. Collect Woodworker's Axe (Turner's Mill Lumberjack).", x = 42.1, y = 68.4, targets = { "Meadowsbrook Farmhand" }, area = { 41.9, 68.2, 42.6, 68.3, 41.8, 67.4, 43.6, 67.2, 41.5, 70.3, 43.5, 70.4, 39.9, 66.8, 42.4, 64.8, 38.4, 68.1, 43.1, 64.5 } }, -- Horde_Riverglades.route:19
+        { complete = { 93786, 93788 }, titles = { "A Message in Blood", "Borrowed Blades" }, text = "Kill Meadowsbrook Farmhand. Collect Woodworker's Axe (Turner's Mill Lumberjack).", x = 42.1, y = 68.4, spots = { { 45.6, 81 }, { 41.1, 64.8 } }, targets = { "Meadowsbrook Farmhand" }, area = { 41.9, 68.2, 42.6, 68.3, 41.8, 67.4, 43.6, 67.2, 41.5, 70.3, 43.5, 70.4, 39.9, 66.8, 42.4, 64.8, 38.4, 68.1, 43.1, 64.5 } }, -- Horde_Riverglades.route:19
         { turnin = 93786, title = "A Message in Blood", npc = "Krom'rosh", x = 59.4, y = 45.6 }, -- Horde_Riverglades.route:20
         { turnin = 93788, title = "Borrowed Blades", npc = "Kreza Darkthorn", x = 59.9, y = 46 }, -- Horde_Riverglades.route:21
         { accept = 93976, title = "The Goblin Trader", npc = "Kreza Darkthorn", x = 59.9, y = 46, qlevel = 36, pre = { 93788 } }, -- Horde_Riverglades.route:22

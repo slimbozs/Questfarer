@@ -18,7 +18,7 @@ QF:RegisterGuide({
         { accept = 95773, title = "Enemies in the Water", npc = "Commander Aggro'gosh", x = 32.2, y = 28.9, qlevel = 37, pre = { 95748 } }, -- Horde_STV4.route:13
         { accept = 95141, title = "Report to Rog'mar", npc = "Commander Aggro'gosh", x = 32.2, y = 28.9, qlevel = 38 }, -- Horde_STV4.route:14
         { accept = 97453, title = "Weed Whacked", npc = "Gemmil", x = 32.8, y = 28.4, qlevel = 38 }, -- Horde_STV4.route:15
-        { complete = { 95773, 97453 }, titles = { "Enemies in the Water", "Weed Whacked" }, text = "Collect Brinescale Trident (Brinescale Skirmisher). Kill Carnivorous Weed.", x = 24.4, y = 27.1, targets = { "Brinescale Skirmisher", "Carnivorous Weed" }, area = { 24.6, 27, 24.8, 27.7, 25.2, 27.5, 25.2, 28.3, 22.1, 26.8, 24.7, 24.8, 25.5, 24.8, 21.8, 27.9, 23.3, 30.1, 25.8, 30.1 } }, -- Horde_STV4.route:16
+        { complete = { 95773, 97453 }, titles = { "Enemies in the Water", "Weed Whacked" }, text = "Collect Brinescale Trident (Brinescale Skirmisher). Kill Carnivorous Weed.", x = 24.4, y = 27.1, spots = { { 24.7, 27.7 }, { 34.6, 29.4 } }, targets = { "Brinescale Skirmisher", "Carnivorous Weed" }, area = { 24.6, 27, 24.8, 27.7, 25.2, 27.5, 25.2, 28.3, 22.1, 26.8, 24.7, 24.8, 25.5, 24.8, 21.8, 27.9, 23.3, 30.1, 25.8, 30.1 } }, -- Horde_STV4.route:16
         { turnin = 95773, title = "Enemies in the Water", npc = "Commander Aggro'gosh", x = 32.2, y = 28.9 }, -- Horde_STV4.route:17
         { turnin = 97453, title = "Weed Whacked", npc = "Nerrist", x = 32.7, y = 29.2 }, -- Horde_STV4.route:18
         { accept = 192, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, qlevel = 38, pre = { 191 } }, -- Horde_STV4.route:19

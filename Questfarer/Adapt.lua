@@ -90,6 +90,7 @@ function QF:PlanRoute()
     end)
     self.logTitles = nil
     if not ok then error(err, 0) end
+    self.routePlanned = true
     return count
 end
 
@@ -336,7 +337,14 @@ local function findEarlierStep(self, qids, before)
     return nil
 end
 
--- returns index, title; nil, title if the quest isn't in this guide; nil if nothing is missing
+local function titleIn(step, qid)
+    if step.qid == qid then return step.qtitle end
+    for _, q in ipairs(step.quests or {}) do
+        if q.id == qid then return q.title end
+    end
+end
+
+-- returns index, title; nil, title, questID if the quest isn't in this guide; nil if nothing is missing
 function QF:SkippedFor(step, index)
     if not step or step.obsolete then return nil end
     local missing = self:MissingQuestsFor(step)
@@ -346,14 +354,38 @@ function QF:SkippedFor(step, index)
         local s = self.steps[i]
         return i, self:QuestTitle(q, s.qtitle or nil)
     end
-    return nil, self:QuestTitle(missing[1])
+    return nil, self:QuestTitle(missing[1], titleIn(step, missing[1])), missing[1]
+end
+
+local function indexOf(self, step)
+    for i, s in ipairs(self.steps or {}) do
+        if s == step then return i end
+    end
+end
+
+-- a step for several quests goes on without one you never got, when nothing earlier gives it to you
+function QF:LeftOut(step, qid)
+    if step.type ~= "complete" or #(step.quests or {}) < 2 then return false end
+    local other = false
+    for _, q in ipairs(step.quests) do
+        if q.id ~= qid and (self:FindInLog(q.id, q.title) or self:IsTurnedIn(q.id, q.title)) then other = true end
+    end
+    if not other then return false end
+    for _, q in ipairs(self:MissingQuestsFor(step)) do
+        if q == qid then
+            return findEarlierStep(self, { qid }, indexOf(self, step) or self.char.step) == nil
+        end
+    end
+    return false
 end
 
 function QF:SkippedLine(step)
-    local i, title = self:SkippedFor(step)
+    local i, title, qid = self:SkippedFor(step)
     if i then
         return ("|cffff6666  You skipped %s (step %d), which this step needs. Type /qf fix to go back to it, or click Next.|r")
             :format("\"" .. title .. "\"", i)
+    elseif title and self:LeftOut(step, qid) then
+        return ("|cffa69478  You don't have %s, so this step goes on without it.|r"):format("\"" .. title .. "\"")
     elseif title then
         return ("|cffff6666  This needs %s, which you haven't done. Click Next to skip it.|r"):format("\"" .. title .. "\"")
     end

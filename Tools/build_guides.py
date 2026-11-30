@@ -354,6 +354,9 @@ class Data:
         return as_list(s.get(1)), as_list(s.get(2)), as_list(s.get(3))
 
 
+SPOT_APART = 3.0  # map units between a quest's own spot and its shared step's before the arrow follows it
+
+
 def best_point(points, prefer_map, prev, radius=3.0):
     """Densest spawn cluster, biased toward prev. Returns (map, x, y, n)."""
     if not points:
@@ -983,7 +986,7 @@ class Compiler:
 
     def complete_step(self, st, guide, prev):
         qids = [int(s) for s in st["args"].split(",") if s.strip()]
-        pts, parts = [], []
+        pts, parts, per = [], [], []
         classes = races = None
         titles = []
         for qid in qids:
@@ -997,6 +1000,7 @@ class Compiler:
             self.check_solo(q, qid, c, st["where"])
             p, t = self.objectives(q)
             pts += p
+            per.append(p)
             parts += t
             titles.append(q.get("name"))
             self.routed.add(qid)
@@ -1017,6 +1021,16 @@ class Compiler:
             if any(is_elite(self.d, self.d.quest(q)) for q in skip):
                 out["elite"] = True
         self.place(st, out, pts, guide, prev, "objectives of %s" % ", ".join(map(str, qids)))
+        if len(qids) > 1 and "x" in out:
+            # each quest's own spot, so the arrow can move on when one of them is done
+            here = (out["map"], out["x"], out["y"])
+            spots = []
+            for p in per:
+                bp = best_point(p, out["map"], here)
+                on_map = bp and bp[0] == out["map"]
+                spots.append([round(bp[1], 1), round(bp[2], 1)] if on_map else [out["x"], out["y"]])
+            if any(math.hypot(x - out["x"], y - out["y"]) >= SPOT_APART for x, y in spots):
+                out["spots"] = spots
         res = self.common(st, out, classes, races)
         tips = [t for t in (self.use_item_tip(self.d.quest(q)) for q in qids) if t and t != res.get("text")
                 and not st["text"]]  # hand-written step text already says what to do
@@ -1074,7 +1088,7 @@ def lua_val(v):
 
 KEY_ORDER = ["accept", "turnin", "complete", "train", "getfp", "fly", "sethearth", "hearth", "level", "go", "note",
              "title", "titles", "npc", "text", "map", "x", "y", "radius", "class", "race", "notclass", "tip",
-             "qlevel", "pre", "preall", "optional", "elite", "rare", "via", "items", "targets", "area"]
+             "qlevel", "pre", "preall", "optional", "elite", "rare", "via", "spots", "items", "targets", "area"]
 
 
 def write_guide(guide, fname, route_name):

@@ -16,7 +16,7 @@ QF:RegisterGuide({
     steps = {
         { accept = 678, title = "Call to Arms", npc = "Drum Fel", x = 74.2, y = 33.9, qlevel = 38, pre = { 677 } }, -- Horde_Arathi3.route:13
         { accept = 701, title = "Guile of the Raptor", npc = "Tor'gan", x = 74.7, y = 36.3, qlevel = 37, pre = { 675 } }, -- Horde_Arathi3.route:14
-        { complete = { 678, 701 }, titles = { "Call to Arms", "Guile of the Raptor" }, text = "Kill Boulderfist Brute. Kill Boulderfist Magus. Collect Raptor Heart (Highland Fleshstalker).", x = 51.9, y = 72.3, targets = { "Boulderfist Brute", "Boulderfist Magus", "Highland Fleshstalker" }, area = { 51.5, 72.7, 52.3, 71.5, 53.5, 72.9, 54, 71.8, 55.1, 72.7, 52.4, 75.6, 51.1, 68.8, 53.1, 68.8, 53.1, 75.9, 49.6, 69.1 } }, -- Horde_Arathi3.route:15
+        { complete = { 678, 701 }, titles = { "Call to Arms", "Guile of the Raptor" }, text = "Kill Boulderfist Brute. Kill Boulderfist Magus. Collect Raptor Heart (Highland Fleshstalker).", x = 51.9, y = 72.3, spots = { { 53, 74.2 }, { 51.5, 68.6 } }, targets = { "Boulderfist Brute", "Boulderfist Magus", "Highland Fleshstalker" }, area = { 51.5, 72.7, 52.3, 71.5, 53.5, 72.9, 54, 71.8, 55.1, 72.7, 52.4, 75.6, 51.1, 68.8, 53.1, 68.8, 53.1, 75.9, 49.6, 69.1 } }, -- Horde_Arathi3.route:15
         { turnin = 701, title = "Guile of the Raptor", npc = "Tor'gan", x = 74.7, y = 36.3 }, -- Horde_Arathi3.route:16
         { accept = 702, title = "Guile of the Raptor", npc = "Tor'gan", x = 74.7, y = 36.3, qlevel = 37, pre = { 701 } }, -- Horde_Arathi3.route:17
         { turnin = 678, title = "Call to Arms", npc = "Drum Fel", x = 74.2, y = 33.9 }, -- Horde_Arathi3.route:18

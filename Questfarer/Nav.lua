@@ -273,6 +273,7 @@ function Nav:Apply()
 end
 
 hooksecurefunc(QF, "OnStepChanged", function() Nav:Push() end)
+hooksecurefunc(QF, "OnStepMoved", function() Nav:Push() end)
 
 hooksecurefunc(QF, "SettingsChanged", function()
     if QF.db.nav == Nav.applied then return end

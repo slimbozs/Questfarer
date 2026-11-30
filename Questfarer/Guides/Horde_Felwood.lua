@@ -27,7 +27,7 @@ QF:RegisterGuide({
         { accept = 4506, title = "Corrupted Sabers", npc = "Winna Hazzard", x = 34.2, y = 52.3, qlevel = 54, pre = { 4505 } }, -- Horde_Felwood.route:23
         { complete = 4506, title = "Corrupted Sabers", text = "Return the corrupted cat to Winna Hazzard.", x = 34.3, y = 52.3, items = { 12565 } }, -- Horde_Felwood.route:24
         { turnin = 4506, title = "Corrupted Sabers", npc = "Winna Hazzard", x = 34.2, y = 52.3 }, -- Horde_Felwood.route:25
-        { complete = { 6162, 8460 }, titles = { "A Husband's Last Battle", "Timbermaw Ally" }, text = "Collect Overlord Ror's Claw (Overlord Ror). Kill Deadwood Warrior. Kill Deadwood Pathfinder. Kill Deadwood Gardener.", x = 48.1, y = 91, targets = { "Overlord Ror", "Deadwood Warrior", "Deadwood Pathfinder" }, area = { 48.3, 90.9, 48.4, 89.8, 48.7, 92.6, 46.6, 92, 47.4, 92.6, 46.2, 90 } }, -- Horde_Felwood.route:26
+        { complete = { 6162, 8460 }, titles = { "A Husband's Last Battle", "Timbermaw Ally" }, text = "Collect Overlord Ror's Claw (Overlord Ror). Kill Deadwood Warrior. Kill Deadwood Pathfinder. Kill Deadwood Gardener.", x = 48.1, y = 91, spots = { { 48.2, 94.3 }, { 48.1, 91.2 } }, targets = { "Overlord Ror", "Deadwood Warrior", "Deadwood Pathfinder" }, area = { 48.3, 90.9, 48.4, 89.8, 48.7, 92.6, 46.6, 92, 47.4, 92.6, 46.2, 90 } }, -- Horde_Felwood.route:26
         { turnin = 8460, title = "Timbermaw Ally", npc = "Grazle", x = 50.9, y = 85 }, -- Horde_Felwood.route:27
         { turnin = 6162, title = "A Husband's Last Battle", npc = "Dreka'Sur", x = 34.8, y = 52.7 }, -- Horde_Felwood.route:28
         { hearth = "Revantusk Village" }, -- Horde_Felwood.route:31

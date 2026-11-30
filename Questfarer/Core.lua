@@ -432,9 +432,12 @@ function QF:Update()
         end
     end
 
+    local moved = self.steps[i] and self:AimStep(self.steps[i])
     if self.lastShownStep ~= i then
         self.lastShownStep = i
         self:OnStepChanged()
+    elseif moved then
+        self:OnStepMoved()
     end
     if self.UI then self.UI:Refresh() end
 end
@@ -447,13 +450,19 @@ function QF:OnStepChanged()
     if step and self.db.debug then
         self:Debug("Step", self.char.step, step.type, self:StepText(step))
     end
-    local skippedLine = step and self.SkippedLine and self:SkippedLine(step)
+    -- before the route is planned at login every later step looks skipped
+    local skippedLine = step and self.routePlanned and self.SkippedLine and self:SkippedLine(step)
     if skippedLine then
         self:Print((skippedLine:gsub("^|cffff6666%s*", "|cffff6666")))
     end
     if step and step.type ~= "note" then
         PlaySound(SOUNDKIT and SOUNDKIT.IG_QUEST_LIST_SELECT or 857)
     end
+end
+
+-- same step, new place: one of its quests is done
+function QF:OnStepMoved()
+    self:SetWaypointForStep(self:CurrentStep())
 end
 
 -- for steps that can't detect themselves (note/getfp/fly/hearth/train)
