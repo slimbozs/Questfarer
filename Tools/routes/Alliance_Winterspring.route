@@ -53,7 +53,7 @@ note Run to Felwood.
 turnin   5084
 accept   5085
 fly Auberdine @62.5,24.2,1448 {npc=Mishellena}
-note Take the boat from Auberdine to Stormwind Harbor. @71.3,72.2,1453
+note Take the boat from Auberdine to Stormwind Harbor. @22.4,57.1,1453
 train Stormwind
 turnin   7794 {via=crosszone}
 turnin   5022

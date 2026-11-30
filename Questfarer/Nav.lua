@@ -122,17 +122,37 @@ function Nav:NoteTarget(step)
     return ahead(step)
 end
 
+-- the engine says "Walk to %s", so this names a person or a place, not what to do there
+local PLACE = { complete = "the quest area", level = "the grinding spot", go = "the marker" }
+
+local function targetName(step)
+    if step.npc then return step.npc end
+    return PLACE[step.type] or plainText(QF:StepText(step))
+end
+
 local function stepTarget(step)
     if QF.noGuideForLevel or not step then return nil end
     -- a note without a place ("Run to Ashenvale") leads to where the guide goes next, by a flight you know if
     -- that's quicker
     if step.type == "note" then step = Nav:NoteTarget(step) end
     if not (step and placed(step)) then return nil end
-    local title = step.npc or plainText(QF:StepText(step))
+    local title = targetName(step)
     return {
         map = step.map, x = step.x / 100, y = step.y / 100, title = title,
         key = ("%d:%.1f:%.1f"):format(step.map, step.x, step.y),
     }
+end
+
+-- seconds from you to a step by the engine's routes, nil when it can't say
+function Nav:SecondsTo(step)
+    local api = self:Active() and self.api
+    if not (api and api.Estimate and placed(step)) then return nil end
+    local map = C_Map.GetBestMapForUnit("player")
+    local pos = map and C_Map.GetPlayerMapPosition(map, "player")
+    if not pos then return nil end
+    local px, py = pos:GetXY()
+    local ok, seconds = pcall(api.Estimate, map, px, py, step.map, step.x / 100, step.y / 100)
+    return ok and seconds or nil
 end
 
 -- Hands the current step to the engine. The engine refuses calls in combat, so a refused one is tried again.

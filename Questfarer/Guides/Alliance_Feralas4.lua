@@ -27,15 +27,13 @@ QF:RegisterGuide({
         { turnin = 92858, title = "WANTED: Ohk'zi", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, optional = { 92858 } }, -- Alliance_Feralas4.route:22
         { hearth = "Talrendis Point" }, -- Alliance_Feralas4.route:25
         { fly = "Auberdine", npc = "Jarrodenus", map = 1447, x = 11.9, y = 77.6 }, -- Alliance_Feralas4.route:26
-        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Feralas4.route:27
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Alliance_Feralas4.route:27
         { train = "Stormwind" }, -- Alliance_Feralas4.route:28
-        { turnin = 7791, title = "A Donation of Wool", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7 }, -- Alliance_Feralas4.route:29
-        { turnin = 7793, title = "A Donation of Silk", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7 }, -- Alliance_Feralas4.route:30
-        { accept = 7794, title = "A Donation of Mageweave", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7, qlevel = 60 }, -- Alliance_Feralas4.route:31
-        { accept = 1363, title = "Mazen's Behest", npc = "Mazen Mac'Nadir", map = 1453, x = 51.8, y = 74.2, qlevel = 41 }, -- Alliance_Feralas4.route:32
-        { turnin = 1363, title = "Mazen's Behest", npc = "Acolyte Dellis", map = 1453, x = 51.4, y = 73.8 }, -- Alliance_Feralas4.route:33
-        { turnin = 94893, title = "Delivering Closure", npc = "Abigail Lawson", map = 1453, x = 50.1, y = 51.5 }, -- Alliance_Feralas4.route:34
-        { fly = "Lakeshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Feralas4.route:35
-        { note = "Run to Searing Gorge, through Burning Steppes." }, -- Alliance_Feralas4.route:36
+        { accept = 7794, title = "A Donation of Mageweave", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7, qlevel = 60 }, -- Alliance_Feralas4.route:29
+        { accept = 1363, title = "Mazen's Behest", npc = "Mazen Mac'Nadir", map = 1453, x = 51.8, y = 74.2, qlevel = 41 }, -- Alliance_Feralas4.route:30
+        { turnin = 1363, title = "Mazen's Behest", npc = "Acolyte Dellis", map = 1453, x = 51.4, y = 73.8 }, -- Alliance_Feralas4.route:31
+        { turnin = 94893, title = "Delivering Closure", npc = "Abigail Lawson", map = 1453, x = 50.1, y = 51.5 }, -- Alliance_Feralas4.route:32
+        { fly = "Lakeshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Feralas4.route:33
+        { note = "Run to Searing Gorge, through Burning Steppes." }, -- Alliance_Feralas4.route:34
     },
 })

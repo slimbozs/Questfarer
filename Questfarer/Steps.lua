@@ -119,9 +119,13 @@ function QF:IsStepDone(step)
     elseif t == "fly" then
         local taxi = UnitOnTaxi("player")
         return not (issecretvalue and issecretvalue(taxi)) and taxi and true or false
-    elseif t == "hearth" and step.x then
-        local d = self:DistanceTo(step)
-        return d ~= nil and d <= 60
+    elseif t == "hearth" then
+        local skip = self:SkipHearth(step)
+        if skip and not step.toldSkip then
+            step.toldSkip = true
+            self:Print("Your hearthstone isn't ready and travelling on is quicker, so the guide goes on without it.")
+        end
+        return skip
     elseif t == "sethearth" then
         local bind = GetBindLocation()
         return bind and bind:lower() == tostring(step.sethearth):lower() or false
@@ -140,29 +144,8 @@ function QF:IsStepDone(step)
     return false
 end
 
-local function innFor(self, name)
-    for _, g in pairs(self.guides) do
-        for _, s in ipairs(g.steps or {}) do
-            if s.sethearth == name and s.x then return { map = s.map or g.map, x = s.x, y = s.y } end
-        end
-    end
-    return false
-end
-
--- a hearthstone still cooling down: the arrow takes you to the inn instead
-local function aimHearth(self, step)
-    local left = self:HearthCooldown()
-    if step.inn == nil then step.inn = innFor(self, step.hearth) end
-    local inn = left and left > 0 and step.inn or nil
-    local map, x, y = inn and inn.map, inn and inn.x, inn and inn.y
-    if step.map == map and step.x == x and step.y == y then return false end
-    step.map, step.x, step.y = map, x, y
-    return true
-end
-
 -- a step for quests in different places points at the next one left once another is done
 function QF:AimStep(step)
-    if step.type == "hearth" then return aimHearth(self, step) end
     if not step.spots then return false end
     step.home = step.home or { step.x, step.y }
     local left = {}
@@ -179,6 +162,16 @@ function QF:AimStep(step)
     if step.x == spot[1] and step.y == spot[2] then return false end
     step.x, step.y = spot[1], spot[2]
     return true
+end
+
+-- a hearthstone still cooling down: go on when getting to the next place is quicker than the wait
+function QF:SkipHearth(step)
+    local left = self:HearthCooldown()
+    if not (left and left > 0) then return false end
+    local after = self.Nav and self.Nav:NoteTarget(step)
+    local travel = after and self.Nav:SecondsTo(after)
+    if travel then return travel <= left end
+    return left >= 600
 end
 
 function QF:StepText(step)
@@ -301,10 +294,7 @@ function QF:StepRows(step)
         add("|cffccccccTalk to the flight master to learn the flight path.|r")
     elseif t == "hearth" then
         local left = self:HearthCooldown()
-        if left and left > 0 and step.x then
-            add(("|cffffcc66Your hearthstone is ready in %d min, so the arrow takes you to the inn instead.|r")
-                :format(math.ceil(left / 60)))
-        elseif left and left > 0 then
+        if left and left > 0 then
             add(("|cffffcc66Your hearthstone is ready in %d min. Wait for it, or click Next and travel another way.|r")
                 :format(math.ceil(left / 60)))
         end

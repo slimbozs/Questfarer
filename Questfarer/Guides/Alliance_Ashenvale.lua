@@ -79,17 +79,15 @@ QF:RegisterGuide({
         { turnin = 1030, title = "Raene's Cleansing", npc = "Krolg", x = 50.8, y = 75.1 }, -- Alliance_Ashenvale.route:75
         { hearth = "Astranaar" }, -- Alliance_Ashenvale.route:78
         { fly = "Auberdine", npc = "Daelyshia", x = 34.4, y = 48 }, -- Alliance_Ashenvale.route:79
-        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Ashenvale.route:80
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Alliance_Ashenvale.route:80
         { train = "Stormwind" }, -- Alliance_Ashenvale.route:81
-        { accept = 7791, title = "A Donation of Wool", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7, qlevel = 60 }, -- Alliance_Ashenvale.route:82
-        { accept = 7793, title = "A Donation of Silk", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7, qlevel = 60 }, -- Alliance_Ashenvale.route:83
-        { accept = 1274, title = "The Missing Diplomat", npc = "Thomas", map = 1453, x = 51.3, y = 47.6, qlevel = 28 }, -- Alliance_Ashenvale.route:84
-        { turnin = 1274, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1 }, -- Alliance_Ashenvale.route:85
-        { accept = 1241, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1, qlevel = 28, pre = { 1274 } }, -- Alliance_Ashenvale.route:86
-        { turnin = 1241, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1 }, -- Alliance_Ashenvale.route:87
-        { accept = 1242, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1, qlevel = 28, pre = { 1241 } }, -- Alliance_Ashenvale.route:88
-        { turnin = 1242, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Ashenvale.route:89
-        { accept = 1243, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 28, pre = { 1242 } }, -- Alliance_Ashenvale.route:90
-        { fly = "Darkshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Ashenvale.route:91
+        { accept = 1274, title = "The Missing Diplomat", npc = "Thomas", map = 1453, x = 51.3, y = 47.6, qlevel = 28 }, -- Alliance_Ashenvale.route:82
+        { turnin = 1274, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1 }, -- Alliance_Ashenvale.route:83
+        { accept = 1241, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1, qlevel = 28, pre = { 1274 } }, -- Alliance_Ashenvale.route:84
+        { turnin = 1241, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1 }, -- Alliance_Ashenvale.route:85
+        { accept = 1242, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1, qlevel = 28, pre = { 1241 } }, -- Alliance_Ashenvale.route:86
+        { turnin = 1242, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Ashenvale.route:87
+        { accept = 1243, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 28, pre = { 1242 } }, -- Alliance_Ashenvale.route:88
+        { fly = "Darkshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Ashenvale.route:89
     },
 })

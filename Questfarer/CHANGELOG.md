@@ -4,8 +4,12 @@
 
 - A step for two quests no longer stops when you never got one of them. It says so and goes on with the other.
 - When one quest of a shared step is done, the arrow moves on to where the other one is.
-- With your hearthstone still cooling down, the hearth step sends the arrow to the inn instead.
+- With your hearthstone still cooling down, the hearth step is skipped when travelling on is quicker than the
+  wait, so the arrow goes straight to the next step.
+- The arrow's travel line names a person or a place ("Walk to the quest area") instead of the step's sentence.
 - Insane Druids (Ashenvale) leads you to the barrow den's entrance first.
+- The boat to Stormwind Harbor now ends at the dock instead of waiting for you at the flight master.
+- A Donation of Wool and A Donation of Silk (Stormwind) are left out of the route.
 - Talent suggestions are hidden, since this client can't read your talents.
 - Fixed "Quest #1033" in a chat message, and a message at login that sent you back for a quest the guide leaves out.
 

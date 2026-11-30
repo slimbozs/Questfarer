@@ -59,7 +59,7 @@ turnin   2139
 
 # On to Westfall (the best zone from here)
 hearth Auberdine
-note Take the boat from Auberdine to Stormwind Harbor. @71.3,72.2,1453
+note Take the boat from Auberdine to Stormwind Harbor. @22.4,57.1,1453
 train Stormwind
 getfp Stormwind @71.3,72.2,1453 {npc=Dungar Longdrink}
 note Run to Westfall, through Elwynn Forest.

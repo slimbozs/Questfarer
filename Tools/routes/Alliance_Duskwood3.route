@@ -34,7 +34,6 @@ accept   58
 accept   222
 turnin   175
 accept   177
-complete 7791 {via=crosszone}
 complete 177 @80.9,72.0
 complete 222 @72.5,70.7
 turnin   222
@@ -44,7 +43,6 @@ turnin   177
 accept   181
 accept   96138 @44.0,67.4
 complete 96138 @36.3,78.9
-complete 7793 {via=crosszone}
 complete 181 @36.6,81.3
 complete 1244 @23.9,72.1
 complete 58 @24.6,34.8

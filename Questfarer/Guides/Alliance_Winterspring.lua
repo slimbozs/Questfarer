@@ -55,7 +55,7 @@ QF:RegisterGuide({
         { turnin = 5084, title = "Falling to Corruption", npc = "Deadwood Cauldron", map = 1448, x = 60.2, y = 5.8 }, -- Alliance_Winterspring.route:53
         { accept = 5085, title = "Mystery Goo", npc = "Deadwood Cauldron", map = 1448, x = 60.2, y = 5.8, qlevel = 56, pre = { 5084 } }, -- Alliance_Winterspring.route:54
         { fly = "Auberdine", npc = "Mishellena", map = 1448, x = 62.5, y = 24.2 }, -- Alliance_Winterspring.route:55
-        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Winterspring.route:56
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Alliance_Winterspring.route:56
         { train = "Stormwind" }, -- Alliance_Winterspring.route:57
         { turnin = 7794, title = "A Donation of Mageweave", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7 }, -- Alliance_Winterspring.route:58
         { turnin = 5022, title = "Better Late Than Never", npc = "Royal Factor Bathrilor", map = 1453, x = 57.2, y = 48.1 }, -- Alliance_Winterspring.route:59

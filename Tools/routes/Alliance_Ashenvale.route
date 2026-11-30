@@ -77,10 +77,8 @@ turnin   1030
 # On to Duskwood (the best zone from here)
 hearth Astranaar
 fly Auberdine @34.4,48.0 {npc=Daelyshia}
-note Take the boat from Auberdine to Stormwind Harbor. @71.3,72.2,1453
+note Take the boat from Auberdine to Stormwind Harbor. @22.4,57.1,1453
 train Stormwind
-accept   7791 {via=crosszone}
-accept   7793 {via=crosszone}
 accept   1274 @51.3,47.6,1453
 turnin   1274
 accept   1241

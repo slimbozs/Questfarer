@@ -66,7 +66,7 @@ QF:RegisterGuide({
         { turnin = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3 }, -- Dwarf_Darkshore2.route:63
         { turnin = 993, title = "A Lost Master", npc = "Volcor", x = 45, y = 85.3 }, -- Dwarf_Darkshore2.route:64
         { hearth = "Auberdine" }, -- Dwarf_Darkshore2.route:67
-        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 71.3, y = 72.2 }, -- Dwarf_Darkshore2.route:68
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Dwarf_Darkshore2.route:68
         { train = "Stormwind" }, -- Dwarf_Darkshore2.route:69
         { note = "Run to Westfall, through Elwynn Forest." }, -- Dwarf_Darkshore2.route:70
         { getfp = "Sentinel Hill", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- Dwarf_Darkshore2.route:71
