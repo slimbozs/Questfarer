@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.9.7-beta
 
 - A step for two quests no longer stops when you never got one of them. It says so and goes on with the other.
 - When one quest of a shared step is done, the arrow moves on to where the other one is.
