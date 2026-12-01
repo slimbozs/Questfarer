@@ -15,7 +15,7 @@ QF:RegisterGuide({
     next = "Alliance 31 Wetlands (part 3)",
     steps = {
         { getfp = "Booty Bay", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV.route:12
-        { accept = 215, title = "Jungle Secrets", npc = "Private Thorsen", x = 40.3, y = 8.4, qlevel = 33 }, -- Alliance_STV.route:14
+        { accept = 215, title = "Jungle Secrets", npc = "Private Thorsen", x = 40.3, y = 8.4, qlevel = 33, patrol = { 38, 3.4, 38.1, 4.4, 39.3, 5.3, 39.3, 6.3, 39.4, 7.2, 40, 8.4, 38.3, 5 } }, -- Alliance_STV.route:14
         { accept = 583, title = "Welcome to the Jungle", npc = "Barnil Stonepot", x = 35.7, y = 10.5, qlevel = 30 }, -- Alliance_STV.route:15
         { turnin = 583, title = "Welcome to the Jungle", npc = "Hemet Nesingwary", x = 35.7, y = 10.8 }, -- Alliance_STV.route:16
         { accept = 185, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6, qlevel = 31, pre = { 583 } }, -- Alliance_STV.route:17

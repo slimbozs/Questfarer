@@ -19,7 +19,7 @@ QF:RegisterGuide({
         { train = "Bloodhoof" }, -- Tauren_Mulgore.route:14
         { accept = 746, title = "Dwarven Digging", npc = "Baine Bloodhoof", x = 46.7, y = 63.4, qlevel = 8 }, -- Tauren_Mulgore.route:15
         { accept = 767, title = "Rite of Vision", npc = "Baine Bloodhoof", x = 46.7, y = 63.4, qlevel = 6 }, -- Tauren_Mulgore.route:16
-        { accept = 99079, title = "Longwalker Malah", npc = "Brave Wildrunner", x = 46.7, y = 63.8, qlevel = 9 }, -- Tauren_Mulgore.route:17
+        { accept = 99079, title = "Longwalker Malah", npc = "Brave Wildrunner", x = 46.7, y = 63.8, qlevel = 9, patrol = { 46.6, 64.1, 47.4, 64.6, 46.7, 63.2, 46.4, 62.2, 46.6, 60.7, 46.6, 59.6, 47.3, 61.1, 47.7, 61.7, 47.5, 62.5, 46.1, 62.9, 45.4, 63.5 } }, -- Tauren_Mulgore.route:17
         { accept = 748, title = "Poison Water", npc = "Mull Thunderhorn", x = 47.5, y = 63.6, qlevel = 5 }, -- Tauren_Mulgore.route:18
         { accept = 761, title = "Swoop Hunting", npc = "Harken Windtotem", x = 47.7, y = 62.7, qlevel = 6 }, -- Tauren_Mulgore.route:19
         { accept = 99108, title = "Sparring Match", npc = "Krang Stonehoof", x = 48.4, y = 63.7, qlevel = 6 }, -- Tauren_Mulgore.route:20
@@ -58,14 +58,14 @@ QF:RegisterGuide({
         { turnin = 743, title = "Dangers of the Windfury", npc = "Ruul Eagletalon", x = 46.5, y = 64.9 }, -- Tauren_Mulgore.route:53
         { turnin = 766, title = "Mazzranache", npc = "Maur Raincaller", x = 46.2, y = 60.8 }, -- Tauren_Mulgore.route:54
         { turnin = 96130, title = "Chakuyak", npc = "Yaw Sharpmane", x = 46.9, y = 59.6 }, -- Tauren_Mulgore.route:55
-        { accept = 749, title = "The Ravaged Caravan", npc = "Morin Cloudstalker", x = 54.8, y = 64.3, qlevel = 8 }, -- Tauren_Mulgore.route:56
+        { accept = 749, title = "The Ravaged Caravan", npc = "Morin Cloudstalker", x = 54.8, y = 64.3, qlevel = 8, patrol = { 54.8, 64.3, 55.9, 64.8, 57, 65.3, 53.6, 64, 52.9, 63.7, 52.1, 63.6, 51.3, 63.5, 50.4, 63 } }, -- Tauren_Mulgore.route:56
         { turnin = 99079, title = "Longwalker Malah", npc = "Malah Longwind", x = 57.6, y = 63.2 }, -- Tauren_Mulgore.route:57
         { accept = 99081, title = "Grim Tidings", npc = "Malah Longwind", x = 57.6, y = 63.2, qlevel = 9, pre = { 99079 } }, -- Tauren_Mulgore.route:58
         { complete = 754, title = "Winterhoof Cleansing", text = "Cleanse the Winterhoof Water Well.", x = 51.8, y = 68.4, tip = "Use the Winterhoof Cleansing Totem at the Winterhoof Water Well, then return to Mull Thunderhorn.", items = { 5411 } }, -- Tauren_Mulgore.route:59
         { turnin = 754, title = "Winterhoof Cleansing", npc = "Mull Thunderhorn", x = 47.5, y = 63.6 }, -- Tauren_Mulgore.route:60
         { accept = 756, title = "Thunderhorn Totem", npc = "Mull Thunderhorn", x = 47.5, y = 63.6, qlevel = 7, pre = { 754 } }, -- Tauren_Mulgore.route:61
-        { turnin = 99081, title = "Grim Tidings", npc = "Brave Wildrunner", x = 46.7, y = 63.8 }, -- Tauren_Mulgore.route:62
-        { accept = 99101, title = "Our Ancient Enemy", npc = "Brave Wildrunner", x = 46.7, y = 63.8, qlevel = 9, pre = { 99081 } }, -- Tauren_Mulgore.route:63
+        { turnin = 99081, title = "Grim Tidings", npc = "Brave Wildrunner", x = 46.7, y = 63.8, patrol = { 46.6, 64.1, 47.4, 64.6, 46.7, 63.2, 46.4, 62.2, 46.6, 60.7, 46.6, 59.6, 47.3, 61.1, 47.7, 61.7, 47.5, 62.5, 46.1, 62.9, 45.4, 63.5 } }, -- Tauren_Mulgore.route:62
+        { accept = 99101, title = "Our Ancient Enemy", npc = "Brave Wildrunner", x = 46.7, y = 63.8, qlevel = 9, pre = { 99081 }, patrol = { 46.6, 64.1, 47.4, 64.6, 46.7, 63.2, 46.4, 62.2, 46.6, 60.7, 46.6, 59.6, 47.3, 61.1, 47.7, 61.7, 47.5, 62.5, 46.1, 62.9, 45.4, 63.5 } }, -- Tauren_Mulgore.route:63
         { turnin = 99101, title = "Our Ancient Enemy", npc = "Baine Bloodhoof", x = 46.7, y = 63.4 }, -- Tauren_Mulgore.route:64
         { turnin = 749, title = "The Ravaged Caravan", npc = "Sealed Supply Crate", x = 51.9, y = 53.4 }, -- Tauren_Mulgore.route:65
         { accept = 751, title = "The Ravaged Caravan", npc = "Sealed Supply Crate", x = 51.9, y = 53.4, qlevel = 8, pre = { 749 } }, -- Tauren_Mulgore.route:66
@@ -74,8 +74,8 @@ QF:RegisterGuide({
         { accept = 861, title = "The Hunter's Way", npc = "Skorn Whitecloud", x = 46, y = 63.4, qlevel = 10 }, -- Tauren_Mulgore.route:69
         { turnin = 756, title = "Thunderhorn Totem", npc = "Mull Thunderhorn", x = 47.5, y = 63.6 }, -- Tauren_Mulgore.route:70
         { accept = 758, title = "Thunderhorn Cleansing", npc = "Mull Thunderhorn", x = 47.5, y = 63.6, qlevel = 8, pre = { 756 } }, -- Tauren_Mulgore.route:71
-        { turnin = 751, title = "The Ravaged Caravan", npc = "Morin Cloudstalker", x = 54.8, y = 64.3 }, -- Tauren_Mulgore.route:72
-        { accept = 764, title = "The Venture Co.", npc = "Morin Cloudstalker", x = 54.8, y = 64.3, qlevel = 10, pre = { 751 } }, -- Tauren_Mulgore.route:73
+        { turnin = 751, title = "The Ravaged Caravan", npc = "Morin Cloudstalker", x = 54.8, y = 64.3, patrol = { 54.8, 64.3, 55.9, 64.8, 57, 65.3, 53.6, 64, 52.9, 63.7, 52.1, 63.6, 51.3, 63.5, 50.4, 63 } }, -- Tauren_Mulgore.route:72
+        { accept = 764, title = "The Venture Co.", npc = "Morin Cloudstalker", x = 54.8, y = 64.3, qlevel = 10, pre = { 751 }, patrol = { 54.8, 64.3, 55.9, 64.8, 57, 65.3, 53.6, 64, 52.9, 63.7, 52.1, 63.6, 51.3, 63.5, 50.4, 63 } }, -- Tauren_Mulgore.route:73
         { complete = 99080, title = "Drive Them Out", text = "Kill Galak Centaur. Kill Galak Outrunner. Collect Herak's Head (Herak the Pillager).", x = 61.7, y = 60.9, targets = { "Galak Centaur", "Galak Outrunner", "Herak the Pillager" }, area = { 61.6, 61.5, 62.8, 60.8, 60.6, 59.6, 59.3, 60.4, 59.6, 59.6, 64.4, 65.2 } }, -- Tauren_Mulgore.route:74
         { complete = 764, title = "The Venture Co.", text = "Kill Venture Co. Worker. Kill Venture Co. Supervisor.", x = 59.8, y = 46.8, targets = { "Venture Co. Worker", "Venture Co. Supervisor" }, area = { 59.9, 46.6, 60, 46.8, 59.7, 47.6, 60.6, 48.5, 59.6, 44.9, 61.6, 45, 62.5, 45.8, 57.1, 49, 59.2, 50.2, 60.9, 50.3 } }, -- Tauren_Mulgore.route:75
         { accept = 833, title = "A Sacred Burial", npc = "Lorekeeper Raintotem", x = 57, y = 34.5, qlevel = 10 }, -- Tauren_Mulgore.route:76
@@ -96,11 +96,11 @@ QF:RegisterGuide({
         { turnin = 99080, title = "Drive Them Out", npc = "Baine Bloodhoof", x = 46.7, y = 63.4 }, -- Tauren_Mulgore.route:91
         { turnin = 758, title = "Thunderhorn Cleansing", npc = "Mull Thunderhorn", x = 47.5, y = 63.6 }, -- Tauren_Mulgore.route:92
         { accept = 759, title = "Wildmane Totem", npc = "Mull Thunderhorn", x = 47.5, y = 63.6, qlevel = 10, pre = { 758 } }, -- Tauren_Mulgore.route:93
-        { accept = 765, title = "Supervisor Fizsprocket", npc = "Morin Cloudstalker", x = 54.8, y = 64.3, qlevel = 12, pre = { 751 } }, -- Tauren_Mulgore.route:94
-        { turnin = 764, title = "The Venture Co.", npc = "Morin Cloudstalker", x = 54.8, y = 64.3 }, -- Tauren_Mulgore.route:95
+        { accept = 765, title = "Supervisor Fizsprocket", npc = "Morin Cloudstalker", x = 54.8, y = 64.3, qlevel = 12, pre = { 751 }, patrol = { 54.8, 64.3, 55.9, 64.8, 57, 65.3, 53.6, 64, 52.9, 63.7, 52.1, 63.6, 51.3, 63.5, 50.4, 63 } }, -- Tauren_Mulgore.route:94
+        { turnin = 764, title = "The Venture Co.", npc = "Morin Cloudstalker", x = 54.8, y = 64.3, patrol = { 54.8, 64.3, 55.9, 64.8, 57, 65.3, 53.6, 64, 52.9, 63.7, 52.1, 63.6, 51.3, 63.5, 50.4, 63 } }, -- Tauren_Mulgore.route:95
         { complete = 759, title = "Wildmane Totem", text = "Collect Prairie Alpha Tooth (Prairie Wolf Alpha).", x = 60.6, y = 62.6, targets = { "Prairie Wolf Alpha" }, area = { 60.9, 62.5, 60.4, 63, 59.8, 62.2, 59.5, 63, 62.7, 62.2, 62.8, 63.6, 61.5, 65.9, 62.8, 66.2, 60.6, 67.8, 59.5, 67.9 } }, -- Tauren_Mulgore.route:96
         { complete = 765, title = "Supervisor Fizsprocket", text = "Collect Fizsprocket's Clipboard (Supervisor Fizsprocket).", x = 61.2, y = 49.3, targets = { "Supervisor Fizsprocket" } }, -- Tauren_Mulgore.route:97
-        { turnin = 765, title = "Supervisor Fizsprocket", npc = "Morin Cloudstalker", x = 54.8, y = 64.3 }, -- Tauren_Mulgore.route:98
+        { turnin = 765, title = "Supervisor Fizsprocket", npc = "Morin Cloudstalker", x = 54.8, y = 64.3, patrol = { 54.8, 64.3, 55.9, 64.8, 57, 65.3, 53.6, 64, 52.9, 63.7, 52.1, 63.6, 51.3, 63.5, 50.4, 63 } }, -- Tauren_Mulgore.route:98
         { turnin = 759, title = "Wildmane Totem", npc = "Mull Thunderhorn", x = 47.5, y = 63.6 }, -- Tauren_Mulgore.route:99
         { train = "Bloodhoof" }, -- Tauren_Mulgore.route:102
         { note = "Run to the Barrens." }, -- Tauren_Mulgore.route:105

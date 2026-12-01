@@ -42,7 +42,7 @@ QF:RegisterGuide({
         { accept = 489, title = "Seek Redemption!", npc = "Syral Bladeleaf", x = 56.1, y = 57.7, qlevel = 7, pre = { 488 } }, -- NightElf_Teldrassil.route:37
         { accept = 87288, title = "Soft Saber Pelts", npc = "Aldia", x = 55.5, y = 57.1, qlevel = 7 }, -- NightElf_Teldrassil.route:38
         { accept = 932, title = "Twisted Hatred", npc = "Tallonkai Swiftroot", x = 55.6, y = 57, qlevel = 8 }, -- NightElf_Teldrassil.route:39
-        { accept = 487, title = "The Road to Darnassus", npc = "Moon Priestess Amara", x = 52.9, y = 57.2, qlevel = 8 }, -- NightElf_Teldrassil.route:40
+        { accept = 487, title = "The Road to Darnassus", npc = "Moon Priestess Amara", x = 52.9, y = 57.2, qlevel = 8, patrol = { 50.2, 53.9, 50.5, 55, 50.4, 55.6, 50.9, 56.5, 52, 56.4, 52.8, 57, 53.4, 57.5, 53.9, 58, 54.5, 58.5, 55.2, 58.4, 55.8, 58.3 } }, -- NightElf_Teldrassil.route:40
         { complete = { 489, 87288 }, titles = { "Seek Redemption!", "Soft Saber Pelts" }, text = "Collect Fel Cone. Collect Soft Nightsaber Pelt (Nightsaber).", x = 51, y = 58.3, targets = { "Nightsaber" }, area = { 51, 57.4, 51, 59.2, 49.3, 58.2, 52.9, 58.5, 51.5, 60.2, 49.2, 57.4, 53.6, 55.6, 52.8, 62.3, 53, 62.6, 50.5, 63.2 } }, -- NightElf_Teldrassil.route:41
         { turnin = 87288, title = "Soft Saber Pelts", npc = "Aldia", x = 55.5, y = 57.1 }, -- NightElf_Teldrassil.route:42
         { turnin = 489, title = "Seek Redemption!", npc = "Zenn Foulhoof", x = 60.4, y = 56.2 }, -- NightElf_Teldrassil.route:43
@@ -55,15 +55,15 @@ QF:RegisterGuide({
         { complete = 2541, title = "The Sleeping Druid", text = "Collect Shaman Voodoo Charm (Gnarlpine Shaman).", x = 44.5, y = 59.3, tip = "Ban'ethil Barrow Den gets crowded: pull one at a time and clear the way back out.", targets = { "Gnarlpine Shaman" }, area = { 44.2, 59.4, 45.3, 58.8, 45.1, 60.1, 44.2, 60.3, 44.5, 57.4, 50, 62.7, 50.5, 62.9, 38.3, 65.6, 49.4, 66.6, 37.4, 67 } }, -- NightElf_Teldrassil.route:50
         { turnin = 2541, title = "The Sleeping Druid", npc = "Oben Rageclaw", x = 44.9, y = 61.6 }, -- NightElf_Teldrassil.route:51
         { accept = 2561, title = "Druid of the Claw", npc = "Oben Rageclaw", x = 44.9, y = 61.6, qlevel = 10, pre = { 2541 } }, -- NightElf_Teldrassil.route:52
-        { accept = 490, title = "Bounty: Gnarlpine Furbolg", npc = "Sentinel Shayla Nightbreeze", x = 40.5, y = 50.7, qlevel = 8 }, -- NightElf_Teldrassil.route:53
+        { accept = 490, title = "Bounty: Gnarlpine Furbolg", npc = "Sentinel Shayla Nightbreeze", x = 40.5, y = 50.7, qlevel = 8, patrol = { 42.3, 51.4, 41.6, 51.1, 41, 50.8, 40.1, 50.9, 39.6, 51.7, 39.2, 52.8, 38.6, 53.9, 38.2, 54.4, 37.1, 54.5 } }, -- NightElf_Teldrassil.route:53
         { complete = 99053, title = "Escaping Ban'ethil", text = "Escort Lynessa Duskblossom out of Ban'ethil.", x = 43.1, y = 51.6, tip = "Ban'ethil Barrow Den gets crowded: clear the way out before you start the escort." }, -- NightElf_Teldrassil.route:54
         { complete = 490, title = "Bounty: Gnarlpine Furbolg", text = "Collect Gnarlpine Fang (Gnarlpine Ursa, Gnarlpine Gardener).", x = 44.5, y = 59.2, targets = { "Gnarlpine Defender", "Gnarlpine Shaman", "Gnarlpine Warrior" }, area = { 44.7, 59, 44.5, 60, 45.2, 58.7, 45.1, 60.1, 44.3, 57.5, 45.8, 57.1, 44.5, 62.7, 45.2, 54.6, 49.8, 61.4, 49.6, 62.6 } }, -- NightElf_Teldrassil.route:55
-        { turnin = 490, title = "Bounty: Gnarlpine Furbolg", npc = "Sentinel Shayla Nightbreeze", x = 40.5, y = 50.7 }, -- NightElf_Teldrassil.route:56
+        { turnin = 490, title = "Bounty: Gnarlpine Furbolg", npc = "Sentinel Shayla Nightbreeze", x = 40.5, y = 50.7, patrol = { 42.3, 51.4, 41.6, 51.1, 41, 50.8, 40.1, 50.9, 39.6, 51.7, 39.2, 52.8, 38.6, 53.9, 38.2, 54.4, 37.1, 54.5 } }, -- NightElf_Teldrassil.route:56
         { accept = 99047, title = "Not Dead Yet", npc = "Sentinel Eralya Leafshadow", x = 37.5, y = 36.8, qlevel = 9 }, -- NightElf_Teldrassil.route:57
         { turnin = 99046, title = "The Lost Runner", npc = "Sentinel Eralya Leafshadow", x = 37.5, y = 36.8 }, -- NightElf_Teldrassil.route:58
         { accept = 931, title = "The Shimmering Frond", npc = "Strange Fronded Plant", x = 34.6, y = 28.8, qlevel = 10, pre = { 918 } }, -- NightElf_Teldrassil.route:59
         { accept = 927, title = "The Moss-twined Heart", text = "Find Blackmoss the Fetid (rare, level 13) and loot the Moss-twined Heart, then use it to start the quest", x = 43.3, y = 28.3, tip = "It's level 13, well above you at this point: click Next to skip it unless you have help, the rest of the quest is left out.", qlevel = 12, optional = { 927 }, rare = true, items = { 5179 }, targets = { "Blackmoss the Fetid" } }, -- NightElf_Teldrassil.route:60
-        { turnin = 487, title = "The Road to Darnassus", npc = "Moon Priestess Amara", x = 52.9, y = 57.2 }, -- NightElf_Teldrassil.route:61
+        { turnin = 487, title = "The Road to Darnassus", npc = "Moon Priestess Amara", x = 52.9, y = 57.2, patrol = { 50.2, 53.9, 50.5, 55, 50.4, 55.6, 50.9, 56.5, 52, 56.4, 52.8, 57, 53.4, 57.5, 53.9, 58, 54.5, 58.5, 55.2, 58.4, 55.8, 58.3 } }, -- NightElf_Teldrassil.route:61
         { turnin = 99047, title = "Not Dead Yet", npc = "Byancie", x = 55.3, y = 56.8 }, -- NightElf_Teldrassil.route:62
         { accept = 99050, title = "The Great Tree Provides", npc = "Byancie", x = 55.3, y = 56.8, qlevel = 10, pre = { 99047 } }, -- NightElf_Teldrassil.route:63
         { turnin = 932, title = "Twisted Hatred", npc = "Tallonkai Swiftroot", x = 55.6, y = 57 }, -- NightElf_Teldrassil.route:64

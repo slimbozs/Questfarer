@@ -165,8 +165,8 @@ end
 local function targetMacro(names, limit)
     -- in combat only target when you have none, never pull you off your mob
     local head = "/cleartarget [nocombat]"
-    -- star it (SetRaidTarget is protected, so /tm). It toggles, hence the 0 first
-    local tail = "/tm [@target,exists,nodead,nogroup] 0\n/tm [@target,exists,nodead,nogroup] 1"
+    -- drop a corpse, then star it (SetRaidTarget is protected, so /tm). It toggles, hence the 0 first
+    local tail = "/cleartarget [dead]\n/tm [@target,exists,nogroup] 0\n/tm [@target,exists,nogroup] 1"
     local lines = { head }
     local size = #head + #tail + 1
     for _, name in ipairs(names) do

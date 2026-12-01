@@ -317,6 +317,33 @@ class Data:
                     out.append((ui, float(p[0]), float(p[1])))
         return out
 
+    def patrol(self, npc, mp, x, y):
+        """The path an npc walks from (x, y), as a flat x, y list of dots. None when it stays near its spot."""
+        rec = self.npcs.get(str(npc)) or {}
+        best = None
+        for area, paths in slots(rec.get("waypoints")).items():
+            if self.area.get(int(area)) != mp:
+                continue
+            for path in as_list(paths):
+                pts = [(float(p[0]), float(p[1])) for p in as_list(path) if isinstance(p, list) and len(p) >= 2]
+                if len(pts) < 2:
+                    continue
+                near = min(math.hypot(px - x, py - y) for px, py in pts)
+                if near <= PATROL_NEAR and (best is None or near < best[0]):
+                    best = (near, pts)
+        if not best or max(math.hypot(px - x, py - y) for px, py in best[1]) < PATROL_FAR:
+            return None
+        dots = []
+        pts = best[1]
+        for (ax, ay), (bx, by) in zip(pts, pts[1:]):
+            n = max(1, int(math.hypot(bx - ax, by - ay) / PATROL_GAP))
+            for i in range(n + 1):
+                px, py = ax + (bx - ax) * i / n, ay + (by - ay) * i / n
+                # paths that walk there and back would put every dot twice
+                if all(math.hypot(px - qx, py - qy) >= PATROL_GAP / 2 for qx, qy in dots):
+                    dots.append((px, py))
+        return [round(v, 1) for p in dots for v in p]
+
     def name(self, kind, eid):
         table = {"npc": self.npcs, "object": self.objects, "item": self.items}[kind]
         rec = table.get(str(eid))
@@ -355,6 +382,9 @@ class Data:
 
 
 SPOT_APART = 3.0  # map units between a quest's own spot and its shared step's before the arrow follows it
+PATROL_NEAR = 2.0  # a patrol path passes this close to where the step sends you
+PATROL_FAR = 4.0   # and goes at least this far from it before the card mentions it
+PATROL_GAP = 1.2   # map units between the dots of a patrol
 
 
 def best_point(points, prefer_map, prev, radius=3.0):
@@ -612,6 +642,10 @@ class Compiler:
                 tip = NPC_TIPS.get(r.get("_npcid"))
                 if tip and tip not in (r.get("tip") or ""):
                     r["tip"] = (r["tip"] + " " + tip) if r.get("tip") else tip
+                if r.get("_npcid") and "x" in r:
+                    path = self.d.patrol(r["_npcid"], r.get("map") or guide["map"], r["x"], r["y"])
+                    if path:
+                        r["patrol"] = path
                 self.add_helpers(r, guide)
                 if "x" in r:
                     prev = (r.get("map") or guide["map"], r["x"], r["y"])
@@ -1088,7 +1122,7 @@ def lua_val(v):
 
 KEY_ORDER = ["accept", "turnin", "complete", "train", "getfp", "fly", "sethearth", "hearth", "level", "go", "note",
              "title", "titles", "npc", "text", "map", "x", "y", "radius", "class", "race", "notclass", "tip",
-             "qlevel", "pre", "preall", "optional", "elite", "rare", "via", "spots", "items", "targets", "area"]
+             "qlevel", "pre", "preall", "optional", "elite", "rare", "via", "spots", "items", "targets", "area", "patrol"]
 
 
 def write_guide(guide, fname, route_name):

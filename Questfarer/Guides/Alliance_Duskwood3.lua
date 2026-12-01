@@ -15,8 +15,8 @@ QF:RegisterGuide({
     next = "Alliance 29-30 Ashenvale (part 2)",
     steps = {
         { sethearth = "Darkshire", npc = "Innkeeper Trelayne", x = 73.9, y = 44.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Duskwood3.route:12
-        { turnin = 1243, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2 }, -- Alliance_Duskwood3.route:14
-        { accept = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1243 } }, -- Alliance_Duskwood3.route:15
+        { turnin = 1243, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood3.route:14
+        { accept = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1243 }, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood3.route:15
         { turnin = 68, title = "The Legend of Stalvan", npc = "Clerk Daltry", x = 72.5, y = 46.9 }, -- Alliance_Duskwood3.route:16
         { accept = 69, title = "The Legend of Stalvan", npc = "Clerk Daltry", x = 72.5, y = 46.9, qlevel = 28, pre = { 68 } }, -- Alliance_Duskwood3.route:17
         { turnin = 174, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood3.route:18
@@ -52,8 +52,8 @@ QF:RegisterGuide({
         { turnin = 96138, title = "Merrick's Bow", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood3.route:49
         { turnin = 58, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood3.route:50
         { turnin = 181, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood3.route:51
-        { turnin = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2 }, -- Alliance_Duskwood3.route:52
-        { accept = 1245, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1244 } }, -- Alliance_Duskwood3.route:53
+        { turnin = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood3.route:52
+        { accept = 1245, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1244 }, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood3.route:53
         { fly = "Stormwind", npc = "Felicia Maline", x = 77.5, y = 44.3 }, -- Alliance_Duskwood3.route:56
         { train = "Stormwind" }, -- Alliance_Duskwood3.route:57
         { turnin = 1245, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Duskwood3.route:58

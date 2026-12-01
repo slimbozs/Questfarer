@@ -287,7 +287,7 @@ local function buildNavigationPage(page)
         "Point at one to see its steps (/qf mapsteps).")
     page:Toggle("waypoint", "Blizzard map pin", "Puts Blizzard's map pin on the current step, on the world map and minimap (/qf waypoint).")
     page:Toggle("mapAreas", "Objective areas on the map",
-        "Orange dots on the world map and minimap where the current step's mobs, items and objects are.")
+        "Orange dots on the world map and minimap where the current step's mobs, items and objects are, or the way its NPC walks.")
     local skip = page:Row("Skip current checkpoint", "The arrow moves on to the next point for this step (/qf cp).")
     skip:AddButton(W.Button(skip, "Skip", 96, 24, function() QF.Paths:SkipCheckpoint() end))
 

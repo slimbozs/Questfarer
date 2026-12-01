@@ -21,7 +21,7 @@ QF:RegisterGuide({
         { turnin = 99134, title = "Discipline", npc = "Executor Zygand", x = 60.6, y = 51.8 }, -- Undead_Tirisfal.route:16
         { train = "Brill" }, -- Undead_Tirisfal.route:17
         { accept = 367, title = "A New Plague", npc = "Apothecary Johaan", x = 59.5, y = 52.4, qlevel = 6 }, -- Undead_Tirisfal.route:18
-        { accept = 86784, title = "Sticks and Bones", npc = "Deathguard Bartholomew", x = 58.5, y = 51.4, qlevel = 7 }, -- Undead_Tirisfal.route:19
+        { accept = 86784, title = "Sticks and Bones", npc = "Deathguard Bartholomew", x = 58.5, y = 51.4, qlevel = 7, patrol = { 58.5, 51.4, 58.4, 50.6, 58.3, 49.8, 58.9, 49.3, 59.9, 49.4, 60.3, 48.5, 60.1, 47.5, 59.2, 46.8, 58.8, 47.5, 57.8, 48.2, 57.3, 49.1 } }, -- Undead_Tirisfal.route:19
         { accept = 404, title = "A Putrid Task", npc = "Deathguard Dillinger", x = 58.2, y = 51.5, qlevel = 6 }, -- Undead_Tirisfal.route:20
         { complete = 86784, title = "Sticks and Bones", text = "Collect Dry Branch.", x = 55.9, y = 52.6, items = { 279937 }, area = { 55.9, 52, 56.1, 53.4, 54.5, 53.4, 54.4, 51.2, 57.7, 51.2, 55.1, 55.4, 58.9, 52.8, 60.1, 51.6, 60.3, 55, 55.9, 57.8 } }, -- Undead_Tirisfal.route:21
         { accept = 96607, title = "The Great Outdoors", npc = "Eleanor Shackleton", x = 57.3, y = 55.5, qlevel = 6 }, -- Undead_Tirisfal.route:22

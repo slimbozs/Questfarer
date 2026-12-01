@@ -30,7 +30,7 @@ QF:RegisterGuide({
         { complete = { 201, 575 }, titles = { "Investigate the Camp", "Supply and Demand" }, text = "Locate the hunters' camp. Collect Large River Crocolisk Skin (River Crocolisk).", x = 35.6, y = 10.6, targets = { "River Crocolisk" }, area = { 35.6, 10.6, 34.6, 10.5, 34, 9.6, 35.7, 8.2, 38.7, 11.3, 32.5, 8.9, 40.4, 12.3, 39.9, 14.4, 41, 13.7 } }, -- Alliance_STV2.route:26
         { accept = 210, title = "Krazek's Cookery", npc = "Corporal Kaleb", x = 37.7, y = 3.3, qlevel = 37 }, -- Alliance_STV2.route:27
         { accept = 204, title = "Bad Medicine", npc = "Sergeant Yohwa", x = 38, y = 3.3, qlevel = 34 }, -- Alliance_STV2.route:28
-        { turnin = 198, title = "Supplies to Private Thorsen", npc = "Private Thorsen", x = 40.3, y = 8.4 }, -- Alliance_STV2.route:29
+        { turnin = 198, title = "Supplies to Private Thorsen", npc = "Private Thorsen", x = 40.3, y = 8.4, patrol = { 38, 3.4, 38.1, 4.4, 39.3, 5.3, 39.3, 6.3, 39.4, 7.2, 40, 8.4, 38.3, 5 } }, -- Alliance_STV2.route:29
         { complete = 204, title = "Bad Medicine", text = "Collect Jungle Remedy (Kurzen Medicine Man, Kurzen Headshrinker). Collect Venom Fern Extract (Kurzen Supplies, Kurzen Supplies).", x = 45.7, y = 9.2, targets = { "Kurzen Medicine Man", "Kurzen Witch Doctor", "Kurzen Headshrinker" }, area = { 44.9, 9.5, 46.6, 9.5, 45.1, 11, 44.8, 11.2, 47.1, 7.4, 47.7, 7.8, 43.9, 7.1, 47.9, 7.2 } }, -- Alliance_STV2.route:30
         { turnin = 204, title = "Bad Medicine", npc = "Sergeant Yohwa", x = 38, y = 3.3 }, -- Alliance_STV2.route:31
         { accept = 207, title = "Kurzen's Mystery", npc = "Brother Nimetz", x = 37.8, y = 3.6, qlevel = 38, preall = { 204, 203 } }, -- Alliance_STV2.route:32

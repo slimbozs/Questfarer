@@ -59,10 +59,11 @@ QF:RegisterGuide({
         { note = "Run to Westfall." }, -- Alliance_Duskwood2.route:56
         { turnin = 67, title = "The Legend of Stalvan", npc = "Old Footlocker", map = 1436, x = 41.5, y = 66.7 }, -- Alliance_Duskwood2.route:57
         { accept = 68, title = "The Legend of Stalvan", npc = "Old Footlocker", map = 1436, x = 41.5, y = 66.7, qlevel = 28, pre = { 67 } }, -- Alliance_Duskwood2.route:58
-        { complete = 174, title = "Look To The Stars", text = "Collect Bronze Tube (Box of Assorted Parts, Box of Assorted Parts).", map = 1436, x = 41.3, y = 66.4 }, -- Alliance_Duskwood2.route:59
+        { complete = 174, title = "Look To The Stars", text = "Collect Bronze Tube (Box of Assorted Parts, Box of Assorted Parts).", map = 1436, x = 41.3, y = 66.4, tip = "No Bronze Tube in the crate? Go on without it, the guide has you buy one in Stormwind." }, -- Alliance_Duskwood2.route:59
         { fly = "Stormwind", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- Alliance_Duskwood2.route:60
         { train = "Stormwind" }, -- Alliance_Duskwood2.route:61
-        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:62
-        { note = "Run to Ashenvale." }, -- Alliance_Duskwood2.route:63
+        { complete = 174, title = "Look To The Stars", text = "Buy a Bronze Tube from Billibub Cogspinner in the Dwarven District.", map = 1453, x = 62.4, y = 29.9, tip = "Only if the crate didn't give you one: with a tube in your bags this step is done. Sold out? Try the Auction House." }, -- Alliance_Duskwood2.route:62
+        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:63
+        { note = "Run to Ashenvale." }, -- Alliance_Duskwood2.route:64
     },
 })

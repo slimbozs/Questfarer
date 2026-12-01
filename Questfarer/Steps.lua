@@ -299,6 +299,11 @@ function QF:StepRows(step)
                 :format(math.ceil(left / 60)))
         end
     end
+    local far = step.patrol and step.npc and self:PatrolEnd(step)
+    if far then
+        add(("|cffcccccc%s walks around, as far as %.1f, %.1f. The dots on the map show the way.|r")
+            :format(step.npc, far[1], far[2]))
+    end
     if step.elite and t == "accept" then
         add("|cffffcc66Elite: skip this if you can't solo it or find a group (click Next).|r")
     elseif step.elite and t == "complete" then
@@ -318,6 +323,16 @@ function QF:StepRows(step)
 end
 
 -- returns coords text, yards (when known)
+-- the far end of a patrolling NPC's walk
+function QF:PatrolEnd(step)
+    local path, best, far = step.patrol, 0, nil
+    for i = 1, #path - 1, 2 do
+        local d = (path[i] - step.x) ^ 2 + (path[i + 1] - step.y) ^ 2
+        if d > best then best, far = d, { path[i], path[i + 1] } end
+    end
+    return far
+end
+
 function QF:StepLocation(step)
     if not (step.x and step.y) then return nil end
     local coords = ("%.1f, %.1f"):format(step.x, step.y)

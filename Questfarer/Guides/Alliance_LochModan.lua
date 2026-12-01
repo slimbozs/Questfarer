@@ -16,8 +16,8 @@ QF:RegisterGuide({
     steps = {
         { getfp = "Thelsamar", npc = "Thorgrum Borrelson", x = 33.9, y = 51 }, -- Alliance_LochModan.route:13
         { sethearth = "Thelsamar", npc = "Innkeeper Hearthstove", x = 35.5, y = 48.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_LochModan.route:14
-        { accept = 416, title = "Rat Catching", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7, qlevel = 11 }, -- Alliance_LochModan.route:15
-        { accept = 1339, title = "Mountaineer Stormpike's Task", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7, qlevel = 15 }, -- Alliance_LochModan.route:16
+        { accept = 416, title = "Rat Catching", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7, qlevel = 11, patrol = { 32.6, 49.7, 33.1, 49.3, 33.9, 48.3, 34.7, 47.2, 35.7, 46.7, 36.8, 46.4, 37.3, 45.8, 37.3, 44.5, 37.3, 43.3, 36.8, 42 } }, -- Alliance_LochModan.route:15
+        { accept = 1339, title = "Mountaineer Stormpike's Task", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7, qlevel = 15, patrol = { 32.6, 49.7, 33.1, 49.3, 33.9, 48.3, 34.7, 47.2, 35.7, 46.7, 36.8, 46.4, 37.3, 45.8, 37.3, 44.5, 37.3, 43.3, 36.8, 42 } }, -- Alliance_LochModan.route:16
         { accept = 418, title = "Thelsamar Blood Sausages", npc = "Vidra Hearthstove", x = 34.8, y = 49.3, qlevel = 11 }, -- Alliance_LochModan.route:17
         { accept = 436, title = "Ironband's Excavation", npc = "Jern Hornhelm", x = 37.2, y = 47.4, qlevel = 18 }, -- Alliance_LochModan.route:18
         { accept = 86614, title = "Silver of the Waves", npc = "Discarded Fishing Toolbox", x = 45.7, y = 43.3, qlevel = 20 }, -- Alliance_LochModan.route:19
@@ -32,7 +32,7 @@ QF:RegisterGuide({
         { turnin = 224, title = "In Defense of the King's Lands", npc = "Mountaineer Cobbleflint", x = 22.1, y = 73.1 }, -- Alliance_LochModan.route:28
         { accept = 237, title = "In Defense of the King's Lands", npc = "Mountaineer Gravelgaw", x = 23.5, y = 76.4, qlevel = 15, pre = { 224 } }, -- Alliance_LochModan.route:29
         { complete = 416, title = "Rat Catching", text = "Collect Tunnel Rat Ear (Tunnel Rat Vermin, Tunnel Rat Scout).", x = 26.5, y = 43.5, targets = { "Tunnel Rat Vermin", "Tunnel Rat Kobold", "Tunnel Rat Digger" }, area = { 26.5, 43.8, 27.7, 43.6, 27.3, 41.7, 25.9, 34.7, 23.9, 34.4, 27.6, 32.1, 26.1, 31.9, 24.7, 30.4, 25.4, 29.8, 24.9, 29.6 } }, -- Alliance_LochModan.route:30
-        { turnin = 416, title = "Rat Catching", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7 }, -- Alliance_LochModan.route:31
+        { turnin = 416, title = "Rat Catching", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7, patrol = { 32.6, 49.7, 33.1, 49.3, 33.9, 48.3, 34.7, 47.2, 35.7, 46.7, 36.8, 46.4, 37.3, 45.8, 37.3, 44.5, 37.3, 43.3, 36.8, 42 } }, -- Alliance_LochModan.route:31
         { accept = 298, title = "Excavation Progress Report", npc = "Prospector Ironband", x = 65.9, y = 65.6, qlevel = 15 }, -- Alliance_LochModan.route:32
         { turnin = 436, title = "Ironband's Excavation", npc = "Magmar Fellhew", x = 64.9, y = 66.7 }, -- Alliance_LochModan.route:33
         { accept = 86613, title = "Excavation Tools", text = "Loot the Excavation Tools and use it to start the quest", x = 69.5, y = 67.2, qlevel = 18, items = { 278049 } }, -- Alliance_LochModan.route:34

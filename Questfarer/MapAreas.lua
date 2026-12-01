@@ -1,4 +1,4 @@
--- Questfarer - MapAreas: dots where a step's mobs and items are
+-- Questfarer - MapAreas: dots where a step's mobs and items are, or where its NPC walks
 
 local _, ns = ...
 local QF = ns.QF
@@ -13,6 +13,7 @@ local WORLD_ALPHA, MINI_ALPHA = 0.55, 0.8
 local WORLD_SIZE = 0.016  -- share of the map's width
 local MINI_SIZE = 8
 local MINI_TICK = 0.25
+local PATROL_SIZE = 0.6  -- a patrol's dots are smaller, so they read as a path
 
 -- Minimap radius in yards at each zoom level (0-5).
 local OUTDOOR = { [0] = 233.3, 200, 166.7, 133.3, 100, 66.7 }
@@ -21,7 +22,8 @@ local INDOOR = { [0] = 150, 120, 90, 60, 40, 25 }
 local function currentArea()
     if not QF.db.mapAreas then return nil end
     local step = QF:CurrentStep()
-    if step and step.area and #step.area >= 4 then return step.area, step.map end
+    if step and step.area and #step.area >= 4 then return step.area, step.map, 1 end
+    if step and step.patrol and #step.patrol >= 4 then return step.patrol, step.map, PATROL_SIZE end
     return nil
 end
 
@@ -45,11 +47,11 @@ function M:RefreshWorldMap()
         self.worldDots = {}
     end
     W.AboveMap(self.world, canvas, 1)
-    local area, mapID = currentArea()
+    local area, mapID, scale = currentArea()
     local n = (area and map:GetMapID() == mapID) and #area / 2 or 0
     dotPool(self.world, self.worldDots, n, WORLD_ALPHA)
     local w, h = canvas:GetWidth(), canvas:GetHeight()
-    local size = w * WORLD_SIZE
+    local size = w * WORLD_SIZE * (scale or 1)
     for i, dot in ipairs(self.worldDots) do
         if i <= n then
             dot:SetSize(size, size)
@@ -67,7 +69,7 @@ local function hideMini()
 end
 
 local function drawMinimap()
-    local area, mapID = currentArea()
+    local area, mapID, dotScale = currentArea()
     local pos = area and C_Map.GetPlayerMapPosition(mapID, "player")
     local size = pos and QF.MapYards(mapID)
     if not size then
@@ -98,7 +100,7 @@ local function drawMinimap()
             local east = (area[i * 2 - 1] / 100 - px) * size[1]
             local north = (py - area[i * 2] / 100) * size[2]
             if east * east + north * north < (radius * 0.94) ^ 2 then
-                dot:SetSize(MINI_SIZE, MINI_SIZE)
+                dot:SetSize(MINI_SIZE * dotScale, MINI_SIZE * dotScale)
                 dot:ClearAllPoints()
                 dot:SetPoint("CENTER", M.mini, "CENTER", (east * cos + north * sin) * scale, (north * cos - east * sin) * scale)
                 shown = true

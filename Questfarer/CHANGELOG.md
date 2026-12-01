@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Quest NPCs who walk around, like Watcher Backus in Darkshire, get a line on the card saying how far they go,
+  and their path is drawn as dots on the map and minimap.
+- Look To The Stars: no Bronze Tube from the crate in Westfall? The guide has you buy one in Stormwind, and skips
+  that step when the tube is already in your bags.
+- The target button no longer leaves you on a dead mob.
+
 ## 0.9.7-beta
 
 - A step for two quests no longer stops when you never got one of them. It says so and goes on with the other.

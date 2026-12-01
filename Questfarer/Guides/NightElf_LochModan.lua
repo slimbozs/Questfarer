@@ -18,8 +18,8 @@ QF:RegisterGuide({
         { accept = 307, title = "Filthy Paws", npc = "Mountaineer Stormpike", x = 24.8, y = 18.4, qlevel = 15 }, -- NightElf_LochModan.route:14
         { getfp = "Thelsamar", npc = "Thorgrum Borrelson", x = 33.9, y = 51 }, -- NightElf_LochModan.route:15
         { sethearth = "Thelsamar", npc = "Innkeeper Hearthstove", x = 35.5, y = 48.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- NightElf_LochModan.route:16
-        { accept = 416, title = "Rat Catching", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7, qlevel = 11 }, -- NightElf_LochModan.route:17
-        { accept = 1339, title = "Mountaineer Stormpike's Task", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7, qlevel = 15 }, -- NightElf_LochModan.route:18
+        { accept = 416, title = "Rat Catching", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7, qlevel = 11, patrol = { 32.6, 49.7, 33.1, 49.3, 33.9, 48.3, 34.7, 47.2, 35.7, 46.7, 36.8, 46.4, 37.3, 45.8, 37.3, 44.5, 37.3, 43.3, 36.8, 42 } }, -- NightElf_LochModan.route:17
+        { accept = 1339, title = "Mountaineer Stormpike's Task", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7, qlevel = 15, patrol = { 32.6, 49.7, 33.1, 49.3, 33.9, 48.3, 34.7, 47.2, 35.7, 46.7, 36.8, 46.4, 37.3, 45.8, 37.3, 44.5, 37.3, 43.3, 36.8, 42 } }, -- NightElf_LochModan.route:18
         { accept = 418, title = "Thelsamar Blood Sausages", npc = "Vidra Hearthstove", x = 34.8, y = 49.3, qlevel = 11 }, -- NightElf_LochModan.route:19
         { accept = 436, title = "Ironband's Excavation", npc = "Jern Hornhelm", x = 37.2, y = 47.4, qlevel = 18 }, -- NightElf_LochModan.route:20
         { accept = 86614, title = "Silver of the Waves", npc = "Discarded Fishing Toolbox", x = 45.7, y = 43.3, qlevel = 20 }, -- NightElf_LochModan.route:21
@@ -29,7 +29,7 @@ QF:RegisterGuide({
         { complete = 307, title = "Filthy Paws", text = "Collect Miners' Gear (Miners' League Crates).", x = 35.4, y = 25, tip = "Silver Stream Mine is full of kobolds: pull one at a time and clear the way back out.", area = { 34.9, 24.9, 35.3, 24.4, 36.8, 26.1, 34.8, 26.7, 35.9, 27.7, 35.9, 22.1, 35.5, 19.9 } }, -- NightElf_LochModan.route:25
         { turnin = 1339, title = "Mountaineer Stormpike's Task", npc = "Mountaineer Stormpike", x = 24.8, y = 18.4 }, -- NightElf_LochModan.route:26
         { turnin = 307, title = "Filthy Paws", npc = "Mountaineer Stormpike", x = 24.8, y = 18.4 }, -- NightElf_LochModan.route:27
-        { turnin = 416, title = "Rat Catching", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7 }, -- NightElf_LochModan.route:28
+        { turnin = 416, title = "Rat Catching", npc = "Mountaineer Kadrell", x = 32.6, y = 49.7, patrol = { 32.6, 49.7, 33.1, 49.3, 33.9, 48.3, 34.7, 47.2, 35.7, 46.7, 36.8, 46.4, 37.3, 45.8, 37.3, 44.5, 37.3, 43.3, 36.8, 42 } }, -- NightElf_LochModan.route:28
         { turnin = 418, title = "Thelsamar Blood Sausages", npc = "Vidra Hearthstove", x = 34.8, y = 49.3 }, -- NightElf_LochModan.route:29
         { accept = 267, title = "The Trogg Threat", npc = "Captain Rugelfuss", x = 23.2, y = 73.7, qlevel = 12 }, -- NightElf_LochModan.route:30
         { accept = 224, title = "In Defense of the King's Lands", npc = "Mountaineer Cobbleflint", x = 22.1, y = 73.1, qlevel = 12 }, -- NightElf_LochModan.route:31

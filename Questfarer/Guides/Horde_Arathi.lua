@@ -33,7 +33,7 @@ QF:RegisterGuide({
         { note = "Take the zeppelin from Undercity to Orgrimmar (the zeppelin tower north of the Undercity ruins)." }, -- Horde_Arathi.route:30
         { note = "Run to Orgrimmar." }, -- Horde_Arathi.route:31
         { train = "Orgrimmar" }, -- Horde_Arathi.route:32
-        { accept = 1431, title = "Alliance Relations", npc = "Craven Drok", map = 1454, x = 51.3, y = 45.9, qlevel = 30 }, -- Horde_Arathi.route:33
+        { accept = 1431, title = "Alliance Relations", npc = "Craven Drok", map = 1454, x = 51.3, y = 45.9, qlevel = 30, patrol = { 51.4, 46.5, 50.9, 46.9, 50.5, 47.3, 50, 47.8, 49.5, 48.2, 49, 48.6, 48.5, 49.1, 48, 49.5, 47.4, 49.9, 46.8, 50.4, 46.2, 50.8, 45.6, 51.2, 45, 51.6, 44.2, 52.4, 44, 53.3, 44.4, 54, 45, 54.9, 45.4, 55.4, 43.5, 52.4, 43.4, 51.8, 43.2, 51.2, 42.8, 50.2 } }, -- Horde_Arathi.route:33
         { turnin = 1431, title = "Alliance Relations", npc = "Keldran", map = 1454, x = 22.6, y = 52.6 }, -- Horde_Arathi.route:34
         { accept = 1432, title = "Alliance Relations", npc = "Keldran", map = 1454, x = 22.6, y = 52.6, qlevel = 30, pre = { 1431 } }, -- Horde_Arathi.route:35
         { fly = "Sun Rock Retreat", npc = "Doras", map = 1454, x = 45.1, y = 63.9 }, -- Horde_Arathi.route:36
