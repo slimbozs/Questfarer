@@ -5,6 +5,11 @@ local QF = ns.QF
 
 local TAXI_ICON, TRAINER_ICON = 132057, 132058
 
+-- quests whose event only starts when you click Accept yourself
+local MANUAL_ACCEPT = {
+    [1447] = true, -- The Missing Diplomat: Dashel Stonefist's fight
+}
+
 local function paused()
     return IsShiftKeyDown()
 end
@@ -151,7 +156,7 @@ QF:On("QUEST_DETAIL", function(self)
         self:Print(("[debug] Quest %s \"%s\" from %s  map=%s x=%.1f y=%.1f"):format(
             tostring(id), tostring(title), tostring(UnitName("npc")), tostring(map), x * 100, y * 100))
     end
-    if paused() or not self.db.autoAccept then return end
+    if paused() or not self.db.autoAccept or MANUAL_ACCEPT[id] then return end
     if self:WantsAccept(id, title) then
         AcceptQuest()
     end

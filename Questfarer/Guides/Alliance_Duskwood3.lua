@@ -59,15 +59,15 @@ QF:RegisterGuide({
         { turnin = 1245, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Duskwood3.route:58
         { accept = 1246, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 31, pre = { 1245 } }, -- Alliance_Duskwood3.route:59
         { turnin = 1246, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2 }, -- Alliance_Duskwood3.route:60
-        { accept = 1447, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2, qlevel = 31, pre = { 1246 } }, -- Alliance_Duskwood3.route:61
-        { complete = 1447, title = "The Missing Diplomat", text = "Talk to Dashel Stonefist, then beat him in the fight that follows.", map = 1453, x = 74.3, y = 59.2, targets = { "Dashel Stonefist" } }, -- Alliance_Duskwood3.route:62
+        { accept = 1447, title = "The Missing Diplomat", npc = "Dashel Stonefist", text = "Click Accept yourself: Dashel Stonefist's fight only starts that way.", map = 1453, x = 74.3, y = 59.2, qlevel = 31, pre = { 1246 } }, -- Alliance_Duskwood3.route:61
+        { complete = 1447, title = "The Missing Diplomat", text = "Beat Dashel Stonefist and his thugs.", map = 1453, x = 74.3, y = 59.2, targets = { "Dashel Stonefist" } }, -- Alliance_Duskwood3.route:62
         { turnin = 1447, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2 }, -- Alliance_Duskwood3.route:63
         { accept = 1247, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2, qlevel = 31, pre = { 1447 } }, -- Alliance_Duskwood3.route:64
         { turnin = 1247, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Duskwood3.route:65
         { accept = 1248, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 33, pre = { 1247 } }, -- Alliance_Duskwood3.route:66
         { turnin = 69, title = "The Legend of Stalvan", npc = "Innkeeper Farley", map = 1429, x = 43.8, y = 65.8 }, -- Alliance_Duskwood3.route:67
         { accept = 70, title = "The Legend of Stalvan", npc = "Innkeeper Farley", map = 1429, x = 43.8, y = 65.8, qlevel = 28, pre = { 69 } }, -- Alliance_Duskwood3.route:68
-        { complete = 70, title = "The Legend of Stalvan", text = "Collect An Undelivered Letter (Storage Chest).", map = 1429, x = 44.3, y = 65.8 }, -- Alliance_Duskwood3.route:69
+        { complete = 70, title = "The Legend of Stalvan", text = "Collect An Undelivered Letter (Storage Chest).", map = 1429, x = 44.3, y = 65.8, tip = "The chest is upstairs in the Lion's Pride Inn." }, -- Alliance_Duskwood3.route:69
         { turnin = 70, title = "The Legend of Stalvan", npc = "Caretaker Folsom", map = 1453, x = 42.5, y = 72.4 }, -- Alliance_Duskwood3.route:70
         { accept = 72, title = "The Legend of Stalvan", npc = "Caretaker Folsom", map = 1453, x = 42.5, y = 72.4, qlevel = 28, pre = { 70 } }, -- Alliance_Duskwood3.route:71
         { turnin = 72, title = "The Legend of Stalvan", npc = "Sealed Crate", map = 1453, x = 42.5, y = 72 }, -- Alliance_Duskwood3.route:72

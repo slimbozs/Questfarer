@@ -1,9 +1,14 @@
 # Changelog
 
-## Unreleased
+## 0.9.9-beta
 
 - Merrick's Bow (Duskwood) is optional: the bow drops from Lost Watchers, which are hard to find. The map shows
   where they walk, and the target button finds them.
+- The arrow points straight at where you're going, the flight master, the dock or the step, instead of at
+  the next bend of the road. It no longer sends you back when you take another way.
+- The Missing Diplomat (Stormwind): Dashel Stonefist's quest isn't accepted for you, since his fight only starts
+  when you click Accept yourself.
+- The Legend of Stalvan: the card tells you the chest is upstairs in the Lion's Pride Inn.
 
 ## 0.9.8-beta
 

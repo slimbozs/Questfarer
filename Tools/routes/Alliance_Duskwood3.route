@@ -58,15 +58,15 @@ train Stormwind
 turnin   1245
 accept   1246
 turnin   1246
-accept   1447
-complete 1447 @74.3,59.2,1453 | Talk to Dashel Stonefist, then beat him in the fight that follows.
+accept   1447 | Click Accept yourself: Dashel Stonefist's fight only starts that way.
+complete 1447 @74.3,59.2,1453 | Beat Dashel Stonefist and his thugs.
 turnin   1447
 accept   1247
 turnin   1247
 accept   1248
 turnin   69
 accept   70
-complete 70 @44.3,65.8,1429
+complete 70 @44.3,65.8,1429 || The chest is upstairs in the Lion's Pride Inn.
 turnin   70
 accept   72
 turnin   72

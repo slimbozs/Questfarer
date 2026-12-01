@@ -228,7 +228,8 @@ function Nav:RideTarget(leg)
     return key == self.docked and leg.to or from
 end
 
--- The point the arrow should aim at: the engine's next turn, with the leg it belongs to. Nil means use Paths.lua.
+-- The point the arrow should aim at: the end of the leg under way, so a walk points at the flight master, the dock
+-- or the step itself, never at a turn on a road you didn't take. Nil means use Paths.lua.
 function Nav:Next()
     local journey = self:Read()
     if not journey then return nil end
@@ -236,8 +237,9 @@ function Nav:Next()
     local label = leg and journey.legs[2] and plainText(leg.text) or nil
     local point
     if leg and leg.mode ~= "walk" then
-        -- the engine's guidance aims at where a ride lands, not at where it leaves from
         point = self:RideTarget(leg)
+    elseif leg then
+        point = leg.to
     else
         local g = journey.guidance
         point = g and g.point
