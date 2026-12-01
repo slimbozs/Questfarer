@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.9.8-beta
 
 - Quest NPCs who walk around, like Watcher Backus in Darkshire, get a line on the card saying how far they go,
   and their path is drawn as dots on the map and minimap.
