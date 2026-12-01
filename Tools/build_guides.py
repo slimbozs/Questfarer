@@ -661,10 +661,14 @@ class Compiler:
             _, _, starters = self.d.givers((self.d.quest(r["accept"]) or {}).get("startedBy"))
             if starters:
                 r["items"] = list(starters)[:2]
-            if r.get("rare"):
-                names = [m["name"] for m in self.droppers(self.d.quest(r["accept"]))[1] if m.get("name")]
+            if r.get("rare") or (starters and r.get("optional")):
+                it, mobs = self.droppers(self.d.quest(r["accept"]))
+                names = [m["name"] for m in mobs if m.get("name")]
                 if names:
                     r["targets"] = names[:AREA_TARGETS]
+                if not r.get("rare"):  # a drop from common mobs: show where they are
+                    pts = [p for n in as_list(it.get("npcDrops")) for p in self.d.points("npc", n)]
+                    self.pick_area(r, pts, r.get("map") or guide["map"])
         if "complete" not in r:
             return
         qids = r["complete"] if isinstance(r["complete"], list) else [r["complete"]]
@@ -701,15 +705,19 @@ class Compiler:
             r["items"] = sorted(set(items), key=items.index)
         if names:
             r["targets"] = names[:AREA_TARGETS]
-        if "x" in r:
-            near = sorted({(p[1], p[2]) for p in pts if p[0] == mp and math.hypot(p[1] - r["x"], p[2] - r["y"]) <= AREA_RADIUS},
-                          key=lambda p: math.hypot(p[0] - r["x"], p[1] - r["y"]))
-            cells = {}
-            for x, y in near:
-                cells.setdefault((int(x / AREA_CELL), int(y / AREA_CELL)), (x, y))
-            pick = list(cells.values())[:AREA_MAX]
-            if len(pick) >= 2:
-                r["area"] = [round(v, 1) for p in pick for v in p]
+        self.pick_area(r, pts, mp)
+
+    def pick_area(self, r, pts, mp):
+        if "x" not in r:
+            return
+        near = sorted({(p[1], p[2]) for p in pts if p[0] == mp and math.hypot(p[1] - r["x"], p[2] - r["y"]) <= AREA_RADIUS},
+                      key=lambda p: math.hypot(p[0] - r["x"], p[1] - r["y"]))
+        cells = {}
+        for x, y in near:
+            cells.setdefault((int(x / AREA_CELL), int(y / AREA_CELL)), (x, y))
+        pick = list(cells.values())[:AREA_MAX]
+        if len(pick) >= 2:
+            r["area"] = [round(v, 1) for p in pick for v in p]
 
     def on_the_way(self, guide, before):
         import plan_zone as pz  # lazy: circular import
@@ -871,6 +879,8 @@ class Compiler:
                 self.optional.add(qid)
                 out["elite"] = True
             elif (single and all(p in self.optional for p in single)) or any(p in self.optional for p in group):
+                self.optional.add(qid)
+            if st["opts"].get("optional"):  # a drop not every mob gives, skipping it drops the rest too
                 self.optional.add(qid)
             if st["opts"].get("rare"):  # started by a rare's drop: a hunt step you can skip
                 self.optional.add(qid)

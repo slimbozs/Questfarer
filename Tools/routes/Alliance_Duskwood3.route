@@ -41,7 +41,7 @@ accept   223
 turnin   223
 turnin   177
 accept   181
-accept   96138 @44.0,67.4
+accept   96138 @44.0,67.4 {optional=1} | Look for a Lost Watcher and loot Merrick's Bow, then use it to start the quest. || Lost Watchers are hard to find. Can't see one nearby? Click Onward, the rest of this quest is left out.
 complete 96138 @36.3,78.9
 complete 181 @36.6,81.3
 complete 1244 @23.9,72.1

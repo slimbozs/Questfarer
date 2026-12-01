@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Merrick's Bow (Duskwood) is optional: the bow drops from Lost Watchers, which are hard to find. The map shows
+  where they walk, and the target button finds them.
+
 ## 0.9.8-beta
 
 - Quest NPCs who walk around, like Watcher Backus in Darkshire, get a line on the card saying how far they go,
