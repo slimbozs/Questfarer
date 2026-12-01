@@ -3,8 +3,8 @@
 A step-by-step leveling guide addon for **WoW Forever** (client 1.60.1, interface 16001).
 It shows one step at a time and automatically moves on when the step is done.
 
-**This is a beta (0.9.2-beta).** Both routes have been checked against the quest data and simulated, but not
-fully played through yet, and the Horde guides are the newest. Reports of wrong steps help a lot.
+The routes are checked against the quest data and simulated before every release. A wrong step can still slip
+through now and then: report it and it is usually fixed the same day. The Horde guides are still in beta.
 
 ## Sharing your data (optional)
 

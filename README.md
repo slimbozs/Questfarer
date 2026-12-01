@@ -7,8 +7,8 @@ It is not a speedleveling guide. Questfarer is made for relaxed, no-brain leveli
 too hard solo and quests deep inside caves, marks elite quests as optional, and keeps the route easy to follow
 instead of squeezing out every minute.
 
-**Beta (0.9.2-beta).** The routes are checked against the quest data and simulated, but not fully played
-through yet. Reports of wrong steps help a lot.
+The routes are checked against the quest data and simulated before every release. A wrong step can still
+slip through now and then: report it and it is usually fixed the same day. The Horde guides are still in beta.
 
 <p>
   <img src="docs/guide-window.png" alt="The guide window" width="340">

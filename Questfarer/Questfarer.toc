@@ -1,9 +1,9 @@
 ## Interface: 16001
-## Title: Questfarer |cffff9933(Beta)|r
+## Title: Questfarer
 ## IconTexture: Interface\AddOns\Questfarer\Media\icon
-## Notes: Step-by-step 1-60 leveling guide with auto-accept, auto-turn-in, flight paths and trainer reminders. Beta.
+## Notes: Step-by-step 1-60 leveling guide with auto-accept, auto-turn-in, flight paths and trainer reminders.
 ## Author: ORF Studio
-## Version: 0.9.9-beta
+## Version: 1.0.0
 ## X-License: GPL-3.0
 ## X-Curse-Project-ID: 1829000
 ## X-Credits: Quest data from QuestieDB (GPLv3), spell lists from What's Training? (MIT), routes from Shortest Path Forever by cjber (GPLv3)

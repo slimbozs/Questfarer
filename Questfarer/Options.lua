@@ -466,7 +466,7 @@ local function buildDataPage(page)
     page:Block(function() return QF.Recorder:CombatLogLines() end, true)
 
     page:Section("Share your data")
-    page:Note("Questfarer is in beta, and real play data is the best way to fix the route and its time estimates. " ..
+    page:Note("Real play data is the best way to fix the route and its time estimates. " ..
         "If you like, the addon counts your fights, downtime, kills and XP per level. Nothing is sent by itself: " ..
         "you make an export text here and send it to the person who gave you Questfarer, or post it in the " ..
         "Questfarer Discord or on GitHub.")
@@ -530,11 +530,11 @@ local function buildAboutPage(page)
         "your gear. An arrow points the way, and bars remind you about trainers, talents and gear upgrades. " ..
         "It never buys items for you.")
 
-    page:Section("Beta")
-    page:Note("This is a beta. The Alliance route has been checked against quest data and simulated, but not fully " ..
-        "played through yet. The Horde guides are experimental. If a step is wrong, report it in the Questfarer " ..
-        "Discord or on GitHub, with the step text and where you were (/qf where). You can also share your play data " ..
-        "(Data page).")
+    page:Section("Wrong steps")
+    page:Note("The routes are checked against quest data and simulated before every release, but a wrong step can " ..
+        "still slip through. Report it in the Questfarer Discord or on GitHub, with the step text and where you were " ..
+        "(/qf where): most are fixed the same day. The Horde guides are still in beta. You can also share your play " ..
+        "data (Data page).")
     for _, link in ipairs(QF.Contribute:Links()) do
         local where = link[1]:match("^(%a+)")
         local row = page:Row(where, "Click the box and press Ctrl+C, then open the link in your browser.")

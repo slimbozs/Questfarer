@@ -1,13 +1,16 @@
 # Changelog
 
-## Unreleased
+## 1.0.0
 
+- Questfarer is out of beta. The Horde guides stay in beta for now and say "(beta)" in the guide window, since
+  fewer players have taken them all the way yet.
+- The About page and the login message show the right version again (they were stuck on 0.9.5-beta), and the
+  beta notices are gone.
 - Rares that walk around, like the Shadowy Assassin in Hillsbrad, show where they can be as dots on the map.
 - An Alarming Request (Southshore) is left out: Modera's image waits by Dalaran, not in the inn.
 - Reassignment (Southshore) is taken after Stormwind Ho!, and handed in at Stormwind Keep the next time the route passes through Stormwind.
 - Syndicate Assassins is done in the first Hillsbrad guide, next to the Syndicate Documents, instead of a second trip later.
 - Brewer's Trade: the card tells you the Sack of Homebrew Hops lies between the two stairways in Dun Garok.
-- Horde guides say "(beta)" in the guide window, since fewer players have taken them all the way yet.
 
 ## 0.9.9-beta
 

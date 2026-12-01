@@ -6,7 +6,8 @@ local QF = {}
 ns.QF = QF
 _G.Questfarer = QF
 
-QF.version = "0.9.5-beta"
+local getMetadata = C_AddOns and C_AddOns.GetAddOnMetadata or GetAddOnMetadata
+QF.version = getMetadata and getMetadata(ADDON, "Version") or "?"
 QF.guides = {}
 QF.guideOrder = {}
 QF.steps = {}         -- current guide's steps, filtered for this character

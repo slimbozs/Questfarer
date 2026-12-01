@@ -8,7 +8,7 @@ body:
     attributes:
       label: Questfarer version
       description: Shown in the settings window (About page) and in the AddOns list.
-      placeholder: 0.6.0-beta
+      placeholder: 1.0.0
     validations:
       required: true
   - type: input

@@ -423,10 +423,10 @@ function C:ShowExport()
     self:ShowPart(1)
 end
 
--- Beta notice and the one-time question about sharing
+-- Version notice and the one-time question about sharing
 
 StaticPopupDialogs.QUESTFARER_SHARE = {
-    text = "Questfarer is in beta. Do you want it to count your fights, kills and XP per level, so you can " ..
+    text = "Do you want Questfarer to count your fights, kills and XP per level, so you can " ..
         "share them later and help fix the route?\n\nNothing is sent by itself and no names are saved. " ..
         "You can change this in the settings (Data page) or with /qf share.",
     button1 = "Yes, collect",
@@ -446,13 +446,13 @@ QF:On("PLAYER_LOGIN", function(self)
             self.db.shareAsked = true
             StaticPopup_Show("QUESTFARER_SHARE")
         end
-        if self.db.betaNotice == self.version then return end
-        self.db.betaNotice = self.version
-        self:Print(("|cffff9933Beta %s|r: the route is new and not fully tested in game yet. Report problems, and " ..
-            "share your data if you like (/qf export)."):format(self.version))
+        if self.db.versionNotice == self.version then return end
+        self.db.versionNotice = self.version
+        self:Print(("|cffff9933Questfarer %s|r. Found a wrong step? Report it on Discord or GitHub (links on the " ..
+            "About page), most are fixed the same day."):format(self.version))
         if self.player and self.player.faction == "Horde" then
-            self:Print("|cffff9933The Horde guides are the newest|r: they have not been checked as closely as " ..
-                "the Alliance guides yet.")
+            self:Print("|cffff9933The Horde guides are in beta|r: fewer players have taken them all the way yet, " ..
+                "so your reports help the most.")
         end
     end)
 end)
