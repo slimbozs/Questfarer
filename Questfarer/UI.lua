@@ -365,7 +365,10 @@ end
 function UI:RefreshHeader(steps, idx)
     self.header.title:SetText(QF.Journal:Name())
     self.day:SetText("Day " .. QF.Journal:Day())
-    self.chapter:SetText(QF.guide and QF.guide.name or "")
+    local guide = QF.guide
+    -- Horde is still played less than Alliance
+    local beta = guide and guide.faction == "Horde" and " (beta)" or ""
+    self.chapter:SetText(guide and guide.name .. beta or "")
     local page = math.min(idx, #steps)
     self.page:SetText(#steps > 0 and ("%d / %d"):format(page, #steps) or "")
     self.progress:SetValue(#steps > 0 and (page - 1) / #steps or 0)

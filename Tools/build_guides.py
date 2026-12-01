@@ -666,9 +666,10 @@ class Compiler:
                 names = [m["name"] for m in mobs if m.get("name")]
                 if names:
                     r["targets"] = names[:AREA_TARGETS]
-                if not r.get("rare"):  # a drop from common mobs: show where they are
-                    pts = [p for n in as_list(it.get("npcDrops")) for p in self.d.points("npc", n)]
-                    self.pick_area(r, pts, r.get("map") or guide["map"])
+                drops = as_list(it.get("npcDrops"))
+                pts = [p for n in drops for p in self.d.points("npc", n)]
+                pts += [(RARE_SPAWNS[n][0], x, y) for n in drops if n in RARE_SPAWNS for x, y in RARE_SPAWNS[n][1]]
+                self.pick_area(r, pts, r.get("map") or guide["map"])
         if "complete" not in r:
             return
         qids = r["complete"] if isinstance(r["complete"], list) else [r["complete"]]
@@ -1117,6 +1118,12 @@ AREA_TARGETS = 3
 NPC_TIPS = {
     # Stitches walks the Duskwood road and kills the Night Watch (seen on Forever)
     888: "Watcher Dodds can be dead after Stitches comes down the road - wait for him to respawn.",
+}
+
+# rares that walk around while the DB has one spot for them (npc ID -> map, points)
+RARE_SPAWNS = {
+    2434: (1424, [(46.4, 53.6), (46.6, 59.0), (46.6, 62.6), (48.2, 56.2), (48.0, 60.8), (49.4, 52.2), (49.8, 57.2),
+                  (51.4, 62.0), (52.2, 51.4), (52.2, 56.0), (54.6, 57.4), (55.0, 54.4)]),  # Shadowy Assassin
 }
 
 

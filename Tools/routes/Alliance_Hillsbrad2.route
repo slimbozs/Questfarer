@@ -18,11 +18,9 @@ turnin   555
 level 32 @54.4,62.0 | Kill Daggerspine Shorehunter and Daggerspine Siren here until level 32 (the next quests need it).
 accept   564
 accept   565
-accept   505
 complete 565 @44.3,29.6
-complete 505, 564 @46.6,80.8,1416
+complete 564
 turnin   565
-turnin   505
 turnin   564
 
 # On to Desolace (the best zone from here)

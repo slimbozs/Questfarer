@@ -75,6 +75,7 @@ NEVER_PLAN = {338, 339, 340, 341, 342,
               1486,                 # Deviate Hides: open-world sources are all elite
               8263, 8264, 8265,     # Defiler care packages need Defilers reputation
               7791, 7793,           # Wool and Silk donations: not worth the detour
+              92432,                # An Alarming Request: the DB puts Modera's image in Southshore, it's by Dalaran
               7826, 7827, 7831, 7833, 7834, 7835,  # cloth donations: the DB has no count or source
               79624, 79677, 79678,  # Skonk's cooking quests: Season of Discovery, not confirmed on Forever
               96137,                # Ira's Dagger: Lost Stalkers are too rare to wait for
