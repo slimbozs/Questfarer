@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.2.0
 
 - The Alliance route from level 10 to 60 is rebuilt around fewer, longer zone visits: 50 guides instead of 95, with
   more of each zone's quests done while you are there. Some visits end with a short grind for the zone's next quests,
