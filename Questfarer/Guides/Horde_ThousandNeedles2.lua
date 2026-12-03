@@ -16,7 +16,7 @@ QF:RegisterGuide({
     steps = {
         { accept = 98070, title = "Stop the Screeching", npc = "Jandia", x = 46.2, y = 51.5, qlevel = 30 }, -- Horde_ThousandNeedles2.route:12
         { accept = 1150, title = "Test of Endurance", npc = "Dorn Plainstalker", x = 54, y = 41.5, qlevel = 30, pre = { 1149 } }, -- Horde_ThousandNeedles2.route:13
-        { level = 29, text = "Kill what is around here until level 29 (the next quests need it).", x = 26.9, y = 52.6, tip = "On the way you pass objectives of \"Stop the Screeching\" (Screeching Harpy, Screeching Roguefeather, Screeching Windcaller) - do them as you go." }, -- Horde_ThousandNeedles2.route:14
+        { level = 29, text = "Kill what is around here until level 29 (the next quests need it).", x = 26.9, y = 52.6, tip = "Rather not grind? A dungeon run with a group, like Shadowfang Keep or Blackfathom Deeps, gets you there too. On the way you pass objectives of \"Stop the Screeching\" (Screeching Harpy, Screeching Roguefeather, Screeching Windcaller) - do them as you go." }, -- Horde_ThousandNeedles2.route:14
         { accept = 4904, title = "Free at Last", npc = "Lakota Windsong", x = 38, y = 26.4, tip = "On the way you pass objectives of \"Stop the Screeching\" (Screeching Harpy, Screeching Roguefeather, Screeching Windcaller) - do them as you go.", qlevel = 29 }, -- Horde_ThousandNeedles2.route:15
         { complete = 4904, title = "Free at Last", text = "Escort Lakota Windsong from the Darkcloud Pinnacle..", x = 30.9, y = 37.1 }, -- Horde_ThousandNeedles2.route:16
         { accept = 4770, title = "Homeward Bound", npc = "Pao'ka Swiftmountain", x = 17.9, y = 40.6, qlevel = 29 }, -- Horde_ThousandNeedles2.route:17

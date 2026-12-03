@@ -34,7 +34,7 @@ QF:RegisterGuide({
         { turnin = 509, title = "Elixir of Agony", npc = "Apothecary Lydon", x = 61.4, y = 19.1 }, -- Horde_Hillsbrad2.route:30
         { complete = 539, title = "Battle of Hillsbrad", text = "Kill Foreman Bonds. Kill Hillsbrad Miner.", x = 29.8, y = 56.4, targets = { "Foreman Bonds", "Hillsbrad Miner" }, area = { 29.7, 56.5, 30.1, 56.5, 29.7, 55, 30.9, 58.1, 30, 54, 27.7, 57.7, 27, 58, 31.5, 52.4, 28.4, 51.9 } }, -- Horde_Hillsbrad2.route:31
         { turnin = 539, title = "Battle of Hillsbrad", npc = "High Executor Darthalia", x = 62.3, y = 20.4 }, -- Horde_Hillsbrad2.route:32
-        { level = 32, text = "Kill Cave Yeti and Ferocious Yeti here until level 32 (the next quests need it).", x = 47.4, y = 30.9 }, -- Horde_Hillsbrad2.route:33
+        { level = 32, text = "Kill Cave Yeti and Ferocious Yeti here until level 32 (the next quests need it).", x = 47.4, y = 30.9, tip = "Rather not grind? A dungeon run with a group, like Razorfen Kraul or Scarlet Monastery, gets you there too." }, -- Horde_Hillsbrad2.route:33
         { accept = 557, title = "Bracers of Binding", npc = "Keeper Bel'varil", x = 61.5, y = 20.9, qlevel = 33, pre = { 556 } }, -- Horde_Hillsbrad2.route:34
         { accept = 533, title = "Infiltration", npc = "Krusk", x = 63.2, y = 20.7, qlevel = 34, pre = { 498 } }, -- Horde_Hillsbrad2.route:35
         { accept = 553, title = "Helcular's Revenge", npc = "Novice Thaivand", x = 63.9, y = 19.7, qlevel = 33, pre = { 552 } }, -- Horde_Hillsbrad2.route:36

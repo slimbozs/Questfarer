@@ -33,7 +33,7 @@ QF:RegisterGuide({
         { complete = 1387, title = "Centaur Bounty", text = "Collect Centaur Ear (Kolkar Centaur, Kolkar Scout).", x = 67.3, y = 77.3, targets = { "Magram Necromancer", "Magram Guardian", "Gelkis Windchaser" }, area = { 67.2, 77, 67.6, 77.6, 68.6, 77.3, 66.4, 78.4, 67.5, 74.9, 64.9, 78, 70, 77.3, 67.8, 80, 66.4, 80.1, 68.5, 74.6 } }, -- Alliance_Desolace.route:29
         { turnin = 97284, title = "Vahlarriel's Vengeance", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8 }, -- Alliance_Desolace.route:30
         { turnin = 1387, title = "Centaur Bounty", npc = "Corporal Melkins", x = 66.7, y = 10.9 }, -- Alliance_Desolace.route:31
-        { level = 33, text = "Kill Hatefury Betrayer and Hatefury Hellcaller here until level 33 (the next quests need it).", x = 70.1, y = 15.6 }, -- Alliance_Desolace.route:32
+        { level = 33, text = "Kill Hatefury Betrayer and Hatefury Hellcaller here until level 33 (the next quests need it).", x = 70.1, y = 15.6, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_Desolace.route:32
         { accept = 1439, title = "Search for Tyranis", npc = "Dalinda Malem", x = 54.9, y = 26.1, qlevel = 33, pre = { 1438 } }, -- Alliance_Desolace.route:33
         { complete = 1439, title = "Search for Tyranis", text = "Collect Tyranis' Pendant (Tyranis Malem, Corrupt Tyranis Malem).", x = 53, y = 29.1, targets = { "Tyranis Malem" } }, -- Alliance_Desolace.route:34
         { turnin = 1439, title = "Search for Tyranis", npc = "Dalinda Malem", x = 54.9, y = 26.1 }, -- Alliance_Desolace.route:35

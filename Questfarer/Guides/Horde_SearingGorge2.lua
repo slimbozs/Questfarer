@@ -14,7 +14,7 @@ QF:RegisterGuide({
     map = 1427,
     next = "Horde 51 Azshara (part 2)",
     steps = {
-        { level = 51, text = "Kill Dark Iron Taskmaster and Magma Elemental here until level 51 (nothing beats grinding now).", x = 38, y = 31.9 }, -- Horde_SearingGorge2.route:12
+        { level = 51, text = "Kill Dark Iron Taskmaster and Magma Elemental here until level 51 (nothing beats grinding now).", x = 38, y = 31.9, tip = "Rather not grind? A dungeon run with a group, like Zul'Farrak or Maraudon, gets you there too." }, -- Horde_SearingGorge2.route:12
         { accept = 3441, title = "Divine Retribution", npc = "Kalaran Windblade", x = 39.1, y = 39, qlevel = 48 }, -- Horde_SearingGorge2.route:14
         { complete = 3441, title = "Divine Retribution", text = "Kill Kalaran Windblade.", x = 39.1, y = 39, targets = { "Kalaran Windblade" } }, -- Horde_SearingGorge2.route:15
         { turnin = 3441, title = "Divine Retribution", npc = "Kalaran Windblade", x = 39.1, y = 39 }, -- Horde_SearingGorge2.route:16

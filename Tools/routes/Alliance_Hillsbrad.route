@@ -8,7 +8,7 @@ file Alliance_Hillsbrad
 faction Alliance
 levels 29 31
 map 1424
-next Alliance 30-31 Stranglethorn Vale
+next Alliance 31 Wetlands (part 3)
 
 getfp Southshore @49.3,52.3 {npc=Darla Harris}
 
@@ -43,7 +43,7 @@ turnin   505
 fly Darkshire @49.3,52.3 {npc=Darla Harris}
 turnin   74
 accept   75
-complete 75 @85.7,69.5,1429
+complete 75 @85.7,69.5,1429 || The chest is upstairs in Marshal Haggard's house.
 turnin   75
 accept   78
 turnin   78
@@ -53,4 +53,4 @@ accept   80
 turnin   80
 accept   97
 turnin   97
-note Run to Stranglethorn Vale.
+fly Menethil Harbor @77.5,44.3,1431 {npc=Felicia Maline}

@@ -49,7 +49,7 @@ QF:RegisterGuide({
         { turnin = 306, title = "In Search of The Excavation Team", npc = "Tarrel Rockweaver", x = 11.5, y = 52.2 }, -- Alliance_Wetlands.route:45
         { turnin = 469, title = "Daily Delivery", npc = "James Halloran", x = 8.6, y = 55.7 }, -- Alliance_Wetlands.route:46
         { turnin = 98282, title = "Alchemical Hazards", npc = "Caitlin Grassman", x = 11.9, y = 58.8 }, -- Alliance_Wetlands.route:47
-        { level = 23, text = "Kill Young Wetlands Crocolisk and Wetlands Crocolisk here until level 23 (the next quests need it).", x = 14.6, y = 53.2 }, -- Alliance_Wetlands.route:48
+        { level = 23, text = "Kill Young Wetlands Crocolisk and Wetlands Crocolisk here until level 23 (the next quests need it).", x = 14.6, y = 53.2, tip = "Rather not grind? A dungeon run with a group, like the Deadmines, gets you there too." }, -- Alliance_Wetlands.route:48
         { accept = 470, title = "Digging Through the Ooze", npc = "Sida", x = 11.8, y = 58, qlevel = 24 }, -- Alliance_Wetlands.route:49
         { accept = 464, title = "War Banners", npc = "Captain Stoutfist", x = 9.9, y = 57.5, qlevel = 28 }, -- Alliance_Wetlands.route:50
         { accept = 98223, title = "Old Habits", npc = "Tattered Spellbook", x = 53.5, y = 54.6, tip = "On the way you pass objectives of \"War Banners\" (Dragonmaw War Banner) - do them as you go.", qlevel = 31 }, -- Alliance_Wetlands.route:51

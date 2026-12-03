@@ -93,7 +93,7 @@ QF:RegisterGuide({
         { accept = 896, title = "Miner's Fortune", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5, qlevel = 18 }, -- Undead_Barrens.route:89
         { turnin = 1492, title = "Wharfmaster Dizzywig", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5 }, -- Undead_Barrens.route:90
         { complete = { 5041, 872 }, titles = { "Supplies for the Crossroads", "The Disruption Ends" }, text = "Collect Crossroads' Supply Crates. Kill Razormane Geomancer. Kill Razormane Defender. Collect Kreenig Snarlsnout's Tusk (Kreenig Snarlsnout).", x = 59, y = 25.8, tip = "On the way you pass objectives of \"Raptor Horns\" (Intact Raptor Horn) - do them as you go.", targets = { "Razormane Geomancer", "Razormane Defender", "Kreenig Snarlsnout" }, area = { 59.3, 25.6, 59.4, 24.9, 57.5, 25.6, 59.2, 27.6, 57.3, 24.6 } }, -- Undead_Barrens.route:91
-        { level = 17, text = "Kill what is around here until level 17 (the next quests need it).", x = 59, y = 25.8 }, -- Undead_Barrens.route:92
+        { level = 17, text = "Kill what is around here until level 17 (the next quests need it).", x = 59, y = 25.8, tip = "Rather not grind? A dungeon run with a group, like Ragefire Chasm, gets you there too." }, -- Undead_Barrens.route:92
         { accept = 6541, title = "Report to Kadrak", npc = "Thork", x = 51.5, y = 30.9, qlevel = 19 }, -- Undead_Barrens.route:93
         { turnin = 872, title = "The Disruption Ends", npc = "Thork", x = 51.5, y = 30.9 }, -- Undead_Barrens.route:94
         { turnin = 5041, title = "Supplies for the Crossroads", npc = "Thork", x = 51.5, y = 30.9 }, -- Undead_Barrens.route:95
@@ -126,7 +126,7 @@ QF:RegisterGuide({
         { accept = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5, qlevel = 18 }, -- Undead_Barrens.route:122
         { complete = 858, title = "Ignition", text = "Collect Ignition Key (Supervisor Lugwizzle).", x = 56.3, y = 8.6, targets = { "Supervisor Lugwizzle" } }, -- Undead_Barrens.route:123
         { turnin = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5 }, -- Undead_Barrens.route:124
-        { level = 18, text = "Kill what is around here until level 18 (the next quests need it).", x = 56.3, y = 8.6 }, -- Undead_Barrens.route:125
+        { level = 18, text = "Kill what is around here until level 18 (the next quests need it).", x = 56.3, y = 8.6, tip = "Rather not grind? A dungeon run with a group, like Wailing Caverns, gets you there too." }, -- Undead_Barrens.route:125
         { complete = 865, title = "Raptor Horns", text = "Collect Intact Raptor Horn (Sunscale Scytheclaw, Ishamuhale).", x = 58.8, y = 7.4, targets = { "Sunscale Scytheclaw", "Ishamuhale", "Takk the Leaper" }, area = { 59.2, 7.4, 57.9, 8.2, 60.4, 8.8, 55.7, 5.8, 56.6, 4.3, 60.8, 12.7, 48.2, 11.3, 47.7, 12.9 } }, -- Undead_Barrens.route:126
         { complete = 896, title = "Miner's Fortune", text = "Collect Cats Eye Emerald (Venture Co. Enforcer, Venture Co. Overseer).", x = 60.8, y = 4, targets = { "Venture Co. Enforcer", "Venture Co. Overseer", "Boss Copperplug" }, area = { 60.8, 3.8, 60, 4.1, 61.1, 5.1 } }, -- Undead_Barrens.route:127
         { accept = 821, title = "Chen's Empty Keg", npc = "Brewmaster Drohn", x = 62.3, y = 38.4, qlevel = 15, pre = { 819 } }, -- Undead_Barrens.route:128
@@ -138,7 +138,7 @@ QF:RegisterGuide({
         { turnin = 875, title = "Harpy Lieutenants", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Undead_Barrens.route:134
         { complete = 1491, title = "Smart Drinks", text = "Collect Wailing Essence (Devouring Ectoplasm, Evolving Ectoplasm).", x = 47.8, y = 33.3, targets = { "Devouring Ectoplasm" }, area = { 47.6, 33, 48.2, 32.2, 46, 33.9 } }, -- Undead_Barrens.route:135
         { complete = 851, title = "Verog the Dervish", text = "Collect Verog's Head (Verog the Dervish).", x = 53.1, y = 41.7, targets = { "Verog the Dervish" } }, -- Undead_Barrens.route:136
-        { level = 19, text = "Kill what is around here until level 19 (the next quests need it).", x = 53.1, y = 41.7 }, -- Undead_Barrens.route:137
+        { level = 19, text = "Kill what is around here until level 19 (the next quests need it).", x = 53.1, y = 41.7, tip = "Rather not grind? A dungeon run with a group, like Wailing Caverns, gets you there too." }, -- Undead_Barrens.route:137
         { accept = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20 }, -- Undead_Barrens.route:138
         { accept = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20, pre = { 4921 } }, -- Undead_Barrens.route:139
         { accept = 876, title = "Serena Bloodfeather", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9, qlevel = 20, pre = { 875 } }, -- Undead_Barrens.route:140
@@ -167,7 +167,7 @@ QF:RegisterGuide({
         { accept = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21, pre = { 878 } }, -- Undead_Barrens.route:163
         { complete = 5052, title = "Blood Shards of Agamaggan", text = "Collect Blood Shard (Bristleback Hunter, Bristleback Water Seeker, Copper Vein, Tin Vein).", x = 44.9, y = 53.2, targets = { "Bristleback Hunter", "Oasis Snapjaw", "Bristleback Geomancer" }, area = { 44.9, 53.7, 45.1, 53.7, 44.5, 52.3, 45.2, 51.7, 45.1, 55.3, 43.5, 55.2, 47.7, 52.8, 43.2, 48.9, 50.7, 54.7, 43.5, 47.3 } }, -- Undead_Barrens.route:164
         { turnin = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Undead_Barrens.route:165
-        { level = 21, text = "Kill Thunderhead and Thunderhawk Cloudscraper here until level 21 (the shared route's next quests need it).", x = 44.1, y = 61.2 }, -- Undead_Barrens.route:168
+        { level = 21, text = "Kill Thunderhead and Thunderhawk Cloudscraper here until level 21 (the shared route's next quests need it).", x = 44.1, y = 61.2, tip = "Rather not grind? A dungeon run with a group, like Wailing Caverns, gets you there too." }, -- Undead_Barrens.route:168
         { hearth = "Crossroads" }, -- Undead_Barrens.route:171
         { note = "Run to Durotar." }, -- Undead_Barrens.route:172
         { getfp = "Orgrimmar", npc = "Doras", map = 1454, x = 45.1, y = 63.9 }, -- Undead_Barrens.route:173

@@ -15,24 +15,24 @@ QF:RegisterGuide({
     next = "Alliance 37-38 Desolace (part 2)",
     steps = {
         { accept = 97047, title = "The Cook in the Cage", npc = "Wendel Mathers", x = 44.3, y = 7.9, qlevel = 38 }, -- Alliance_STV3.route:13
-        { accept = 328, title = "The Hidden Key", npc = "Bookie Herod's Records", x = 43.7, y = 9.4, qlevel = 37, pre = { 200 } }, -- Alliance_STV3.route:14
+        { accept = 328, title = "The Hidden Key", npc = "Bookie Herod's Records", x = 43.7, y = 9.4, qlevel = 37, pre = { 200 }, optional = { 328 } }, -- Alliance_STV3.route:14
         { accept = 574, title = "Special Forces", npc = "Sergeant Yohwa", x = 38, y = 3.3, qlevel = 38, preall = { 203, 204 } }, -- Alliance_STV3.route:15
         { accept = 192, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, qlevel = 38, pre = { 191 } }, -- Alliance_STV3.route:16
         { accept = 188, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6, qlevel = 37, pre = { 187 } }, -- Alliance_STV3.route:17
         { complete = 188, title = "Tiger Mastery", text = "Collect Paw of Sin'Dall (Sin'Dall).", x = 31.8, y = 16.4, targets = { "Sin'Dall" } }, -- Alliance_STV3.route:18
         { turnin = 188, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6 }, -- Alliance_STV3.route:19
         { complete = { 574, 97047 }, titles = { "Special Forces", "The Cook in the Cage" }, text = "Kill Kurzen Commando. Kill Kurzen Headshrinker. Collect Compound Cage Key (Colonel Kurzen, Kurzen Elite). Collect Kurzen Fighter's Uniform (Kurzen Supply Crate).", x = 47.7, y = 6.9, targets = { "Kurzen Commando", "Kurzen Headshrinker", "Kurzen Elite" }, area = { 47.7, 6.9, 47.4, 6.6, 47.3, 7.6, 47.7, 7.8, 48.8, 4.5, 44.4, 8 } }, -- Alliance_STV3.route:20
-        { turnin = 328, title = "The Hidden Key", npc = "Bookie Herod's Strongbox", x = 49.6, y = 7.6 }, -- Alliance_STV3.route:21
-        { accept = 329, title = "The Spy Revealed!", npc = "Bookie Herod's Strongbox", x = 49.6, y = 7.6, qlevel = 37, pre = { 328 } }, -- Alliance_STV3.route:22
+        { turnin = 328, title = "The Hidden Key", npc = "Bookie Herod's Strongbox", x = 49.6, y = 7.6, optional = { 328 } }, -- Alliance_STV3.route:21
+        { accept = 329, title = "The Spy Revealed!", npc = "Bookie Herod's Strongbox", x = 49.6, y = 7.6, qlevel = 37, pre = { 328 }, optional = { 329 } }, -- Alliance_STV3.route:22
         { turnin = 97047, title = "The Cook in the Cage", npc = "Wendel Mathers", x = 44.3, y = 7.9 }, -- Alliance_STV3.route:23
         { accept = 97048, title = "Returning to Port", npc = "Wendel Mathers", x = 44.3, y = 7.9, qlevel = 38, pre = { 97047 } }, -- Alliance_STV3.route:24
-        { turnin = 329, title = "The Spy Revealed!", npc = "Lieutenant Doren", x = 38, y = 3 }, -- Alliance_STV3.route:25
+        { turnin = 329, title = "The Spy Revealed!", npc = "Lieutenant Doren", x = 38, y = 3, optional = { 329 } }, -- Alliance_STV3.route:25
         { accept = 93443, title = "Lost Shipping Crate", npc = "Lost Shipping Crate", x = 38, y = 3, qlevel = 36 }, -- Alliance_STV3.route:26
         { turnin = 574, title = "Special Forces", npc = "Lieutenant Doren", x = 38, y = 3 }, -- Alliance_STV3.route:27
-        { accept = 330, title = "Patrol Schedules", npc = "Lieutenant Doren", x = 38, y = 3, qlevel = 37, pre = { 329 } }, -- Alliance_STV3.route:28
-        { turnin = 330, title = "Patrol Schedules", npc = "Corporal Sethman", x = 37.7, y = 3.4 }, -- Alliance_STV3.route:29
-        { accept = 331, title = "Report to Doren", npc = "Corporal Sethman", x = 37.7, y = 3.4, qlevel = 37, pre = { 330 } }, -- Alliance_STV3.route:30
-        { turnin = 331, title = "Report to Doren", npc = "Lieutenant Doren", x = 38, y = 3 }, -- Alliance_STV3.route:31
+        { accept = 330, title = "Patrol Schedules", npc = "Lieutenant Doren", x = 38, y = 3, qlevel = 37, pre = { 329 }, optional = { 330 } }, -- Alliance_STV3.route:28
+        { turnin = 330, title = "Patrol Schedules", npc = "Corporal Sethman", x = 37.7, y = 3.4, optional = { 330 } }, -- Alliance_STV3.route:29
+        { accept = 331, title = "Report to Doren", npc = "Corporal Sethman", x = 37.7, y = 3.4, qlevel = 37, pre = { 330 }, optional = { 331 } }, -- Alliance_STV3.route:30
+        { turnin = 331, title = "Report to Doren", npc = "Lieutenant Doren", x = 38, y = 3, optional = { 331 } }, -- Alliance_STV3.route:31
         { complete = 192, title = "Panther Mastery", text = "Kill Shadowmaw Panther.", x = 49, y = 22.6, targets = { "Shadowmaw Panther" }, area = { 48.7, 22.2, 49.3, 23.2, 50.2, 23, 50.3, 21.8, 47.2, 23.1, 49.7, 25.5, 45.5, 25.3, 48, 27.8, 47, 27.7, 40.3, 31.7 } }, -- Alliance_STV3.route:32
         { turnin = 192, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6 }, -- Alliance_STV3.route:33
         { accept = 601, title = "Water Elementals", npc = "Baron Revilgaz", x = 27.2, y = 76.9, qlevel = 37, pre = { 578 } }, -- Alliance_STV3.route:34

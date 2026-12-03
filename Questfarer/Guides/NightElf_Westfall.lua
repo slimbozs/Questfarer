@@ -60,7 +60,7 @@ QF:RegisterGuide({
         { turnin = 139, title = "Captain Sander's Hidden Treasure", npc = "Old Jug", x = 40.6, y = 17 }, -- NightElf_Westfall.route:56
         { accept = 140, title = "Captain Sander's Hidden Treasure", npc = "Old Jug", x = 40.6, y = 17, qlevel = 16, pre = { 139 } }, -- NightElf_Westfall.route:57
         { turnin = 140, title = "Captain Sander's Hidden Treasure", npc = "Locked Chest", x = 26, y = 16.9 }, -- NightElf_Westfall.route:58
-        { level = 21, text = "Kill Murloc Hunter and Greater Fleshripper here until level 21 (the shared route's next quests need it).", x = 27.8, y = 38 }, -- NightElf_Westfall.route:61
+        { level = 21, text = "Kill Murloc Hunter and Greater Fleshripper here until level 21 (the shared route's next quests need it).", x = 27.8, y = 38, tip = "Rather not grind? A dungeon run with a group, like the Deadmines, gets you there too." }, -- NightElf_Westfall.route:61
         { hearth = "Sentinel Hill" }, -- NightElf_Westfall.route:64
         { fly = "Thelsamar", npc = "Thor", x = 56.5, y = 52.6 }, -- NightElf_Westfall.route:65
         { note = "Run to Wetlands." }, -- NightElf_Westfall.route:66

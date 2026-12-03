@@ -28,7 +28,7 @@ QF:RegisterGuide({
         { complete = 7728, title = "STOLEN: Smithing Tuyere and Lookout's Spyglass", text = "Collect Smithing Tuyere (Dark Iron Steamsmith). Collect Lookout's Spyglass (Dark Iron Lookout).", x = 39.1, y = 49.7, targets = { "Dark Iron Steamsmith", "Dark Iron Lookout" }, area = { 37.7, 49.6, 40.6, 49.5, 38.1, 51.4, 43, 51.7, 33.7, 51.9, 33.2, 53.5, 32.5, 54.9, 32.6, 55.5, 37.1, 60.8, 49.8, 56 } }, -- Alliance_SearingGorge.route:23
         { turnin = 7728, title = "STOLEN: Smithing Tuyere and Lookout's Spyglass", npc = "Taskmaster Scrange", x = 39, y = 27.5 }, -- Alliance_SearingGorge.route:24
         { turnin = 7729, title = "JOB OPPORTUNITY: Culling the Competition", npc = "Taskmaster Scrange", x = 39, y = 27.5 }, -- Alliance_SearingGorge.route:25
-        { level = 47, text = "Kill Dark Iron Kidnapper and Dark Iron Geologist here until level 47 (the next quests need it).", x = 69.8, y = 32.1 }, -- Alliance_SearingGorge.route:26
+        { level = 47, text = "Kill Dark Iron Kidnapper and Dark Iron Geologist here until level 47 (the next quests need it).", x = 69.8, y = 32.1, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_SearingGorge.route:26
         { accept = 7723, title = "Curse These Fat Fingers", npc = "Hansel Heavyhands", x = 38.6, y = 27.8, qlevel = 49 }, -- Alliance_SearingGorge.route:27
         { accept = 7724, title = "Fiery Menace!", npc = "Hansel Heavyhands", x = 38.6, y = 27.8, qlevel = 49 }, -- Alliance_SearingGorge.route:28
         { accept = 3441, title = "Divine Retribution", npc = "Kalaran Windblade", x = 39.1, y = 39, qlevel = 48 }, -- Alliance_SearingGorge.route:29

@@ -24,9 +24,12 @@ QF:RegisterGuide({
         { turnin = 202, title = "Colonel Kurzen", npc = "Lieutenant Doren", x = 38, y = 3, optional = { 202 } }, -- Alliance_STV7.route:20
         { complete = 193, title = "Panther Mastery", text = "Collect Fang of Bhag'thera (Bhag'thera).", x = 49.5, y = 23.6, optional = { 193 }, elite = true, targets = { "Bhag'thera" }, area = { 49.6, 23.4, 50.6, 23.6, 49, 20.6, 48.8, 19.4, 47.6, 28.2, 47.2, 28.4 } }, -- Alliance_STV7.route:21
         { turnin = 193, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, optional = { 193 } }, -- Alliance_STV7.route:22
-        { note = "Run to Duskwood." }, -- Alliance_STV7.route:25
-        { fly = "Menethil Harbor", npc = "Felicia Maline", map = 1431, x = 77.5, y = 44.3 }, -- Alliance_STV7.route:26
-        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_STV7.route:27
-        { fly = "Thalanaar", npc = "Baldruc", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_STV7.route:28
+        { accept = 338, title = "The Green Hills of Stranglethorn", npc = "Barnil Stonepot", x = 35.7, y = 10.5, tip = "Needs 15 Green Hills of Stranglethorn pages: 1, 4, 6, 8, 10, 11, 14, 16, 18, 20, 21, 24, 25, 26 and 27. Mobs all over Stranglethorn drop them, and you may find them on the auction house. Don't have them? Click Onward, the quest is left out.", qlevel = 40, pre = { 583 }, optional = { 338 } }, -- Alliance_STV7.route:23
+        { complete = 338, title = "The Green Hills of Stranglethorn", text = "Hand in the pages of Chapter I to IV to Barnil Stonepot.", x = 35.7, y = 10.5, optional = { 338 } }, -- Alliance_STV7.route:24
+        { turnin = 338, title = "The Green Hills of Stranglethorn", npc = "Barnil Stonepot", x = 35.7, y = 10.5, optional = { 338 } }, -- Alliance_STV7.route:25
+        { note = "Run to Duskwood." }, -- Alliance_STV7.route:28
+        { fly = "Menethil Harbor", npc = "Felicia Maline", map = 1431, x = 77.5, y = 44.3 }, -- Alliance_STV7.route:29
+        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_STV7.route:30
+        { fly = "Thalanaar", npc = "Baldruc", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_STV7.route:31
     },
 })

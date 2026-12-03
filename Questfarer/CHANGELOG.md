@@ -1,5 +1,22 @@
 # Changelog
 
+## Unreleased
+
+- The guide no longer passes over a quest you have, or one its giver offers right after you hand in the one before.
+  It could jump past several steps of a chain like The Legend of Stalvan.
+- The Legend of Stalvan: the card tells you Marshal Haggard's Chest is upstairs.
+- Stranglethorn Vale starts at level 33 instead of 30: the first visit is now part of the 33-35 guide, where the
+  boat takes you to Booty Bay. After Hillsbrad Foothills the guide flies you on to Menethil Harbor.
+- Jungle Secrets (Stranglethorn Vale) is optional: Private Thorsen only offers it after you save him from an
+  ambush on his patrol, and the card now says so.
+- Stranglethorn Vale (part 7) has The Green Hills of Stranglethorn as an optional quest, for those who have
+  the pages.
+- Reduce, Reuse, Reconcile (Stranglethorn Vale) is out of the route. Its giver stands among elite ogres far above
+  your level.
+- Grind steps suggest a dungeon that fits your level, for when you'd rather run one with a group.
+- If an update removes the guide you were in, Questfarer finds your place again instead of jumping to the same step
+  number in another guide.
+
 ## 1.0.0
 
 - Questfarer is out of beta. The Horde guides stay in beta for now and say "(beta)" in the guide window, since

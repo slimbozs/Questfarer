@@ -103,7 +103,7 @@ QF:RegisterGuide({
         { accept = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5, qlevel = 18 }, -- Tauren_Barrens.route:99
         { accept = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18 }, -- Tauren_Barrens.route:100
         { accept = 851, title = "Verog the Dervish", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 18, pre = { 850 } }, -- Tauren_Barrens.route:101
-        { level = 17, text = "Kill what is around here until level 17 (the next quests need it).", x = 51.5, y = 30.3 }, -- Tauren_Barrens.route:102
+        { level = 17, text = "Kill what is around here until level 17 (the next quests need it).", x = 51.5, y = 30.3, tip = "Rather not grind? A dungeon run with a group, like Ragefire Chasm, gets you there too." }, -- Tauren_Barrens.route:102
         { accept = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6, qlevel = 22 }, -- Tauren_Barrens.route:103
         { accept = 6541, title = "Report to Kadrak", npc = "Thork", x = 51.5, y = 30.9, qlevel = 19 }, -- Tauren_Barrens.route:104
         { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Tauren_Barrens.route:105
@@ -132,7 +132,7 @@ QF:RegisterGuide({
         { complete = { 858, 3922 }, titles = { "Ignition", "Nugget Slugs" }, text = "Collect Ignition Key (Supervisor Lugwizzle). Collect Nugget Slug (Tool Bucket).", x = 56.3, y = 8.3, tip = "Elite nearby, well above you: Taskmaster Fizzule (30). Keep an eye out.", targets = { "Supervisor Lugwizzle" }, area = { 56.4, 8.1, 56.3, 7.2 } }, -- Tauren_Barrens.route:128
         { turnin = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5 }, -- Tauren_Barrens.route:129
         { complete = 896, title = "Miner's Fortune", text = "Collect Cats Eye Emerald (Venture Co. Enforcer, Venture Co. Overseer).", x = 60.8, y = 4, targets = { "Venture Co. Enforcer", "Venture Co. Overseer", "Boss Copperplug" }, area = { 60.8, 3.8, 60, 4.1, 61.1, 5.1 } }, -- Tauren_Barrens.route:130
-        { level = 18, text = "Kill what is around here until level 18 (the next quests need it).", x = 60.8, y = 4 }, -- Tauren_Barrens.route:131
+        { level = 18, text = "Kill what is around here until level 18 (the next quests need it).", x = 60.8, y = 4, tip = "Rather not grind? A dungeon run with a group, like Wailing Caverns, gets you there too." }, -- Tauren_Barrens.route:131
         { turnin = 3922, title = "Nugget Slugs", npc = "Wenikee Boltbucket", x = 49, y = 11.2 }, -- Tauren_Barrens.route:132
         { accept = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 19, pre = { 851 } }, -- Tauren_Barrens.route:133
         { turnin = 875, title = "Harpy Lieutenants", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Tauren_Barrens.route:134
@@ -149,7 +149,7 @@ QF:RegisterGuide({
         { turnin = 821, title = "Chen's Empty Keg", npc = "Brewmaster Drohn", x = 62.3, y = 38.4 }, -- Tauren_Barrens.route:145
         { complete = 868, title = "Egg Hunt", text = "Collect Silithid Egg (Silithid Mound).", x = 47.1, y = 70.9, items = { 5059 }, area = { 47.3, 70.4, 47.8, 70.9, 47.5, 69.8, 48.6, 69.8, 44.9, 69.4, 44.2, 71.5 } }, -- Tauren_Barrens.route:146
         { turnin = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6 }, -- Tauren_Barrens.route:147
-        { level = 19, text = "Kill Savannah Prowler and Sunscale Screecher here until level 19 (the next quests need it).", x = 44.8, y = 33.4 }, -- Tauren_Barrens.route:148
+        { level = 19, text = "Kill Savannah Prowler and Sunscale Screecher here until level 19 (the next quests need it).", x = 44.8, y = 33.4, tip = "Rather not grind? A dungeon run with a group, like Wailing Caverns, gets you there too." }, -- Tauren_Barrens.route:148
         { accept = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20 }, -- Tauren_Barrens.route:149
         { accept = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20, pre = { 4921 } }, -- Tauren_Barrens.route:150
         { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Tauren_Barrens.route:151
@@ -165,7 +165,7 @@ QF:RegisterGuide({
         { accept = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21, pre = { 878 } }, -- Tauren_Barrens.route:161
         { complete = 5052, title = "Blood Shards of Agamaggan", text = "Collect Blood Shard (Bristleback Hunter, Bristleback Water Seeker, Copper Vein, Tin Vein).", x = 44.9, y = 53.2, targets = { "Bristleback Hunter", "Oasis Snapjaw", "Bristleback Geomancer" }, area = { 44.9, 53.7, 45.1, 53.7, 44.5, 52.3, 45.2, 51.7, 45.1, 55.3, 43.5, 55.2, 47.7, 52.8, 43.2, 48.9, 50.7, 54.7, 43.5, 47.3 } }, -- Tauren_Barrens.route:162
         { turnin = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Tauren_Barrens.route:163
-        { level = 21, text = "Kill Thunderhead and Thunderhawk Cloudscraper here until level 21 (the shared route's next quests need it).", x = 44.1, y = 61.2 }, -- Tauren_Barrens.route:166
+        { level = 21, text = "Kill Thunderhead and Thunderhawk Cloudscraper here until level 21 (the shared route's next quests need it).", x = 44.1, y = 61.2, tip = "Rather not grind? A dungeon run with a group, like Wailing Caverns, gets you there too." }, -- Tauren_Barrens.route:166
         { hearth = "Crossroads" }, -- Tauren_Barrens.route:169
         { note = "Run to Durotar." }, -- Tauren_Barrens.route:170
         { getfp = "Orgrimmar", npc = "Doras", map = 1454, x = 45.1, y = 63.9 }, -- Tauren_Barrens.route:171

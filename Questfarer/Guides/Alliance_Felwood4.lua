@@ -14,7 +14,7 @@ QF:RegisterGuide({
     map = 1448,
     next = "Alliance 53 Un'Goro Crater (part 4)",
     steps = {
-        { level = 53, text = "Kill Deadwood Warrior and Deadwood Gardener here until level 53 (nothing beats grinding now).", x = 49.7, y = 88.2 }, -- Alliance_Felwood4.route:12
+        { level = 53, text = "Kill Deadwood Warrior and Deadwood Gardener here until level 53 (nothing beats grinding now).", x = 49.7, y = 88.2, tip = "Rather not grind? A dungeon run with a group, like Zul'Farrak or Maraudon, gets you there too." }, -- Alliance_Felwood4.route:12
         { accept = 86577, title = "A Sampling of Putrescence", npc = "Kelek Skykeeper", x = 51.1, y = 81.8, qlevel = 55 }, -- Alliance_Felwood4.route:14
         { accept = 4906, title = "Further Corruption", npc = "Eridan Bluewind", x = 51.4, y = 81.5, qlevel = 54, pre = { 4421 } }, -- Alliance_Felwood4.route:15
         { accept = 5249, title = "To Winterspring!", npc = "Ivy Leafrunner", x = 51, y = 81.6, qlevel = 56 }, -- Alliance_Felwood4.route:16

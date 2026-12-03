@@ -15,7 +15,7 @@ QF:RegisterGuide({
     next = "Alliance 54 Western Plaguelands (part 3)",
     steps = {
         { sethearth = "Mount Hyjal", npc = "Caitir Flinthew", x = 15.7, y = 50.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Hyjal.route:13
-        { level = 54, text = "Kill Tainted Hyjal Owls until level 54 (the next quests need it).", x = 75, y = 72 }, -- Alliance_Hyjal.route:15
+        { level = 54, text = "Kill Tainted Hyjal Owls until level 54 (the next quests need it).", x = 75, y = 72, tip = "Rather not grind? A dungeon run with a group, like Maraudon or the Sunken Temple, gets you there too." }, -- Alliance_Hyjal.route:15
         { accept = 96833, title = "Venom Maws", npc = "Quintus Wainworth", x = 79.8, y = 70.7, qlevel = 56 }, -- Alliance_Hyjal.route:17
         { accept = 94479, title = "One Person's Trash", npc = "Loose Cog", x = 75.3, y = 77.4, qlevel = 56 }, -- Alliance_Hyjal.route:18
         { turnin = 94479, title = "One Person's Trash", npc = "Ketharas", x = 73.3, y = 81.9 }, -- Alliance_Hyjal.route:19

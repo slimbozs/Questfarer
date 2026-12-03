@@ -12,7 +12,7 @@ QF:RegisterGuide({
     minLevel = 29,
     maxLevel = 31,
     map = 1424,
-    next = "Alliance 30-31 Stranglethorn Vale",
+    next = "Alliance 31 Wetlands (part 3)",
     steps = {
         { getfp = "Southshore", npc = "Darla Harris", x = 49.3, y = 52.3 }, -- Alliance_Hillsbrad.route:13
         { accept = 98071, title = "Brewer's Trade", npc = "Brewmeister Bilger", x = 52.1, y = 58.7, qlevel = 27 }, -- Alliance_Hillsbrad.route:15
@@ -44,7 +44,7 @@ QF:RegisterGuide({
         { fly = "Darkshire", npc = "Darla Harris", x = 49.3, y = 52.3 }, -- Alliance_Hillsbrad.route:43
         { turnin = 74, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4 }, -- Alliance_Hillsbrad.route:44
         { accept = 75, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4, qlevel = 28, pre = { 74 } }, -- Alliance_Hillsbrad.route:45
-        { complete = 75, title = "The Legend of Stalvan", text = "Collect A Faded Journal Page (Marshal Haggard's Chest).", map = 1429, x = 85.7, y = 69.5 }, -- Alliance_Hillsbrad.route:46
+        { complete = 75, title = "The Legend of Stalvan", text = "Collect A Faded Journal Page (Marshal Haggard's Chest).", map = 1429, x = 85.7, y = 69.5, tip = "The chest is upstairs in Marshal Haggard's house." }, -- Alliance_Hillsbrad.route:46
         { turnin = 75, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4 }, -- Alliance_Hillsbrad.route:47
         { accept = 78, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4, qlevel = 28, pre = { 75 } }, -- Alliance_Hillsbrad.route:48
         { turnin = 78, title = "The Legend of Stalvan", npc = "Tavernkeep Smitts", map = 1431, x = 73.8, y = 44.5 }, -- Alliance_Hillsbrad.route:49
@@ -54,6 +54,6 @@ QF:RegisterGuide({
         { turnin = 80, title = "The Legend of Stalvan", npc = "Clerk Daltry", map = 1431, x = 72.5, y = 46.9 }, -- Alliance_Hillsbrad.route:53
         { accept = 97, title = "The Legend of Stalvan", npc = "Clerk Daltry", map = 1431, x = 72.5, y = 46.9, qlevel = 28, pre = { 80 } }, -- Alliance_Hillsbrad.route:54
         { turnin = 97, title = "The Legend of Stalvan", npc = "Commander Althea Ebonlocke", map = 1431, x = 73.5, y = 46.8 }, -- Alliance_Hillsbrad.route:55
-        { note = "Run to Stranglethorn Vale." }, -- Alliance_Hillsbrad.route:56
+        { fly = "Menethil Harbor", npc = "Felicia Maline", map = 1431, x = 77.5, y = 44.3 }, -- Alliance_Hillsbrad.route:56
     },
 })

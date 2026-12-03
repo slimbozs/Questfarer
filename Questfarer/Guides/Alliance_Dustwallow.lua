@@ -56,7 +56,7 @@ QF:RegisterGuide({
         { accept = 1287, title = "The Deserters", npc = "Balos Jacken", x = 36.1, y = 54.3, qlevel = 38, pre = { 1286 } }, -- Alliance_Dustwallow.route:52
         { turnin = 1177, title = "Hungry!", npc = "Mudcrush Durtfeet", x = 35.1, y = 38.3 }, -- Alliance_Dustwallow.route:53
         { turnin = 1287, title = "The Deserters", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:54
-        { level = 36, text = "Kill Mirefin Puddlejumper and Mirefin Murloc here until level 36 (the next quests need it).", x = 60, y = 21.6 }, -- Alliance_Dustwallow.route:55
+        { level = 36, text = "Kill Mirefin Puddlejumper and Mirefin Murloc here until level 36 (the next quests need it).", x = 60, y = 21.6, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_Dustwallow.route:55
         { accept = 1204, title = "Mudrock Soup and Bugs", npc = "Morgan Stern", x = 66.3, y = 45.5, qlevel = 38 }, -- Alliance_Dustwallow.route:56
         { complete = 1204, title = "Mudrock Soup and Bugs", text = "Collect Forked Mudrock Tongue (Mudrock Tortoise, Mudrock Spikeshell).", x = 59.8, y = 53.3, area = { 59.4, 53.2, 60.4, 53.6, 60, 52.2, 59.4, 52.2, 59.8, 55, 61.4, 55.2, 57.4, 51.6, 59.4, 49.8, 60.6, 57.6, 57.4, 49.6 } }, -- Alliance_Dustwallow.route:57
         { turnin = 1204, title = "Mudrock Soup and Bugs", npc = "Morgan Stern", x = 66.3, y = 45.5 }, -- Alliance_Dustwallow.route:58

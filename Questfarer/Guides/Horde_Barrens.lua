@@ -64,7 +64,7 @@ QF:RegisterGuide({
         { turnin = 884, title = "Owatanka", npc = "Jorn Skyseer", x = 44.9, y = 59.1 }, -- Horde_Barrens.route:60
         { turnin = 897, title = "The Harvester", npc = "Jorn Skyseer", x = 44.9, y = 59.1, optional = { 897 } }, -- Horde_Barrens.route:61
         { complete = 848, title = "Fungal Spores", text = "Collect Fungal Spores (Laden Mushroom).", x = 47.9, y = 36.4, tip = "Elite nearby, well above you: Boahn (20). Keep an eye out.", area = { 47.4, 37.5, 46.4, 37.5, 47.6, 39.6, 48.2, 40.3, 46.9, 40.4, 55.3, 40.4, 53.4, 43.4, 55.2, 42.5, 44.6, 25.6, 43.9, 24.4 } }, -- Horde_Barrens.route:62
-        { level = 17, text = "Kill what is around here until level 17 (the next quests need it).", x = 47.9, y = 36.4 }, -- Horde_Barrens.route:63
+        { level = 17, text = "Kill what is around here until level 17 (the next quests need it).", x = 47.9, y = 36.4, tip = "Rather not grind? A dungeon run with a group, like Ragefire Chasm, gets you there too." }, -- Horde_Barrens.route:63
         { accept = 6541, title = "Report to Kadrak", npc = "Thork", x = 51.5, y = 30.9, qlevel = 19 }, -- Horde_Barrens.route:64
         { turnin = 848, title = "Fungal Spores", npc = "Apothecary Helbrim", x = 51.4, y = 30.1 }, -- Horde_Barrens.route:65
         { accept = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6, qlevel = 22 }, -- Horde_Barrens.route:66
@@ -144,7 +144,7 @@ QF:RegisterGuide({
         { turnin = 902, title = "Samophlange", npc = "Sputtervalve", x = 63, y = 37.2 }, -- Horde_Barrens.route:140
         { turnin = 896, title = "Miner's Fortune", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5 }, -- Horde_Barrens.route:141
         { complete = { 891, 95774 }, titles = { "The Guns of Northwatch", "Her Name Is Olgra" }, text = "Kill Captain Fairmount. Kill Cannoneer Whessan. Kill Cannoneer Smythe. Collect Theramore Medal (Theramore Marine, Theramore Preserver). Collect Olgra's Adornments (Razormane Raider).", x = 61.3, y = 54.5, spots = { { 61.7, 54.6 }, { 49.9, 51.9 } }, targets = { "Captain Fairmount", "Cannoneer Whessan", "Cannoneer Smythe" }, area = { 61.6, 54.8, 61.6, 55.1, 61.9, 52.4, 62.5, 52.6, 62.8, 56.5, 53.4, 51.3, 52.1, 54, 53.1, 49.9, 52.4, 50.2, 50.9, 55.8 } }, -- Horde_Barrens.route:142
-        { level = 20, text = "Kill what is around here until level 20 (the next quests need it).", x = 61.3, y = 54.5 }, -- Horde_Barrens.route:143
+        { level = 20, text = "Kill what is around here until level 20 (the next quests need it).", x = 61.3, y = 54.5, tip = "Rather not grind? A dungeon run with a group, like Wailing Caverns, gets you there too." }, -- Horde_Barrens.route:143
         { turnin = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39 }, -- Horde_Barrens.route:144
         { accept = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21 }, -- Horde_Barrens.route:145
         { complete = { 878, 899 }, titles = { "Tribes at War", "Consumed by Hatred" }, text = "Kill Bristleback Water Seeker. Kill Bristleback Thornweaver. Kill Bristleback Geomancer. Collect Bristleback Quilboar Tusk (Bristleback Hunter, Bristleback Water Seeker).", x = 44, y = 50.9, targets = { "Bristleback Water Seeker", "Bristleback Thornweaver", "Bristleback Geomancer" }, area = { 44, 51.3, 45, 51.3, 43.3, 52.5, 43.2, 48.9, 45.1, 53.7, 43.5, 47.3, 47.7, 52.8, 43.5, 55.2, 42.5, 46.7, 45.1, 55.3 } }, -- Horde_Barrens.route:146

@@ -43,7 +43,7 @@ QF:RegisterGuide({
         { complete = 3883, title = "Alien Ecology", text = "Collect Hive Wall Sample (Gorishi Hive Hatchery).", x = 48.7, y = 85.3, tip = "Use the Scraping Vial to collect a Hive Wall Sample from one of the Gorishi hive hatcheries in Un'Goro Crater.", items = { 11132 } }, -- Horde_UnGoro.route:38
         { turnin = 3883, title = "Alien Ecology", npc = "Hol'anyee Marshal", x = 43.9, y = 7.2 }, -- Horde_UnGoro.route:39
         { turnin = 4287, title = "The Eastern Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Horde_UnGoro.route:40
-        { level = 49, text = "Kill Muculent Ooze and Young Diemetradon here until level 49 (the next quests need it).", x = 69, y = 26.4 }, -- Horde_UnGoro.route:41
+        { level = 49, text = "Kill Muculent Ooze and Young Diemetradon here until level 49 (the next quests need it).", x = 69, y = 26.4, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Horde_UnGoro.route:41
         { accept = 4244, title = "Chasing A-Me 01", npc = "A-Me 01", x = 67.7, y = 16.8, qlevel = 53, pre = { 4243 } }, -- Horde_UnGoro.route:42
         { accept = 3882, title = "Roll the Bones", npc = "Spark Nilminer", x = 43.5, y = 7.4, qlevel = 51 }, -- Horde_UnGoro.route:43
         { accept = 4503, title = "Shizzle's Flyer", npc = "Shizzle", x = 44.2, y = 11.6, qlevel = 51 }, -- Horde_UnGoro.route:44

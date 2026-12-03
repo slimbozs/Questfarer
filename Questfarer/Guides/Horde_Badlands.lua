@@ -22,7 +22,7 @@ QF:RegisterGuide({
         { complete = 2418, title = "Power Stones", text = "Collect Dentrium Power Stone (Shadowforge Surveyor, Shadowforge Ruffian). Collect An'Alleum Power Stone (Shadowforge Surveyor, Shadowforge Ruffian).", x = 46.6, y = 11.2, targets = { "Shadowforge Digger", "Shadowforge Surveyor", "Shadowforge Ruffian" }, area = { 46.6, 11, 46.4, 12.6, 48, 10.8, 47.4, 9.8, 47.6, 12.6, 44.8, 11.2, 47.8, 9.6, 44.6, 9.6, 50.2, 11.8, 50, 9.8 } }, -- Horde_Badlands.route:17
         { turnin = 2418, title = "Power Stones", npc = "Rigglefuzz", x = 42.4, y = 52.9 }, -- Horde_Badlands.route:18
         { turnin = 709, title = "Solution to Doom", npc = "Theldurin the Lost", x = 51.4, y = 76.9 }, -- Horde_Badlands.route:19
-        { level = 35, text = "Kill Crag Coyote here until level 35 (the next quests need it).", x = 53.2, y = 52 }, -- Horde_Badlands.route:20
+        { level = 35, text = "Kill Crag Coyote here until level 35 (the next quests need it).", x = 53.2, y = 52, tip = "Rather not grind? A dungeon run with a group, like Razorfen Kraul or Scarlet Monastery, gets you there too." }, -- Horde_Badlands.route:20
         { accept = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9, qlevel = 37 }, -- Horde_Badlands.route:21
         { getfp = "Kargath", npc = "Gorrik", x = 4, y = 44.8, tip = "On the way you pass objectives of \"Study of the Elements: Rock\" (Small Stone Shard) - do them as you go." }, -- Horde_Badlands.route:22
         { accept = 1420, title = "Report to Helgrum", npc = "Neeka Bloodscar", x = 6.5, y = 47.2, qlevel = 40 }, -- Horde_Badlands.route:23

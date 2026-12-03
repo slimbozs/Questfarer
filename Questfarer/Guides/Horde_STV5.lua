@@ -45,7 +45,7 @@ QF:RegisterGuide({
         { turnin = 587, title = "Up to Snuff", npc = "Deeg", x = 26.9, y = 77.3 }, -- Horde_STV5.route:41
         { turnin = 607, title = "Return to MacKinley", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1 }, -- Horde_STV5.route:42
         { turnin = 571, title = "Mok'thardin's Enchantment", npc = "Far Seer Mok'thardin", x = 32.1, y = 29.2 }, -- Horde_STV5.route:43
-        { level = 40, text = "Kill Carnivorous Weed and Saltwater Crocolisk here until level 40 (the next quests need it).", x = 32.7, y = 29 }, -- Horde_STV5.route:44
+        { level = 40, text = "Kill Carnivorous Weed and Saltwater Crocolisk here until level 40 (the next quests need it).", x = 32.7, y = 29, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Horde_STV5.route:44
         { accept = 598, title = "Split Bone Necklace", npc = "Kin'weelay", x = 32.3, y = 27.7, qlevel = 42, preall = { 596, 629 } }, -- Horde_STV5.route:45
         { accept = 8552, title = "The Monogrammed Sash", text = "Loot the Monogrammed Sash (Mok'rash) and use it to start the quest", x = 23.2, y = 72.1, qlevel = 50, items = { 3985 } }, -- Horde_STV5.route:46
         { turnin = 8552, title = "The Monogrammed Sash", npc = "Captain Hecklebury Smotts", x = 26.7, y = 73.6 }, -- Horde_STV5.route:47

@@ -47,7 +47,7 @@ QF:RegisterGuide({
         { turnin = 98386, title = "Alther's Mill", npc = "Foreman Oslow", x = 27.1, y = 48.6 }, -- Alliance_Redridge.route:44
         { turnin = 180, title = "WANTED: Lieutenant Fangore", npc = "Magistrate Solomon", x = 24.9, y = 44.5 }, -- Alliance_Redridge.route:45
         { turnin = 91, title = "Solomon's Law", npc = "Bailiff Conacher", x = 24.6, y = 44.3 }, -- Alliance_Redridge.route:46
-        { level = 26, text = "Kill Blackrock Champion and Redridge Alpha here until level 26 (the next quests need it).", x = 22.1, y = 23.1 }, -- Alliance_Redridge.route:47
+        { level = 26, text = "Kill Blackrock Champion and Redridge Alpha here until level 26 (the next quests need it).", x = 22.1, y = 23.1, tip = "Rather not grind? A dungeon run with a group, like the Stockade or Blackfathom Deeps, gets you there too." }, -- Alliance_Redridge.route:47
         { accept = 95999, title = "WANTED: Incinerator Gar'im", npc = "Wanted: Incinerator Gar'im", x = 24.3, y = 46.2, qlevel = 25, optional = { 95999 }, elite = true }, -- Alliance_Redridge.route:48
         { accept = 115, title = "Shadow Magic", npc = "Marshal Marris", x = 28.4, y = 49, qlevel = 23, preall = { 20, 98387 }, optional = { 115 }, elite = true }, -- Alliance_Redridge.route:49
         { complete = 115, title = "Shadow Magic", text = "Collect Midnight Orb (Blackrock Shadowcaster).", x = 63.4, y = 55.5, optional = { 115 }, elite = true, targets = { "Blackrock Shadowcaster" }, area = { 63.5, 55.6, 63.1, 54.6, 62, 56.4, 62, 54.1, 63.5, 58.5, 58.4, 49.4 } }, -- Alliance_Redridge.route:50

@@ -14,7 +14,7 @@ QF:RegisterGuide({
     map = 1449,
     next = "Alliance 50 Western Plaguelands",
     steps = {
-        { level = 50, text = "Kill Pterrordax and Primal Ooze here until level 50 (nothing beats grinding now).", x = 50.4, y = 12.6 }, -- Alliance_UnGoro3.route:12
+        { level = 50, text = "Kill Pterrordax and Primal Ooze here until level 50 (nothing beats grinding now).", x = 50.4, y = 12.6, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_UnGoro3.route:12
         { accept = 4492, title = "Lost!", npc = "Spraggle Frock", x = 43.6, y = 8.5, qlevel = 55 }, -- Alliance_UnGoro3.route:14
         { accept = 4141, title = "Muigin and Larion", npc = "Muigin", x = 42.9, y = 9.6, qlevel = 52 }, -- Alliance_UnGoro3.route:15
         { complete = 4492, title = "Lost!", text = "Escort Ringo to Spraggle Frock at Marshal's Refuge.", x = 43.7, y = 8.3, items = { 15722 } }, -- Alliance_UnGoro3.route:16

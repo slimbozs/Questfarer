@@ -33,7 +33,7 @@ QF:RegisterGuide({
         { complete = { 1481, 97265 }, titles = { "The Corrupter", "Hate the Hatefury" }, text = "Collect Shadowstalker Scalp (Hatefury Shadowstalker). Kill Hatefury Trickster. Kill Hatefury Hellcaller. Kill Hatefury Shadowstalker. Kill Hatefury Felsworn. Kill Hatefury Rogue.", x = 76.3, y = 24.5, targets = { "Hatefury Shadowstalker", "Hatefury Trickster", "Hatefury Hellcaller" }, area = { 76.5, 23.9, 76.8, 25.6, 77.6, 24.7, 74.4, 24.4, 76, 22.4, 74.5, 22.3, 73.6, 25.5, 78.9, 22.4, 76.7, 27.9, 76, 19.9 } }, -- Horde_Desolace.route:28
         { turnin = 1481, title = "The Corrupter", npc = "Maurin Bonesplitter", x = 52.2, y = 53.4 }, -- Horde_Desolace.route:29
         { turnin = 97265, title = "Hate the Hatefury", npc = "Aka'rai", x = 25.3, y = 67 }, -- Horde_Desolace.route:30
-        { level = 33, text = "Kill Drysnap Crawler here until level 33 (the next quests need it).", x = 24, y = 79.6 }, -- Horde_Desolace.route:31
+        { level = 33, text = "Kill Drysnap Crawler here until level 33 (the next quests need it).", x = 24, y = 79.6, tip = "Rather not grind? A dungeon run with a group, like Razorfen Kraul or Scarlet Monastery, gets you there too." }, -- Horde_Desolace.route:31
         { accept = 1482, title = "The Corrupter", npc = "Maurin Bonesplitter", x = 52.2, y = 53.4, qlevel = 35, pre = { 1481 } }, -- Horde_Desolace.route:32
         { accept = 1365, title = "Khan Dez'hepah", npc = "Felgur Twocuts", x = 56.2, y = 59.6, qlevel = 35 }, -- Horde_Desolace.route:33
         { accept = 5501, title = "Bone Collector", npc = "Bibbly F'utzbuckle", x = 62.3, y = 39, qlevel = 39 }, -- Horde_Desolace.route:34

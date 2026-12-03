@@ -21,7 +21,7 @@ QF:RegisterGuide({
         { complete = 2418, title = "Power Stones", text = "Collect Dentrium Power Stone (Shadowforge Surveyor, Shadowforge Ruffian). Collect An'Alleum Power Stone (Shadowforge Surveyor, Shadowforge Ruffian).", x = 46.6, y = 11.2, targets = { "Shadowforge Digger", "Shadowforge Surveyor", "Shadowforge Ruffian" }, area = { 46.6, 11, 46.4, 12.6, 48, 10.8, 47.4, 9.8, 47.6, 12.6, 44.8, 11.2, 47.8, 9.6, 44.6, 9.6, 50.2, 11.8, 50, 9.8 } }, -- Alliance_Badlands.route:16
         { turnin = 2418, title = "Power Stones", npc = "Rigglefuzz", x = 42.4, y = 52.9 }, -- Alliance_Badlands.route:17
         { turnin = 709, title = "Solution to Doom", npc = "Theldurin the Lost", x = 51.4, y = 76.9 }, -- Alliance_Badlands.route:18
-        { level = 35, text = "Kill Crag Coyote here until level 35 (the next quests need it).", x = 53.2, y = 52 }, -- Alliance_Badlands.route:19
+        { level = 35, text = "Kill Crag Coyote here until level 35 (the next quests need it).", x = 53.2, y = 52, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_Badlands.route:19
         { accept = 719, title = "A Dwarf and His Tools", npc = "Prospector Ryedol", x = 53.4, y = 43.4, qlevel = 35 }, -- Alliance_Badlands.route:20
         { accept = 718, title = "Mirages", npc = "Sigrun Ironhew", x = 53.8, y = 43.3, qlevel = 38 }, -- Alliance_Badlands.route:21
         { accept = 720, title = "A Sign of Hope", npc = "Crumpled Map", x = 53, y = 33.9, qlevel = 35 }, -- Alliance_Badlands.route:22

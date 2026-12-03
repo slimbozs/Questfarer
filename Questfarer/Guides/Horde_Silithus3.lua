@@ -15,7 +15,7 @@ QF:RegisterGuide({
     next = "Horde 58 Mount Hyjal (part 5)",
     steps = {
         { sethearth = "Cenarion Hold", npc = "Calandrath", x = 51.9, y = 39.2, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Horde_Silithus3.route:12
-        { level = 58, text = "Kill Dredge Striker and Stonelash Scorpid here until level 58 (nothing beats grinding now).", x = 45.1, y = 38.9 }, -- Horde_Silithus3.route:13
+        { level = 58, text = "Kill Dredge Striker and Stonelash Scorpid here until level 58 (nothing beats grinding now).", x = 45.1, y = 38.9, tip = "Rather not grind? A dungeon run with a group, like Blackrock Depths, gets you there too." }, -- Horde_Silithus3.route:13
         { accept = 8318, title = "Secret Communication", npc = "Bor Wildmane", x = 48.6, y = 37.8, qlevel = 60 }, -- Horde_Silithus3.route:15
         { accept = 8304, title = "Dearest Natalia", npc = "Commander Mar'alith", x = 49.2, y = 34.2, qlevel = 60 }, -- Horde_Silithus3.route:16
         { accept = 8308, title = "Brann Bronzebeard's Lost Letter", text = "Loot the Brann Bronzebeard's Lost Letter (Hive'Ashi Stinger, Hive'Ashi Worker) and use it to start the quest", x = 48.4, y = 26.2, qlevel = 60, items = { 20461, 20460 } }, -- Horde_Silithus3.route:17

@@ -27,7 +27,7 @@ QF:RegisterGuide({
         { complete = 98203, title = "Witch Doctor Ti'ik", text = "Collect Ti'ik's Head (Witch Doctor Ti'ik).", x = 25.6, y = 65.8, targets = { "Witch Doctor Ti'ik" }, area = { 25.8, 65.8, 24.6, 65.5 } }, -- Horde_Hinterlands2.route:23
         { turnin = 98203, title = "Witch Doctor Ti'ik", npc = "Qujo", x = 78, y = 77.8 }, -- Horde_Hinterlands2.route:24
         { turnin = 2742, title = "Rin'ji is Trapped!", npc = "Rin'ji's Secret", x = 86.3, y = 59 }, -- Horde_Hinterlands2.route:25
-        { level = 54, text = "Kill monsters around this area until level 54 (the next quests need it).", x = 86.3, y = 59 }, -- Horde_Hinterlands2.route:26
+        { level = 54, text = "Kill monsters around this area until level 54 (the next quests need it).", x = 86.3, y = 59, tip = "Rather not grind? A dungeon run with a group, like Maraudon or the Sunken Temple, gets you there too." }, -- Horde_Hinterlands2.route:26
         { accept = 7861, title = "Wanted: Vile Priestess Hexx and Her Minions", npc = "Call to Arms!", x = 79.1, y = 79, qlevel = 51, optional = { 7861 }, elite = true }, -- Horde_Hinterlands2.route:27
         { complete = 7861, title = "Wanted: Vile Priestess Hexx and Her Minions", text = "Kill Vile Priestess Hexx. Kill Vilebranch Aman'zasi Guard.", x = 56.9, y = 83.2, optional = { 7861 }, elite = true, targets = { "Vile Priestess Hexx", "Vilebranch Aman'zasi Guard" }, area = { 56.9, 83.5, 57.9, 83.2, 56, 82, 58.3, 82.4, 54.5, 84, 57.2, 85.9, 57.9, 79.6, 60.1, 80.4, 58, 76.6, 64.9, 81.8 } }, -- Horde_Hinterlands2.route:28
         { turnin = 7861, title = "Wanted: Vile Priestess Hexx and Her Minions", npc = "Primal Torntusk", x = 78.2, y = 81.2, optional = { 7861 } }, -- Horde_Hinterlands2.route:29

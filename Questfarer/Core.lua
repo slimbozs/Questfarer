@@ -329,6 +329,7 @@ function QF:IsTurnedIn(questID, title)
     -- its giver didn't offer it: done before, or a breadcrumb to something you've done
     local unoffered = self.char.unoffered
     return unoffered ~= nil and (unoffered[questID or false] or unoffered[title or false]) == true
+        and not (questID and C_QuestLog.GetLogIndexForQuestID(questID))
 end
 
 local getItemCount = (C_Item and C_Item.GetItemCount) or GetItemCount
@@ -593,12 +594,13 @@ QF:On("PLAYER_LOGIN", function(self)
     self:CacheQuestLog()
     if self.UI then self.UI:Create() end
 
-    local name = self.char.guide
+    local name, step = self.char.guide, self.char.step
     if not (name and self.guides[name]) then
-        name = self:DefaultGuide()
+        -- a guide this version no longer has: its step number means nothing here
+        name, step = self:DefaultGuide(), 1
     end
     if name then
-        self:LoadGuide(name, self.char.step)
+        self:LoadGuide(name, step)
         self:Print("Loaded |cffffd100" .. name .. "|r. Type |cffffd100/qf help|r for commands.")
     else
         self:Print("No guide fits your character yet.")

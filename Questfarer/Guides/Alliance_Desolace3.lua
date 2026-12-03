@@ -14,7 +14,7 @@ QF:RegisterGuide({
     map = 1443,
     next = "Alliance 45 Feralas (part 3)",
     steps = {
-        { level = 45, text = "Kill Gelkis Guardian here until level 45 (nothing beats grinding now).", x = 35.4, y = 88.3 }, -- Alliance_Desolace3.route:13
+        { level = 45, text = "Kill Gelkis Guardian here until level 45 (nothing beats grinding now).", x = 35.4, y = 88.3, tip = "Rather not grind? A dungeon run with a group, like Razorfen Downs or Uldaman, gets you there too." }, -- Alliance_Desolace3.route:13
         { accept = 96222, title = "Khan Hratha", npc = "Umarak", x = 43.5, y = 79, qlevel = 42, optional = { 96222 }, elite = true }, -- Alliance_Desolace3.route:15
         { accept = 93224, title = "Carved Centaur Totems", npc = "Captain Pentigast", x = 66.7, y = 10.9, qlevel = 40 }, -- Alliance_Desolace3.route:16
         { complete = { 93224, 96222 }, titles = { "Carved Centaur Totems", "Khan Hratha" }, text = "Collect Carved Centaur Totem (Kolkar Centaur, Kolkar Scout). Collect Maraudine Key Fragment (Khan Hratha).", x = 31.3, y = 54.6, optional = { 96222 }, elite = true, spots = { { 31.5, 54.5 }, { 29.6, 52 } }, targets = { "Magram Guardian", "Gelkis Windchaser", "Gelkis Stamper" }, area = { 31.5, 54.6, 30.8, 55.7, 32.5, 55, 30, 54.6, 29.3, 55.5, 33.7, 55.8, 30.6, 52, 29.6, 52.4, 30.2, 57.8, 29.8, 57.7 } }, -- Alliance_Desolace3.route:17

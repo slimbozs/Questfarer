@@ -23,7 +23,7 @@ QF:RegisterGuide({
         { turnin = 88857, title = "Saving a Sentinel", npc = "Commander Truesong", x = 11.8, y = 78.4 }, -- Alliance_Azshara.route:19
         { turnin = 5535, title = "Spiritual Unrest", npc = "Loh'atu", x = 11.4, y = 78.2 }, -- Alliance_Azshara.route:20
         { turnin = 5536, title = "A Land Filled with Hatred", npc = "Loh'atu", x = 11.4, y = 78.2 }, -- Alliance_Azshara.route:21
-        { level = 46, text = "Kill Highborne Apparition and Highborne Lichling here until level 46 (the next quests need it).", x = 14.7, y = 73.5 }, -- Alliance_Azshara.route:22
+        { level = 46, text = "Kill Highborne Apparition and Highborne Lichling here until level 46 (the next quests need it).", x = 14.7, y = 73.5, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_Azshara.route:22
         { accept = 88807, title = "Slay the Spitelash", npc = "Commander Truesong", x = 11.8, y = 78.4, qlevel = 48 }, -- Alliance_Azshara.route:23
         { accept = 89001, title = "Home on the Range", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, qlevel = 48 }, -- Alliance_Azshara.route:24
         { complete = { 88807, 89001 }, titles = { "Slay the Spitelash", "Home on the Range" }, text = "Kill Spitelash Warrior. Kill Spitelash Screamer. Collect Mosshoof Hide (Mosshoof Runner, Mosshoof Stag).", x = 26.2, y = 55.3, spots = { { 30.5, 52.7 }, { 21.2, 56 } }, targets = { "Spitelash Warrior", "Spitelash Screamer" }, area = { 25.6, 54.9, 26.4, 56.1, 23, 56.1, 25.3, 52.1, 29.2, 53.7, 22.4, 54.5, 29, 58.1, 24.5, 59, 30.3, 54.4, 22.4, 57.2 } }, -- Alliance_Azshara.route:25

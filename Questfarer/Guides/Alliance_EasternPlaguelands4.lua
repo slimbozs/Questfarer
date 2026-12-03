@@ -17,7 +17,7 @@ QF:RegisterGuide({
         { complete = 5781, title = "Of Forgotten Memories", text = "Kill Mercutio Filthgorger in the Undercroft and loot Taelan's Hammer.", x = 23.9, y = 74.2, targets = { "Mercutio Filthgorger" } }, -- Alliance_EasternPlaguelands4.route:13
         { turnin = 5781, title = "Of Forgotten Memories", npc = "Tirion Fordring", x = 5.2, y = 35.6 }, -- Alliance_EasternPlaguelands4.route:14
         { accept = 5845, title = "Of Lost Honor", npc = "Tirion Fordring", x = 5.2, y = 35.6, qlevel = 58, pre = { 5781 } }, -- Alliance_EasternPlaguelands4.route:15
-        { level = 58, text = "Kill Crypt Horror and Crypt Fiend here until level 58 (nothing beats grinding now).", x = 5.5, y = 32.4 }, -- Alliance_EasternPlaguelands4.route:16
+        { level = 58, text = "Kill Crypt Horror and Crypt Fiend here until level 58 (nothing beats grinding now).", x = 5.5, y = 32.4, tip = "Rather not grind? A dungeon run with a group, like Blackrock Depths, gets you there too." }, -- Alliance_EasternPlaguelands4.route:16
         { accept = 6024, title = "Hameya's Plea", npc = "Torn Scroll", x = 22.9, y = 73, qlevel = 60 }, -- Alliance_EasternPlaguelands4.route:18
         { sethearth = "Light's Hope Chapel", npc = "Jessica Chambers", x = 71.8, y = 48.5, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_EasternPlaguelands4.route:19
         { complete = 5845, title = "Of Lost Honor", text = "Pick up the Symbol of Lost Honor in Northdale.", x = 62.5, y = 26.8 }, -- Alliance_EasternPlaguelands4.route:20

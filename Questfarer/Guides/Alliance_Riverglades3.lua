@@ -31,7 +31,7 @@ QF:RegisterGuide({
         { turnin = 95059, title = "Frazzlespark's Crate", npc = "Demar Brant", x = 66.7, y = 81 }, -- Alliance_Riverglades3.route:27
         { accept = 94893, title = "Delivering Closure", npc = "Demar Brant", x = 66.7, y = 81, qlevel = 47, pre = { 94892 } }, -- Alliance_Riverglades3.route:28
         { turnin = 95118, title = "Saltwater Savages", npc = "Wharfmaster Whizzbuzz", x = 79.5, y = 52.7 }, -- Alliance_Riverglades3.route:29
-        { level = 40, text = "Kill Brineshell Clacker and Murloc Tideskimmer here until level 40 (the next quests need it).", x = 79.8, y = 54.2 }, -- Alliance_Riverglades3.route:30
+        { level = 40, text = "Kill Brineshell Clacker and Murloc Tideskimmer here until level 40 (the next quests need it).", x = 79.8, y = 54.2, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Riverglades3.route:30
         { accept = 95267, title = "The Monster Surfaces", npc = "Argo Brinewhistle", x = 80, y = 52.5, qlevel = 42, pre = { 95261 } }, -- Alliance_Riverglades3.route:31
         { accept = 95254, title = "WANTED: Trapclaw", npc = "WANTED!", x = 78.5, y = 53.9, qlevel = 42 }, -- Alliance_Riverglades3.route:32
         { accept = 95219, title = "From Port to Port", npc = "Friz Frazzlespark", x = 77.1, y = 52.9, qlevel = 41 }, -- Alliance_Riverglades3.route:33

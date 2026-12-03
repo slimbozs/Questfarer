@@ -14,7 +14,7 @@ QF:RegisterGuide({
     map = 1448,
     next = "Horde 53 Un'Goro Crater (part 3)",
     steps = {
-        { level = 53, text = "Kill Deadwood Warrior and Deadwood Gardener here until level 53 (nothing beats grinding now).", x = 49.7, y = 88.2 }, -- Horde_Felwood4.route:13
+        { level = 53, text = "Kill Deadwood Warrior and Deadwood Gardener here until level 53 (nothing beats grinding now).", x = 49.7, y = 88.2, tip = "Rather not grind? A dungeon run with a group, like Zul'Farrak or Maraudon, gets you there too." }, -- Horde_Felwood4.route:13
         { accept = 86577, title = "A Sampling of Putrescence", npc = "Kelek Skykeeper", x = 51.1, y = 81.8, qlevel = 55 }, -- Horde_Felwood4.route:15
         { accept = 8462, title = "Speak to Nafien", npc = "Grazle", x = 50.9, y = 85, qlevel = 55, pre = { 8460 } }, -- Horde_Felwood4.route:16
         { complete = 86577, title = "A Sampling of Putrescence", text = "Collect Putrescent Bear Organs (Angerclaw Bear, Angerclaw Grizzly). Collect Putrescent Wolf Organs (Felpaw Wolf, Felpaw Scavenger).", x = 53.3, y = 84.4, targets = { "Angerclaw Bear", "Angerclaw Mauler", "Angerclaw Grizzly" }, area = { 53.4, 84.8, 54.1, 85.4, 52.1, 82.9, 52.7, 82.3, 51.5, 85.6, 55, 85.8, 52.4, 82.1, 55.5, 83.2, 49.6, 84.7, 49.3, 85.5 } }, -- Horde_Felwood4.route:17

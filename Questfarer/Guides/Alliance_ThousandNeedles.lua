@@ -12,7 +12,7 @@ QF:RegisterGuide({
     minLevel = 32,
     maxLevel = 34,
     map = 1441,
-    next = "Alliance 33-34 Stranglethorn Vale (part 2)",
+    next = "Alliance 33-35 Stranglethorn Vale",
     steps = {
         { accept = 1176, title = "Load Lightening", npc = "Pozzik", x = 80.2, y = 75.9, qlevel = 30 }, -- Alliance_ThousandNeedles.route:12
         { accept = 1175, title = "A Bump in the Road", npc = "Trackmaster Zherin", x = 81.6, y = 78, qlevel = 33 }, -- Alliance_ThousandNeedles.route:13

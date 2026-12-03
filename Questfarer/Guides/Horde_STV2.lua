@@ -28,7 +28,7 @@ QF:RegisterGuide({
         { turnin = 581, title = "Hunt for Yenniku", npc = "Nimboya", x = 32.2, y = 27.7 }, -- Horde_STV2.route:23
         { turnin = 189, title = "Bloodscalp Ears", npc = "Kebok", x = 27, y = 77.1 }, -- Horde_STV2.route:24
         { turnin = 605, title = "Singing Blue Shards", npc = "Crank Fizzlebub", x = 27.1, y = 77.2 }, -- Horde_STV2.route:25
-        { level = 34, text = "Kill Bloodscalp Shaman and Bloodscalp Axe Thrower here until level 34 (the next quests need it).", x = 29.8, y = 21.6 }, -- Horde_STV2.route:26
+        { level = 34, text = "Kill Bloodscalp Shaman and Bloodscalp Axe Thrower here until level 34 (the next quests need it).", x = 29.8, y = 21.6, tip = "Rather not grind? A dungeon run with a group, like Razorfen Kraul or Scarlet Monastery, gets you there too." }, -- Horde_STV2.route:26
         { accept = 213, title = "Hostile Takeover", npc = "Kebok", x = 27, y = 77.1, qlevel = 36 }, -- Horde_STV2.route:27
         { accept = 577, title = "Some Assembly Required", npc = "Drizzlik", x = 28.3, y = 77.6, qlevel = 36, pre = { 575 } }, -- Horde_STV2.route:28
         { accept = 568, title = "The Defense of Grom'gol", npc = "Commander Aggro'gosh", x = 32.2, y = 28.9, qlevel = 36 }, -- Horde_STV2.route:29

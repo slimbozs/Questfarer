@@ -32,7 +32,7 @@ QF:RegisterGuide({
         { accept = 6381, title = "New Life", npc = "Tammra Windfield", x = 47.5, y = 58.4, qlevel = 25, pre = { 6301 } }, -- Horde_Stonetalon.route:27
         { complete = 6461, title = "Blood Feeders", text = "Kill Deepmoss Creeper. Kill Deepmoss Venomspitter.", x = 53.8, y = 74.7, targets = { "Deepmoss Creeper", "Deepmoss Venomspitter" }, area = { 53.4, 74.9, 54.6, 75.2, 52.5, 74.8, 52.2, 75.6, 52.9, 72.3, 55.9, 76.2, 57.6, 76.3, 59, 73.8, 60.1, 75.1, 59.2, 78.1 } }, -- Horde_Stonetalon.route:28
         { turnin = 6461, title = "Blood Feeders", npc = "Xen'Zilla", x = 71.2, y = 95 }, -- Horde_Stonetalon.route:29
-        { level = 24, text = "Kill what is around here until level 24 (the next quests need it).", x = 59.5, y = 91.3 }, -- Horde_Stonetalon.route:30
+        { level = 24, text = "Kill what is around here until level 24 (the next quests need it).", x = 59.5, y = 91.3, tip = "Rather not grind? A dungeon run with a group, like Shadowfang Keep, gets you there too." }, -- Horde_Stonetalon.route:30
         { accept = 6284, title = "Arachnophobia", npc = "Wanted Poster: Besseleth", x = 59.1, y = 75.7, qlevel = 21, optional = { 6284 }, elite = true }, -- Horde_Stonetalon.route:31
         { complete = 6284, title = "Arachnophobia", text = "Collect Besseleth's Fang (Besseleth).", x = 53.2, y = 72.5, optional = { 6284 }, elite = true, targets = { "Besseleth" }, area = { 53.6, 72.6, 52.6, 71.8, 52.4, 71.8, 52, 73.8 } }, -- Horde_Stonetalon.route:32
         { accept = 6393, title = "Elemental War", npc = "Tsunaman", x = 47.4, y = 64.2, qlevel = 25 }, -- Horde_Stonetalon.route:33

@@ -45,7 +45,7 @@ QF:RegisterGuide({
         { complete = 95064, title = "Preventative Measures", text = "Kill Rog'mar Trainee.", x = 59.2, y = 38.6, targets = { "Rog'mar Trainee" }, area = { 59.2, 38.6, 60.5, 38.1, 58.7, 37.3, 60.2, 37.4, 58.3, 40.4, 60.1, 40.4, 57, 38.4, 57.4, 40.4, 57.3, 36.5, 62.5, 38 } }, -- Alliance_Riverglades.route:41
         { turnin = 95064, title = "Preventative Measures", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades.route:42
         { turnin = 94881, title = "Curious Trinkets", npc = "Ashe Amberhall", x = 66.8, y = 81.1 }, -- Alliance_Riverglades.route:43
-        { level = 37, text = "Kill Sand Crawler and Farholde Laborer here until level 37 (the next quests need it).", x = 67.3, y = 81.8 }, -- Alliance_Riverglades.route:44
+        { level = 37, text = "Kill Sand Crawler and Farholde Laborer here until level 37 (the next quests need it).", x = 67.3, y = 81.8, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_Riverglades.route:44
         { accept = 94925, title = "A Fur Trade", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39 }, -- Alliance_Riverglades.route:45
         { accept = 95984, title = "Song of the Strider", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39, pre = { 95983 } }, -- Alliance_Riverglades.route:46
         { complete = 95984, title = "Song of the Strider", text = "Collect Intact Tallstrider Beak (Roving Tallstrider).", x = 59.1, y = 59.1, area = { 59.1, 59.2, 60.1, 59.8, 58.8, 60.3, 60, 60.3, 59.9, 57.5, 57.1, 58.6, 60.3, 56.9, 57.3, 61.2, 57, 56.5, 58.6, 62.6 } }, -- Alliance_Riverglades.route:47

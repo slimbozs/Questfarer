@@ -14,7 +14,7 @@ QF:RegisterGuide({
     map = 1447,
     steps = {
         { accept = 89015, title = "Deadliest Catch", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, qlevel = 56, optional = { 89015 }, elite = true }, -- Alliance_Azshara4.route:12
-        { level = 59, text = "Kill Makrinni Razorclaw and Storm Bay Oracle here until level 59 (nothing beats grinding now).", x = 61.8, y = 71.6 }, -- Alliance_Azshara4.route:13
+        { level = 59, text = "Kill Makrinni Razorclaw and Storm Bay Oracle here until level 59 (nothing beats grinding now).", x = 61.8, y = 71.6, tip = "Rather not grind? A dungeon run with a group, like Blackrock Depths, gets you there too." }, -- Alliance_Azshara4.route:13
         { complete = 89015, title = "Deadliest Catch", text = "Collect Mammoth Shark Steak (Mammoth Shark, Ravenous Shark).", x = 80.4, y = 91.3, optional = { 89015 }, elite = true, targets = { "Mammoth Shark" }, area = { 81.2, 91.1, 79.6, 91.5, 78.1, 94.6, 81.2, 80.9 } }, -- Alliance_Azshara4.route:15
         { turnin = 89015, title = "Deadliest Catch", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, optional = { 89015 } }, -- Alliance_Azshara4.route:16
         { fly = "Everlook", npc = "Jarrodenus", x = 11.9, y = 77.6, tip = "Nothing here gives good XP at your level any more, so on to Mount Hyjal." }, -- Alliance_Azshara4.route:19

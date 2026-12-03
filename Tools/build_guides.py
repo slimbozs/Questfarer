@@ -171,6 +171,21 @@ RARE_TOO_HIGH = 5    # a rare this many levels above the route level is one to s
 DANGER_ABOVE = 3     # quest mobs this many levels above the route level get a warning
 ELITE_NEAR = 3.0     # map %, elites this close to a step get a warning
 ELITE_NAMED = 6      # at most this many spawns: a named elite or a rare elite, not a dungeon
+# dungeons suggested instead of a grind step: name, usual levels, which faction has it close by
+DUNGEONS = [("Ragefire Chasm", 13, 18, "H"), ("Wailing Caverns", 17, 24, "H"), ("the Deadmines", 17, 24, "A"),
+            ("Shadowfang Keep", 22, 30, "H"), ("the Stockade", 23, 30, "A"), ("Blackfathom Deeps", 24, 32, "AH"),
+            ("Gnomeregan", 29, 38, "A"), ("Razorfen Kraul", 29, 38, "H"), ("Scarlet Monastery", 30, 44, "AH"),
+            ("Razorfen Downs", 37, 46, "AH"), ("Uldaman", 41, 51, "AH"), ("Zul'Farrak", 44, 54, "AH"),
+            ("Maraudon", 46, 55, "AH"), ("the Sunken Temple", 50, 58, "AH"), ("Blackrock Depths", 52, 60, "AH")]
+
+
+def dungeon_tip(level, faction):
+    """A tip for a grind step: the dungeons that fit the level it grinds to."""
+    side = faction[0]
+    names = [n for n, lo, hi, f in DUNGEONS if side in f and lo <= level - 1 and level <= hi - 1][:2]
+    if not names or level >= 60:
+        return None
+    return "Rather not grind? A dungeon run with a group, like %s, gets you there too." % " or ".join(names)
 
 
 def solo_level(data, q):
@@ -853,7 +868,12 @@ class Compiler:
             out["map"], out["x"], out["y"] = mp or guide["map"], x, y
         if st["text"]:
             out["text"] = st["text"]
-        return [self.common(st, out, classes, races)]
+        res = self.common(st, out, classes, races)
+        if v == "level" and not classes:
+            tip = dungeon_tip(int(a), guide["faction"])
+            if tip:
+                res["tip"] = " ".join(t for t in (res.get("tip"), tip) if t)
+        return [res]
 
     def quest_step(self, v, qid, st, guide, prev):
         q = self.d.quest(qid)

@@ -14,7 +14,7 @@ QF:RegisterGuide({
     map = 1448,
     next = "Alliance 53 Felwood (part 4)",
     steps = {
-        { level = 52, text = "Kill Angerclaw Grizzly and Felpaw Ravager here until level 52 (nothing beats grinding now).", x = 62.4, y = 16.1 }, -- Alliance_Felwood3.route:12
+        { level = 52, text = "Kill Angerclaw Grizzly and Felpaw Ravager here until level 52 (nothing beats grinding now).", x = 62.4, y = 16.1, tip = "Rather not grind? A dungeon run with a group, like Zul'Farrak or Maraudon, gets you there too." }, -- Alliance_Felwood3.route:12
         { accept = 939, title = "Flute of Xavaric", text = "Loot the Flute of Xavaric (Xavaric) and use it to start the quest", x = 39.1, y = 22.4, qlevel = 54, items = { 11668 } }, -- Alliance_Felwood3.route:14
         { accept = 5156, title = "Verifying the Corruption", npc = "Taronn Redfeather", x = 50.9, y = 81.6, tip = "On the way you pass objectives of \"Flute of Xavaric\" (Jadefire Felbind) - do them as you go.", qlevel = 54 }, -- Alliance_Felwood3.route:15
         { accept = 4421, title = "The Corruption of the Jadefire", npc = "Eridan Bluewind", x = 51.4, y = 81.5, qlevel = 54 }, -- Alliance_Felwood3.route:16

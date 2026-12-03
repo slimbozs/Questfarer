@@ -20,6 +20,9 @@ complete 202 @48.8,6.2
 turnin   202
 complete 193 @49.5,23.6
 turnin   193
+accept   338 {optional=1} || Needs 15 Green Hills of Stranglethorn pages: 1, 4, 6, 8, 10, 11, 14, 16, 18, 20, 21, 24, 25, 26 and 27. Mobs all over Stranglethorn drop them, and you may find them on the auction house. Don't have them? Click Onward, the quest is left out.
+complete 338 @35.7,10.5 | Hand in the pages of Chapter I to IV to Barnil Stonepot.
+turnin   338
 
 # On to Feralas (the best zone from here)
 note Run to Duskwood.

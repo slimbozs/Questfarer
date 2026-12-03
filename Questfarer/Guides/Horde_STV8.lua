@@ -19,7 +19,7 @@ QF:RegisterGuide({
         { accept = 97386, title = "The Offense of Grom'gol", npc = "Commander Aggro'gosh", x = 32.2, y = 28.9, qlevel = 44, pre = { 569 }, optional = { 97386 }, elite = true }, -- Horde_STV8.route:15
         { complete = 97386, title = "The Offense of Grom'gol", text = "Kill Mosh'Ogg Spellcrafter. Kill Mosh'Ogg Warmonger. Kill Mosh'Ogg Mauler. Kill Mosh'Ogg Shaman.", x = 50.5, y = 28.5, optional = { 97386 }, elite = true, targets = { "Mosh'Ogg Spellcrafter", "Mosh'Ogg Warmonger", "Mosh'Ogg Mauler" }, area = { 49.9, 28.2, 50.1, 27.9, 50.9, 27.1, 50.4, 30.4, 49.2, 26.9, 52.5, 28.2, 48.9, 30.1, 47.1, 24.8, 46.4, 25.3 } }, -- Horde_STV8.route:16
         { turnin = 97386, title = "The Offense of Grom'gol", npc = "Commander Aggro'gosh", x = 32.2, y = 28.9, optional = { 97386 } }, -- Horde_STV8.route:17
-        { level = 50, text = "Kill Skymane Gorilla and Jaguero Stalker here until level 50 (the next quests need it).", x = 38.9, y = 77.8 }, -- Horde_STV8.route:18
+        { level = 50, text = "Kill Skymane Gorilla and Jaguero Stalker here until level 50 (the next quests need it).", x = 38.9, y = 77.8, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Horde_STV8.route:18
         { accept = 591, title = "The Mind's Eye", npc = "Kin'weelay", x = 32.3, y = 27.7, qlevel = 46, pre = { 589 }, optional = { 591 }, elite = true }, -- Horde_STV8.route:19
         { complete = 591, title = "The Mind's Eye", text = "Collect Mind's Eye (Mai'Zoth).", x = 52.9, y = 27.6, optional = { 591 }, elite = true, targets = { "Mai'Zoth" } }, -- Horde_STV8.route:20
         { turnin = 591, title = "The Mind's Eye", npc = "Kin'weelay", x = 32.3, y = 27.7, optional = { 591 } }, -- Horde_STV8.route:21

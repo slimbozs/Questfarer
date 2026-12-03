@@ -16,7 +16,7 @@ QF:RegisterGuide({
     steps = {
         { getfp = "Nethergarde Keep", npc = "Alexandra Constantine", x = 65.5, y = 24.3 }, -- Alliance_BlastedLands.route:12
         { turnin = 2990, title = "Thadius Grimshade", npc = "Thadius Grimshade", x = 66.9, y = 19.5 }, -- Alliance_BlastedLands.route:13
-        { level = 49, text = "Kill Black Slayer and Redstone Basilisk here until level 49 (nothing beats grinding now).", x = 61.8, y = 26.2 }, -- Alliance_BlastedLands.route:14
+        { level = 49, text = "Kill Black Slayer and Redstone Basilisk here until level 49 (nothing beats grinding now).", x = 61.8, y = 26.2, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_BlastedLands.route:14
         { accept = 2601, title = "The Basilisk's Bite", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3, qlevel = 50 }, -- Alliance_BlastedLands.route:16
         { accept = 2603, title = "Vulture's Vigor", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3, qlevel = 50 }, -- Alliance_BlastedLands.route:17
         { accept = 2581, title = "Snickerfang Jowls", npc = "Bloodmage Drazial", x = 50.5, y = 14.2, qlevel = 50 }, -- Alliance_BlastedLands.route:18

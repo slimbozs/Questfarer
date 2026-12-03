@@ -32,7 +32,7 @@ QF:RegisterGuide({
         { turnin = 225, title = "The Weathered Grave", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood3.route:29
         { accept = 227, title = "Morgan Ladimore", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 35, pre = { 225 } }, -- Alliance_Duskwood3.route:30
         { turnin = 227, title = "Morgan Ladimore", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood3.route:31
-        { level = 29, text = "Kill Nightbane Dark Runner and Nightbane Shadow Weaver here until level 29 (the next quests need it).", x = 67.6, y = 45.9 }, -- Alliance_Duskwood3.route:32
+        { level = 29, text = "Kill Nightbane Dark Runner and Nightbane Shadow Weaver here until level 29 (the next quests need it).", x = 67.6, y = 45.9, tip = "Rather not grind? A dungeon run with a group, like the Stockade or Blackfathom Deeps, gets you there too." }, -- Alliance_Duskwood3.route:32
         { accept = 58, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8, qlevel = 30, pre = { 57 } }, -- Alliance_Duskwood3.route:33
         { accept = 222, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 31, pre = { 221 } }, -- Alliance_Duskwood3.route:34
         { turnin = 175, title = "Look To The Stars", npc = "Blind Mary", x = 82, y = 59.1 }, -- Alliance_Duskwood3.route:35

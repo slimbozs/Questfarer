@@ -38,8 +38,11 @@ end
 -- A quest the guide sends you for that its giver doesn't offer is passed over, so the guide doesn't wait for it
 
 local function listed(step, offered)
+    local title = step.qtitle or step.title
     for _, q in ipairs(offered) do
-        if (step.qid and q.id == step.qid) or (step.qtitle and q.title == step.qtitle) then return true end
+        if step.qid and q.id == step.qid then return true end
+        -- some windows give no quest ID
+        if title and q.title == title and (step.qtitle or not q.id or q.id == 0) then return true end
     end
     return false
 end
@@ -53,12 +56,55 @@ function QF:CheckOffered(offered)
     local key = step.qid or step.qtitle
     if not key or listed(step, offered) then return end
     if self:IsTurnedIn(step.qid, step.qtitle) or self:FindInLog(step.qid, step.qtitle) then return end
+    -- shown a moment ago, or it can't be offered yet
+    if step.qid and self.offeredQuest == step.qid then return end
+    if step.optional and not step.elite then return end -- something has to happen first, like Thorsen's ambush
+    if #self:MissingQuestsFor(step) > 0 then return end
     self.char.unoffered = self.char.unoffered or {}
     self.char.unoffered[key] = true
     self:Print(("%s doesn't offer \"%s\" to you, most likely you've done it or what it leads to. Skipping it.")
         :format(npc, self:QuestTitle(step.qid, step.qtitle)))
     self:RequestUpdate()
 end
+
+-- offered after all: go back to it if the guide went past
+function QF:Offered(id)
+    local unoffered = self.char.unoffered
+    self.offeredQuest = id
+    if not (unoffered and unoffered[id]) then return end
+    unoffered[id] = nil
+    for i = 1, math.min(self.char.step - 1, #self.steps) do
+        local s = self.steps[i]
+        if s.type == "accept" and s.qid == id and not s.manualDone then
+            self.char.step = i
+            break
+        end
+    end
+    self:RequestUpdate()
+end
+
+-- older versions also passed over quests that couldn't be offered yet
+function QF:DropUnoffered()
+    local unoffered, keep = self.char.unoffered, {}
+    if not unoffered then return end
+    self.char.unoffered = nil -- so they don't count as done below
+    for key in pairs(unoffered) do
+        local step = self.acceptStep[key]
+        local early = step and step.optional and not step.elite
+        if not step or (not early and not self:FindInLog(key) and #self:MissingQuestsFor(step) == 0) then
+            keep[key] = true
+        end
+    end
+    self.char.unoffered = keep
+end
+
+QF:On("PLAYER_LOGIN", function(self)
+    C_Timer.After(2, function() self:DropUnoffered() end)
+end)
+
+QF:On("QUEST_ACCEPTED", function(self, _, questID)
+    if questID then self:Offered(questID) end
+end)
 
 local function gossipOffered()
     local offered = {}
@@ -147,7 +193,7 @@ end)
 
 QF:On("QUEST_DETAIL", function(self)
     local id, title = GetQuestID(), GetTitleText()
-    if self.char.unoffered and id then self.char.unoffered[id] = nil end
+    if id then self:Offered(id) end
     if self.db.debug then
         local map = C_Map.GetBestMapForUnit("player")
         local pos = map and C_Map.GetPlayerMapPosition(map, "player")

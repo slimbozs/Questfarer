@@ -13,7 +13,7 @@ QF:RegisterGuide({
     maxLevel = 60,
     map = 1449,
     steps = {
-        { level = 59, text = "Kill Living Blaze here until level 59 (nothing beats grinding now).", x = 47.8, y = 44 }, -- Horde_UnGoro4.route:11
+        { level = 59, text = "Kill Living Blaze here until level 59 (nothing beats grinding now).", x = 47.8, y = 44, tip = "Rather not grind? A dungeon run with a group, like Blackrock Depths, gets you there too." }, -- Horde_UnGoro4.route:11
         { accept = 4292, title = "The Bait for Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 56, pre = { 4291 } }, -- Horde_UnGoro4.route:13
         { complete = 4292, title = "The Bait for Lar'korwi", text = "Collect Lar'korwi's Head (Lar'korwi).", x = 79.7, y = 49.8, items = { 11568, 11569, 11570 }, targets = { "Lar'korwi" } }, -- Horde_UnGoro4.route:14
         { turnin = 4292, title = "The Bait for Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Horde_UnGoro4.route:15
