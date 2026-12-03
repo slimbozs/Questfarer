@@ -42,7 +42,7 @@ QF:RegisterGuide({
         { turnin = 4495, title = "A Good Friend", npc = "Iverron", x = 54.6, y = 33 }, -- NightElf_Shadowglen.route:32
         { accept = 3519, title = "A Friend in Need", npc = "Iverron", x = 54.6, y = 33, qlevel = 4, pre = { 4495 } }, -- NightElf_Shadowglen.route:33
         { accept = 97236, title = "Fang of Githyiss", text = "Loot the Fang of Githyiss (Githyiss the Vile) and use it to start the quest", x = 56.6, y = 26.3, tip = "On the way you pass objectives of \"Webwood Venom\" (Webwood Venom Sac) - do them as you go.", qlevel = 5, items = { 277190 } }, -- NightElf_Shadowglen.route:34
-        { complete = 916, title = "Webwood Venom", text = "Collect Webwood Venom Sac (Webwood Spider, Webwood Creeper UNUSED).", x = 56.6, y = 27.7, targets = { "Webwood Spider" }, area = { 56.9, 27.8, 57.2, 27.5, 57.7, 27.4, 57.8, 28, 56.4, 30.2, 56.3, 24.9, 56.2, 32.5, 57.8, 32.5 } }, -- NightElf_Shadowglen.route:35
+        { complete = 916, title = "Webwood Venom", text = "Collect Webwood Venom Sac (Webwood Spider).", x = 56.6, y = 27.7, targets = { "Webwood Spider" }, area = { 56.9, 27.8, 57.2, 27.5, 57.7, 27.4, 57.8, 28, 56.4, 30.2, 56.3, 24.9, 56.2, 32.5, 57.8, 32.5 } }, -- NightElf_Shadowglen.route:35
         { turnin = 916, title = "Webwood Venom", npc = "Gilshalan Windwalker", x = 57.8, y = 41.6 }, -- NightElf_Shadowglen.route:36
         { turnin = 97236, title = "Fang of Githyiss", npc = "Gilshalan Windwalker", x = 57.8, y = 41.6 }, -- NightElf_Shadowglen.route:37
         { turnin = 3519, title = "A Friend in Need", npc = "Dirania Silvershine", x = 60.9, y = 42 }, -- NightElf_Shadowglen.route:38

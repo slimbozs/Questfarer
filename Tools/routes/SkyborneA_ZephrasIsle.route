@@ -10,7 +10,7 @@ faction Alliance
 races Skyborne
 levels 1 13
 map 2521
-next Alliance 11-14 Darkshore
+next Alliance 10-16 Westfall
 
 accept   92460
 turnin   92460
@@ -136,6 +136,6 @@ turnin 94947 || Highlord Bolvar Fordragon is in Stormwind Keep.
 train Stormwind
 getfp Stormwind @71.3,72.2,1453 {npc=Dungar Longdrink}
 
-# On to the shared Alliance route: Alliance 11-14 Darkshore
-train Stormwind
-note Take the boat from Stormwind Harbor to Auberdine.
+# On to the shared Alliance route: Alliance 10-16 Westfall
+note Run to Westfall, through Elwynn Forest.
+getfp Sentinel Hill @56.5,52.6,1436 {npc=Thor}

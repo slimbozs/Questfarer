@@ -16,7 +16,7 @@ QF:RegisterGuide({
     next = "Dwarf & Gnome 6-12 Dun Morogh",
     steps = {
         { accept = 179, title = "Dwarven Outfitters", npc = "Sten Stoutarm", x = 29.9, y = 71.2, qlevel = 1 }, -- Dwarf_Coldridge.route:14
-        { complete = 179, title = "Dwarven Outfitters", text = "Collect Tough Wolf Meat (Timber Wolf, Young Wolf).", x = 28.9, y = 74.4, area = { 29, 74.5, 28.5, 75.1, 30, 73.7, 30.3, 75, 27.4, 75.4, 28.7, 72.4, 26.4, 74.7, 29.2, 78, 27.4, 71.1, 26.9, 78 } }, -- Dwarf_Coldridge.route:15
+        { complete = 179, title = "Dwarven Outfitters", text = "Collect Tough Wolf Meat (Ragged Timber Wolf, Ragged Young Wolf).", x = 28.9, y = 74.4, area = { 29, 74.5, 28.5, 75.1, 30, 73.7, 30.3, 75, 27.4, 75.4, 28.7, 72.4, 26.4, 74.7, 29.2, 78, 27.4, 71.1, 26.9, 78 } }, -- Dwarf_Coldridge.route:15
         { turnin = 179, title = "Dwarven Outfitters", npc = "Sten Stoutarm", x = 29.9, y = 71.2 }, -- Dwarf_Coldridge.route:16
         { accept = 3106, title = "Simple Rune", npc = "Sten Stoutarm", x = 29.9, y = 71.2, class = "WARRIOR", race = "Dwarf", qlevel = 1, pre = { 179 } }, -- Dwarf_Coldridge.route:19
         { accept = 3107, title = "Consecrated Rune", npc = "Sten Stoutarm", x = 29.9, y = 71.2, class = "PALADIN", race = "Dwarf", qlevel = 1, pre = { 179 } }, -- Dwarf_Coldridge.route:19

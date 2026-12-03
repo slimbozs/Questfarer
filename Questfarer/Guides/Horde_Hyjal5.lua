@@ -16,7 +16,7 @@ QF:RegisterGuide({
     steps = {
         { accept = 92533, title = "Twisted Tools", npc = "Toron Rockhoof", x = 68.9, y = 48.4, qlevel = 60 }, -- Horde_Hyjal5.route:13
         { accept = 93584, title = "Cult Closure", npc = "Thisalee Crow", x = 69, y = 50, qlevel = 60 }, -- Horde_Hyjal5.route:14
-        { complete = { 92533, 93584 }, titles = { "Twisted Tools", "Cult Closure" }, text = "Collect Wicked Ritualist's Kris (Blackthorne Cultist, Blackthorne Outrunner). Collect Recoiling Gnarlybark Staff (Blackthorne Adept, Blackthorne Priest). Kill Blackthorne Cultist. Kill Blackthorne Adept.", x = 73.9, y = 43.3, targets = { "Blackthorne Cultist", "Blackthorne Outrunner", "Blackthorne Adept" }, area = { 73.9, 43, 73.2, 42.5, 75.1, 42.8, 72.5, 43.9, 73, 45.1, 72.3, 42.2, 75.8, 42.2, 75.1, 45.5, 73.5, 39.9, 75.6, 39.9 } }, -- Horde_Hyjal5.route:15
+        { complete = { 92533, 93584 }, titles = { "Twisted Tools", "Cult Closure" }, text = "Collect Wicked Ritualist's Kris (Blackthorne Cultist). Collect Recoiling Gnarlybark Staff (Blackthorne Adept). Kill Blackthorne Cultist. Kill Blackthorne Adept.", x = 73.9, y = 43.3, targets = { "Blackthorne Cultist", "Blackthorne Outrunner", "Blackthorne Adept" }, area = { 73.9, 43, 73.2, 42.5, 75.1, 42.8, 72.5, 43.9, 73, 45.1, 72.3, 42.2, 75.8, 42.2, 75.1, 45.5, 73.5, 39.9, 75.6, 39.9 } }, -- Horde_Hyjal5.route:15
         { turnin = 92533, title = "Twisted Tools", npc = "Toron Rockhoof", x = 68.9, y = 48.4 }, -- Horde_Hyjal5.route:16
         { turnin = 93584, title = "Cult Closure", npc = "Thisalee Crow", x = 69, y = 50 }, -- Horde_Hyjal5.route:17
         { accept = 92592, title = "Final Death", npc = "Zet'gan", x = 13.8, y = 54.8, qlevel = 59 }, -- Horde_Hyjal5.route:18

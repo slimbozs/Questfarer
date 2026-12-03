@@ -12,6 +12,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, ROOT)  # python -I leaves the script folder out, on_the_way imports plan_zone
 DB = os.path.join(ROOT, "db")
 QF = os.path.join(ROOT, "questie-forever")
 ROUTES = os.path.join(ROOT, "routes")
@@ -268,6 +269,60 @@ def hostile_spawns(data):
                 e["pts"].append((p[1], p[2]))
         data._hostile = idx
     return data._hostile
+
+
+# a quest spot is unsafe while DANGER_PACK of these stand within PACK_RADIUS: mobs PACK_ABOVE levels above you,
+# or elites above you. Critters, zone-scaled mobs and named one-offs don't count
+PACK_ABOVE = 5
+PACK_RADIUS = 2.0  # map %
+PACK_PATH = 1.0
+DANGER_PACK = 3
+CRITTER_FACTIONS = {31, 188}
+# Forever's named elites walk a long path and show up as dozens of spawns, but there's only one of each.
+# The Silithus dukes only show up when someone summons them
+LONE_MOBS = {263380, 263315, 257059, 256899, 251488, 264867, 249051, 267439, 267182,
+             15206, 15207, 15208, 15220}
+
+
+def pack_mobs(data, mp):
+    """[(x, y, level, elite, name)] that can make a spot unsafe."""
+    cache = data.__dict__.setdefault("_pack", {})
+    if mp not in cache:
+        out = []
+        for nid, n in hostile_spawns(data).get(mp, {}).items():
+            rec = data.npcs.get(str(nid)) or {}
+            lo = rec.get("minLevel") or n["level"]
+            if (rec.get("factionID") in CRITTER_FACTIONS or rec.get("rank") in (2, 4) or int(nid) in LONE_MOBS
+                    or n["level"] - lo > 6 or len(n["pts"]) < DANGER_PACK):
+                continue
+            out += [(px, py, n["level"], n["elite"], n["name"]) for px, py in n["pts"]]
+        cache[mp] = out
+    return cache[mp]
+
+
+def pack_near(data, mp, x, y, level, radius=PACK_RADIUS):
+    """(name, level) of the worst mob when the spot is unsafe at this level, else None."""
+    worst, n = None, 0
+    for mx, my, mlv, elite, name in pack_mobs(data, mp):
+        if abs(mx - x) > radius or abs(my - y) > radius or math.hypot(mx - x, my - y) > radius:
+            continue
+        if (mlv > level) if elite else (mlv >= level + PACK_ABOVE):
+            n += 1
+            if not worst or mlv > worst[1]:
+                worst = (name + (" (elite)" if elite else ""), mlv)
+    return worst if n >= DANGER_PACK else None
+
+
+def safe_level(data, p):
+    """Lowest level at which the spot p = (map, x, y) is safe."""
+    cache = data.__dict__.setdefault("_safe", {})
+    k = (p[0], round(p[1], 1), round(p[2], 1))
+    if k not in cache:
+        from_lv = sorted(((mlv if elite else mlv - PACK_ABOVE + 1)
+                          for mx, my, mlv, elite, _ in pack_mobs(data, p[0])
+                          if math.hypot(mx - p[1], my - p[2]) <= PACK_RADIUS), reverse=True)
+        cache[k] = from_lv[DANGER_PACK - 1] if len(from_lv) >= DANGER_PACK else 0
+    return cache[k]
 
 
 def elite_gap(level):
@@ -586,8 +641,8 @@ class Compiler:
             pts += self.d.points("object", o)
         return pts
 
-    def objectives(self, q):
-        """(points, text parts) for a quest's objectives."""
+    def objectives(self, q, mp=None):
+        """(points, text parts) for a quest's objectives. mp: name the droppers found on this map."""
         pts, parts = [], []
         ob = slots(q.get("objectives"))
 
@@ -607,7 +662,14 @@ class Compiler:
             ipts = self.item_points(iid)
             pts += tag(ipts, ("i", iid))
             it = self.d.items.get(str(iid)) or {}
-            srcs = [self.d.name("npc", n) for n in as_list(it.get("npcDrops"))[:2]]
+            drops = as_list(it.get("npcDrops"))
+            if mp:
+                # common loot like boar meat lists droppers from every zone
+                here = [n for n in drops if any(p[0] == mp for p in self.d.points("npc", n))]
+                plain = [n for n in here if not (self.d.npcs.get(str(n)) or {}).get("rank")
+                         and int(n) not in LONE_MOBS]
+                drops = plain or here or drops
+            srcs = [self.d.name("npc", n) for n in drops[:2]]
             srcs += [self.d.name("object", o) for o in as_list(it.get("objectDrops"))[:2]]
             iname = self.d.name("item", iid)
             srcs = [s for s in srcs if s and s != iname]
@@ -1063,7 +1125,7 @@ class Compiler:
             if not self.has(self.accepted, qid, c):
                 self.err(st["where"], "complete %d %s before it is accepted" % (qid, q.get("name")))
             self.check_solo(q, qid, c, st["where"])
-            p, t = self.objectives(q)
+            p, t = self.objectives(q, (st["coord"] and st["coord"][0]) or guide["map"])
             pts += p
             per.append(p)
             parts += t

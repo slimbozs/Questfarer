@@ -58,7 +58,7 @@ QF:RegisterGuide({
         { turnin = 786, title = "Thwarting Kolkar Aggression", npc = "Lar Prowltusk", x = 54.4, y = 74.3 }, -- OrcTroll_Durotar.route:53
         { complete = 97225, title = "Forgotten Loa Idols", text = "Collect Forgotten Loa Idol.", x = 66.9, y = 83.8, tip = "On the way you pass objectives of \"Practical Prey\" (Durotar Tiger Fur) - do them as you go.", area = { 67.1, 83.5, 68.3, 83.7, 67.7, 82.1, 64.7, 83.3, 65.6, 85.8, 65.1, 82.2, 68.4, 85.7, 64.9, 85.3, 67, 87.8 } }, -- OrcTroll_Durotar.route:54
         { complete = 808, title = "Minshina's Skull", text = "Collect Minshina's Skull (Imprisoned Darkspear).", x = 67.4, y = 87.8 }, -- OrcTroll_Durotar.route:55
-        { complete = 817, title = "Practical Prey", text = "Collect Durotar Tiger Fur (Durotar Tiger, Shal'ma).", x = 63.5, y = 95.7, targets = { "Shal'ma", "Durotar Tiger" }, area = { 63.5, 95.4, 63.6, 94.9, 62.4, 95.2, 62, 93.3, 61.4, 91.7, 59.9, 91, 60.9, 89.9, 59.2, 89.9, 64.6, 88.5, 65.3, 87.8 } }, -- OrcTroll_Durotar.route:56
+        { complete = 817, title = "Practical Prey", text = "Collect Durotar Tiger Fur (Durotar Tiger).", x = 63.5, y = 95.7, targets = { "Shal'ma", "Durotar Tiger" }, area = { 63.5, 95.4, 63.6, 94.9, 62.4, 95.2, 62, 93.3, 61.4, 91.7, 59.9, 91, 60.9, 89.9, 59.2, 89.9, 64.6, 88.5, 65.3, 87.8 } }, -- OrcTroll_Durotar.route:56
         { turnin = 808, title = "Minshina's Skull", npc = "Master Gadrin", x = 56, y = 74.7 }, -- OrcTroll_Durotar.route:57
         { turnin = 97225, title = "Forgotten Loa Idols", npc = "Master Gadrin", x = 56, y = 74.7 }, -- OrcTroll_Durotar.route:58
         { turnin = 817, title = "Practical Prey", npc = "Vel'rin Fang", x = 56, y = 73.9 }, -- OrcTroll_Durotar.route:59
@@ -88,7 +88,7 @@ QF:RegisterGuide({
         { accept = 9263, title = "Investigate the Scourge of Orgrimmar", npc = "Lieutenant Dagel", map = 1454, x = 51.6, y = 82, qlevel = 10 }, -- OrcTroll_Durotar.route:83
         { complete = 812, title = "Need for a Cure", text = "Collect Venomtail Antidote (Kor'ghan).", map = 1454, x = 47.2, y = 53.6 }, -- OrcTroll_Durotar.route:84
         { turnin = 831, title = "The Admiral's Orders", npc = "Nazgrel", map = 1454, x = 32.3, y = 35.8 }, -- OrcTroll_Durotar.route:85
-        { complete = 9263, title = "Investigate the Scourge of Orgrimmar", text = "Collect Dim Necrotic Stone (Skeletal Soldier, Spectral Apparition). Investigate a circle.", x = 44.9, y = 16.8, area = { 44.9, 16.7, 45, 16.6, 44.6, 17.8, 45, 18.2, 45.8, 14.2 } }, -- OrcTroll_Durotar.route:86
+        { complete = 9263, title = "Investigate the Scourge of Orgrimmar", text = "Collect Dim Necrotic Stone (Spectral Spirit, Skeletal Trooper). Investigate a circle.", x = 44.9, y = 16.8, area = { 44.9, 16.7, 45, 16.6, 44.6, 17.8, 45, 18.2, 45.8, 14.2 } }, -- OrcTroll_Durotar.route:86
         { turnin = 812, title = "Need for a Cure", npc = "Rhinag", x = 41.5, y = 18.6 }, -- OrcTroll_Durotar.route:87
         { complete = 816, title = "Lost But Not Forgotten", text = "Collect Kron's Amulet (Dreadmaw Crocolisk, Corrupted Dreadmaw Crocolisk).", x = 35.8, y = 24.1, targets = { "Dreadmaw Crocolisk", "Corrupted Dreadmaw Crocolisk" }, area = { 35.2, 24.6, 35.7, 25.3, 36.5, 22.2, 35, 26.1, 35.3, 28.3, 35.2, 30.1, 36.8, 17.2 } }, -- OrcTroll_Durotar.route:88
         { turnin = 816, title = "Lost But Not Forgotten", npc = "Misha Tor'kren", x = 43.1, y = 30.2 }, -- OrcTroll_Durotar.route:89

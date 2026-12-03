@@ -21,7 +21,7 @@ QF:RegisterGuide({
         { turnin = 705, title = "Pearl Diving", npc = "Rigglefuzz", x = 42.4, y = 52.9 }, -- Horde_Badlands3.route:16
         { complete = { 711, 1419 }, titles = { "Study of the Elements: Rock", "Coyote Thieves" }, text = "Collect Large Stone Slab (Rock Elemental). Collect Coyote Jawbone (Crag Coyote, Feral Crag Coyote).", x = 34.9, y = 70.1, spots = { { 37.1, 75.4 }, { 38.8, 68.3 } }, targets = { "Rock Elemental", "Elder Crag Coyote", "Feral Crag Coyote" }, area = { 34.3, 70.2, 37.9, 69.1, 35.7, 73.5, 31, 70.9, 37.9, 66.8, 32.4, 66.2, 31.8, 73.6, 38.5, 73.5, 35.1, 75.4, 40.1, 68.6 } }, -- Horde_Badlands3.route:17
         { turnin = 711, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9 }, -- Horde_Badlands3.route:18
-        { complete = 703, title = "Barbecued Buzzard Wings", text = "Collect Buzzard Wing (Carrion Vulture, Young Mesa Buzzard).", x = 16.2, y = 60.1, targets = { "Giant Buzzard", "Buzzard", "Starving Buzzard" }, area = { 17.2, 60, 16, 58.7, 12.2, 67.9, 25.8, 61.9, 17.5, 49.1, 12.3, 71 } }, -- Horde_Badlands3.route:19
+        { complete = 703, title = "Barbecued Buzzard Wings", text = "Collect Buzzard Wing (Starving Buzzard, Buzzard).", x = 16.2, y = 60.1, targets = { "Giant Buzzard", "Buzzard", "Starving Buzzard" }, area = { 17.2, 60, 16, 58.7, 12.2, 67.9, 25.8, 61.9, 17.5, 49.1, 12.3, 71 } }, -- Horde_Badlands3.route:19
         { turnin = 1419, title = "Coyote Thieves", npc = "Neeka Bloodscar", x = 6.5, y = 47.2 }, -- Horde_Badlands3.route:20
         { turnin = 703, title = "Barbecued Buzzard Wings", npc = "Rigglefuzz", x = 42.4, y = 52.9 }, -- Horde_Badlands3.route:21
         { fly = "Hammerfall", npc = "Gorrik", x = 4, y = 44.8 }, -- Horde_Badlands3.route:24

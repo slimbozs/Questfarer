@@ -130,11 +130,22 @@ OTHER_ZONES = {1453: "Stormwind", 1455: "Ironforge", 1430: "Deadwind Pass", 1419
                1454: "Orgrimmar", 1456: "Thunder Bluff", 1458: "the Undercity"}
 DOCKS = {d: n for (d, n) in [(cz.FERRIES[0][0], "Rut'theran Village"), (cz.FERRIES[0][1], "Auberdine"),
                              (cz.HORDE_FERRIES[0][0], "Undercity"), (cz.HORDE_FERRIES[0][1], "Grom'gol")]}
+# where the arrow points after a boat (the flight master at the other end)
+ARRIVALS = {"Menethil Harbor": "9.5,59.7,1437", "Theramore": "67.5,51.3,1445", "Stormwind Harbor": "22.4,57.1,1453",
+            "Auberdine": "36.3,45.6,1439", "Booty Bay": "27.5,77.8,1434", "Ratchet": "63.1,37.2,1413",
+            "Southshore": "49.3,52.3,1424"}
 MIN_ZONE_MINUTES = 5     # shorter plans aren't a guide, take the next zone
 HEARTH_MIN_MINUTES = 60  # set the hearthstone in zones you stay in at least this long
 HEARTH_COOLDOWN = 3600 + 300  # seconds, the hour plus a margin
 HUB_NEAR = 500  # yards, a hub this close to the zone start is picked up first
 GRIND_CLUSTER = 8  # a grind spot needs this many fitting spawns within 150 yards
+# --tier: fewer, longer zone visits. Stay and grind a little for the zone's next quests, keep slower quests,
+# and pick the zone with the most to do among those not much slower than the best
+TIER = False
+TIER_MAX_GRIND = 0.6
+TIER_MIN_RATE = 0.5
+TIER_SHARE = 0.6
+TIER_MIN_MINUTES = 30
 GRIND_MARGIN = 1.0       # a zone must beat grinding by this factor
 
 
@@ -296,6 +307,10 @@ def trip(state, dest, route_map, data):
     t, lines = min(options, key=lambda o: o[0])
     if faction() != "Alliance":
         return t, lines
+    for i, ln in enumerate(lines):
+        m = re.match(r"note Take the boat from .* (?:to|until) (.+)\.$", ln)
+        if m and m.group(1) in ARRIVALS:
+            lines[i] = ln + " @" + ARRIVALS[m.group(1)]
     if "Stormwind" not in state.fps and "train Stormwind" not in lines:
         # running through Stormwind: stop there to train
         for i, ln in enumerate(lines):
@@ -468,6 +483,17 @@ def band_rows(ranked, level):
     return ranked
 
 
+def tier_rows(rows):
+    if not TIER:
+        return rows
+    best = rows[0][1]["hrate"]
+    pool = [zr for zr in rows if zr[1]["hrate"] >= best * TIER_SHARE and zr[1]["secs"] >= TIER_MIN_MINUTES * 60]
+    if not pool:
+        return rows
+    pick = max(pool, key=lambda zr: zr[1]["xp"])
+    return [pick] + [zr for zr in rows if zr is not pick]
+
+
 def best_zones(state, data, level=None):
     comp = state.comp
     if level:
@@ -476,7 +502,8 @@ def best_zones(state, data, level=None):
     fms = [allfps[n][0] for n in state.fps if n in allfps]
     rows = []
     for z in cz.FACTION_ZONES[faction()]:
-        r = cz.evaluate_zone(data, comp, z, comp.est_level(), state.pos, TRACK["races"], faction(), fms)
+        r = cz.evaluate_zone(data, comp, z, comp.est_level(), state.pos, TRACK["races"], faction(), fms,
+                             min_rate=TIER_MIN_RATE if TIER else pz.MIN_RATE)
         if r and r["quests"]:
             rows.append((z, r))
     rows.sort(key=lambda zr: -zr[1]["hrate"])
@@ -492,8 +519,13 @@ def main():
     ap.add_argument("--resume", action="store_true",
                     help="keep the track's chained guides from routes/ORDER* and carry on after the last one")
     ap.add_argument("--bands", help="zone band file (see load_bands): only use these zones per level band")
+    ap.add_argument("--tier", action="store_true", help="fewer, longer zone visits (see TIER above)")
     a = ap.parse_args()
-    global TRACK, FIXED
+    global TRACK, FIXED, TIER
+    TIER = a.tier
+    if TIER:
+        pz.MAX_GRIND = TIER_MAX_GRIND
+        pz.CHAIN_GRAY = True
     TRACK = TRACKS[a.track]
     FIXED = TRACK["fixed"]
     if a.first:
@@ -543,7 +575,7 @@ def main():
                 break
             rows, z, r = [], None, None
             if ranked:
-                rows = band_rows(ranked, st.level)
+                rows = tier_rows(band_rows(ranked, st.level))
                 z, r = rows[0]
                 if step == 0 and not a.resume and TRACK["first"] and TRACK["first"] not in banned:
                     z = TRACK["first"]
@@ -566,11 +598,11 @@ def main():
                 ranked = [zr for zr in best_zones(st, data, grind_to) if zr[0] not in banned]
                 if not ranked:
                     break
-                rows = band_rows(ranked, grind_to)
+                rows = tier_rows(band_rows(ranked, grind_to))
                 z, r = rows[0]
             # runner-up from the free ranking, a one-zone band has none
             runner = next((rr for zz, rr in ranked if zz != z), None)
-            next_rate = runner["hrate"] if runner else 0
+            next_rate = runner["hrate"] if runner and not TIER else 0
             st = State(data)
             lvl = max(st.level, grind_to or 0)
             part = visits.get(z, 0) + 1
@@ -586,6 +618,8 @@ def main():
             if grind_to:
                 args += " --level %d" % grind_to
             draft = os.path.join("routes", "drafts", fname + ".route")
+            if TIER:
+                args += " --min-rate %s --max-grind %s --chain-gray" % (TIER_MIN_RATE, TIER_MAX_GRIND)
             out = run("plan_zone.py", *(args + " " + extra).split(), "--upto", (FIXED + files)[-1],
                       "--order", TRACK["order"], "--races", ",".join(TRACK["races"]), "--faction", faction(),
                       "--name", "x", "--file", fname, "--out", draft)

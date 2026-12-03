@@ -27,7 +27,7 @@ QF:RegisterGuide({
         { getfp = "Kargath", npc = "Gorrik", x = 4, y = 44.8, tip = "On the way you pass objectives of \"Study of the Elements: Rock\" (Small Stone Shard) - do them as you go." }, -- Horde_Badlands.route:22
         { accept = 1420, title = "Report to Helgrum", npc = "Neeka Bloodscar", x = 6.5, y = 47.2, qlevel = 40 }, -- Horde_Badlands.route:23
         { sethearth = "Kargath", npc = "Innkeeper Shul'kar", x = 2.8, y = 45.9, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Horde_Badlands.route:24
-        { complete = 710, title = "Study of the Elements: Rock", text = "Collect Small Stone Shard (Lesser Rock Elemental, Earth Elemental).", x = 21.4, y = 45.7, targets = { "Lesser Rock Elemental" }, area = { 21.2, 45.9, 21.3, 44.1, 23.5, 45.5, 21.6, 47.9, 19.1, 45.8, 23.1, 47.8, 18.8, 43, 19.3, 41.2, 16.8, 42.7, 14.7, 41.8 } }, -- Horde_Badlands.route:25
+        { complete = 710, title = "Study of the Elements: Rock", text = "Collect Small Stone Shard (Lesser Rock Elemental).", x = 21.4, y = 45.7, targets = { "Lesser Rock Elemental" }, area = { 21.2, 45.9, 21.3, 44.1, 23.5, 45.5, 21.6, 47.9, 19.1, 45.8, 23.1, 47.8, 18.8, 43, 19.3, 41.2, 16.8, 42.7, 14.7, 41.8 } }, -- Horde_Badlands.route:25
         { turnin = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9 }, -- Horde_Badlands.route:26
         { hearth = "Kargath" }, -- Horde_Badlands.route:29
         { fly = "Booty Bay", npc = "Gorrik", x = 4, y = 44.8 }, -- Horde_Badlands.route:30

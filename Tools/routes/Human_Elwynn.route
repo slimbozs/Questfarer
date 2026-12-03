@@ -8,7 +8,7 @@ faction Alliance
 races Human
 levels 5 11
 map 1429
-next Alliance 10-11 Westfall
+next Alliance 10-16 Westfall
 
 # The road to Goldshire
 complete 91772 @46.9,52.3 | Follow the kobold tracks along the road south to Goldshire.

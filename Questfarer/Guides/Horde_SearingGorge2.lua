@@ -36,7 +36,7 @@ QF:RegisterGuide({
         { turnin = 3462, title = "Squire Maltrake", npc = "Squire Maltrake", x = 39.2, y = 39, optional = { 3462 } }, -- Horde_SearingGorge2.route:32
         { accept = 3463, title = "Set Them Ablaze!", npc = "Squire Maltrake", x = 39.2, y = 39, qlevel = 52, pre = { 3462 }, optional = { 3463 } }, -- Horde_SearingGorge2.route:33
         { complete = 3463, title = "Set Them Ablaze!", text = "Use Western Tower Ablaze. Use Southern Tower Ablaze. Use Eastern Tower Ablaze. Use Northern Tower Ablaze.", x = 35.7, y = 60.7, optional = { 3463 }, items = { 10515 }, area = { 35.7, 60.7, 33.3, 54.5, 44, 60.9 } }, -- Horde_SearingGorge2.route:34
-        { complete = 4244, title = "Chasing A-Me 01", text = "Collect Mithril Casing (Clunk, Frostwolf Shredder Unit).", x = 34.7, y = 51.9, targets = { "Clunk" } }, -- Horde_SearingGorge2.route:35
+        { complete = 4244, title = "Chasing A-Me 01", text = "Collect Mithril Casing (Clunk).", x = 34.7, y = 51.9, targets = { "Clunk" } }, -- Horde_SearingGorge2.route:35
         { turnin = 3463, title = "Set Them Ablaze!", npc = "Squire Maltrake", x = 39.2, y = 39, optional = { 3463 } }, -- Horde_SearingGorge2.route:36
         { accept = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, qlevel = 50, pre = { 3463 }, optional = { 3481 } }, -- Horde_SearingGorge2.route:37
         { turnin = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, optional = { 3481 } }, -- Horde_SearingGorge2.route:38

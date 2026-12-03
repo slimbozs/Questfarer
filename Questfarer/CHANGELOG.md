@@ -1,5 +1,20 @@
 # Changelog
 
+## Unreleased
+
+- The Alliance route from level 10 to 60 is rebuilt around fewer, longer zone visits: 50 guides instead of 95, with
+  more of each zone's quests done while you are there. Some visits end with a short grind for the zone's next quests,
+  up to about half a level.
+- Quest givers, objectives and turn-ins no longer send you into packs of mobs far above your level or elites. Where
+  a quest can't avoid them it moves to a later visit or leaves the route.
+- Back in the route: The Missing Diplomat, The Legend of Stalvan to the end, Look To The Stars, and a few more
+  chains that end in another zone.
+- Mageweave Cloth donation in Stormwind as an optional step, for those who have saved 60.
+- Dun Morogh (Dwarf & Gnome): Stocking Jetsteam and The Grizzled Den are picked up right after Kharanos, so the boar
+  meat, bear fur and wendigo manes come along the way and the Grizzled Den takes one visit. No more running from
+  Kharanos to Mountaineer Gretchen's camp and back.
+- Collect steps name the mobs in that zone that drop the item (it said Stonetusk Boar in Dun Morogh).
+
 ## 1.1.0
 
 - The guide no longer passes over a quest you have, or one its giver offers right after you hand in the one before.

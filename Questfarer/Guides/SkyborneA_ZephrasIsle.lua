@@ -13,7 +13,7 @@ QF:RegisterGuide({
     minLevel = 1,
     maxLevel = 13,
     map = 2521,
-    next = "Alliance 11-14 Darkshore",
+    next = "Alliance 10-16 Westfall",
     steps = {
         { accept = 92460, title = "Coming of Age", npc = "Ailee Farheart", x = 42.8, y = 23.4, qlevel = 1 }, -- SkyborneA_ZephrasIsle.route:15
         { turnin = 92460, title = "Coming of Age", npc = "Rorian the Dayseeker", x = 42, y = 23.5 }, -- SkyborneA_ZephrasIsle.route:16
@@ -141,7 +141,7 @@ QF:RegisterGuide({
         { turnin = 94947, title = "Welcome to Azeroth", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, tip = "Highlord Bolvar Fordragon is in Stormwind Keep." }, -- SkyborneA_ZephrasIsle.route:135
         { train = "Stormwind" }, -- SkyborneA_ZephrasIsle.route:136
         { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- SkyborneA_ZephrasIsle.route:137
-        { train = "Stormwind" }, -- SkyborneA_ZephrasIsle.route:140
-        { note = "Take the boat from Stormwind Harbor to Auberdine." }, -- SkyborneA_ZephrasIsle.route:141
+        { note = "Run to Westfall, through Elwynn Forest." }, -- SkyborneA_ZephrasIsle.route:140
+        { getfp = "Sentinel Hill", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- SkyborneA_ZephrasIsle.route:141
     },
 })

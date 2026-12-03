@@ -87,7 +87,7 @@ QF:RegisterGuide({
         { train = "ThunderBluff" }, -- Tauren_Mulgore.route:82
         { accept = 744, title = "Preparation for Ceremony", npc = "Eyahn Eagletalon", map = 1456, x = 37.8, y = 59.6, qlevel = 11 }, -- Tauren_Mulgore.route:83
         { accept = 9264, title = "Investigate the Scourge of Thunder Bluff", npc = "Lieutenant Lisande", map = 1456, x = 31.4, y = 70.4, qlevel = 10 }, -- Tauren_Mulgore.route:84
-        { complete = 9264, title = "Investigate the Scourge of Thunder Bluff", text = "Collect Dim Necrotic Stone (Skeletal Soldier, Spectral Apparition). Investigate a circle.", x = 39.4, y = 44.1, area = { 39.4, 44, 40.1, 43.5, 39.6, 45, 40.1, 45.5, 38.1, 41.9 } }, -- Tauren_Mulgore.route:85
+        { complete = 9264, title = "Investigate the Scourge of Thunder Bluff", text = "Collect Dim Necrotic Stone (Spectral Spirit, Skeletal Trooper). Investigate a circle.", x = 39.4, y = 44.1, area = { 39.4, 44, 40.1, 43.5, 39.6, 45, 40.1, 45.5, 38.1, 41.9 } }, -- Tauren_Mulgore.route:85
         { turnin = 861, title = "The Hunter's Way", npc = "Melor Stonehoof", map = 1456, x = 61.5, y = 80.9 }, -- Tauren_Mulgore.route:86
         { turnin = 9264, title = "Investigate the Scourge of Thunder Bluff", npc = "Lieutenant Lisande", map = 1456, x = 31.4, y = 70.4 }, -- Tauren_Mulgore.route:87
         { complete = 744, title = "Preparation for Ceremony", text = "Collect Azure Feather (Windfury Sorceress). Collect Bronze Feather (Windfury Matriarch).", x = 32.6, y = 32.9, targets = { "Windfury Sorceress", "Windfury Matriarch" }, area = { 32.4, 32.9, 33, 32.9, 32.4, 32.2, 33, 32.2, 32.5, 35.3, 33, 35.3, 32.3, 29.6, 33, 29.6, 36.2, 24.6, 37.8, 23.2 } }, -- Tauren_Mulgore.route:88

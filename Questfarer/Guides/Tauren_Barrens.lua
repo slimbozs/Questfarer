@@ -115,7 +115,7 @@ QF:RegisterGuide({
         { turnin = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6 }, -- Tauren_Barrens.route:111
         { accept = 1491, title = "Smart Drinks", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18, pre = { 865 } }, -- Tauren_Barrens.route:112
         { complete = 851, title = "Verog the Dervish", text = "Collect Verog's Head (Verog the Dervish).", x = 53.1, y = 41.7, targets = { "Verog the Dervish" } }, -- Tauren_Barrens.route:113
-        { complete = 1491, title = "Smart Drinks", text = "Collect Wailing Essence (Devouring Ectoplasm, Evolving Ectoplasm).", x = 47.8, y = 33.3, tip = "Elite nearby, well above you: Boahn (20). Keep an eye out.", targets = { "Devouring Ectoplasm" }, area = { 47.6, 33, 48.2, 32.2, 46, 33.9 } }, -- Tauren_Barrens.route:114
+        { complete = 1491, title = "Smart Drinks", text = "Collect Wailing Essence (Devouring Ectoplasm).", x = 47.8, y = 33.3, tip = "Elite nearby, well above you: Boahn (20). Keep an eye out.", targets = { "Devouring Ectoplasm" }, area = { 47.6, 33, 48.2, 32.2, 46, 33.9 } }, -- Tauren_Barrens.route:114
         { turnin = 851, title = "Verog the Dervish", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Tauren_Barrens.route:115
         { turnin = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2 }, -- Tauren_Barrens.route:116
         { accept = 95495, title = "The Hermit Tanner", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18, preall = { 95494, 95507 } }, -- Tauren_Barrens.route:117

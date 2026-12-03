@@ -12,7 +12,7 @@ QF:RegisterGuide({
     minLevel = 28,
     maxLevel = 31,
     map = 1440,
-    next = "Alliance 30 Hillsbrad Foothills",
+    next = "Alliance 30-31 Hillsbrad Foothills",
     steps = {
         { sethearth = "Astranaar", npc = "Innkeeper Kimlya", x = 37, y = 49.2, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Ashenvale2.route:12
         { accept = 1035, title = "Fallen Sky Lake", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8, qlevel = 30, pre = { 1034 } }, -- Alliance_Ashenvale2.route:14
@@ -22,22 +22,20 @@ QF:RegisterGuide({
         { turnin = 1045, title = "Raene's Cleansing", npc = "Krolg", x = 50.8, y = 75.1 }, -- Alliance_Ashenvale2.route:18
         { accept = 1046, title = "Raene's Cleansing", npc = "Krolg", x = 50.8, y = 75.1, qlevel = 30, pre = { 1045 } }, -- Alliance_Ashenvale2.route:19
         { complete = 1046, title = "Raene's Cleansing", text = "Collect Ran Bloodtooth's Skull (Ran Bloodtooth). Collect Dartol's Rod of Transformation.", x = 54.8, y = 79.6, targets = { "Ran Bloodtooth" } }, -- Alliance_Ashenvale2.route:20
-        { complete = 1035, title = "Fallen Sky Lake", text = "Collect Fallen Moonstone (Shadethicket Oracle).", x = 66.7, y = 82.2, targets = { "Shadethicket Oracle" } }, -- Alliance_Ashenvale2.route:21
-        { complete = 86757, title = "Slowing the Orc Advance", text = "Collect Jagged Orcish Sword (Horde Grunt). Collect Curved Orcish Dagger (Horde Scout).", x = 71.2, y = 82, area = { 70.9, 82, 70.9, 83.8, 69.3, 82.4, 72.9, 80.4, 69.5, 83.7, 71.5, 79.2, 72.5, 78.8 } }, -- Alliance_Ashenvale2.route:22
+        { complete = { 1035, 86757 }, titles = { "Fallen Sky Lake", "Slowing the Orc Advance" }, text = "Collect Fallen Moonstone (Shadethicket Oracle). Collect Jagged Orcish Sword (Horde Grunt). Collect Curved Orcish Dagger (Horde Scout).", x = 71.1, y = 81.6, spots = { { 66.7, 82.2 }, { 71.2, 82 } }, targets = { "Shadethicket Oracle" }, area = { 70.9, 82, 69.3, 82.4, 72.9, 80.4, 70.9, 83.8, 71.5, 79.2, 69.5, 83.7, 72.5, 78.8, 66.7, 82.2 } }, -- Alliance_Ashenvale2.route:21
+        { accept = 1031, title = "The Branch of Cenarius", npc = "Anilia", x = 78.3, y = 44.8, qlevel = 32, pre = { 1021 } }, -- Alliance_Ashenvale2.route:22
         { accept = 98418, title = "Shared Fury", npc = "Maseara Autumnmoon", x = 86.2, y = 45.9, qlevel = 30, pre = { 98417 } }, -- Alliance_Ashenvale2.route:23
-        { complete = 98418, title = "Shared Fury", text = "Kill Xavian Betrayer. Kill Xavian Felsworn. Kill Xavian Hellcaller. Kill Xavian Rogue.", x = 78.3, y = 45.3, targets = { "Xavian Betrayer", "Xavian Felsworn", "Xavian Hellcaller" }, area = { 78.4, 45.1, 78.2, 44.8, 77.3, 44.9, 78.3, 42.2 } }, -- Alliance_Ashenvale2.route:24
-        { accept = 1031, title = "The Branch of Cenarius", npc = "Anilia", x = 78.3, y = 44.8, qlevel = 32, pre = { 1021 } }, -- Alliance_Ashenvale2.route:25
-        { complete = 1031, title = "The Branch of Cenarius", text = "Collect Branch of Cenarius (Geltharis).", x = 78, y = 42.4, targets = { "Geltharis" } }, -- Alliance_Ashenvale2.route:26
-        { turnin = 98418, title = "Shared Fury", npc = "Maseara Autumnmoon", x = 86.2, y = 45.9 }, -- Alliance_Ashenvale2.route:27
-        { turnin = 86757, title = "Slowing the Orc Advance", npc = "Shandrina", x = 49.5, y = 67.1 }, -- Alliance_Ashenvale2.route:28
-        { turnin = 1035, title = "Fallen Sky Lake", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8 }, -- Alliance_Ashenvale2.route:29
-        { turnin = 1046, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6 }, -- Alliance_Ashenvale2.route:30
-        { turnin = 1031, title = "The Branch of Cenarius", npc = "Illiyana", x = 21.7, y = 53.3 }, -- Alliance_Ashenvale2.route:31
-        { accept = 1032, title = "Satyr Slaying!", npc = "Illiyana", x = 21.7, y = 53.3, qlevel = 32, pre = { 1031 } }, -- Alliance_Ashenvale2.route:32
-        { complete = 1032, title = "Satyr Slaying!", text = "Collect Satyr Horns (Xavian Rogue, Xavian Betrayer).", x = 67.1, y = 54.5, targets = { "Bleakheart Shadowstalker", "Xavian Felsworn", "Felmusk Shadowstalker" }, area = { 66.9, 54.5, 67.9, 54.4, 66.7, 55.3, 66.8, 51.8, 79.5, 50.1, 77.8, 46.7, 79.6, 49.3, 80, 50.2 } }, -- Alliance_Ashenvale2.route:33
-        { turnin = 1032, title = "Satyr Slaying!", npc = "Illiyana", x = 21.7, y = 53.3 }, -- Alliance_Ashenvale2.route:34
-        { hearth = "Astranaar" }, -- Alliance_Ashenvale2.route:37
-        { fly = "Auberdine", npc = "Daelyshia", x = 34.4, y = 48 }, -- Alliance_Ashenvale2.route:38
-        { note = "Take the boat from Auberdine and stay aboard past Menethil Harbor until Southshore.", map = 1424, x = 49.3, y = 52.3, tip = "The ship is reported to sail Auberdine, Menethil Harbor, Southshore. If it turns back at Menethil Harbor, get off there and run through Arathi Highlands to Hillsbrad Foothills." }, -- Alliance_Ashenvale2.route:39
+        { complete = { 1031, 98418 }, titles = { "The Branch of Cenarius", "Shared Fury" }, text = "Collect Branch of Cenarius (Geltharis). Kill Xavian Betrayer. Kill Xavian Felsworn. Kill Xavian Hellcaller. Kill Xavian Rogue.", x = 78.3, y = 45.1, targets = { "Geltharis", "Xavian Betrayer", "Xavian Felsworn" }, area = { 78.4, 45.1, 78.2, 44.8, 77.3, 44.9, 78, 42.4 } }, -- Alliance_Ashenvale2.route:24
+        { turnin = 98418, title = "Shared Fury", npc = "Maseara Autumnmoon", x = 86.2, y = 45.9 }, -- Alliance_Ashenvale2.route:25
+        { turnin = 86757, title = "Slowing the Orc Advance", npc = "Shandrina", x = 49.5, y = 67.1 }, -- Alliance_Ashenvale2.route:26
+        { turnin = 1035, title = "Fallen Sky Lake", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8 }, -- Alliance_Ashenvale2.route:27
+        { turnin = 1046, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6 }, -- Alliance_Ashenvale2.route:28
+        { turnin = 1031, title = "The Branch of Cenarius", npc = "Illiyana", x = 21.7, y = 53.3 }, -- Alliance_Ashenvale2.route:29
+        { accept = 1032, title = "Satyr Slaying!", npc = "Illiyana", x = 21.7, y = 53.3, qlevel = 32, pre = { 1031 } }, -- Alliance_Ashenvale2.route:30
+        { complete = 1032, title = "Satyr Slaying!", text = "Collect Satyr Horns (Xavian Rogue, Xavian Betrayer).", x = 67.1, y = 54.5, targets = { "Bleakheart Shadowstalker", "Xavian Felsworn", "Felmusk Shadowstalker" }, area = { 66.9, 54.5, 67.9, 54.4, 66.7, 55.3, 66.8, 51.8, 79.5, 50.1, 77.8, 46.7, 79.6, 49.3, 80, 50.2 } }, -- Alliance_Ashenvale2.route:31
+        { turnin = 1032, title = "Satyr Slaying!", npc = "Illiyana", x = 21.7, y = 53.3 }, -- Alliance_Ashenvale2.route:32
+        { hearth = "Astranaar" }, -- Alliance_Ashenvale2.route:35
+        { fly = "Auberdine", npc = "Daelyshia", x = 34.4, y = 48 }, -- Alliance_Ashenvale2.route:36
+        { note = "Take the boat from Auberdine and stay aboard past Menethil Harbor until Southshore.", map = 1424, x = 49.3, y = 52.3 }, -- Alliance_Ashenvale2.route:37
     },
 })

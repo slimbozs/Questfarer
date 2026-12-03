@@ -80,7 +80,7 @@ QF:RegisterGuide({
         { turnin = 2561, title = "Druid of the Claw", npc = "Oben Rageclaw", x = 44.9, y = 61.6 }, -- NightElf_Teldrassil.route:75
         { accept = 930, title = "The Glowing Fruit", npc = "Strange Fruited Plant", x = 42.6, y = 76.2, qlevel = 10, pre = { 918 } }, -- NightElf_Teldrassil.route:76
         { accept = 9262, title = "Investigate the Scourge of Darnassus", npc = "Lieutenant Beitha", map = 1457, x = 78.2, y = 41.4, qlevel = 10 }, -- NightElf_Teldrassil.route:77
-        { complete = 9262, title = "Investigate the Scourge of Darnassus", text = "Collect Dim Necrotic Stone (Skeletal Soldier, Spectral Apparition). Investigate a circle.", x = 37.4, y = 55.7, area = { 37.6, 55.4, 37, 55.5, 36.4, 54.8, 37.8, 54.4, 38, 57.6 } }, -- NightElf_Teldrassil.route:78
+        { complete = 9262, title = "Investigate the Scourge of Darnassus", text = "Collect Dim Necrotic Stone (Spectral Spirit, Skeletal Trooper). Investigate a circle.", x = 37.4, y = 55.7, area = { 37.6, 55.4, 37, 55.5, 36.4, 54.8, 37.8, 54.4, 38, 57.6 } }, -- NightElf_Teldrassil.route:78
         { turnin = 9262, title = "Investigate the Scourge of Darnassus", npc = "Lieutenant Beitha", map = 1457, x = 78.2, y = 41.4 }, -- NightElf_Teldrassil.route:79
         { turnin = 922, title = "Rellian Greenspyre", npc = "Rellian Greenspyre", map = 1457, x = 38.2, y = 21.6, tip = "Darnassus is west along the road." }, -- NightElf_Teldrassil.route:80
         { train = "Darnassus" }, -- NightElf_Teldrassil.route:81

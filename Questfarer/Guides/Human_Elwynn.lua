@@ -13,7 +13,7 @@ QF:RegisterGuide({
     minLevel = 5,
     maxLevel = 11,
     map = 1429,
-    next = "Alliance 10-11 Westfall",
+    next = "Alliance 10-16 Westfall",
     steps = {
         { complete = 91772, title = "Shhh! We're Hunting Kobolds", text = "Follow the kobold tracks along the road south to Goldshire.", x = 46.9, y = 52.3, optional = { 91772 }, items = { 247970 }, area = { 46, 52.6, 47.9, 52.1, 48.4, 53.5, 45.4, 51, 45.8, 56.5, 45.1, 58.1, 47.7, 45.9, 44.8, 59.6, 44.1, 60.6, 42, 62.3 } }, -- Human_Elwynn.route:14
         { accept = 95998, title = "The Great Outdoors", npc = "Sam Sarsaparilla", x = 44.9, y = 63.4, qlevel = 6 }, -- Human_Elwynn.route:17

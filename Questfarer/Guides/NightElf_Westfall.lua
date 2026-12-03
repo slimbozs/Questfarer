@@ -13,7 +13,7 @@ QF:RegisterGuide({
     minLevel = 17,
     maxLevel = 21,
     map = 1436,
-    next = "Alliance 21-23 Wetlands",
+    next = "Alliance 20-22 Redridge Mountains",
     steps = {
         { accept = 151, title = "Poor Old Blanchy", npc = "Verna Furlbrow", x = 59.9, y = 19.4, qlevel = 14 }, -- NightElf_Westfall.route:14
         { accept = 22, title = "Goretusk Liver Pie", npc = "Salma Saldean", x = 56.4, y = 30.5, tip = "On the way you pass objectives of \"Poor Old Blanchy\" (Handful of Oats) - do them as you go.", qlevel = 12 }, -- NightElf_Westfall.route:15
@@ -36,7 +36,7 @@ QF:RegisterGuide({
         { accept = 138, title = "Captain Sander's Hidden Treasure", npc = "Captain's Footlocker", x = 25.9, y = 47.8, qlevel = 16, pre = { 136 } }, -- NightElf_Westfall.route:32
         { turnin = 138, title = "Captain Sander's Hidden Treasure", npc = "Broken Barrel", x = 40.5, y = 47.8, tip = "On the way you pass objectives of \"The Killing Fields\", \"Keeper of the Flame\" (Harvest Watcher, Flask of Oil) - do them as you go." }, -- NightElf_Westfall.route:33
         { accept = 139, title = "Captain Sander's Hidden Treasure", npc = "Broken Barrel", x = 40.5, y = 47.8, qlevel = 16, pre = { 138 } }, -- NightElf_Westfall.route:34
-        { complete = { 12, 22 }, titles = { "The People's Militia", "Goretusk Liver Pie" }, text = "Kill Defias Trapper. Kill Defias Smuggler. Collect Goretusk Liver (Goretusk, Bellygrub).", x = 47.5, y = 42.6, tip = "On the way you pass objectives of \"Keeper of the Flame\" (Flask of Oil) - do them as you go.", spots = { { 49.1, 46.5 }, { 54, 42.2 } }, targets = { "Defias Trapper", "Defias Smuggler" }, area = { 47.7, 43.4, 49.2, 41.6, 48.5, 45.1, 46.3, 39.7, 47.1, 46.2, 44.4, 45.1, 50.8, 40.1, 50.6, 39.3, 44, 39.6, 42.9, 43.6 } }, -- NightElf_Westfall.route:35
+        { complete = { 12, 22 }, titles = { "The People's Militia", "Goretusk Liver Pie" }, text = "Kill Defias Trapper. Kill Defias Smuggler. Collect Goretusk Liver (Goretusk, Young Goretusk).", x = 47.5, y = 42.6, tip = "On the way you pass objectives of \"Keeper of the Flame\" (Flask of Oil) - do them as you go.", spots = { { 49.1, 46.5 }, { 54, 42.2 } }, targets = { "Defias Trapper", "Defias Smuggler" }, area = { 47.7, 43.4, 49.2, 41.6, 48.5, 45.1, 46.3, 39.7, 47.1, 46.2, 44.4, 45.1, 50.8, 40.1, 50.6, 39.3, 44, 39.6, 42.9, 43.6 } }, -- NightElf_Westfall.route:35
         { complete = { 9, 103 }, titles = { "The Killing Fields", "Keeper of the Flame" }, text = "Kill Harvest Watcher. Collect Flask of Oil (Harvest Golem, Harvest Watcher).", x = 48.7, y = 33.2, tip = "On the way you pass objectives of \"Poor Old Blanchy\" (Handful of Oats) - do them as you go.", spots = { { 44.8, 35.4 }, { 47.7, 33.6 } }, targets = { "Harvest Watcher", "Foe Reaper 4000", "Harvest Golem" }, area = { 49, 33.8, 48.7, 32.3, 50.3, 34, 46.3, 33.4, 46.9, 35.1, 52.2, 32.4, 44.7, 32.7, 44.8, 35.4, 53.3, 33.6, 53.1, 30.6 } }, -- NightElf_Westfall.route:36
         { turnin = 92909, title = "Harvesting the Harvesters", npc = "Ozwin Ironsprocket", x = 51.5, y = 32.3 }, -- NightElf_Westfall.route:37
         { complete = 151, title = "Poor Old Blanchy", text = "Collect Handful of Oats (Sack of Oats, Noggle's Satchel).", x = 54.6, y = 32.2, area = { 54.4, 32.5, 55.7, 31.2, 55.1, 30, 56.4, 33.9, 51.9, 32.4, 52.1, 33.4, 53.4, 35.3, 53.2, 29, 56.1, 35.5, 49.8, 33.6 } }, -- NightElf_Westfall.route:38
@@ -60,9 +60,7 @@ QF:RegisterGuide({
         { turnin = 139, title = "Captain Sander's Hidden Treasure", npc = "Old Jug", x = 40.6, y = 17 }, -- NightElf_Westfall.route:56
         { accept = 140, title = "Captain Sander's Hidden Treasure", npc = "Old Jug", x = 40.6, y = 17, qlevel = 16, pre = { 139 } }, -- NightElf_Westfall.route:57
         { turnin = 140, title = "Captain Sander's Hidden Treasure", npc = "Locked Chest", x = 26, y = 16.9 }, -- NightElf_Westfall.route:58
-        { level = 21, text = "Kill Murloc Hunter and Greater Fleshripper here until level 21 (the shared route's next quests need it).", x = 27.8, y = 38, tip = "Rather not grind? A dungeon run with a group, like the Deadmines, gets you there too." }, -- NightElf_Westfall.route:61
-        { hearth = "Sentinel Hill" }, -- NightElf_Westfall.route:64
-        { fly = "Thelsamar", npc = "Thor", x = 56.5, y = 52.6 }, -- NightElf_Westfall.route:65
-        { note = "Run to Wetlands." }, -- NightElf_Westfall.route:66
+        { hearth = "Sentinel Hill" }, -- NightElf_Westfall.route:61
+        { note = "Run to Redridge Mountains, through Duskwood." }, -- NightElf_Westfall.route:62
     },
 })

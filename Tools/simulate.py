@@ -29,6 +29,9 @@ MOUNT_SPEED = 1.6
 TRAINER_NEAR = 150        # yards: the route passes your trainer
 LONG_GRIND = 45 * 60
 LONG_TRIP = 6 * 60
+# same-map runs checked for unsafe packs on the way (see build_guides.pack_near)
+DANGER_STEP = 1.0       # map % between samples
+DANGER_MAX_RUN = 40.0   # longer runs are flights or roads
 
 TRACK_ORDERS = {"main": ("ORDER", "Alliance"), "NightElf": ("ORDER.NightElf", "Alliance"),
                 "Dwarf": ("ORDER.Dwarf", "Alliance"), "SkyborneA": ("ORDER.SkyborneA", "Alliance"),
@@ -216,6 +219,7 @@ class Run:
         self.hard = []                       # (eff diff, level, guide, quest, mob level, levels behind)
         self.long_grinds = []
         self.long_trips = []
+        self.danger, self.watch = [], False
         self.done_kill = set()
         self.level_times = {}
 
@@ -274,6 +278,26 @@ class Run:
         self.hard.append((round(diff, 1), round(level, 1), ev["guide"], "%s %s%s" % (
             q.get("id", ""), q.get("name"), " (elite %d)" % el if el else ""), mob, lag))
 
+    def check_danger(self, p, level, ev):
+        if not self.watch or p is None:
+            return
+        hit = bg.pack_near(self.d, p[0], p[1], p[2], level)
+        where = "at the spot"
+        a = self.pos
+        if not hit and a and a[0] == p[0]:
+            dist = math.hypot(p[1] - a[1], p[2] - a[2])
+            if dist <= DANGER_MAX_RUN:
+                n = int(dist / DANGER_STEP)
+                for i in range(1, n):
+                    f = i / n
+                    hit = bg.pack_near(self.d, p[0], a[1] + (p[1] - a[1]) * f, a[2] + (p[2] - a[2]) * f, level,
+                                       bg.PACK_PATH)
+                    if hit:
+                        where = "on the way (%.0f,%.0f)" % (a[1] + (p[1] - a[1]) * f, a[2] + (p[2] - a[2]) * f)
+                        break
+        if hit:
+            self.danger.append((hit[1] - level, level, ev["guide"], ev["where"], hit[0], hit[1], where))
+
     def city_pass(self, area, lvl, ev):
         if area and (not self.city or self.city[-1][1] != area or int(lvl) - self.city[-1][0] > 1):
             self.city.append((int(lvl), area, ev["guide"], area in self.trainers))
@@ -306,6 +330,8 @@ class Run:
             if self.hearth:
                 self.pos = self.hearth
             return
+        if v in ("accept", "turnin", "complete"):
+            self.check_danger(p, lvl, ev)
         self.travel(p, lvl, ev)
         if v == "sethearth":
             self.hearth = self.pos
@@ -406,8 +432,9 @@ def main():
             print("  tiny guides (<8 steps): " + "; ".join(tiny))
         runs = []
         for cls in classes:
-            r = Run(data, comp, guides, faction, cls, trainers, load_spells(cls, faction), fps).run()
-            runs.append(r)
+            r = Run(data, comp, guides, faction, cls, trainers, load_spells(cls, faction), fps)
+            r.watch = not runs
+            runs.append(r.run())
         print("  %-8s %7s  %6s %6s %6s %6s | %s" % ("class", "total", "quest", "grind", "travel", "flight",
                                                   "hours per band 1-9/10-19/20-29/30-39/40-49/50-60"))
         for r in runs:
@@ -436,6 +463,12 @@ def main():
         if r:
             for s, lv, to, g in sorted(r.long_grinds, reverse=True)[:12]:
                 print("  long grind (%s): %s %.1f -> %d in %s" % (r.cls, hours(s), lv, to, g))
+            seen = set()
+            for d, lv, g, w, name, mlv, where in sorted(r.danger, reverse=True):
+                if (g, w) in seen:
+                    continue
+                seen.add((g, w))
+                print("  danger (%s): %s at %.0f, %s level %d %s [%s]" % (r.cls, w, lv, name, mlv, where, g))
             for s, lv, g, w in sorted(r.long_trips, reverse=True)[:12]:
                 print("  long trip  (%s): %.0f min at %.0f, %s (%s)" % (r.cls, s / 60, lv, g, w))
             early = [(b - a) / 60 for a, b in zip(r.hearth_uses, r.hearth_uses[1:]) if b - a < 3600]

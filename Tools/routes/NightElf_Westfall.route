@@ -9,7 +9,7 @@ faction Alliance
 races NightElf
 levels 17 21
 map 1436
-next Alliance 21-23 Wetlands
+next Alliance 20-22 Redridge Mountains
 
 accept   151
 accept   22
@@ -57,10 +57,6 @@ turnin   139
 accept   140
 turnin   140
 
-# Catch up with the shared route's quest levels
-level 21 @27.8,38.0 | Kill Murloc Hunter and Greater Fleshripper here until level 21 (the shared route's next quests need it).
-
-# On to the shared Alliance route: Alliance 21-23 Wetlands
+# On to the shared Alliance route: Alliance 20-22 Redridge Mountains
 hearth Sentinel Hill
-fly Thelsamar @56.5,52.6 {npc=Thor}
-note Run to Wetlands.
+note Run to Redridge Mountains, through Duskwood.

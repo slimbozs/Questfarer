@@ -33,7 +33,7 @@ QF:RegisterGuide({
         { turnin = 95318, title = "Taste of Ash", npc = "Felflick", x = 48.6, y = 73.5 }, -- Horde_Hyjal2.route:30
         { turnin = 95317, title = "Notation, Notation, Notation", npc = "Curious Crow", x = 48.3, y = 85.7 }, -- Horde_Hyjal2.route:31
         { accept = 95380, title = "A Prolific Source", npc = "Curious Crow", x = 48.3, y = 85.7, qlevel = 57, pre = { 95317 } }, -- Horde_Hyjal2.route:32
-        { complete = 95380, title = "A Prolific Source", text = "Collect Fel-Slime Ooze (Noxious Slime, Forlorn Ghost).", x = 46.5, y = 83, targets = { "Noxious Slime" }, area = { 46.3, 82.9, 47.8, 82.7, 47.8, 82.1, 44.9, 83.6, 46.3, 80.9, 44.5, 81.9, 45.6, 85.3, 48.2, 85.2, 47.4, 79.5, 50, 81.5 } }, -- Horde_Hyjal2.route:33
+        { complete = 95380, title = "A Prolific Source", text = "Collect Fel-Slime Ooze (Noxious Slime).", x = 46.5, y = 83, targets = { "Noxious Slime" }, area = { 46.3, 82.9, 47.8, 82.7, 47.8, 82.1, 44.9, 83.6, 46.3, 80.9, 44.5, 81.9, 45.6, 85.3, 48.2, 85.2, 47.4, 79.5, 50, 81.5 } }, -- Horde_Hyjal2.route:33
         { accept = 96321, title = "The Dying God", npc = "Velician", x = 36.7, y = 78.3, qlevel = 58 }, -- Horde_Hyjal2.route:34
         { accept = 93833, title = "Wicked Wisdom", npc = "Elder Pinespeaker", x = 21.8, y = 79.4, qlevel = 57 }, -- Horde_Hyjal2.route:35
         { accept = 93834, title = "Burrow Beetles", npc = "Dala Fairmaw", x = 21, y = 78.6, qlevel = 57 }, -- Horde_Hyjal2.route:36

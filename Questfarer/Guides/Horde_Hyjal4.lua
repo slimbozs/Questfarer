@@ -41,10 +41,10 @@ QF:RegisterGuide({
         { turnin = 96145, title = "Past Wing and Claw", npc = "Phoebe Highfeather", x = 54.5, y = 63.9 }, -- Horde_Hyjal4.route:38
         { turnin = 96296, title = "Fetid Corruption", npc = "Phoebe Highfeather", x = 54.5, y = 63.9 }, -- Horde_Hyjal4.route:39
         { accept = 91794, title = "Flags of Our Forebears", npc = "Kal'tinzan", x = 13.8, y = 53.1, qlevel = 59 }, -- Horde_Hyjal4.route:40
-        { complete = 91794, title = "Flags of Our Forebears", text = "Collect Horde Flag. Collect Scrap of Horde Heraldry (Felguard Sentinel, Doomguard).", x = 51.7, y = 34.8, targets = { "Felguard Sentinel", "Doomguard", "Doomguard Xarkul" }, area = { 52.1, 34.5, 51.2, 35, 52.6, 34.6, 52.9, 35.1, 49.9, 34.2, 49.9, 36.2, 51.6, 32.4, 50.7, 37.6, 49.7, 32.3, 53.3, 32 } }, -- Horde_Hyjal4.route:41
+        { complete = 91794, title = "Flags of Our Forebears", text = "Collect Horde Flag. Collect Scrap of Horde Heraldry (Felguard Sentinel, Bethra'zel the Feeble).", x = 51.7, y = 34.8, targets = { "Felguard Sentinel", "Doomguard", "Doomguard Xarkul" }, area = { 52.1, 34.5, 51.2, 35, 52.6, 34.6, 52.9, 35.1, 49.9, 34.2, 49.9, 36.2, 51.6, 32.4, 50.7, 37.6, 49.7, 32.3, 53.3, 32 } }, -- Horde_Hyjal4.route:41
         { turnin = 91794, title = "Flags of Our Forebears", npc = "Kal'tinzan", x = 13.8, y = 53.1 }, -- Horde_Hyjal4.route:42
         { accept = 91883, title = "Spear of the Skylord", npc = "Skylord Omnuron", x = 54.3, y = 64, qlevel = 59 }, -- Horde_Hyjal4.route:44
-        { complete = 91883, title = "Spear of the Skylord", text = "Collect Omnuron's Spear (Zarrat Wormwing, Searshrike Wormwing).", x = 61.5, y = 67.9, targets = { "Zarrat Wormwing" }, area = { 54.5, 61.3, 55.1, 59.2, 54.2, 59.4, 55.3, 56.9, 52.3, 59.2, 54.4, 57.2, 51, 60.2 } }, -- Horde_Hyjal4.route:45
+        { complete = 91883, title = "Spear of the Skylord", text = "Collect Omnuron's Spear (Zarrat Wormwing).", x = 61.5, y = 67.9, targets = { "Zarrat Wormwing" }, area = { 54.5, 61.3, 55.1, 59.2, 54.2, 59.4, 55.3, 56.9, 52.3, 59.2, 54.4, 57.2, 51, 60.2 } }, -- Horde_Hyjal4.route:45
         { turnin = 91883, title = "Spear of the Skylord", npc = "Skylord Omnuron", x = 54.3, y = 64 }, -- Horde_Hyjal4.route:46
         { note = "Run to Winterspring." }, -- Horde_Hyjal4.route:49
         { turnin = 93197, title = "Mending Communications", npc = "Innkeeper Vizzie", map = 1452, x = 61.4, y = 38.8 }, -- Horde_Hyjal4.route:50

@@ -39,7 +39,7 @@ QF:RegisterGuide({
         { accept = 95183, title = "Step One: Rock", npc = "Gorgegut", x = 69.7, y = 25.9, qlevel = 41 }, -- Horde_Riverglades2.route:35
         { complete = 95183, title = "Step One: Rock", text = "Collect Good Rock (Rock Pile).", x = 68, y = 29.1, area = { 68.4, 29.2, 67.1, 29, 66.4, 25.5, 74.8, 39.6 } }, -- Horde_Riverglades2.route:36
         { turnin = 95183, title = "Step One: Rock", npc = "Hamur", x = 67.2, y = 21.8 }, -- Horde_Riverglades2.route:37
-        { complete = 95882, title = "WANTED: Scoutmaster Vargas", text = "Collect Scoutmaster's Eye (Scoutmaster Vargas, Scout Reynolds).", x = 75.7, y = 33.9, area = { 76, 33.9, 75, 34.7, 75.4, 35.4, 76.3, 32.4, 77.6, 33.8, 74.5, 35.5, 74.6, 32.1 } }, -- Horde_Riverglades2.route:38
+        { complete = 95882, title = "WANTED: Scoutmaster Vargas", text = "Collect Scoutmaster's Eye (Scoutmaster Vargas).", x = 75.7, y = 33.9, area = { 76, 33.9, 75, 34.7, 75.4, 35.4, 76.3, 32.4, 77.6, 33.8, 74.5, 35.5, 74.6, 32.1 } }, -- Horde_Riverglades2.route:38
         { complete = 95163, title = "Drive Them Back", text = "Kill Young Paletusk.", x = 72.3, y = 38, items = { 268521 }, targets = { "Young Paletusk" }, area = { 72.5, 37.9, 72.6, 37.2, 71.3, 37.6, 71.7, 37, 71.8, 40.2, 73.2, 40.2, 69.7, 37.2, 75.1, 38.8, 72.2, 34.9, 73.1, 34.9 } }, -- Horde_Riverglades2.route:39
         { turnin = 95163, title = "Drive Them Back", npc = "Na'zok", x = 70.7, y = 28.1 }, -- Horde_Riverglades2.route:40
         { accept = 95062, title = "Frazzlespark's Crate", npc = "Friz Frazzlespark", x = 77.1, y = 52.9, qlevel = 36 }, -- Horde_Riverglades2.route:41

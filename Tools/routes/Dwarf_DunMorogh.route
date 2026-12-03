@@ -25,19 +25,20 @@ complete 96629 @47.7,52.3
 turnin   96629
 accept   400
 accept   98321
+turnin   400
+accept   317
+accept   313
 turnin   98322
 accept   98319
-complete 98319, 98321 @43.0,49.6
-turnin   98321
+complete 317 @43.0,61.5 | Kill Crag Boars for Chunks of Boar Meat and Young Black Bears for Thick Bear Fur. || They roam most of the valley, so pick them off on your way.
+complete 98319, 98321, 313 @43.0,49.6 | Find Mountaineer Cornelius in the Grizzled Den, collect 8 Flintfire's Shipments and 8 Wendigo Manes. || The Grizzled Den is a cave: pull one wendigo at a time and clear the way back out.
 turnin   98319
 accept   98323
 turnin   98323
-accept   317
-accept   313
-complete 317 @47.8,49.7
+turnin   98321
 turnin   317
+turnin   313
 accept   318
-complete 313 @41.3,48.3 || The Grizzled Den is a cave: pull one wendigo at a time and clear the way back out.
 accept   315
 turnin   318
 accept   319
@@ -50,8 +51,6 @@ accept   287
 turnin   310
 accept   311
 turnin 320
-turnin   313
-turnin   400
 train Kharanos
 accept   432
 accept   433

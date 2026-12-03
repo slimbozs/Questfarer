@@ -86,7 +86,7 @@ QF:RegisterGuide({
         { accept = 1491, title = "Smart Drinks", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18, pre = { 865 } }, -- Horde_Barrens.route:82
         { turnin = 888, title = "Stolen Booty", npc = "Gazlowe", x = 62.7, y = 36.2 }, -- Horde_Barrens.route:83
         { fly = "Crossroads", npc = "Bragok", x = 63.1, y = 37.2 }, -- Horde_Barrens.route:84
-        { complete = 1491, title = "Smart Drinks", text = "Collect Wailing Essence (Devouring Ectoplasm, Evolving Ectoplasm).", x = 47.8, y = 33.3, tip = "Elite nearby, well above you: Boahn (20). Keep an eye out.", targets = { "Devouring Ectoplasm" }, area = { 47.6, 33, 48.2, 32.2, 46, 33.9 } }, -- Horde_Barrens.route:85
+        { complete = 1491, title = "Smart Drinks", text = "Collect Wailing Essence (Devouring Ectoplasm).", x = 47.8, y = 33.3, tip = "Elite nearby, well above you: Boahn (20). Keep an eye out.", targets = { "Devouring Ectoplasm" }, area = { 47.6, 33, 48.2, 32.2, 46, 33.9 } }, -- Horde_Barrens.route:85
         { accept = 819, title = "Chen's Empty Keg", text = "Loot the Chen's Empty Keg and use it to start the quest", x = 43.8, y = 12.2, qlevel = 15, items = { 4926 } }, -- Horde_Barrens.route:86
         { accept = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18 }, -- Horde_Barrens.route:87
         { accept = 95507, title = "Vrang's Game", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18 }, -- Horde_Barrens.route:88

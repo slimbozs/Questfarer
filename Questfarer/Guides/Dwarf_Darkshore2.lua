@@ -13,7 +13,7 @@ QF:RegisterGuide({
     minLevel = 16,
     maxLevel = 20,
     map = 1439,
-    next = "Alliance 16-19 Westfall (part 2)",
+    next = "Alliance 20-22 Redridge Mountains",
     steps = {
         { sethearth = "Auberdine", npc = "Innkeeper Shaussiy", x = 37, y = 44.1, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Dwarf_Darkshore2.route:14
         { accept = 1138, title = "Fruit of the Sea", npc = "Gubber Blump", x = 36.1, y = 44.9, qlevel = 17 }, -- Dwarf_Darkshore2.route:16
@@ -65,10 +65,10 @@ QF:RegisterGuide({
         { turnin = 87760, title = "Holy Diver", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore2.route:62
         { turnin = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3 }, -- Dwarf_Darkshore2.route:63
         { turnin = 993, title = "A Lost Master", npc = "Volcor", x = 45, y = 85.3 }, -- Dwarf_Darkshore2.route:64
-        { hearth = "Auberdine" }, -- Dwarf_Darkshore2.route:67
-        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Dwarf_Darkshore2.route:68
-        { train = "Stormwind" }, -- Dwarf_Darkshore2.route:69
-        { note = "Run to Westfall, through Elwynn Forest." }, -- Dwarf_Darkshore2.route:70
-        { getfp = "Sentinel Hill", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- Dwarf_Darkshore2.route:71
+        { level = 20, text = "Kill Blackwood Ursa and Blackwood Shaman here until level 20 (the shared route's next quests need it).", x = 44.5, y = 84.8, tip = "Rather not grind? A dungeon run with a group, like the Deadmines, gets you there too." }, -- Dwarf_Darkshore2.route:67
+        { hearth = "Auberdine" }, -- Dwarf_Darkshore2.route:70
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Dwarf_Darkshore2.route:71
+        { train = "Stormwind" }, -- Dwarf_Darkshore2.route:72
+        { note = "Run to Redridge Mountains, through Elwynn Forest." }, -- Dwarf_Darkshore2.route:73
     },
 })

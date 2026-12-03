@@ -44,6 +44,7 @@ MIN_RATE = 1.0        # keep a quest only if its XP per second (with follow-ups)
 # quests first: grind only when no quest is left, drop only quests below QUEST_FIRST_FLOOR x grinding
 QUEST_FIRST = False
 QUEST_FIRST_FLOOR = 0.25
+CHAIN_GRAY = False    # keep a gray quest when its chain goes on to quests that aren't gray (--chain-gray)
 if QUEST_FIRST:
     MIN_RATE = QUEST_FIRST_FLOOR
 
@@ -188,8 +189,39 @@ class Planner:
         self.dyn = dynamic_fix_ids()
         # quests that other quests need (a 0-XP breadcrumb can still unlock a chain)
         self.needed = set()
-        for q in data.quests.values():
-            self.needed.update(bg.as_list(q.get("preQuestSingle")) + bg.as_list(q.get("preQuestGroup")))
+        self.follow = {}
+        for sid, q in data.quests.items():
+            pre = bg.as_list(q.get("preQuestSingle")) + bg.as_list(q.get("preQuestGroup"))
+            self.needed.update(pre)
+            for p in pre:
+                self.follow.setdefault(p, set()).add(int(sid))
+
+    def leads_on(self, qid, seen=None):
+        # the chain from here reaches a quest that isn't gray yet
+        seen = seen or set()
+        for f in self.follow.get(qid, ()):
+            if f in seen:
+                continue
+            seen.add(f)
+            q = self.d.quests.get(str(f)) or {}
+            if (q.get("questLevel") or 0) > bg.gray_level(self.lo) or self.leads_on(f, seen):
+                return True
+        return False
+
+    def safe_from(self, gpts, fpts, opts, item_start):
+        # every part of the quest must be safe: the nearest safe giver, turn-in and objective spot
+        def best(pts):
+            pts = [p for p in pts if self.inbox(p)]
+            if len(pts) > 30:
+                pts = pts[::len(pts) // 30]
+            return min((bg.safe_level(self.d, p) for p in pts), default=0)
+        return max(0 if item_start else best([g[0] for g in gpts]), best([f[0] for f in fpts]), best(opts))
+
+    def safe_part(self, pts, level, key=None):
+        # send the player to the spots without a pack of much stronger mobs, when enough of them are left
+        pt = (lambda p: p[key]) if key is not None else (lambda p: p)
+        safe = [p for p in pts if bg.safe_level(self.d, pt(p)) <= level]
+        return safe if safe and (key is not None or len(safe) >= max(3, len(pts) // 5)) else pts
 
     def giver_points(self, q, field):
         npcs, objs, items = self.d.givers(q.get(field))
@@ -279,7 +311,8 @@ class Planner:
             ql = ql0 or req
             if in_log:
                 pass
-            elif req > self.hi or ql > self.hi + 4 or (ql > 0 and ql <= bg.gray_level(self.lo)):
+            elif req > self.hi or ql > self.hi + 4 or (ql > 0 and ql <= bg.gray_level(self.lo)
+                                                       and not (CHAIN_GRAY and self.leads_on(qid))):
                 continue
             if (q.get("specialFlags") or 0) & 1:
                 continue  # repeatable
@@ -334,14 +367,20 @@ class Planner:
                 else:
                     self.notes.append("note %6d %-36s no XP value in the DB (kept: other quests need it)"
                                       % (qid, name[:36]))
+            need = req if in_log else max(req, bg.solo_level(self.d, q))
+            safe = 0 if in_log else self.safe_from(gpts, fpts, opts if has_obj else [], item_start)
+            if safe > need:
+                self.notes.append("late %6d %-36s level %d: mobs well above you stand at the giver, objective or turn-in"
+                                  % (qid, name[:36], safe))
+                need = safe
             cands[qid] = {
-                "q": q, "id": qid, "name": name, "req": req if in_log else max(req, bg.solo_level(self.d, q)), "ql": ql,
+                "q": q, "id": qid, "name": name, "req": need, "ql": ql,
                 "in_log": in_log,
-                "giver": [g for g in gpts if self.inbox(g[0])] or None,
+                "giver": self.safe_part([g for g in gpts if self.inbox(g[0])], need, 0) or None,
                 "item_start": item_start,
                 "item_pts": item_pts,
-                "finish": [p for p in fpts if self.inbox(p[0])],
-                "obj": [p for p in opts if self.inbox(p)] if has_obj else [],
+                "finish": self.safe_part([p for p in fpts if self.inbox(p[0])], need, 0),
+                "obj": self.safe_part([p for p in opts if self.inbox(p)], need) if has_obj else [],
             }
             by_name.setdefault(name, []).append(qid)
         # same-name variants that exclude each other: keep the first
@@ -702,6 +741,7 @@ def render(plan, cands, header, notes, zone_map):
 
 
 def main():
+    global MAX_GRIND, CHAIN_GRAY
     ap = argparse.ArgumentParser()
     ap.add_argument("--map", type=int, required=True)
     ap.add_argument("--levels", type=int, nargs=2, required=True)
@@ -730,9 +770,14 @@ def main():
     ap.add_argument("--next-ref", type=float, help="level --next-rate was measured at (default --next-level)")
     ap.add_argument("--min-rate", type=float, default=MIN_RATE,
                     help="drop quests slower than grinding x this (0 keeps everything)")
+    ap.add_argument("--chain-gray", action="store_true", help="keep gray quests whose chain goes on past gray")
+    ap.add_argument("--max-grind", type=float, default=MAX_GRIND,
+                    help="grind up to this part of a level for a quest the level holds back, else leave the zone")
     a = ap.parse_args()
     global COLOCATE
     COLOCATE = not a.no_colocate
+    MAX_GRIND = a.max_grind
+    CHAIN_GRAY = CHAIN_GRAY or a.chain_gray
 
     data = bg.Data()
     comp = bg.Compiler(data)
