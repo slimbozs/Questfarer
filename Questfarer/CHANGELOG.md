@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.0
 
 - The guide no longer passes over a quest you have, or one its giver offers right after you hand in the one before.
   It could jump past several steps of a chain like The Legend of Stalvan.
