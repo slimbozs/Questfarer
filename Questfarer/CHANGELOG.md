@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.4.0
 
 - Alliance quests from level 20 to 60 are done in clumps: pick up everything at a town, do the objectives that lie
   in the same direction on one trip, and hand them in together. Far less running back to a town for one or two
