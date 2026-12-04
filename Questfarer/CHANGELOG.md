@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.3.0
 
 - Smoother Alliance 1-20 for every race: more quests are picked up the first time you pass their giver, more of the
   starting zones' quests are done along the way, and the quests near each other are done on one trip out from a
