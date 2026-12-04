@@ -9,22 +9,22 @@ levels 55 58
 map 1451
 next Alliance 57-58 Mount Hyjal (part 2)
 
-getfp Cenarion Hold @50.6,34.5 {npc=Cloud Skydancer}
-sethearth Cenarion Hold @51.9,39.2 {npc=Calandrath} || Talk to the innkeeper and choose "Make this inn your home".
 accept   8277
 accept   8280
 accept   8284
+getfp Cenarion Hold @50.6,34.5 {npc=Cloud Skydancer}
+complete 8284 @21.9,9.6
 complete 8277, 8280 @59.6,27.5
-turnin   8277
 turnin   8280
 accept   8281
+turnin   8277
 complete 8281 @49.4,57.2
-turnin   8281
-complete 8284 @21.9,9.6
 turnin   8284
 accept   8285
+turnin   8281
 turnin   8285
 level 57 @64.7,70.4 | Kill Stonelash Flayer and Rock Stalker here until level 57 (the next quests need it).
+sethearth Cenarion Hold @51.9,39.2 {npc=Calandrath} || Talk to the innkeeper and choose "Make this inn your home".
 accept   8278
 complete 8278 @50.0,62.8
 turnin   8278

@@ -13,69 +13,59 @@ accept   226
 complete 226 @20.5,26.1
 accept   148
 accept   5
-turnin   226
 accept   245
-getfp Darkshire @77.5,44.3 {npc=Felicia Maline}
-sethearth Darkshire @73.9,44.4 {npc=Innkeeper Trelayne} || Talk to the innkeeper and choose "Make this inn your home".
 accept   96139
 accept   56
 accept   163
 accept   164
 accept   165
 accept   66
+accept   101
+getfp Darkshire @77.5,44.3 {npc=Felicia Maline}
 accept   174
 turnin   148
-accept   101
 accept   149
 turnin   5
 accept   93
 turnin   66
 accept   67
+complete 56 @79.6,71.2
 turnin   149
 accept   154
-complete 56 @79.6,71.2
 turnin   56
+accept   57
 turnin   154
 accept   157
 complete 93, 245 @67.1,20.5
 turnin   93
 accept   240
-turnin   245
 complete 96139 @21.1,55.6
 turnin   163
 turnin   240
-complete 101 @24.4,35.0 || Lost Stalkers can drop Ira's Dagger. If one does, it starts a quest for Sirra Von'Indi in Darkshire, otherwise don't hunt for it.
+accept   95
 turnin   164
+turnin   226
+complete 101 @24.4,35.0 || Lost Stalkers can drop Ira's Dagger. If one does, it starts a quest for Sirra Von'Indi in Darkshire, otherwise don't hunt for it.
 turnin   157
 turnin   165
 accept   158
-accept   95
+turnin   245
 turnin   95
 accept   230
-accept   57
 turnin   96139
 turnin   158
 accept   156
+sethearth Darkshire @73.9,44.4 {npc=Innkeeper Trelayne} || Talk to the innkeeper and choose "Make this inn your home".
 turnin   101
 complete 156 @80.5,59.5
 turnin   156
 accept   159
 turnin   159
+accept   133
 complete 57 @23.7,42.5
 turnin   230
 accept   262
-turnin   57
-turnin   262
-accept   265
-turnin   265
-accept   266
-turnin   266
-accept   453
-turnin   453
-accept   268
-turnin   268
 level 26 @8.6,35.6 | Kill Lost Stalker and Green Recluse here until level 26 (the next quests need it).
-accept   133
 complete 133 @24.4,35.0
 turnin   133
 accept   134
@@ -89,6 +79,16 @@ accept   401
 turnin   401
 accept   252
 turnin   252
+turnin   262
+accept   265
+turnin   57
+turnin   265
+accept   266
+turnin   266
+accept   453
+turnin   453
+accept   268
+turnin   268
 
 # On to Ashenvale (the best zone from here)
 note Run to Westfall.

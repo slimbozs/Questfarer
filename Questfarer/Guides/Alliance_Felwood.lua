@@ -16,19 +16,19 @@ QF:RegisterGuide({
     steps = {
         { level = 50, text = "Kill Felpaw Wolf and Angerclaw Bear here until level 50 (nothing beats grinding now).", x = 51.5, y = 85.6, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_Felwood.route:12
         { accept = 8460, title = "Timbermaw Ally", npc = "Grazle", x = 50.9, y = 85, qlevel = 48 }, -- Alliance_Felwood.route:14
-        { accept = 5155, title = "Forces of Jaedenar", npc = "Greta Mosshoof", x = 51.2, y = 82.1, qlevel = 51 }, -- Alliance_Felwood.route:15
-        { complete = 8460, title = "Timbermaw Ally", text = "Kill Deadwood Warrior. Kill Deadwood Pathfinder. Kill Deadwood Gardener.", x = 48.1, y = 91.2, targets = { "Deadwood Warrior", "Deadwood Pathfinder", "Deadwood Gardener" }, area = { 48.3, 91.5, 48.4, 89.8, 48.7, 92.6, 47.4, 92.6, 46.6, 92, 46.2, 90 } }, -- Alliance_Felwood.route:16
-        { turnin = 8460, title = "Timbermaw Ally", npc = "Grazle", x = 50.9, y = 85 }, -- Alliance_Felwood.route:17
-        { complete = 5155, title = "Forces of Jaedenar", text = "Kill Jaedenar Hound. Kill Jaedenar Guardian. Kill Jaedenar Adept. Kill Jaedenar Cultist.", x = 37.1, y = 61, targets = { "Jaedenar Hound", "Jaedenar Guardian", "Jaedenar Adept" }, area = { 36.9, 61.3, 37.5, 61.4, 38.3, 59.4, 34.9, 60.3, 35.5, 58.9, 35, 59.4 } }, -- Alliance_Felwood.route:18
-        { accept = 5202, title = "A Strange Red Key", text = "Loot the Blood Red Key (Jaedenar Enforcer, Jaedenar Darkweaver) and use it to start the quest", x = 38.5, y = 47.9, qlevel = 55, items = { 13140 } }, -- Alliance_Felwood.route:19
-        { accept = 86611, title = "Stag Lord's Bauble", npc = "Statue of Malorne", x = 42, y = 47.4, qlevel = 55 }, -- Alliance_Felwood.route:20
-        { turnin = 5202, title = "A Strange Red Key", npc = "Captured Arko'narin", x = 36.2, y = 55.5 }, -- Alliance_Felwood.route:21
-        { turnin = 5155, title = "Forces of Jaedenar", npc = "Greta Mosshoof", x = 51.2, y = 82.1 }, -- Alliance_Felwood.route:22
-        { accept = 5157, title = "Collection of the Corrupt Water", npc = "Greta Mosshoof", x = 51.2, y = 82.1, qlevel = 52, pre = { 5155 } }, -- Alliance_Felwood.route:23
+        { complete = 8460, title = "Timbermaw Ally", text = "Kill 6 Deadwood Warriors, 6 Deadwood Pathfinders and 6 Deadwood Gardeners.", x = 48.1, y = 91.2, targets = { "Deadwood Warrior", "Deadwood Pathfinder", "Deadwood Gardener" }, area = { 48.3, 91.5, 48.4, 89.8, 48.7, 92.6, 47.4, 92.6, 46.6, 92, 46.2, 90 } }, -- Alliance_Felwood.route:15
+        { turnin = 8460, title = "Timbermaw Ally", npc = "Grazle", x = 50.9, y = 85 }, -- Alliance_Felwood.route:16
+        { accept = 5155, title = "Forces of Jaedenar", npc = "Greta Mosshoof", x = 51.2, y = 82.1, qlevel = 51 }, -- Alliance_Felwood.route:17
+        { complete = 5155, title = "Forces of Jaedenar", text = "Kill 4 Jaedenar Hounds, Jaedenar Guardian, 6 Jaedenar Adepts and 6 Jaedenar Cultists.", x = 37.1, y = 61, targets = { "Jaedenar Hound", "Jaedenar Guardian", "Jaedenar Adept" }, area = { 36.9, 61.3, 37.5, 61.4, 38.3, 59.4, 34.9, 60.3, 35.5, 58.9, 35, 59.4 } }, -- Alliance_Felwood.route:18
+        { turnin = 5155, title = "Forces of Jaedenar", npc = "Greta Mosshoof", x = 51.2, y = 82.1 }, -- Alliance_Felwood.route:19
+        { accept = 5157, title = "Collection of the Corrupt Water", npc = "Greta Mosshoof", x = 51.2, y = 82.1, qlevel = 52, pre = { 5155 } }, -- Alliance_Felwood.route:20
+        { accept = 86611, title = "Stag Lord's Bauble", npc = "Statue of Malorne", x = 42, y = 47.4, qlevel = 55 }, -- Alliance_Felwood.route:21
+        { accept = 5202, title = "A Strange Red Key", text = "Loot the Blood Red Key (Jaedenar Enforcer, Jaedenar Darkweaver) and use it to start the quest", x = 38.5, y = 47.9, qlevel = 55, items = { 13140 } }, -- Alliance_Felwood.route:22
+        { turnin = 5202, title = "A Strange Red Key", npc = "Captured Arko'narin", x = 36.2, y = 55.5 }, -- Alliance_Felwood.route:23
         { complete = 5157, title = "Collection of the Corrupt Water", text = "Collect Corrupt Moonwell Water (Corrupt Jaedenar Moonwell).", x = 35.2, y = 59.8, items = { 12922 } }, -- Alliance_Felwood.route:24
         { turnin = 5157, title = "Collection of the Corrupt Water", npc = "Greta Mosshoof", x = 51.2, y = 82.1 }, -- Alliance_Felwood.route:25
-        { getfp = "Talonbranch Glade", npc = "Mishellena", x = 62.5, y = 24.2 }, -- Alliance_Felwood.route:26
-        { turnin = 86611, title = "Stag Lord's Bauble", npc = "Golhine the Hooded", x = 61.9, y = 24.5 }, -- Alliance_Felwood.route:27
+        { turnin = 86611, title = "Stag Lord's Bauble", npc = "Golhine the Hooded", x = 61.9, y = 24.5 }, -- Alliance_Felwood.route:26
+        { getfp = "Talonbranch Glade", npc = "Mishellena", x = 62.5, y = 24.2 }, -- Alliance_Felwood.route:27
         { hearth = "Gadgetzan" }, -- Alliance_Felwood.route:30
         { note = "Take the boat from Steamwheedle Port to Powderfuse Port." }, -- Alliance_Felwood.route:31
     },

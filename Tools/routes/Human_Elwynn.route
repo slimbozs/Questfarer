@@ -12,6 +12,7 @@ next Alliance 10-16 Westfall
 
 # The road to Goldshire
 complete 91772 @46.9,52.3 | Follow the kobold tracks along the road south to Goldshire.
+accept   99129
 
 # Goldshire
 accept 95998
@@ -21,6 +22,8 @@ turnin 95998
 accept 96626
 accept 60
 accept 5624
+turnin   99129
+accept   99130
 
 # Back to Goldshire
 accept 40
@@ -39,9 +42,6 @@ turnin 96626
 train Goldshire
 complete 5624 | Cast Lesser Heal + Power Word: Fortitude on Guard Roberts.
 turnin 5624
-
-# Fargodeep Mine and the farms to the south
-complete 47, 60, 91775, 62 @40.2,80.1 | Fargodeep Mine and the kobolds around it.
 accept 106
 accept 88
 accept 85
@@ -50,9 +50,13 @@ accept 111
 accept 123
 turnin 111
 accept 107
+
+# Fargodeep Mine and the farms to the south
+complete 47, 60, 91775, 62 @40.2,80.1 | Fargodeep Mine and the kobolds around it.
 turnin 85
 accept 86
-complete 86 @39.5,88.7 | Kill Stonetusk Boars for Chunks of Boar Meat.
+complete 86 @39.5,88.7 | Kill Stonetusk Boars for 4 Chunks of Boar Meat.
+complete 99130
 turnin 86
 accept 84
 turnin 84
@@ -67,14 +71,14 @@ accept 147
 turnin 91775
 accept   91777
 turnin 60
-turnin 107
-accept 112
 accept   61
-turnin   61
+turnin 107
+turnin   99130
+accept 112
 train Goldshire
 
 # East: Crystal Lake, Jasperlode, Eastvale
-complete 112 @55.0,66.1 | Kill murlocs at Crystal Lake for Crystal Kelp Fronds.
+complete 112 @55.0,66.1 | Kill murlocs at Crystal Lake for 4 Crystal Kelp Fronds.
 accept   91725
 accept   91723
 accept   91732
@@ -93,15 +97,15 @@ accept   91724
 complete 88, 147 @69.7,79.2 || Brackwell Pumpkin Patch. Kill the guards around Princess one at a time.
 complete 91733
 accept 91740 @77.0,84.6
-complete 52 @80.0,80.6 | Kill Prowlers and Young Forest Bears.
 turnin 91740
+complete 52 @80.0,80.6 | Kill 8 Prowlers and 5 Young Forest Bears.
 turnin   91733
 turnin 37 || The body lies by the river to the north.
 accept 45
-complete 91724
-accept 91746 @74.9,39.0
-complete 91725
 complete 83 @74.0,52.0
+complete 91724
+complete 91725
+accept 91746 @74.9,39.0
 turnin 45 || In the murloc village - clear around you first.
 accept 71
 complete 5545 @81.3,61.3 | Loot Bundles of Wood by the logs north of Eastvale.
@@ -113,9 +117,12 @@ turnin 71
 accept   39
 turnin   91724
 turnin   91725
-accept   99129
 
-# Back west, then on to Westfall
+# North: Northshire Abbey and Stormwind
+turnin   91777
+turnin   61
+
+# Goldshire
 turnin 91746
 turnin 112
 accept 114
@@ -123,21 +130,15 @@ turnin 147
 turnin 76
 accept   239
 turnin   39
-turnin   99129
-accept   99130
 train Goldshire
-accept   11
-complete 11
-turnin   239
-turnin   11
+
+# The farms to the south-west, then on to Westfall
+turnin 114
 turnin 87
 turnin 88
-complete 99130
-turnin 114
-turnin   99130
-turnin   91777
-accept   46
-complete 46
-turnin   46
+accept   11
+turnin   239
+complete 11
+turnin   11
 turnin 109 || Follow the road west to Sentinel Hill in Westfall.
 getfp Sentinel Hill @56.5,52.6,1436 {npc=Thor}

@@ -14,28 +14,28 @@ QF:RegisterGuide({
     map = 1449,
     next = "Alliance 54-55 Eastern Plaguelands",
     steps = {
-        { level = 54, text = "Kill Tar Lurker and Tar Lord here until level 54 (nothing beats grinding now).", x = 45.7, y = 15.5, tip = "Rather not grind? A dungeon run with a group, like Maraudon or the Sunken Temple, gets you there too." }, -- Alliance_UnGoro3.route:12
+        { accept = 4288, title = "The Western Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7, qlevel = 53, pre = { 4284 } }, -- Alliance_UnGoro3.route:12
         { accept = 4501, title = "Beware of Pterrordax", npc = "Beware of Pterrordax", x = 43.5, y = 8.4, qlevel = 55 }, -- Alliance_UnGoro3.route:14
-        { accept = 4288, title = "The Western Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7, qlevel = 53, pre = { 4284 } }, -- Alliance_UnGoro3.route:15
-        { complete = 4501, title = "Beware of Pterrordax", text = "Kill Pterrordax. Kill Frenzied Pterrordax.", x = 57, y = 10.2, targets = { "Pterrordax", "Frenzied Pterrordax" }, area = { 57.2, 10.2, 57.6, 9.6, 56, 9.8, 57.2, 12.6, 57.6, 12.8, 57.2, 7.2, 50.6, 10, 50.4, 12.6 } }, -- Alliance_UnGoro3.route:16
-        { turnin = 4501, title = "Beware of Pterrordax", npc = "Spraggle Frock", x = 43.6, y = 8.5 }, -- Alliance_UnGoro3.route:17
-        { accept = 974, title = "Finding the Source", npc = "Krakle", x = 30.9, y = 50.4, qlevel = 55 }, -- Alliance_UnGoro3.route:18
-        { complete = 4288, title = "The Western Pylon", text = "Use Western Crystal Pylon.", x = 23.9, y = 59.2 }, -- Alliance_UnGoro3.route:19
-        { complete = 974, title = "Finding the Source", text = "Use Fire Plume Ridge Hot Spot.", x = 49.7, y = 45.6, items = { 12472 } }, -- Alliance_UnGoro3.route:20
-        { turnin = 974, title = "Finding the Source", npc = "Krakle", x = 30.9, y = 50.4 }, -- Alliance_UnGoro3.route:21
-        { accept = 980, title = "The New Springs", npc = "Krakle", x = 30.9, y = 50.4, qlevel = 55, pre = { 974 } }, -- Alliance_UnGoro3.route:22
-        { turnin = 4288, title = "The Western Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Alliance_UnGoro3.route:23
-        { accept = 4321, title = "Making Sense of It", npc = "J.D. Collie", x = 41.9, y = 2.7, qlevel = 53, preall = { 4285, 4287, 4288 } }, -- Alliance_UnGoro3.route:24
-        { turnin = 4321, title = "Making Sense of It", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Alliance_UnGoro3.route:25
-        { accept = 4289, title = "The Apes of Un'Goro", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 55 }, -- Alliance_UnGoro3.route:26
-        { accept = 4292, title = "The Bait for Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 56, pre = { 4291 } }, -- Alliance_UnGoro3.route:27
-        { complete = 4292, title = "The Bait for Lar'korwi", text = "Collect Lar'korwi's Head (Lar'korwi).", x = 79.7, y = 49.8, items = { 11568, 11569, 11570 }, targets = { "Lar'korwi" } }, -- Alliance_UnGoro3.route:28
-        { turnin = 4292, title = "The Bait for Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Alliance_UnGoro3.route:29
-        { complete = 4289, title = "The Apes of Un'Goro", text = "Collect Un'Goro Gorilla Pelt (Un'Goro Gorilla). Collect Un'Goro Stomper Pelt (Un'Goro Stomper). Collect Un'Goro Thunderer Pelt (Un'Goro Thunderer).", x = 67.5, y = 15.5, targets = { "Un'Goro Gorilla", "Un'Goro Stomper", "Un'Goro Thunderer" }, area = { 67.4, 15.1, 68.1, 15.9, 68.5, 14.4, 66.4, 14.3, 69, 17.6, 64.9, 16.8, 63.3, 18.1, 62.4, 17.3, 61.6, 18.1 } }, -- Alliance_UnGoro3.route:30
-        { turnin = 4244, title = "Chasing A-Me 01", npc = "A-Me 01", x = 67.7, y = 16.8 }, -- Alliance_UnGoro3.route:31
-        { turnin = 4289, title = "The Apes of Un'Goro", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Alliance_UnGoro3.route:32
-        { accept = 4301, title = "The Mighty U'cha", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 55, pre = { 4289 } }, -- Alliance_UnGoro3.route:33
-        { complete = 4301, title = "The Mighty U'cha", text = "Collect U'cha's Pelt (U'cha).", x = 68.1, y = 12.6, targets = { "U'cha" } }, -- Alliance_UnGoro3.route:34
+        { level = 54, text = "Kill Tar Lurker and Tar Lord here until level 54 (nothing beats grinding now).", x = 45.7, y = 15.5, tip = "Rather not grind? A dungeon run with a group, like Maraudon or the Sunken Temple, gets you there too." }, -- Alliance_UnGoro3.route:15
+        { accept = 974, title = "Finding the Source", npc = "Krakle", x = 30.9, y = 50.4, tip = "On the way you pass objectives of \"Beware of Pterrordax\" (Frenzied Pterrordax) - do them as you go.", qlevel = 55 }, -- Alliance_UnGoro3.route:16
+        { complete = 4288, title = "The Western Pylon", text = "Use Western Crystal Pylon.", x = 23.9, y = 59.2, tip = "On the way you pass objectives of \"Beware of Pterrordax\" (Frenzied Pterrordax) - do them as you go." }, -- Alliance_UnGoro3.route:17
+        { complete = 974, title = "Finding the Source", text = "Use Fire Plume Ridge Hot Spot.", x = 49.7, y = 45.6, tip = "On the way you pass objectives of \"Beware of Pterrordax\" (Frenzied Pterrordax) - do them as you go.", items = { 12472 } }, -- Alliance_UnGoro3.route:18
+        { accept = 4289, title = "The Apes of Un'Goro", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 55 }, -- Alliance_UnGoro3.route:19
+        { accept = 4292, title = "The Bait for Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 56, pre = { 4291 } }, -- Alliance_UnGoro3.route:20
+        { complete = 4289, title = "The Apes of Un'Goro", text = "Collect 2 Un'Goro Gorilla Pelts (Un'Goro Gorilla). Collect 2 Un'Goro Stomper Pelts (Un'Goro Stomper). Collect 2 Un'Goro Thunderer Pelts (Un'Goro Thunderer).", x = 67.5, y = 15.5, targets = { "Un'Goro Gorilla", "Un'Goro Stomper", "Un'Goro Thunderer" }, area = { 67.4, 15.1, 68.1, 15.9, 68.5, 14.4, 66.4, 14.3, 69, 17.6, 64.9, 16.8, 63.3, 18.1, 62.4, 17.3, 61.6, 18.1 } }, -- Alliance_UnGoro3.route:21
+        { turnin = 4244, title = "Chasing A-Me 01", npc = "A-Me 01", x = 67.7, y = 16.8 }, -- Alliance_UnGoro3.route:22
+        { complete = 4292, title = "The Bait for Lar'korwi", text = "Collect Lar'korwi's Head (Lar'korwi).", x = 79.7, y = 49.8, items = { 11568, 11569, 11570 }, targets = { "Lar'korwi" } }, -- Alliance_UnGoro3.route:23
+        { turnin = 4292, title = "The Bait for Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Alliance_UnGoro3.route:24
+        { turnin = 4289, title = "The Apes of Un'Goro", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Alliance_UnGoro3.route:25
+        { accept = 4301, title = "The Mighty U'cha", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 55, pre = { 4289 } }, -- Alliance_UnGoro3.route:26
+        { complete = 4301, title = "The Mighty U'cha", text = "Collect U'cha's Pelt (U'cha).", x = 68.1, y = 12.6, targets = { "U'cha" } }, -- Alliance_UnGoro3.route:27
+        { complete = 4501, title = "Beware of Pterrordax", text = "Kill 10 Pterrordax and 15 Frenzied Pterrordax.", x = 57, y = 10.2, targets = { "Pterrordax", "Frenzied Pterrordax" }, area = { 57.2, 10.2, 57.6, 9.6, 56, 9.8, 57.2, 12.6, 57.6, 12.8, 57.2, 7.2, 50.6, 10, 50.4, 12.6 } }, -- Alliance_UnGoro3.route:28
+        { turnin = 4288, title = "The Western Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Alliance_UnGoro3.route:29
+        { accept = 4321, title = "Making Sense of It", npc = "J.D. Collie", x = 41.9, y = 2.7, qlevel = 53, preall = { 4285, 4287, 4288 } }, -- Alliance_UnGoro3.route:30
+        { turnin = 4321, title = "Making Sense of It", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Alliance_UnGoro3.route:31
+        { turnin = 4501, title = "Beware of Pterrordax", npc = "Spraggle Frock", x = 43.6, y = 8.5 }, -- Alliance_UnGoro3.route:32
+        { turnin = 974, title = "Finding the Source", npc = "Krakle", x = 30.9, y = 50.4 }, -- Alliance_UnGoro3.route:33
+        { accept = 980, title = "The New Springs", npc = "Krakle", x = 30.9, y = 50.4, qlevel = 55, pre = { 974 } }, -- Alliance_UnGoro3.route:34
         { turnin = 4301, title = "The Mighty U'cha", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Alliance_UnGoro3.route:35
         { hearth = "Talrendis Point" }, -- Alliance_UnGoro3.route:38
         { fly = "Auberdine", npc = "Jarrodenus", map = 1447, x = 11.9, y = 77.6 }, -- Alliance_UnGoro3.route:39

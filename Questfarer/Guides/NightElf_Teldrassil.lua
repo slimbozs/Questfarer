@@ -17,7 +17,7 @@ QF:RegisterGuide({
     steps = {
         { accept = 96606, title = "The Great Outdoors", npc = "Lyreena Duskblade", x = 57.6, y = 56.6, qlevel = 6 }, -- NightElf_Teldrassil.route:13
         { accept = 488, title = "Zenn's Bidding", npc = "Zenn Foulhoof", x = 60.4, y = 56.2, qlevel = 5 }, -- NightElf_Teldrassil.route:14
-        { complete = 96606, title = "The Great Outdoors", text = "Use Basic Campfire. Use Basic Campfire.", x = 57.7, y = 56.7 }, -- NightElf_Teldrassil.route:15
+        { complete = 96606, title = "The Great Outdoors", text = "Use Basic Campfire.", x = 57.7, y = 56.7 }, -- NightElf_Teldrassil.route:15
         { turnin = 96606, title = "The Great Outdoors", npc = "Lyreena Duskblade", x = 57.6, y = 56.6 }, -- NightElf_Teldrassil.route:16
         { accept = 96634, title = "Camping 101: Cooking", npc = "Lyreena Duskblade", x = 57.6, y = 56.6, qlevel = 6, pre = { 95998, 96101, 96604, 96605, 96606, 96607, 96608 } }, -- NightElf_Teldrassil.route:17
         { accept = 2459, title = "Ferocitas the Dream Eater", npc = "Tallonkai Swiftroot", x = 55.6, y = 57, qlevel = 8, pre = { 2438 } }, -- NightElf_Teldrassil.route:18
@@ -30,28 +30,28 @@ QF:RegisterGuide({
         { turnin = 5622, title = "In Favor of Elune", npc = "Laurna Morninglight", x = 55.6, y = 56.8, class = "PRIEST" }, -- NightElf_Teldrassil.route:25
         { sethearth = "Dolanaar", npc = "Innkeeper Keldamyr", x = 55.6, y = 59.8, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- NightElf_Teldrassil.route:26
         { train = "Dolanaar" }, -- NightElf_Teldrassil.route:27
-        { complete = 96634, title = "Camping 101: Cooking", text = "Kill Zarrin.", x = 57.1, y = 61.3, targets = { "Zarrin" } }, -- NightElf_Teldrassil.route:28
+        { complete = 96634, title = "Camping 101: Cooking", text = "Talk to Zarrin.", x = 57.1, y = 61.3, targets = { "Zarrin" } }, -- NightElf_Teldrassil.route:28
         { turnin = 96634, title = "Camping 101: Cooking", npc = "Zarrin", x = 57.1, y = 61.3 }, -- NightElf_Teldrassil.route:29
         { accept = 919, title = "Timberling Sprouts", npc = "Denalan", x = 60.9, y = 68.5, tip = "On the way you pass objectives of \"Zenn's Bidding\" (Nightsaber Fang, Strigid Owl Feather) - do them as you go.", qlevel = 7 }, -- NightElf_Teldrassil.route:30
         { turnin = 997, title = "Denalan's Earth", npc = "Denalan", x = 60.9, y = 68.5 }, -- NightElf_Teldrassil.route:31
         { accept = 918, title = "Timberling Seeds", npc = "Denalan", x = 60.9, y = 68.5, qlevel = 7 }, -- NightElf_Teldrassil.route:32
-        { complete = 918, title = "Timberling Seeds", text = "Collect Timberling Seed (Timberling, Timberling Bark Ripper).", x = 57.6, y = 65.7, targets = { "Timberling", "Timberling Bark Ripper", "Timberling Trampler" }, area = { 57.6, 66, 56.8, 65.5, 57, 64.7, 58.5, 64.3, 60.2, 65.3, 60.1, 64.5, 55, 67.2, 55.5, 68.1, 60.1, 70, 54.5, 69.8 } }, -- NightElf_Teldrassil.route:33
+        { complete = 918, title = "Timberling Seeds", text = "Collect 8 Timberling Seeds (Timberling, Timberling Bark Ripper).", x = 57.6, y = 65.7, targets = { "Timberling", "Timberling Bark Ripper", "Timberling Trampler" }, area = { 57.6, 66, 56.8, 65.5, 57, 64.7, 58.5, 64.3, 60.2, 65.3, 60.1, 64.5, 55, 67.2, 55.5, 68.1, 60.1, 70, 54.5, 69.8 } }, -- NightElf_Teldrassil.route:33
         { turnin = 918, title = "Timberling Seeds", npc = "Denalan", x = 60.9, y = 68.5 }, -- NightElf_Teldrassil.route:34
         { accept = 922, title = "Rellian Greenspyre", npc = "Denalan", x = 60.9, y = 68.5, qlevel = 7, pre = { 918 } }, -- NightElf_Teldrassil.route:35
-        { complete = 919, title = "Timberling Sprouts", text = "Collect Timberling Sprout.", x = 61.4, y = 68.8, area = { 61.6, 68.9, 59.6, 69.3, 60.1, 70.5, 61.1, 65.9, 59.5, 72.3, 60.5, 64.6, 58.7, 72.8, 57.9, 65.3, 57.3, 65.5, 59.9, 63.7 } }, -- NightElf_Teldrassil.route:36
-        { complete = 488, title = "Zenn's Bidding", text = "Collect Nightsaber Fang (Elder Nightsaber, Feral Nightsaber). Collect Strigid Owl Feather (Strigid Owl, Strigid Screecher). Collect Webwood Spider Silk (Webwood Lurker, Webwood Venomfang).", x = 62.5, y = 61.3, tip = "On the way you pass objectives of \"Soft Saber Pelts\" (Soft Nightsaber Pelt) - do them as you go.", targets = { "Nightsaber", "Nightsaber Stalker", "Elder Nightsaber" }, area = { 62.8, 61, 62.2, 61.7, 62.7, 63.1, 61.5, 59, 59.5, 61.4, 59.5, 59.7, 59.5, 63, 60.8, 57.1, 67.2, 61.4, 64.1, 56 } }, -- NightElf_Teldrassil.route:37
+        { complete = 919, title = "Timberling Sprouts", text = "Collect 12 Timberling Sprouts.", x = 61.4, y = 68.8, area = { 61.6, 68.9, 59.6, 69.3, 60.1, 70.5, 61.1, 65.9, 59.5, 72.3, 60.5, 64.6, 58.7, 72.8, 57.9, 65.3, 57.3, 65.5, 59.9, 63.7 } }, -- NightElf_Teldrassil.route:36
+        { complete = 488, title = "Zenn's Bidding", text = "Collect 3 Nightsaber Fangs (Elder Nightsaber, Feral Nightsaber). Collect 3 Strigid Owl Feathers (Strigid Owl, Strigid Screecher). Collect Webwood Spider Silk (Webwood Lurker, Webwood Venomfang).", x = 62.5, y = 61.3, tip = "On the way you pass objectives of \"Soft Saber Pelts\" (Soft Nightsaber Pelt) - do them as you go.", targets = { "Nightsaber", "Nightsaber Stalker", "Elder Nightsaber" }, area = { 62.8, 61, 62.2, 61.7, 62.7, 63.1, 61.5, 59, 59.5, 61.4, 59.5, 59.7, 59.5, 63, 60.8, 57.1, 67.2, 61.4, 64.1, 56 } }, -- NightElf_Teldrassil.route:37
         { turnin = 488, title = "Zenn's Bidding", npc = "Zenn Foulhoof", x = 60.4, y = 56.2, tip = "On the way you pass objectives of \"Soft Saber Pelts\" (Soft Nightsaber Pelt) - do them as you go." }, -- NightElf_Teldrassil.route:38
         { accept = 489, title = "Seek Redemption!", npc = "Syral Bladeleaf", x = 56.1, y = 57.7, qlevel = 7, pre = { 488 } }, -- NightElf_Teldrassil.route:39
         { accept = 487, title = "The Road to Darnassus", npc = "Moon Priestess Amara", x = 52.9, y = 57.2, qlevel = 8, patrol = { 50.2, 53.9, 50.5, 55, 50.4, 55.6, 50.9, 56.5, 52, 56.4, 52.8, 57, 53.4, 57.5, 53.9, 58, 54.5, 58.5, 55.2, 58.4, 55.8, 58.3 } }, -- NightElf_Teldrassil.route:40
-        { complete = { 489, 87288 }, titles = { "Seek Redemption!", "Soft Saber Pelts" }, text = "Collect Fel Cone. Collect Soft Nightsaber Pelt (Nightsaber).", x = 51, y = 58.3, targets = { "Nightsaber" }, area = { 51, 57.4, 51, 59.2, 49.3, 58.2, 52.9, 58.5, 51.5, 60.2, 49.2, 57.4, 53.6, 55.6, 52.8, 62.3, 53, 62.6, 50.5, 63.2 } }, -- NightElf_Teldrassil.route:41
+        { complete = { 489, 87288 }, titles = { "Seek Redemption!", "Soft Saber Pelts" }, text = "Collect 3 Fel Cones. Collect 6 Soft Nightsaber Pelts (Nightsaber).", x = 51, y = 58.3, targets = { "Nightsaber" }, area = { 51, 57.4, 51, 59.2, 49.3, 58.2, 52.9, 58.5, 51.5, 60.2, 49.2, 57.4, 53.6, 55.6, 52.8, 62.3, 53, 62.6, 50.5, 63.2 } }, -- NightElf_Teldrassil.route:41
         { turnin = 87288, title = "Soft Saber Pelts", npc = "Aldia", x = 55.5, y = 57.1 }, -- NightElf_Teldrassil.route:42
         { turnin = 489, title = "Seek Redemption!", npc = "Zenn Foulhoof", x = 60.4, y = 56.2 }, -- NightElf_Teldrassil.route:43
         { turnin = 475, title = "A Troubling Breeze", npc = "Gaerolas Talvethren", x = 66.3, y = 58.5 }, -- NightElf_Teldrassil.route:44
         { accept = 476, title = "Gnarlpine Corruption", npc = "Gaerolas Talvethren", x = 66.3, y = 58.5, qlevel = 6, pre = { 475 } }, -- NightElf_Teldrassil.route:45
-        { complete = 2459, title = "Ferocitas the Dream Eater", text = "Kill Gnarlpine Mystic. Collect Tallonkai's Jewel.", x = 68.9, y = 52.8, items = { 8049 }, targets = { "Gnarlpine Mystic" }, area = { 68.6, 52.9, 68.8, 52.4, 69.6, 55.3 } }, -- NightElf_Teldrassil.route:46
+        { complete = 2459, title = "Ferocitas the Dream Eater", text = "Kill 7 Gnarlpine Mystics. Collect Tallonkai's Jewel.", x = 68.9, y = 52.8, items = { 8049 }, targets = { "Gnarlpine Mystic" }, area = { 68.6, 52.9, 68.8, 52.4, 69.6, 55.3 } }, -- NightElf_Teldrassil.route:46
         { accept = 928, title = "Crown of the Earth", npc = "Tenaron Stormgrip", x = 59.1, y = 39.5, qlevel = 5, pre = { 921 } }, -- NightElf_Teldrassil.route:47
         { complete = 932, title = "Twisted Hatred", text = "Collect Melenas' Head (Lord Melenas).", x = 51.8, y = 50.4, targets = { "Lord Melenas" }, area = { 51.3, 50.2, 52.8, 50.2 } }, -- NightElf_Teldrassil.route:48
-        { complete = 487, title = "The Road to Darnassus", text = "Kill Gnarlpine Ambusher.", x = 46.5, y = 53.3, targets = { "Gnarlpine Ambusher" }, area = { 46.5, 53.4, 46.7, 52.5, 47.9, 53.3 } }, -- NightElf_Teldrassil.route:49
+        { complete = 487, title = "The Road to Darnassus", text = "Kill 6 Gnarlpine Ambushers.", x = 46.5, y = 53.3, targets = { "Gnarlpine Ambusher" }, area = { 46.5, 53.4, 46.7, 52.5, 47.9, 53.3 } }, -- NightElf_Teldrassil.route:49
         { accept = 99053, title = "Escaping Ban'ethil", npc = "Sentinel Lynessa Duskblossom", x = 44.7, y = 58.9, qlevel = 10 }, -- NightElf_Teldrassil.route:50
         { accept = 2541, title = "The Sleeping Druid", npc = "Oben Rageclaw", x = 44.9, y = 61.6, qlevel = 8 }, -- NightElf_Teldrassil.route:51
         { complete = 2541, title = "The Sleeping Druid", text = "Collect Shaman Voodoo Charm (Gnarlpine Shaman).", x = 44.5, y = 59.3, tip = "Ban'ethil Barrow Den gets crowded: pull one at a time and clear the way back out.", targets = { "Gnarlpine Shaman" }, area = { 44.2, 59.4, 45.3, 58.8, 45.1, 60.1, 44.2, 60.3, 44.5, 57.4, 50, 62.7, 50.5, 62.9, 38.3, 65.6, 49.4, 66.6, 37.4, 67 } }, -- NightElf_Teldrassil.route:52
@@ -59,69 +59,71 @@ QF:RegisterGuide({
         { accept = 2561, title = "Druid of the Claw", npc = "Oben Rageclaw", x = 44.9, y = 61.6, qlevel = 10, pre = { 2541 } }, -- NightElf_Teldrassil.route:54
         { accept = 490, title = "Bounty: Gnarlpine Furbolg", npc = "Sentinel Shayla Nightbreeze", x = 40.5, y = 50.7, qlevel = 8, patrol = { 42.3, 51.4, 41.6, 51.1, 41, 50.8, 40.1, 50.9, 39.6, 51.7, 39.2, 52.8, 38.6, 53.9, 38.2, 54.4, 37.1, 54.5 } }, -- NightElf_Teldrassil.route:55
         { complete = 99053, title = "Escaping Ban'ethil", text = "Escort Lynessa Duskblossom out of Ban'ethil.", x = 43.1, y = 51.6, tip = "Ban'ethil Barrow Den gets crowded: clear the way out before you start the escort." }, -- NightElf_Teldrassil.route:56
-        { complete = 490, title = "Bounty: Gnarlpine Furbolg", text = "Collect Gnarlpine Fang (Gnarlpine Ursa, Gnarlpine Gardener).", x = 44.5, y = 59.2, targets = { "Gnarlpine Defender", "Gnarlpine Shaman", "Gnarlpine Warrior" }, area = { 44.7, 59, 44.5, 60, 45.2, 58.7, 45.1, 60.1, 44.3, 57.5, 45.8, 57.1, 44.5, 62.7, 45.2, 54.6, 49.8, 61.4, 49.6, 62.6 } }, -- NightElf_Teldrassil.route:57
+        { complete = 490, title = "Bounty: Gnarlpine Furbolg", text = "Collect 15 Gnarlpine Fangs (Gnarlpine Ursa, Gnarlpine Gardener).", x = 44.5, y = 59.2, targets = { "Gnarlpine Defender", "Gnarlpine Shaman", "Gnarlpine Warrior" }, area = { 44.7, 59, 44.5, 60, 45.2, 58.7, 45.1, 60.1, 44.3, 57.5, 45.8, 57.1, 44.5, 62.7, 45.2, 54.6, 49.8, 61.4, 49.6, 62.6 } }, -- NightElf_Teldrassil.route:57
         { turnin = 490, title = "Bounty: Gnarlpine Furbolg", npc = "Sentinel Shayla Nightbreeze", x = 40.5, y = 50.7, patrol = { 42.3, 51.4, 41.6, 51.1, 41, 50.8, 40.1, 50.9, 39.6, 51.7, 39.2, 52.8, 38.6, 53.9, 38.2, 54.4, 37.1, 54.5 } }, -- NightElf_Teldrassil.route:58
         { accept = 99047, title = "Not Dead Yet", npc = "Sentinel Eralya Leafshadow", x = 37.5, y = 36.8, qlevel = 9 }, -- NightElf_Teldrassil.route:59
         { turnin = 99046, title = "The Lost Runner", npc = "Sentinel Eralya Leafshadow", x = 37.5, y = 36.8 }, -- NightElf_Teldrassil.route:60
         { accept = 937, title = "The Enchanted Glade", npc = "Sentinel Arynia Cloudsbreak", x = 38.3, y = 34.4, qlevel = 11 }, -- NightElf_Teldrassil.route:61
         { accept = 927, title = "The Moss-twined Heart", text = "Find Blackmoss the Fetid (rare, level 13) and loot the Moss-twined Heart, then use it to start the quest", x = 43.3, y = 28.3, tip = "It's a rare spawn. If it isn't up or you've waited a while, click Next to skip it, the rest of the quest is left out.", qlevel = 12, optional = { 927 }, rare = true, items = { 5179 }, targets = { "Blackmoss the Fetid" }, area = { 42.8, 28.4, 43.3, 27, 42.4, 37.8 } }, -- NightElf_Teldrassil.route:62
-        { turnin = 487, title = "The Road to Darnassus", npc = "Moon Priestess Amara", x = 52.9, y = 57.2, patrol = { 50.2, 53.9, 50.5, 55, 50.4, 55.6, 50.9, 56.5, 52, 56.4, 52.8, 57, 53.4, 57.5, 53.9, 58, 54.5, 58.5, 55.2, 58.4, 55.8, 58.3 } }, -- NightElf_Teldrassil.route:63
-        { turnin = 99047, title = "Not Dead Yet", npc = "Byancie", x = 55.3, y = 56.8 }, -- NightElf_Teldrassil.route:64
-        { accept = 99050, title = "The Great Tree Provides", npc = "Byancie", x = 55.3, y = 56.8, qlevel = 10, pre = { 99047 } }, -- NightElf_Teldrassil.route:65
-        { turnin = 932, title = "Twisted Hatred", npc = "Tallonkai Swiftroot", x = 55.6, y = 57 }, -- NightElf_Teldrassil.route:66
-        { turnin = 2459, title = "Ferocitas the Dream Eater", npc = "Tallonkai Swiftroot", x = 55.6, y = 57 }, -- NightElf_Teldrassil.route:67
-        { turnin = 476, title = "Gnarlpine Corruption", npc = "Athridas Bearmantle", x = 56, y = 57.3 }, -- NightElf_Teldrassil.route:68
-        { accept = 483, title = "The Relics of Wakening", npc = "Athridas Bearmantle", x = 56, y = 57.3, qlevel = 9, pre = { 476 } }, -- NightElf_Teldrassil.route:69
-        { turnin = 99053, title = "Escaping Ban'ethil", npc = "Sentinel Kyra Starsong", x = 56, y = 59.5 }, -- NightElf_Teldrassil.route:70
-        { turnin = 928, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7 }, -- NightElf_Teldrassil.route:71
-        { accept = 929, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7, qlevel = 5, pre = { 928 } }, -- NightElf_Teldrassil.route:72
-        { complete = 929, title = "Crown of the Earth", text = "Collect Filled Jade Phial (Starbreeze Village Moonwell).", x = 63.4, y = 58.1, tip = "On the way you pass objectives of \"The Great Tree Provides\" (Dewy Lasher Frond) - do them as you go.", items = { 5619 } }, -- NightElf_Teldrassil.route:73
-        { turnin = 929, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7, tip = "On the way you pass objectives of \"The Great Tree Provides\" (Dewy Lasher Frond) - do them as you go." }, -- NightElf_Teldrassil.route:74
-        { accept = 933, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7, qlevel = 9, pre = { 929 } }, -- NightElf_Teldrassil.route:75
-        { complete = 99050, title = "The Great Tree Provides", text = "Collect Dewy Lasher Frond (Lasher Sproutling, Blooming Lasher). Collect Empty Vial. Collect Refreshing Spring Water.", x = 55.4, y = 68.6, tip = "Empty Vial is sold by vendors such as Narret Shadowgrove. Refreshing Spring Water is sold by vendors such as Lyrai, Aldia.", area = { 55.5, 68.6, 54.8, 68.7, 54.9, 67.5, 55.7, 67.4, 55.3, 70.1, 53.9, 70.1, 57.5, 67.7, 58.1, 67.3, 57.8, 70.6, 52, 69.5 } }, -- NightElf_Teldrassil.route:76
-        { complete = 2561, title = "Druid of the Claw", text = "Kill Rageclaw.", x = 45.5, y = 58.6, tip = "Ban'ethil Barrow Den gets crowded: pull one at a time and clear the way back out. Oben Rageclaw wants you to kill his soulless body, and then use the Voodoo Charm.", items = { 8149 }, targets = { "Rageclaw" } }, -- NightElf_Teldrassil.route:77
+        { turnin = 99047, title = "Not Dead Yet", npc = "Byancie", x = 55.3, y = 56.8 }, -- NightElf_Teldrassil.route:63
+        { accept = 99050, title = "The Great Tree Provides", npc = "Byancie", x = 55.3, y = 56.8, qlevel = 10, pre = { 99047 } }, -- NightElf_Teldrassil.route:64
+        { buy = { 3371 }, title = "Empty Vial", npc = "Narret Shadowgrove", quest = 99050, text = "For The Great Tree Provides.", x = 55.3, y = 57.1 }, -- NightElf_Teldrassil.route:65
+        { buy = { 159 }, title = "Refreshing Spring Water", npc = "Danlyia", quest = 99050, text = "For The Great Tree Provides.", x = 55.4, y = 57.2 }, -- NightElf_Teldrassil.route:66
+        { turnin = 932, title = "Twisted Hatred", npc = "Tallonkai Swiftroot", x = 55.6, y = 57 }, -- NightElf_Teldrassil.route:67
+        { turnin = 2459, title = "Ferocitas the Dream Eater", npc = "Tallonkai Swiftroot", x = 55.6, y = 57 }, -- NightElf_Teldrassil.route:68
+        { turnin = 476, title = "Gnarlpine Corruption", npc = "Athridas Bearmantle", x = 56, y = 57.3 }, -- NightElf_Teldrassil.route:69
+        { accept = 483, title = "The Relics of Wakening", npc = "Athridas Bearmantle", x = 56, y = 57.3, qlevel = 9, pre = { 476 } }, -- NightElf_Teldrassil.route:70
+        { turnin = 99053, title = "Escaping Ban'ethil", npc = "Sentinel Kyra Starsong", x = 56, y = 59.5 }, -- NightElf_Teldrassil.route:71
+        { turnin = 928, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7 }, -- NightElf_Teldrassil.route:72
+        { accept = 929, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7, qlevel = 5, pre = { 928 } }, -- NightElf_Teldrassil.route:73
+        { complete = 929, title = "Crown of the Earth", text = "Collect Filled Jade Phial (Starbreeze Village Moonwell).", x = 63.4, y = 58.1, tip = "On the way you pass objectives of \"The Great Tree Provides\" (Dewy Lasher Frond) - do them as you go.", items = { 5619 } }, -- NightElf_Teldrassil.route:74
+        { turnin = 929, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7, tip = "On the way you pass objectives of \"The Great Tree Provides\" (Dewy Lasher Frond) - do them as you go." }, -- NightElf_Teldrassil.route:75
+        { accept = 933, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7, qlevel = 9, pre = { 929 } }, -- NightElf_Teldrassil.route:76
+        { complete = 2561, title = "Druid of the Claw", text = "Oben Rageclaw wants you to kill his soulless body, and then use the Voodoo Charm.", x = 45.5, y = 58.6, tip = "Ban'ethil Barrow Den gets crowded: pull one at a time and clear the way back out. On the way you pass objectives of \"The Great Tree Provides\" (Dewy Lasher Frond) - do them as you go.", items = { 8149 }, targets = { "Rageclaw" } }, -- NightElf_Teldrassil.route:77
         { turnin = 2561, title = "Druid of the Claw", npc = "Oben Rageclaw", x = 44.9, y = 61.6 }, -- NightElf_Teldrassil.route:78
         { complete = 483, title = "The Relics of Wakening", text = "Collect Raven Claw Talisman (Chest of the Raven Claw). Collect Black Feather Quill (Chest of the Black Feather). Collect Sapphire of Sky (Chest of the Sky). Collect Rune of Nesting (Chest of Nesting).", x = 44.3, y = 61.4, area = { 43.7, 61.2, 45.6, 57.4 } }, -- NightElf_Teldrassil.route:79
         { complete = 933, title = "Crown of the Earth", text = "Collect Filled Tourmaline Phial (Pools of Arlithrien Moonwell).", x = 42.4, y = 67.1, items = { 5621 } }, -- NightElf_Teldrassil.route:80
-        { turnin = 933, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7 }, -- NightElf_Teldrassil.route:81
-        { accept = 7383, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7, qlevel = 11, pre = { 933 } }, -- NightElf_Teldrassil.route:82
-        { turnin = 483, title = "The Relics of Wakening", npc = "Athridas Bearmantle", x = 56, y = 57.3 }, -- NightElf_Teldrassil.route:83
-        { accept = 486, title = "Ursal the Mauler", npc = "Athridas Bearmantle", x = 56, y = 57.3, qlevel = 12, pre = { 483 } }, -- NightElf_Teldrassil.route:84
-        { turnin = 99050, title = "The Great Tree Provides", npc = "Byancie", x = 55.3, y = 56.8 }, -- NightElf_Teldrassil.route:85
-        { accept = 99073, title = "Easing Suffering", npc = "Byancie", x = 55.3, y = 56.8, qlevel = 10, pre = { 99050 } }, -- NightElf_Teldrassil.route:86
-        { accept = 9262, title = "Investigate the Scourge of Darnassus", npc = "Lieutenant Beitha", map = 1457, x = 78.2, y = 41.4, qlevel = 10 }, -- NightElf_Teldrassil.route:87
-        { complete = 9262, title = "Investigate the Scourge of Darnassus", text = "Collect Dim Necrotic Stone (Spectral Spirit, Skeletal Trooper). Investigate a circle.", x = 37.4, y = 55.7, area = { 37.6, 55.4, 37, 55.5, 36.4, 54.8, 37.8, 54.4, 38, 57.6 } }, -- NightElf_Teldrassil.route:88
-        { turnin = 9262, title = "Investigate the Scourge of Darnassus", npc = "Lieutenant Beitha", map = 1457, x = 78.2, y = 41.4 }, -- NightElf_Teldrassil.route:89
-        { turnin = 922, title = "Rellian Greenspyre", npc = "Rellian Greenspyre", map = 1457, x = 38.2, y = 21.6, tip = "Darnassus is west along the road." }, -- NightElf_Teldrassil.route:90
-        { train = "Darnassus" }, -- NightElf_Teldrassil.route:91
-        { accept = 923, title = "Tumors", npc = "Rellian Greenspyre", map = 1457, x = 38.2, y = 21.6, qlevel = 9, pre = { 922 } }, -- NightElf_Teldrassil.route:92
-        { complete = 923, title = "Tumors", text = "Collect Mossy Tumor (Timberling Trampler, Timberling Mire Beast).", x = 42.8, y = 40.5, targets = { "Timberling Trampler", "Timberling Mire Beast", "Elder Timberling" }, area = { 42.5, 40.7, 43.8, 40.7, 43.9, 39.2, 42.5, 38.7, 42.5, 42.7, 43.9, 42.7, 42.5, 36.8, 43.4, 35.8, 43.9, 34.9, 42.5, 34.5 } }, -- NightElf_Teldrassil.route:93
-        { turnin = 99073, title = "Easing Suffering", npc = "Sentinel Eralya Leafshadow", x = 37.5, y = 36.8, tip = "On the way you pass objectives of \"The Enchanted Glade\" (Bloodfeather Belt) - do them as you go." }, -- NightElf_Teldrassil.route:94
-        { complete = 937, title = "The Enchanted Glade", text = "Collect Bloodfeather Belt (Bloodfeather Harpy, Bloodfeather Rogue).", x = 35.2, y = 36.6, targets = { "Bloodfeather Rogue", "Bloodfeather Matriarch", "Bloodfeather Harpy" }, area = { 35.5, 37, 35.4, 37.8, 34.4, 35.5, 35.5, 35, 34.4, 34.7, 37.2, 40.4, 32.2, 32.9, 37.7, 41.1, 32.2, 32.4, 32.7, 32 } }, -- NightElf_Teldrassil.route:95
-        { turnin = 937, title = "The Enchanted Glade", npc = "Sentinel Arynia Cloudsbreak", x = 38.3, y = 34.4 }, -- NightElf_Teldrassil.route:96
-        { accept = 98392, title = "Darkness in the Glade", npc = "Sentinel Arynia Cloudsbreak", x = 38.3, y = 34.4, qlevel = 12, pre = { 937 } }, -- NightElf_Teldrassil.route:97
-        { accept = 931, title = "The Shimmering Frond", npc = "Strange Fronded Plant", x = 34.6, y = 28.8, qlevel = 10, pre = { 918 } }, -- NightElf_Teldrassil.route:98
-        { complete = 98392, title = "Darkness in the Glade", text = "Collect Hatescreech's Amulet (Hatescreech). Collect Windmistress Gaedress' Amulet (Windmistress Gaedress). Collect Witchmother Arysa's Amulet (Witchmother Arysa).", x = 33.2, y = 36.1, targets = { "Hatescreech", "Windmistress Gaedress", "Witchmother Arysa" }, area = { 33.2, 36.1, 35, 39.3, 34.2, 27.9 } }, -- NightElf_Teldrassil.route:99
-        { turnin = 98392, title = "Darkness in the Glade", npc = "Sentinel Arynia Cloudsbreak", x = 38.3, y = 34.4 }, -- NightElf_Teldrassil.route:100
-        { complete = 7383, title = "Crown of the Earth", text = "Collect Filled Amethyst Phial (Oracle Glade Moonwell).", x = 38.4, y = 34.1, items = { 18152 } }, -- NightElf_Teldrassil.route:101
-        { turnin = 923, title = "Tumors", npc = "Rellian Greenspyre", map = 1457, x = 38.2, y = 21.6 }, -- NightElf_Teldrassil.route:102
-        { accept = 2498, title = "Return to Denalan", npc = "Rellian Greenspyre", map = 1457, x = 38.2, y = 21.6, qlevel = 9, pre = { 923 } }, -- NightElf_Teldrassil.route:103
-        { train = "Dolanaar" }, -- NightElf_Teldrassil.route:104
-        { complete = 486, title = "Ursal the Mauler", text = "Kill Ursal the Mauler.", x = 38.8, y = 79.8, targets = { "Ursal the Mauler" } }, -- NightElf_Teldrassil.route:105
-        { accept = 930, title = "The Glowing Fruit", npc = "Strange Fruited Plant", x = 42.6, y = 76.2, qlevel = 10, pre = { 918 } }, -- NightElf_Teldrassil.route:106
-        { level = 11, text = "Kill Gnarlpine Warrior and Gnarlpine Defender here until level 11 (the first Darkshore quests need it).", x = 50.9, y = 62 }, -- NightElf_Teldrassil.route:109
-        { turnin = 486, title = "Ursal the Mauler", npc = "Athridas Bearmantle", x = 56, y = 57.3 }, -- NightElf_Teldrassil.route:110
-        { turnin = 7383, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7 }, -- NightElf_Teldrassil.route:111
-        { turnin = 919, title = "Timberling Sprouts", npc = "Denalan", x = 60.9, y = 68.5 }, -- NightElf_Teldrassil.route:112
-        { turnin = 927, title = "The Moss-twined Heart", npc = "Denalan", x = 60.9, y = 68.5, optional = { 927 } }, -- NightElf_Teldrassil.route:113
-        { turnin = 930, title = "The Glowing Fruit", npc = "Denalan", x = 60.9, y = 68.5 }, -- NightElf_Teldrassil.route:114
-        { turnin = 2498, title = "Return to Denalan", npc = "Denalan", x = 60.9, y = 68.5 }, -- NightElf_Teldrassil.route:115
-        { turnin = 931, title = "The Shimmering Frond", npc = "Denalan", x = 60.9, y = 68.5 }, -- NightElf_Teldrassil.route:116
-        { accept = 2399, title = "The Sprouted Fronds", npc = "Sprouted Frond", x = 60.8, y = 68.6, qlevel = 10, pre = { 931 } }, -- NightElf_Teldrassil.route:117
-        { turnin = 2399, title = "The Sprouted Fronds", npc = "Sprouted Frond", x = 60.8, y = 68.6 }, -- NightElf_Teldrassil.route:118
-        { accept = 6341, title = "The Bounty of Teldrassil", npc = "Nessa Shadowsong", x = 56.3, y = 92.4, qlevel = 10 }, -- NightElf_Teldrassil.route:119
-        { getfp = "Rut'theran Village", npc = "Vesprystus", x = 58.4, y = 94, tip = "Take the portal in Darnassus (or the path down) to Rut'theran Village." }, -- NightElf_Teldrassil.route:120
-        { turnin = 6341, title = "The Bounty of Teldrassil", npc = "Vesprystus", x = 58.4, y = 94 }, -- NightElf_Teldrassil.route:121
-        { note = "Take the boat from Rut'theran Village to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- NightElf_Teldrassil.route:124
+        { complete = 99050, title = "The Great Tree Provides", text = "Collect 6 Dewy Lasher Fronds (Lasher Sproutling, Blooming Lasher). Collect Empty Vial. Collect Refreshing Spring Water.", x = 55.4, y = 68.6, tip = "Empty Vial is sold by vendors such as Narret Shadowgrove. Refreshing Spring Water is sold by vendors such as Lyrai, Aldia.", area = { 55.5, 68.6, 54.8, 68.7, 54.9, 67.5, 55.7, 67.4, 55.3, 70.1, 53.9, 70.1, 57.5, 67.7, 58.1, 67.3, 57.8, 70.6, 52, 69.5 } }, -- NightElf_Teldrassil.route:81
+        { turnin = 933, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7 }, -- NightElf_Teldrassil.route:82
+        { accept = 7383, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7, qlevel = 11, pre = { 933 } }, -- NightElf_Teldrassil.route:83
+        { turnin = 483, title = "The Relics of Wakening", npc = "Athridas Bearmantle", x = 56, y = 57.3 }, -- NightElf_Teldrassil.route:84
+        { accept = 486, title = "Ursal the Mauler", npc = "Athridas Bearmantle", x = 56, y = 57.3, qlevel = 12, pre = { 483 } }, -- NightElf_Teldrassil.route:85
+        { turnin = 99050, title = "The Great Tree Provides", npc = "Byancie", x = 55.3, y = 56.8 }, -- NightElf_Teldrassil.route:86
+        { accept = 99073, title = "Easing Suffering", npc = "Byancie", x = 55.3, y = 56.8, qlevel = 10, pre = { 99050 } }, -- NightElf_Teldrassil.route:87
+        { turnin = 487, title = "The Road to Darnassus", npc = "Moon Priestess Amara", x = 52.9, y = 57.2, patrol = { 50.2, 53.9, 50.5, 55, 50.4, 55.6, 50.9, 56.5, 52, 56.4, 52.8, 57, 53.4, 57.5, 53.9, 58, 54.5, 58.5, 55.2, 58.4, 55.8, 58.3 } }, -- NightElf_Teldrassil.route:88
+        { accept = 9262, title = "Investigate the Scourge of Darnassus", npc = "Lieutenant Beitha", map = 1457, x = 78.2, y = 41.4, qlevel = 10 }, -- NightElf_Teldrassil.route:89
+        { complete = 9262, title = "Investigate the Scourge of Darnassus", text = "Collect Dim Necrotic Stone (Spectral Spirit, Skeletal Trooper). Investigate a circle.", x = 37.4, y = 55.7, area = { 37.6, 55.4, 37, 55.5, 36.4, 54.8, 37.8, 54.4, 38, 57.6 } }, -- NightElf_Teldrassil.route:90
+        { turnin = 9262, title = "Investigate the Scourge of Darnassus", npc = "Lieutenant Beitha", map = 1457, x = 78.2, y = 41.4 }, -- NightElf_Teldrassil.route:91
+        { turnin = 922, title = "Rellian Greenspyre", npc = "Rellian Greenspyre", map = 1457, x = 38.2, y = 21.6, tip = "Darnassus is west along the road." }, -- NightElf_Teldrassil.route:92
+        { train = "Darnassus" }, -- NightElf_Teldrassil.route:93
+        { accept = 923, title = "Tumors", npc = "Rellian Greenspyre", map = 1457, x = 38.2, y = 21.6, qlevel = 9, pre = { 922 } }, -- NightElf_Teldrassil.route:94
+        { complete = 923, title = "Tumors", text = "Collect 5 Mossy Tumors (Timberling Trampler, Timberling Mire Beast).", x = 42.8, y = 40.5, targets = { "Timberling Trampler", "Timberling Mire Beast", "Elder Timberling" }, area = { 42.5, 40.7, 43.8, 40.7, 43.9, 39.2, 42.5, 38.7, 42.5, 42.7, 43.9, 42.7, 42.5, 36.8, 43.4, 35.8, 43.9, 34.9, 42.5, 34.5 } }, -- NightElf_Teldrassil.route:95
+        { turnin = 99073, title = "Easing Suffering", npc = "Sentinel Eralya Leafshadow", x = 37.5, y = 36.8, tip = "On the way you pass objectives of \"The Enchanted Glade\" (Bloodfeather Belt) - do them as you go." }, -- NightElf_Teldrassil.route:96
+        { complete = 937, title = "The Enchanted Glade", text = "Collect 6 Bloodfeather Belts (Bloodfeather Harpy, Bloodfeather Rogue).", x = 35.2, y = 36.6, targets = { "Bloodfeather Rogue", "Bloodfeather Matriarch", "Bloodfeather Harpy" }, area = { 35.5, 37, 35.4, 37.8, 34.4, 35.5, 35.5, 35, 34.4, 34.7, 37.2, 40.4, 32.2, 32.9, 37.7, 41.1, 32.2, 32.4, 32.7, 32 } }, -- NightElf_Teldrassil.route:97
+        { turnin = 937, title = "The Enchanted Glade", npc = "Sentinel Arynia Cloudsbreak", x = 38.3, y = 34.4 }, -- NightElf_Teldrassil.route:98
+        { accept = 98392, title = "Darkness in the Glade", npc = "Sentinel Arynia Cloudsbreak", x = 38.3, y = 34.4, qlevel = 12, pre = { 937 } }, -- NightElf_Teldrassil.route:99
+        { complete = 7383, title = "Crown of the Earth", text = "Collect Filled Amethyst Phial (Oracle Glade Moonwell).", x = 38.4, y = 34.1, items = { 18152 } }, -- NightElf_Teldrassil.route:100
+        { accept = 931, title = "The Shimmering Frond", npc = "Strange Fronded Plant", x = 34.6, y = 28.8, qlevel = 10, pre = { 918 } }, -- NightElf_Teldrassil.route:101
+        { complete = 98392, title = "Darkness in the Glade", text = "Collect Hatescreech's Amulet (Hatescreech). Collect Windmistress Gaedress' Amulet (Windmistress Gaedress). Collect Witchmother Arysa's Amulet (Witchmother Arysa).", x = 33.2, y = 36.1, targets = { "Hatescreech", "Windmistress Gaedress", "Witchmother Arysa" }, area = { 33.2, 36.1, 35, 39.3, 34.2, 27.9 } }, -- NightElf_Teldrassil.route:102
+        { turnin = 98392, title = "Darkness in the Glade", npc = "Sentinel Arynia Cloudsbreak", x = 38.3, y = 34.4 }, -- NightElf_Teldrassil.route:103
+        { turnin = 923, title = "Tumors", npc = "Rellian Greenspyre", map = 1457, x = 38.2, y = 21.6 }, -- NightElf_Teldrassil.route:104
+        { accept = 2498, title = "Return to Denalan", npc = "Rellian Greenspyre", map = 1457, x = 38.2, y = 21.6, qlevel = 9, pre = { 923 } }, -- NightElf_Teldrassil.route:105
+        { complete = 486, title = "Ursal the Mauler", text = "Kill Ursal the Mauler.", x = 38.8, y = 79.8, targets = { "Ursal the Mauler" } }, -- NightElf_Teldrassil.route:106
+        { accept = 930, title = "The Glowing Fruit", npc = "Strange Fruited Plant", x = 42.6, y = 76.2, qlevel = 10, pre = { 918 } }, -- NightElf_Teldrassil.route:107
+        { level = 11, text = "Kill Gnarlpine Warrior and Gnarlpine Defender here until level 11 (the first Darkshore quests need it).", x = 50.9, y = 62 }, -- NightElf_Teldrassil.route:110
+        { train = "Dolanaar" }, -- NightElf_Teldrassil.route:111
+        { turnin = 486, title = "Ursal the Mauler", npc = "Athridas Bearmantle", x = 56, y = 57.3 }, -- NightElf_Teldrassil.route:112
+        { turnin = 7383, title = "Crown of the Earth", npc = "Corithras Moonrage", x = 56.1, y = 61.7 }, -- NightElf_Teldrassil.route:113
+        { turnin = 919, title = "Timberling Sprouts", npc = "Denalan", x = 60.9, y = 68.5 }, -- NightElf_Teldrassil.route:114
+        { turnin = 927, title = "The Moss-twined Heart", npc = "Denalan", x = 60.9, y = 68.5, optional = { 927 } }, -- NightElf_Teldrassil.route:115
+        { turnin = 930, title = "The Glowing Fruit", npc = "Denalan", x = 60.9, y = 68.5 }, -- NightElf_Teldrassil.route:116
+        { turnin = 2498, title = "Return to Denalan", npc = "Denalan", x = 60.9, y = 68.5 }, -- NightElf_Teldrassil.route:117
+        { turnin = 931, title = "The Shimmering Frond", npc = "Denalan", x = 60.9, y = 68.5 }, -- NightElf_Teldrassil.route:118
+        { accept = 2399, title = "The Sprouted Fronds", npc = "Sprouted Frond", x = 60.8, y = 68.6, qlevel = 10, pre = { 931 } }, -- NightElf_Teldrassil.route:119
+        { turnin = 2399, title = "The Sprouted Fronds", npc = "Sprouted Frond", x = 60.8, y = 68.6 }, -- NightElf_Teldrassil.route:120
+        { accept = 6341, title = "The Bounty of Teldrassil", npc = "Nessa Shadowsong", x = 56.3, y = 92.4, qlevel = 10 }, -- NightElf_Teldrassil.route:121
+        { getfp = "Rut'theran Village", npc = "Vesprystus", x = 58.4, y = 94, tip = "Take the portal in Darnassus (or the path down) to Rut'theran Village." }, -- NightElf_Teldrassil.route:122
+        { turnin = 6341, title = "The Bounty of Teldrassil", npc = "Vesprystus", x = 58.4, y = 94 }, -- NightElf_Teldrassil.route:123
+        { note = "Take the boat from Rut'theran Village to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- NightElf_Teldrassil.route:126
     },
 })

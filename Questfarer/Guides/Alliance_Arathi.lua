@@ -14,36 +14,36 @@ QF:RegisterGuide({
     map = 1417,
     next = "Alliance 42-43 Riverglades (part 2)",
     steps = {
-        { accept = 663, title = "Land Ho!", npc = "Lolo the Lookout", x = 31.8, y = 82.7, qlevel = 35 }, -- Alliance_Arathi.route:12
-        { turnin = 663, title = "Land Ho!", npc = "Shakes O'Breen", x = 32.3, y = 81.4 }, -- Alliance_Arathi.route:13
-        { accept = 662, title = "Deep Sea Salvage", npc = "First Mate Nilzlix", x = 32.8, y = 81.5, qlevel = 40, pre = { 663 } }, -- Alliance_Arathi.route:14
-        { accept = 665, title = "Sunken Treasure", npc = "Professor Phizzlethorpe", x = 33.9, y = 80.5, qlevel = 40, pre = { 663 } }, -- Alliance_Arathi.route:15
-        { accept = 664, title = "Drowned Sorrows", npc = "Captain Steelgut", x = 34, y = 80.8, qlevel = 40, pre = { 663 } }, -- Alliance_Arathi.route:16
-        { complete = 665, title = "Sunken Treasure", text = "Defend Professor Phizzlethorpe.", x = 33.9, y = 80.6 }, -- Alliance_Arathi.route:17
-        { turnin = 665, title = "Sunken Treasure", npc = "Doctor Draxlegauge", x = 33.9, y = 80.5 }, -- Alliance_Arathi.route:18
-        { accept = 666, title = "Sunken Treasure", npc = "Doctor Draxlegauge", x = 33.9, y = 80.5, qlevel = 40, pre = { 665 } }, -- Alliance_Arathi.route:19
-        { complete = { 666, 664, 662 }, titles = { "Sunken Treasure", "Drowned Sorrows", "Deep Sea Salvage" }, text = "Collect Elven Gem (Calcified Elven Gem). Kill Daggerspine Raider. Kill Daggerspine Sorceress. Collect Maiden's Folly Charts. Collect Maiden's Folly Log. Collect Spirit of Silverpine Charts. Collect Spirit of Silverpine Log.", x = 23.5, y = 88.3, spots = { { 23.5, 88.3 }, { 22, 85.9 }, { 21.9, 85.1 } }, items = { 4491 }, targets = { "Daggerspine Raider", "Daggerspine Sorceress" }, area = { 23.2, 88.1, 24, 87, 25, 89, 23, 90, 22.4, 89.9, 25, 87, 22.4, 90.1, 21.9, 86.8, 25, 90, 23.5, 85 } }, -- Alliance_Arathi.route:20
-        { turnin = 662, title = "Deep Sea Salvage", npc = "First Mate Nilzlix", x = 32.8, y = 81.5 }, -- Alliance_Arathi.route:21
-        { turnin = 666, title = "Sunken Treasure", npc = "Doctor Draxlegauge", x = 33.9, y = 80.5 }, -- Alliance_Arathi.route:22
-        { turnin = 664, title = "Drowned Sorrows", npc = "Captain Steelgut", x = 34, y = 80.8 }, -- Alliance_Arathi.route:23
-        { accept = 668, title = "Sunken Treasure", npc = "Doctor Draxlegauge", x = 33.9, y = 80.5, qlevel = 40, pre = { 666 } }, -- Alliance_Arathi.route:24
-        { turnin = 668, title = "Sunken Treasure", npc = "Shakes O'Breen", x = 32.3, y = 81.4 }, -- Alliance_Arathi.route:25
-        { accept = 92867, title = "Ground to Keep", npc = "Groundskeeper Lomar", x = 27, y = 57.2, qlevel = 39, optional = { 92867 }, elite = true }, -- Alliance_Arathi.route:26
-        { complete = 92867, title = "Ground to Keep", text = "Kill Boulderfist Mauler. Kill Syndicate Conjuror. Kill Syndicate Prowler. Kill Witherbark Berserker.", x = 27.8, y = 63.8, optional = { 92867 }, elite = true, targets = { "Boulderfist Mauler", "Syndicate Conjuror", "Syndicate Prowler" }, area = { 28.3, 63.4, 26.5, 63.5, 29, 65, 27.4, 65.6, 27.5, 62, 26.8, 62.2, 24.4, 62.2, 24, 65.2, 21.9, 65.4, 22.2, 67.7 } }, -- Alliance_Arathi.route:27
-        { turnin = 92867, title = "Ground to Keep", npc = "Groundskeeper Lomar", x = 27, y = 57.2, optional = { 92867 } }, -- Alliance_Arathi.route:28
-        { getfp = "Refuge Pointe", npc = "Cedrik Prose", x = 45.7, y = 46.1 }, -- Alliance_Arathi.route:29
-        { accept = 681, title = "Northfold Manor", npc = "Captain Nials", x = 45.8, y = 47.6, qlevel = 31 }, -- Alliance_Arathi.route:30
-        { accept = 95315, title = "The Riverglades Report", npc = "Captain Nials", x = 45.8, y = 47.6, qlevel = 38 }, -- Alliance_Arathi.route:31
-        { accept = 691, title = "Worth Its Weight in Gold", npc = "Apprentice Kryten", x = 46.2, y = 47.8, qlevel = 36 }, -- Alliance_Arathi.route:32
-        { complete = 681, title = "Northfold Manor", text = "Kill Syndicate Highwayman. Kill Syndicate Mercenary.", x = 33.1, y = 29.5, targets = { "Syndicate Highwayman", "Syndicate Mercenary" }, area = { 33.6, 29.2, 33.8, 30.8, 31.5, 30, 31, 29.8, 33.8, 27.3, 32.5, 26.8, 33.9, 32.9, 31.8, 33, 29.1, 28.4, 29.3, 26.9 } }, -- Alliance_Arathi.route:33
-        { turnin = 681, title = "Northfold Manor", npc = "Captain Nials", x = 45.8, y = 47.6 }, -- Alliance_Arathi.route:34
-        { accept = 682, title = "Stromgarde Badges", npc = "Captain Nials", x = 45.8, y = 47.6, qlevel = 37, pre = { 681 }, optional = { 682 }, elite = true }, -- Alliance_Arathi.route:35
-        { complete = 682, title = "Stromgarde Badges", text = "Collect Stromgarde Badge (Syndicate Prowler, Syndicate Conjuror).", x = 27.8, y = 63.7, optional = { 682 }, elite = true, targets = { "Syndicate Prowler", "Syndicate Conjuror", "Syndicate Magus" }, area = { 28.3, 63.4, 26.5, 63.5, 27.5, 62, 29, 65, 26.8, 62.2, 27.4, 65.6 } }, -- Alliance_Arathi.route:36
-        { turnin = 682, title = "Stromgarde Badges", npc = "Captain Nials", x = 45.8, y = 47.6, optional = { 682 } }, -- Alliance_Arathi.route:37
-        { complete = 691, title = "Worth Its Weight in Gold", text = "Collect Witherbark Tusk (Witherbark Troll, Witherbark Shadowcaster). Collect Witherbark Medicine Pouch (Witherbark Witch Doctor). Collect Shadow Hunter Knife (Witherbark Shadow Hunter).", x = 68.4, y = 79.8, targets = { "Witherbark Headhunter", "Witherbark Axe Thrower", "Witherbark Witch Doctor" }, area = { 68.3, 80.1, 68.2, 79.5, 67.3, 80.5, 67.4, 78.7, 70.2, 79, 67.7, 77.2, 70, 77.3, 68.7, 73.4, 67.2, 73.5, 64.8, 73.5 } }, -- Alliance_Arathi.route:38
-        { turnin = 691, title = "Worth Its Weight in Gold", npc = "Apprentice Kryten", x = 46.2, y = 47.8 }, -- Alliance_Arathi.route:39
-        { accept = 693, title = "Wand over Fist", npc = "Skuerto", x = 46.6, y = 47, qlevel = 39, pre = { 691 } }, -- Alliance_Arathi.route:40
-        { complete = 693, title = "Wand over Fist", text = "Collect Trelane's Wand of Invocation (Kor'gresh Coldrage).", x = 54.8, y = 81.9, targets = { "Kor'gresh Coldrage" } }, -- Alliance_Arathi.route:41
+        { accept = 681, title = "Northfold Manor", npc = "Captain Nials", x = 45.8, y = 47.6, qlevel = 31 }, -- Alliance_Arathi.route:12
+        { accept = 95315, title = "The Riverglades Report", npc = "Captain Nials", x = 45.8, y = 47.6, qlevel = 38 }, -- Alliance_Arathi.route:13
+        { accept = 691, title = "Worth Its Weight in Gold", npc = "Apprentice Kryten", x = 46.2, y = 47.8, qlevel = 36 }, -- Alliance_Arathi.route:14
+        { getfp = "Refuge Pointe", npc = "Cedrik Prose", x = 45.7, y = 46.1 }, -- Alliance_Arathi.route:15
+        { complete = 681, title = "Northfold Manor", text = "Kill 10 Syndicate Highwaymen and 6 Syndicate Mercenaries.", x = 33.1, y = 29.5, targets = { "Syndicate Highwayman", "Syndicate Mercenary" }, area = { 33.6, 29.2, 33.8, 30.8, 31.5, 30, 31, 29.8, 33.8, 27.3, 32.5, 26.8, 33.9, 32.9, 31.8, 33, 29.1, 28.4, 29.3, 26.9 } }, -- Alliance_Arathi.route:16
+        { complete = 691, title = "Worth Its Weight in Gold", text = "Collect 10 Witherbark Tusks (Witherbark Troll, Witherbark Shadowcaster). Collect 4 Witherbark Medicine Pouches (Witherbark Witch Doctor). Collect Shadow Hunter Knife (Witherbark Shadow Hunter).", x = 68.4, y = 79.8, targets = { "Witherbark Headhunter", "Witherbark Axe Thrower", "Witherbark Witch Doctor" }, area = { 68.3, 80.1, 68.2, 79.5, 67.3, 80.5, 67.4, 78.7, 70.2, 79, 67.7, 77.2, 70, 77.3, 68.7, 73.4, 67.2, 73.5, 64.8, 73.5 } }, -- Alliance_Arathi.route:17
+        { turnin = 691, title = "Worth Its Weight in Gold", npc = "Apprentice Kryten", x = 46.2, y = 47.8 }, -- Alliance_Arathi.route:18
+        { accept = 693, title = "Wand over Fist", npc = "Skuerto", x = 46.6, y = 47, qlevel = 39, pre = { 691 } }, -- Alliance_Arathi.route:19
+        { turnin = 681, title = "Northfold Manor", npc = "Captain Nials", x = 45.8, y = 47.6 }, -- Alliance_Arathi.route:20
+        { accept = 682, title = "Stromgarde Badges", npc = "Captain Nials", x = 45.8, y = 47.6, qlevel = 37, pre = { 681 }, optional = { 682 }, elite = true }, -- Alliance_Arathi.route:21
+        { accept = 92867, title = "Ground to Keep", npc = "Groundskeeper Lomar", x = 27, y = 57.2, qlevel = 39, optional = { 92867 }, elite = true }, -- Alliance_Arathi.route:22
+        { complete = 682, title = "Stromgarde Badges", text = "Collect 7 Stromgarde Badges (Syndicate Prowler, Syndicate Conjuror).", x = 27.8, y = 63.7, optional = { 682 }, elite = true, targets = { "Syndicate Prowler", "Syndicate Conjuror", "Syndicate Magus" }, area = { 28.3, 63.4, 26.5, 63.5, 27.5, 62, 29, 65, 26.8, 62.2, 27.4, 65.6 } }, -- Alliance_Arathi.route:23
+        { complete = 92867, title = "Ground to Keep", text = "Kill Boulderfist Mauler, Syndicate Conjuror, Syndicate Prowler and Witherbark Berserker.", x = 27.8, y = 63.8, optional = { 92867 }, elite = true, targets = { "Boulderfist Mauler", "Syndicate Conjuror", "Syndicate Prowler" }, area = { 28.3, 63.4, 26.5, 63.5, 29, 65, 27.4, 65.6, 27.5, 62, 26.8, 62.2, 24.4, 62.2, 24, 65.2, 21.9, 65.4, 22.2, 67.7 } }, -- Alliance_Arathi.route:24
+        { turnin = 92867, title = "Ground to Keep", npc = "Groundskeeper Lomar", x = 27, y = 57.2, optional = { 92867 } }, -- Alliance_Arathi.route:25
+        { accept = 663, title = "Land Ho!", npc = "Lolo the Lookout", x = 31.8, y = 82.7, qlevel = 35 }, -- Alliance_Arathi.route:26
+        { turnin = 663, title = "Land Ho!", npc = "Shakes O'Breen", x = 32.3, y = 81.4 }, -- Alliance_Arathi.route:27
+        { accept = 662, title = "Deep Sea Salvage", npc = "First Mate Nilzlix", x = 32.8, y = 81.5, qlevel = 40, pre = { 663 } }, -- Alliance_Arathi.route:28
+        { accept = 665, title = "Sunken Treasure", npc = "Professor Phizzlethorpe", x = 33.9, y = 80.5, qlevel = 40, pre = { 663 } }, -- Alliance_Arathi.route:29
+        { accept = 664, title = "Drowned Sorrows", npc = "Captain Steelgut", x = 34, y = 80.8, qlevel = 40, pre = { 663 } }, -- Alliance_Arathi.route:30
+        { complete = 665, title = "Sunken Treasure", text = "Defend Professor Phizzlethorpe.", x = 33.9, y = 80.6 }, -- Alliance_Arathi.route:31
+        { turnin = 665, title = "Sunken Treasure", npc = "Doctor Draxlegauge", x = 33.9, y = 80.5 }, -- Alliance_Arathi.route:32
+        { accept = 666, title = "Sunken Treasure", npc = "Doctor Draxlegauge", x = 33.9, y = 80.5, qlevel = 40, pre = { 665 } }, -- Alliance_Arathi.route:33
+        { complete = { 666, 664, 662 }, titles = { "Sunken Treasure", "Drowned Sorrows", "Deep Sea Salvage" }, text = "Collect 10 Elven Gems (Calcified Elven Gem). Kill 10 Daggerspine Raiders and 3 Daggerspine Sorceresses. Collect Maiden's Folly Charts. Collect Maiden's Folly Log. Collect Spirit of Silverpine Charts. Collect Spirit of Silverpine Log.", x = 23.5, y = 88.3, spots = { { 23.5, 88.3 }, { 22, 85.9 }, { 21.9, 85.1 } }, items = { 4491 }, targets = { "Daggerspine Raider", "Daggerspine Sorceress" }, area = { 23.2, 88.1, 24, 87, 25, 89, 23, 90, 22.4, 89.9, 25, 87, 22.4, 90.1, 21.9, 86.8, 25, 90, 23.5, 85 } }, -- Alliance_Arathi.route:34
+        { turnin = 662, title = "Deep Sea Salvage", npc = "First Mate Nilzlix", x = 32.8, y = 81.5 }, -- Alliance_Arathi.route:35
+        { turnin = 666, title = "Sunken Treasure", npc = "Doctor Draxlegauge", x = 33.9, y = 80.5 }, -- Alliance_Arathi.route:36
+        { turnin = 664, title = "Drowned Sorrows", npc = "Captain Steelgut", x = 34, y = 80.8 }, -- Alliance_Arathi.route:37
+        { accept = 668, title = "Sunken Treasure", npc = "Doctor Draxlegauge", x = 33.9, y = 80.5, qlevel = 40, pre = { 666 } }, -- Alliance_Arathi.route:38
+        { turnin = 668, title = "Sunken Treasure", npc = "Shakes O'Breen", x = 32.3, y = 81.4 }, -- Alliance_Arathi.route:39
+        { complete = 693, title = "Wand over Fist", text = "Collect Trelane's Wand of Invocation (Kor'gresh Coldrage).", x = 54.8, y = 81.9, targets = { "Kor'gresh Coldrage" } }, -- Alliance_Arathi.route:40
+        { turnin = 682, title = "Stromgarde Badges", npc = "Captain Nials", x = 45.8, y = 47.6, optional = { 682 } }, -- Alliance_Arathi.route:41
         { turnin = 693, title = "Wand over Fist", npc = "Skuerto", x = 46.6, y = 47 }, -- Alliance_Arathi.route:42
         { level = 42, text = "Kill Thundering Exile here until level 42 (the next quests need it).", x = 50.4, y = 50.8, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Arathi.route:43
         { accept = 694, title = "Trelane's Defenses", npc = "Skuerto", x = 46.6, y = 47, qlevel = 39, pre = { 693 }, optional = { 694 }, elite = true }, -- Alliance_Arathi.route:44

@@ -16,44 +16,44 @@ QF:RegisterGuide({
     steps = {
         { accept = 215, title = "Jungle Secrets", npc = "Private Thorsen", text = "Save Private Thorsen from an ambush on his patrol, then take up Jungle Secrets.", x = 40.3, y = 8.4, tip = "He only offers it after you save him from Kurzen's Agents. Don't want to wait for his patrol? Click Onward, the rest of this quest is left out.", qlevel = 33, optional = { 215 }, patrol = { 38, 3.4, 38.1, 4.4, 39.3, 5.3, 39.3, 6.3, 39.4, 7.2, 40, 8.4, 38.3, 5 } }, -- Alliance_STV.route:12
         { accept = 203, title = "The Second Rebellion", npc = "Sergeant Yohwa", x = 38, y = 3.3, qlevel = 33 }, -- Alliance_STV.route:13
-        { turnin = 215, title = "Jungle Secrets", npc = "Lieutenant Doren", x = 38, y = 3, optional = { 215 } }, -- Alliance_STV.route:14
-        { accept = 200, title = "Bookie Herod", npc = "Lieutenant Doren", x = 38, y = 3, qlevel = 35, pre = { 215 }, optional = { 200 } }, -- Alliance_STV.route:15
-        { accept = 583, title = "Welcome to the Jungle", npc = "Barnil Stonepot", x = 35.7, y = 10.5, qlevel = 30 }, -- Alliance_STV.route:16
-        { turnin = 583, title = "Welcome to the Jungle", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, tip = "Keep any Green Hills of Stranglethorn pages you loot. They are for an optional quest in part 7." }, -- Alliance_STV.route:17
-        { accept = 185, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6, qlevel = 31, pre = { 583 } }, -- Alliance_STV.route:18
-        { accept = 190, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, qlevel = 31, pre = { 583 } }, -- Alliance_STV.route:19
-        { turnin = 200, title = "Bookie Herod", npc = "Bookie Herod's Records", x = 43.7, y = 9.4, tip = "On the way you pass objectives of \"Tiger Mastery\", \"Panther Mastery\", \"The Second Rebellion\" (Young Stranglethorn Tiger, Young Panther, Kurzen Jungle Fighter) - do them as you go.", optional = { 200 } }, -- Alliance_STV.route:20
-        { getfp = "Booty Bay", npc = "Gyll", x = 27.5, y = 77.8, tip = "On the way you pass objectives of \"Panther Mastery\", \"The Second Rebellion\" (Young Panther, Kurzen Jungle Fighter) - do them as you go." }, -- Alliance_STV.route:21
-        { sethearth = "Booty Bay", npc = "Innkeeper Skindle", x = 27, y = 77.3, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_STV.route:22
-        { accept = 575, title = "Supply and Demand", npc = "Drizzlik", x = 28.3, y = 77.6, qlevel = 31 }, -- Alliance_STV.route:23
-        { accept = 198, title = "Supplies to Private Thorsen", npc = "Krazek", x = 26.9, y = 77.2, qlevel = 32 }, -- Alliance_STV.route:24
-        { accept = 201, title = "Investigate the Camp", npc = "Krazek", x = 26.9, y = 77.2, qlevel = 32 }, -- Alliance_STV.route:25
-        { complete = { 185, 201, 575 }, titles = { "Tiger Mastery", "Investigate the Camp", "Supply and Demand" }, text = "Kill Young Stranglethorn Tiger. Locate the hunters' camp. Collect Large River Crocolisk Skin (River Crocolisk).", x = 34.3, y = 11.2, targets = { "Young Stranglethorn Tiger", "River Crocolisk" }, area = { 34.1, 11.3, 35.1, 12.1, 33.4, 9.9, 35.4, 12.6, 33.9, 13, 32.4, 9.6, 31.6, 10.2, 35.7, 8.2, 37.6, 13.2, 38.7, 11.3 } }, -- Alliance_STV.route:26
-        { turnin = 185, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6 }, -- Alliance_STV.route:27
-        { accept = 186, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6, qlevel = 33, pre = { 185 } }, -- Alliance_STV.route:28
-        { complete = { 186, 190 }, titles = { "Tiger Mastery", "Panther Mastery" }, text = "Kill Stranglethorn Tiger. Kill Young Panther.", x = 36.8, y = 11.2, spots = { { 45.9, 14.7 }, { 41.8, 11.6 } }, targets = { "Stranglethorn Tiger", "Young Panther" }, area = { 37.8, 12.2, 37.6, 12.6, 37.4, 12.8, 37.3, 8.2, 40.2, 10, 39.2, 8.1, 36.1, 7.2, 35.4, 15, 41.4, 12.8, 39.1, 6.6 } }, -- Alliance_STV.route:29
-        { turnin = 186, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6 }, -- Alliance_STV.route:30
-        { turnin = 190, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6 }, -- Alliance_STV.route:31
-        { accept = 191, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, qlevel = 33, pre = { 190 } }, -- Alliance_STV.route:32
-        { turnin = 198, title = "Supplies to Private Thorsen", npc = "Private Thorsen", x = 40.3, y = 8.4, patrol = { 38, 3.4, 38.1, 4.4, 39.3, 5.3, 39.3, 6.3, 39.4, 7.2, 40, 8.4, 38.3, 5 } }, -- Alliance_STV.route:33
-        { complete = 203, title = "The Second Rebellion", text = "Kill Kurzen Jungle Fighter.", x = 44.9, y = 10.3, targets = { "Kurzen Jungle Fighter" }, area = { 44.6, 10, 44.5, 10, 45.3, 11.3, 45, 8.4, 46.2, 12.6 } }, -- Alliance_STV.route:34
-        { turnin = 203, title = "The Second Rebellion", npc = "Sergeant Yohwa", x = 38, y = 3.3 }, -- Alliance_STV.route:35
-        { complete = 191, title = "Panther Mastery", text = "Kill Panther.", x = 29.5, y = 12.5, targets = { "Panther" }, area = { 30.4, 12.4, 28.6, 12.8, 30.4, 12.8, 28.4, 12.3, 29.2, 15, 30.6, 15, 30, 9.8, 30, 9.8 } }, -- Alliance_STV.route:36
-        { turnin = 191, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6 }, -- Alliance_STV.route:37
-        { turnin = 201, title = "Investigate the Camp", npc = "Krazek", x = 26.9, y = 77.2 }, -- Alliance_STV.route:38
-        { turnin = 575, title = "Supply and Demand", npc = "Drizzlik", x = 28.3, y = 77.6 }, -- Alliance_STV.route:39
-        { level = 32, text = "Kill Mistvale Gorilla and Young Stranglethorn Tiger here until level 32 (the next quests need it).", x = 36.7, y = 18.3, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_STV.route:40
-        { accept = 616, title = "The Haunted Isle", npc = "Krazek", x = 26.9, y = 77.2, qlevel = 37 }, -- Alliance_STV.route:41
-        { turnin = 616, title = "The Haunted Isle", npc = "Baron Revilgaz", x = 27.2, y = 76.9 }, -- Alliance_STV.route:42
-        { accept = 194, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, qlevel = 34, pre = { 583 } }, -- Alliance_STV.route:43
-        { accept = 210, title = "Krazek's Cookery", npc = "Corporal Kaleb", x = 37.7, y = 3.3, qlevel = 37 }, -- Alliance_STV.route:44
-        { accept = 204, title = "Bad Medicine", npc = "Sergeant Yohwa", x = 38, y = 3.3, qlevel = 34 }, -- Alliance_STV.route:45
-        { complete = 204, title = "Bad Medicine", text = "Collect Jungle Remedy (Kurzen Medicine Man, Kurzen Headshrinker). Collect Venom Fern Extract (Kurzen Supplies, Kurzen Supplies).", x = 45.7, y = 9.2, targets = { "Kurzen Medicine Man", "Kurzen Witch Doctor", "Kurzen Headshrinker" }, area = { 44.9, 9.5, 46.6, 9.5, 45.1, 11, 44.8, 11.2, 47.1, 7.4, 47.7, 7.8, 43.9, 7.1, 47.9, 7.2 } }, -- Alliance_STV.route:46
-        { turnin = 204, title = "Bad Medicine", npc = "Sergeant Yohwa", x = 38, y = 3.3 }, -- Alliance_STV.route:47
-        { accept = 207, title = "Kurzen's Mystery", npc = "Brother Nimetz", x = 37.8, y = 3.6, qlevel = 38, preall = { 204, 203 } }, -- Alliance_STV.route:48
-        { complete = { 194, 207 }, titles = { "Raptor Mastery", "Kurzen's Mystery" }, text = "Kill Stranglethorn Raptor. Collect The First Troll Legend (Moon Over the Vale). Collect The Second Troll Legend (Gri'lek the Wanderer, Gri'lek the Wanderer). Collect The Third Troll Legend (Fall of Gurubashi). Collect The Fourth Troll Legend (The Emperor's Tomb).", x = 25.7, y = 16.4, tip = "Elite nearby, well above you: Elder Saltwater Crocolisk (38). Keep an eye out.", spots = { { 25.8, 16.1 }, { 22.9, 12 } }, targets = { "Stranglethorn Raptor" }, area = { 25.7, 15.8, 24.8, 16.1, 26.8, 17.6, 27.6, 17.7, 27.8, 14.3, 22.9, 12, 24.8, 22.9, 24.7, 8.9 } }, -- Alliance_STV.route:49
-        { turnin = 194, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8 }, -- Alliance_STV.route:50
-        { turnin = 207, title = "Kurzen's Mystery", npc = "Brother Nimetz", x = 37.8, y = 3.6 }, -- Alliance_STV.route:51
+        { accept = 204, title = "Bad Medicine", npc = "Sergeant Yohwa", x = 38, y = 3.3, qlevel = 34 }, -- Alliance_STV.route:14
+        { turnin = 215, title = "Jungle Secrets", npc = "Lieutenant Doren", x = 38, y = 3, optional = { 215 } }, -- Alliance_STV.route:15
+        { accept = 200, title = "Bookie Herod", npc = "Lieutenant Doren", x = 38, y = 3, qlevel = 35, pre = { 215 }, optional = { 200 } }, -- Alliance_STV.route:16
+        { accept = 583, title = "Welcome to the Jungle", npc = "Barnil Stonepot", x = 35.7, y = 10.5, qlevel = 30 }, -- Alliance_STV.route:17
+        { turnin = 583, title = "Welcome to the Jungle", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, tip = "Keep any Green Hills of Stranglethorn pages you loot. They are for an optional quest in part 7." }, -- Alliance_STV.route:18
+        { accept = 194, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, qlevel = 34, pre = { 583 } }, -- Alliance_STV.route:19
+        { accept = 185, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6, qlevel = 31, pre = { 583 } }, -- Alliance_STV.route:20
+        { accept = 616, title = "The Haunted Isle", npc = "Krazek", x = 26.9, y = 77.2, tip = "On the way you pass objectives of \"Tiger Mastery\" (Young Stranglethorn Tiger) - do them as you go.", qlevel = 37 }, -- Alliance_STV.route:21
+        { accept = 201, title = "Investigate the Camp", npc = "Krazek", x = 26.9, y = 77.2, qlevel = 32 }, -- Alliance_STV.route:22
+        { accept = 198, title = "Supplies to Private Thorsen", npc = "Krazek", x = 26.9, y = 77.2, qlevel = 32 }, -- Alliance_STV.route:23
+        { sethearth = "Booty Bay", npc = "Innkeeper Skindle", x = 27, y = 77.3, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_STV.route:24
+        { getfp = "Booty Bay", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV.route:25
+        { accept = 575, title = "Supply and Demand", npc = "Drizzlik", x = 28.3, y = 77.6, qlevel = 31 }, -- Alliance_STV.route:26
+        { complete = { 185, 201, 575 }, titles = { "Tiger Mastery", "Investigate the Camp", "Supply and Demand" }, text = "Kill 10 Young Stranglethorn Tigers. Locate the hunters' camp. Collect 2 Large River Crocolisk Skins (River Crocolisk).", x = 34.3, y = 11.2, targets = { "Young Stranglethorn Tiger", "River Crocolisk" }, area = { 34.1, 11.3, 35.1, 12.1, 33.4, 9.9, 35.4, 12.6, 33.9, 13, 32.4, 9.6, 31.6, 10.2, 35.7, 8.2, 37.6, 13.2, 38.7, 11.3 } }, -- Alliance_STV.route:27
+        { accept = 190, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, qlevel = 31, pre = { 583 } }, -- Alliance_STV.route:28
+        { turnin = 185, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6 }, -- Alliance_STV.route:29
+        { accept = 186, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6, qlevel = 33, pre = { 185 } }, -- Alliance_STV.route:30
+        { complete = { 186, 190 }, titles = { "Tiger Mastery", "Panther Mastery" }, text = "Kill 10 Stranglethorn Tigers. Kill 10 Young Panthers.", x = 36.8, y = 11.2, spots = { { 45.9, 14.7 }, { 41.8, 11.6 } }, targets = { "Stranglethorn Tiger", "Young Panther" }, area = { 37.8, 12.2, 37.6, 12.6, 37.4, 12.8, 37.3, 8.2, 40.2, 10, 39.2, 8.1, 36.1, 7.2, 35.4, 15, 41.4, 12.8, 39.1, 6.6 } }, -- Alliance_STV.route:31
+        { turnin = 198, title = "Supplies to Private Thorsen", npc = "Private Thorsen", x = 40.3, y = 8.4, patrol = { 38, 3.4, 38.1, 4.4, 39.3, 5.3, 39.3, 6.3, 39.4, 7.2, 40, 8.4, 38.3, 5 } }, -- Alliance_STV.route:32
+        { turnin = 200, title = "Bookie Herod", npc = "Bookie Herod's Records", x = 43.7, y = 9.4, tip = "On the way you pass objectives of \"The Second Rebellion\", \"Bad Medicine\" (Kurzen Jungle Fighter, Jungle Remedy, Venom Fern Extract) - do them as you go.", optional = { 200 } }, -- Alliance_STV.route:33
+        { complete = 203, title = "The Second Rebellion", text = "Kill 15 Kurzen Jungle Fighters.", x = 44.9, y = 10.3, targets = { "Kurzen Jungle Fighter" }, area = { 44.6, 10, 44.5, 10, 45.3, 11.3, 45, 8.4, 46.2, 12.6 } }, -- Alliance_STV.route:34
+        { complete = 204, title = "Bad Medicine", text = "Collect 7 Jungle Remedies (Kurzen Medicine Man, Kurzen Headshrinker). Collect Venom Fern Extract (Kurzen Supplies).", x = 45.7, y = 9.2, targets = { "Kurzen Medicine Man", "Kurzen Witch Doctor", "Kurzen Headshrinker" }, area = { 44.9, 9.5, 46.6, 9.5, 45.1, 11, 44.8, 11.2, 47.1, 7.4, 47.7, 7.8, 43.9, 7.1, 47.9, 7.2 } }, -- Alliance_STV.route:35
+        { turnin = 203, title = "The Second Rebellion", npc = "Sergeant Yohwa", x = 38, y = 3.3 }, -- Alliance_STV.route:36
+        { accept = 210, title = "Krazek's Cookery", npc = "Corporal Kaleb", x = 37.7, y = 3.3, qlevel = 37 }, -- Alliance_STV.route:37
+        { turnin = 204, title = "Bad Medicine", npc = "Sergeant Yohwa", x = 38, y = 3.3 }, -- Alliance_STV.route:38
+        { accept = 207, title = "Kurzen's Mystery", npc = "Brother Nimetz", x = 37.8, y = 3.6, qlevel = 38, preall = { 204, 203 } }, -- Alliance_STV.route:39
+        { turnin = 186, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6 }, -- Alliance_STV.route:40
+        { turnin = 190, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6 }, -- Alliance_STV.route:41
+        { accept = 191, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, qlevel = 33, pre = { 190 } }, -- Alliance_STV.route:42
+        { complete = { 194, 207 }, titles = { "Raptor Mastery", "Kurzen's Mystery" }, text = "Kill 10 Stranglethorn Raptors. Collect The First Troll Legend (Moon Over the Vale). Collect The Second Troll Legend (Gri'lek the Wanderer). Collect The Third Troll Legend (Fall of Gurubashi). Collect The Fourth Troll Legend (The Emperor's Tomb).", x = 25.7, y = 16.4, tip = "Elite nearby, well above you: Elder Saltwater Crocolisk (38). Keep an eye out. On the way you pass objectives of \"Panther Mastery\" (Panther) - do them as you go.", spots = { { 25.8, 16.1 }, { 22.9, 12 } }, targets = { "Stranglethorn Raptor" }, area = { 25.7, 15.8, 24.8, 16.1, 26.8, 17.6, 27.6, 17.7, 27.8, 14.3, 22.9, 12, 24.8, 22.9, 24.7, 8.9 } }, -- Alliance_STV.route:43
+        { complete = 191, title = "Panther Mastery", text = "Kill 10 Panthers.", x = 29.5, y = 12.5, targets = { "Panther" }, area = { 30.4, 12.4, 28.6, 12.8, 30.4, 12.8, 28.4, 12.3, 29.2, 15, 30.6, 15, 30, 9.8, 30, 9.8 } }, -- Alliance_STV.route:44
+        { turnin = 207, title = "Kurzen's Mystery", npc = "Brother Nimetz", x = 37.8, y = 3.6 }, -- Alliance_STV.route:45
+        { turnin = 191, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6 }, -- Alliance_STV.route:46
+        { turnin = 194, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8 }, -- Alliance_STV.route:47
+        { level = 32, text = "Kill Mistvale Gorilla and Young Stranglethorn Tiger here until level 32 (the next quests need it).", x = 36.7, y = 18.3, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_STV.route:48
+        { turnin = 575, title = "Supply and Demand", npc = "Drizzlik", x = 28.3, y = 77.6 }, -- Alliance_STV.route:49
+        { turnin = 616, title = "The Haunted Isle", npc = "Baron Revilgaz", x = 27.2, y = 76.9 }, -- Alliance_STV.route:50
+        { turnin = 201, title = "Investigate the Camp", npc = "Krazek", x = 26.9, y = 77.2 }, -- Alliance_STV.route:51
         { turnin = 210, title = "Krazek's Cookery", npc = "Krazek", x = 26.9, y = 77.2 }, -- Alliance_STV.route:52
         { note = "Take the boat from Booty Bay to Ratchet.", map = 1413, x = 63.1, y = 37.2 }, -- Alliance_STV.route:55
         { note = "Run to Thousand Needles." }, -- Alliance_STV.route:56

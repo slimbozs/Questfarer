@@ -16,10 +16,10 @@ accept 5261
 accept 7
 accept 33
 turnin 5261 || Eagan is behind the abbey.
-complete 7 @49.2,36.3 | Kill Kobold Vermin north of the abbey.
+complete 7 @49.2,36.3 | Kill 10 Kobold Vermin north of the abbey.
 accept 91741
 
-complete 33 @46.8,39.1 | Kill wolves around the valley for Tough Wolf Meat.
+complete 33 @46.8,39.1 | Kill wolves around the valley for 8 Tough Wolf Meat.
 turnin 33
 turnin 7
 
@@ -34,7 +34,7 @@ train Northshire
 turnin 92124
 accept 91743
 
-complete 91743, 15 @49.2,35.6 | Echo Ridge, north of the abbey: kill Kobold Workers and the rodents.
+complete 91743, 15 @49.2,35.6 | Echo Ridge, north of the abbey: kill 10 Kobold Workers and loot 8 Stolen Books from the kobolds.
 turnin 15
 accept 21
 turnin 91743
@@ -52,7 +52,7 @@ accept 91758
 train Northshire
 
 # The vineyard, east of the abbey
-complete 18 @53.8,48.1 | Kill Defias Thugs in the vineyard for Red Burlap Bandanas.
+complete 18 @53.8,48.1 | Kill Defias Thugs in the vineyard for 12 Red Burlap Bandanas.
 complete 1598 | Loot the Stolen Books in the vineyard.
 turnin 18
 accept   3903

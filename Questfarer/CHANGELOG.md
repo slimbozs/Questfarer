@@ -1,5 +1,32 @@
 # Changelog
 
+## Unreleased
+
+- Alliance quests from level 20 to 60 are done in clumps: pick up everything at a town, do the objectives that lie
+  in the same direction on one trip, and hand them in together. Far less running back to a town for one or two
+  quests, for example in Stranglethorn, Duskwood and Dustwallow Marsh, and about 4 hours less to 60.
+- Stranglethorn's third and fourth visits cover the northern camps in one trip instead of running between Booty
+  Bay and Nesingwary's camp several times.
+- Alliance steps say how many to kill or collect ("Kill 6 Ice Claw Bears, 8 Elder Crag Boars and 8 Snow Leopards"),
+  and "Talk to" where you only have to speak to someone.
+- New Buy steps lead you to the vendor that sells a quest item, and tick when it is in your bags: the vial and
+  spring water in Dolanaar (Teldrassil) and the Soothing Spices in Southshore.
+- A "Careful" line on Alliance steps where a pack of mobs well above your level stands at the spot or on the straight
+  way there, with their name, level and where.
+- Dun Morogh (Dwarf & Gnome): the quests west of Kharanos are done in one go before heading east, instead of
+  running west, back to Kharanos and west again.
+- Less running back and forth from level 1 to 20: Elwynn ends with one trip north, then Goldshire and the farms
+  on the way to Westfall; Darkshore's northern quests are finished before you go back to Auberdine; and a few
+  hand-ins in Westfall, Loch Modan and Teldrassil wait until you pass by anyway. Bounty on Murlocs (Elwynn) is
+  left out, since it alone sent you back east.
+- Clearer step texts: "Read the Lay of Ameth'Aran" instead of "Use Read the Lay...", Bashal'Aran has its own step
+  at the ruins, and the Northshire, Elwynn and Dun Morogh steps say how many to kill or collect.
+- Clearer steps from level 20 to 60: they say what to do ("Destroy the cache of explosives", "Set the Sentry Towers
+  on fire") instead of what is done ("Cache of Explosives Destroyed"), Kodo Roundup has a text again, cloth no
+  longer lists chests as its source, and kill counts have their plurals.
+- Are We There, Yeti? (the part where you scare Umi's friends) is left out: it needs Gadgetzan and Marshal's Refuge
+  too, and the guide had you hand it in right away in Everlook.
+
 ## 1.3.0
 
 - Smoother Alliance 1-20 for every race: more quests are picked up the first time you pass their giver, more of the

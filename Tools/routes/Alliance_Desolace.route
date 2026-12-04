@@ -9,37 +9,37 @@ levels 35 38
 map 1443
 next Alliance 37-38 Riverglades
 
-getfp Nijel's Point @64.7,10.5 {npc=Baritanas Skyriver}
-accept   94841 {via=crosszone}
 sethearth Nijel's Point @66.3,6.5 {npc=Innkeeper Lyshaerya} || Talk to the innkeeper and choose "Make this inn your home".
 
 accept   1387
 accept   1437
+getfp Nijel's Point @64.7,10.5 {npc=Baritanas Skyriver}
+accept   94841 {via=crosszone}
 turnin   1437
 accept   1465
 turnin   1465
 accept   1438
 accept   97284
-accept   5501
-complete 97284 @54.7,28.2
 turnin   1438
 accept   1439
-complete 1439 @53.0,29.1
-turnin   1439
 accept   5741
-accept   6161
-complete 6161 @34.5,23.2
-turnin   6161
+complete 1439 @53.0,29.1
 complete 5741 @55.2,30.1
+complete 97284 @54.7,28.2
+turnin   1439
 turnin   5741
 accept   6027
+accept   6161
+complete 6161 @34.5,23.2
 complete 6027 @28.2,6.7
+turnin   6161
 turnin   6027
-complete 5501 @52.5,58.9
+accept   5501
 accept   5561
-complete 5561 @50.3,58.2
-turnin   5561
 complete 1387 @67.3,77.3
+complete 5561 @50.3,58.2
+complete 5501 @52.5,58.9
+turnin   5561
 turnin   5501
 turnin   97284
 turnin   1387
@@ -53,9 +53,9 @@ turnin   261
 # On to Riverglades (the best zone from here)
 fly Auberdine @64.7,10.5 {npc=Baritanas Skyriver}
 note Take the boat from Auberdine to Stormwind Harbor. @22.4,57.1,1453
-train Stormwind
-turnin   563
 accept   1363 {via=crosszone}
 turnin   1363 {via=crosszone}
+train Stormwind
+turnin   563
 fly Lakeshire @71.3,72.2,1453 {npc=Dungar Longdrink}
 note Run to Riverglades.

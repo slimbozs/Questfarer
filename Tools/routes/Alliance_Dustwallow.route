@@ -9,34 +9,24 @@ levels 34 37
 map 1445
 next Alliance 36-37 Desolace
 
-getfp Theramore @67.5,51.3 {npc=Baldruc}
+accept   1219
 sethearth Theramore @66.6,45.2 {npc=Innkeeper Janene} || Talk to the innkeeper and choose "Make this inn your home".
 accept   1135
-complete 1135
-turnin   1135
-turnin   1264
-accept   1265
 
 accept   1282
-turnin   1282
-complete 1265 @59.9,40.9
-accept   1219
 turnin   1219
 accept   1220
+turnin   1264
+accept   1265
+turnin   1282
 turnin   1220
-turnin   1265
-accept   1266
-turnin   1266
-accept   1324
-complete 1324 @45.2,24.6 | Talk to Private Hendel, then beat him in the fight that follows.
+complete 1265 @59.9,40.9
 accept   1177
 accept   1284
 accept   1252
 accept   1253
-complete 1177 @56.7,15.7
-turnin   1324
-accept   1267 | Talk to Archmage Tervosh or Lady Jaina Proudmoore for the last part.
-turnin   1267
+complete 1135
+getfp Theramore @67.5,51.3 {npc=Baldruc}
 turnin   1252
 turnin   1253
 turnin   1284
@@ -46,13 +36,23 @@ accept   1285
 turnin   1285
 accept   1286
 accept   1319
-turnin   1319
-accept   1320
-turnin   1320
+turnin   1265
+accept   1266
+complete 1177 @56.7,15.7
+turnin   1266
+accept   1324
+complete 1324 @45.2,24.6 | Talk to Private Hendel, then beat him in the fight that follows.
 turnin   1286
 accept   1287
 turnin   1177
+turnin   1319
+accept   1320
+turnin   1324
+accept   1267 | Talk to Archmage Tervosh or Lady Jaina Proudmoore for the last part.
+turnin   1267
+turnin   1320
 turnin   1287
+turnin   1135
 level 36 @60.0,21.6 | Kill Mirefin Puddlejumper and Mirefin Murloc here until level 36 (the next quests need it).
 accept   1204
 complete 1204 @62.2,29.5

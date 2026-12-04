@@ -12,28 +12,28 @@ next Alliance 35-36 Dustwallow Marsh
 accept   709
 accept   705 {via=crosszone}
 turnin   1106 {via=crosszone}
-complete 709 @39.3,18.8
 accept   1108 {via=crosszone}
+complete 709 @39.3,18.8
 turnin   709
 level 35 @53.2,52.0 | Kill Crag Coyote here until level 35 (the next quests need it).
 accept   719
 accept   718
 accept   720
 complete 719 @53.2,32.8
+complete 718 @66.6,22.0
 turnin   719
 turnin   720
 accept   721
-complete 718 @66.6,22.0
 turnin   718
+turnin   721
 accept   710
 complete 710 @21.4,45.7
 turnin   710
-turnin   721
 
 # On to Dustwallow Marsh (the best zone from here)
 hearth Booty Bay
 note Take the boat from Booty Bay to Ratchet. @63.1,37.2,1413
 turnin   1178 {via=crosszone}
-turnin   1111 {via=crosszone}
 accept   1180 {via=crosszone}
+turnin   1111 {via=crosszone}
 note Run to Dustwallow Marsh.

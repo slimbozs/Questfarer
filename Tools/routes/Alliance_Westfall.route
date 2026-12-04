@@ -35,7 +35,6 @@ complete 38 @28.6,34.8 {race=Human,NightElf}
 complete 92744 @34.2,16.7
 level 12 @34.3,47.8 | Kill Harvest Golem and Coyote Packleader here until level 12 (the next quests need it).
 complete 103 @38.4,50.9
-turnin   103
 turnin   92742
 turnin   92744
 accept   92745
@@ -58,6 +57,7 @@ turnin   153
 turnin   92745
 accept   92747
 complete 13, 92747 @43.8,68.9
+turnin   103
 turnin   92747
 turnin   13
 

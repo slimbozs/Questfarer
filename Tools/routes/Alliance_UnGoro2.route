@@ -9,22 +9,22 @@ levels 50 52
 map 1449
 next Alliance 51-52 Burning Steppes
 
-accept   4492
-accept   4141
-complete 4492 @43.7,8.3
-accept   92020 {via=crosszone}
 accept   4285
-complete 4285 @56.5,12.5
-complete 4141 @66.9,30.1
-accept   4244 {via=crosszone}
+accept   92020 {via=crosszone}
+accept   4492
+complete 4492 @43.7,8.3
+accept   4141
 turnin   4492
 accept   4491
 accept   4291
 accept   87492
+complete 4291 @67.7,60.7
 complete 87492 @66.3,75.2
 turnin   87492
-complete 4291 @67.7,60.7
 turnin   4291
+complete 4141 @66.9,30.1
+accept   4244 {via=crosszone}
+complete 4285 @56.5,12.5
 turnin   4141
 complete 4491 @43.7,8.3
 turnin   4491

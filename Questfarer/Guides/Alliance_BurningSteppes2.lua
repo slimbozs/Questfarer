@@ -14,35 +14,35 @@ QF:RegisterGuide({
     map = 1428,
     steps = {
         { accept = 4283, title = "FIFTY! YEP!", npc = "Oralius", x = 84.6, y = 68.7, qlevel = 56 }, -- Alliance_BurningSteppes2.route:11
-        { accept = 4182, title = "Dragonkin Menace", npc = "Helendis Riverhorn", x = 85.8, y = 69, qlevel = 54, optional = { 4182 }, elite = true }, -- Alliance_BurningSteppes2.route:12
-        { accept = 3824, title = "Gor'tesh the Brute Lord", npc = "Oralius", x = 84.6, y = 68.7, qlevel = 53, pre = { 3823 } }, -- Alliance_BurningSteppes2.route:13
-        { complete = 4182, title = "Dragonkin Menace", text = "Kill Black Broodling. Kill Black Dragonspawn. Kill Black Drake. Kill Black Wyrmkin.", x = 92, y = 54.6, optional = { 4182 }, elite = true, targets = { "Black Broodling", "Black Dragonspawn", "Black Drake" }, area = { 92.2, 54.6, 92.8, 53.8, 91.4, 55.9, 93.9, 55.4, 90.5, 52.3, 92.8, 57.5, 89.5, 57, 90.6, 47.4, 84.6, 62.1, 89.9, 43.9 } }, -- Alliance_BurningSteppes2.route:14
-        { turnin = 4182, title = "Dragonkin Menace", npc = "Helendis Riverhorn", x = 85.8, y = 69, optional = { 4182 } }, -- Alliance_BurningSteppes2.route:15
-        { accept = 4022, title = "A Taste of Flame", npc = "Cyrus Therepentous", x = 95.1, y = 31.6, tip = "On the way you pass objectives of \"FIFTY! YEP!\" (Blackrock Medallion) - do them as you go.", qlevel = 54, pre = { 3481 }, optional = { 4022 }, elite = true }, -- Alliance_BurningSteppes2.route:16
-        { complete = 4022, title = "A Taste of Flame", text = "Collect Black Dragonflight Molt (Frenzied Black Drake).", x = 94.7, y = 31.7, optional = { 4022 }, elite = true, targets = { "Cyrus Therepentous", "Frenzied Black Drake" }, area = { 94.4, 31.8, 95.1, 31.6 } }, -- Alliance_BurningSteppes2.route:17
-        { turnin = 4022, title = "A Taste of Flame", npc = "Cyrus Therepentous", x = 95.1, y = 31.6, optional = { 4022 } }, -- Alliance_BurningSteppes2.route:18
-        { turnin = 4810, title = "Return to Tinkee", npc = "Tinkee Steamboil", x = 65.2, y = 24 }, -- Alliance_BurningSteppes2.route:19
-        { complete = 4283, title = "FIFTY! YEP!", text = "Collect Blackrock Medallion (Blackrock Soldier, Blackrock Sorcerer).", x = 54.3, y = 53.8, tip = "On the way you pass objectives of \"Gor'tesh the Brute Lord\" (Gor'tesh's Lopped Off Head) - do them as you go.", targets = { "Blackrock Slayer", "Blackrock Warlock", "Blackrock Soldier" }, area = { 55.3, 54, 53.5, 52.8, 51.7, 54.3, 49.8, 54, 49, 57, 48.7, 57.6, 50.7, 60.9, 63, 54.3, 61.5, 59.9, 45, 51.1 } }, -- Alliance_BurningSteppes2.route:20
-        { complete = 3824, title = "Gor'tesh the Brute Lord", text = "Collect Gor'tesh's Lopped Off Head (Gor'tesh, Grubbub).", x = 54.7, y = 53.5, targets = { "Grubbub", "Gor'tesh" }, area = { 54.2, 52.6, 55.6, 54 } }, -- Alliance_BurningSteppes2.route:21
-        { turnin = 4283, title = "FIFTY! YEP!", npc = "Oralius", x = 84.6, y = 68.7 }, -- Alliance_BurningSteppes2.route:22
-        { turnin = 3824, title = "Gor'tesh the Brute Lord", npc = "Oralius", x = 84.6, y = 68.7 }, -- Alliance_BurningSteppes2.route:23
-        { accept = 3825, title = "Ogre Head On A Stick = Party", npc = "Oralius", x = 84.6, y = 68.7, qlevel = 53, pre = { 3824 } }, -- Alliance_BurningSteppes2.route:24
-        { complete = 3825, title = "Ogre Head On A Stick = Party", text = "Use Gor'tesh Head Planted.", x = 81, y = 46.8, items = { 11079 } }, -- Alliance_BurningSteppes2.route:25
-        { turnin = 3825, title = "Ogre Head On A Stick = Party", npc = "Oralius", x = 84.6, y = 68.7 }, -- Alliance_BurningSteppes2.route:26
-        { accept = 4183, title = "The True Masters", npc = "Helendis Riverhorn", x = 85.8, y = 69, qlevel = 54, pre = { 4182 }, optional = { 4183 } }, -- Alliance_BurningSteppes2.route:27
-        { turnin = 4183, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, optional = { 4183 } }, -- Alliance_BurningSteppes2.route:28
-        { accept = 4184, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, qlevel = 54, pre = { 4183 }, optional = { 4184 } }, -- Alliance_BurningSteppes2.route:29
-        { turnin = 4184, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, optional = { 4184 } }, -- Alliance_BurningSteppes2.route:30
-        { accept = 4185, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, qlevel = 54, pre = { 4184 }, optional = { 4185 } }, -- Alliance_BurningSteppes2.route:31
-        { complete = 4185, title = "The True Masters", text = "Kill Lady Katrana Prestor.", map = 1453, x = 80.1, y = 38.2, optional = { 4185 }, targets = { "Lady Katrana Prestor" } }, -- Alliance_BurningSteppes2.route:32
-        { turnin = 4185, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, optional = { 4185 } }, -- Alliance_BurningSteppes2.route:33
-        { accept = 4186, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, qlevel = 54, pre = { 4185 }, optional = { 4186 } }, -- Alliance_BurningSteppes2.route:34
-        { turnin = 4186, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, optional = { 4186 } }, -- Alliance_BurningSteppes2.route:35
-        { accept = 4223, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, qlevel = 54, pre = { 4186 }, optional = { 4223 } }, -- Alliance_BurningSteppes2.route:36
-        { level = 60, text = "Kill Flamekin Torcher and Flamekin Rager here until level 60 (the end of the route).", x = 70.3, y = 31.6 }, -- Alliance_BurningSteppes2.route:39
-        { turnin = 4223, title = "The True Masters", npc = "Marshal Maxwell", x = 84.7, y = 69, optional = { 4223 } }, -- Alliance_BurningSteppes2.route:40
-        { accept = 4224, title = "The True Masters", npc = "Marshal Maxwell", x = 84.7, y = 69, qlevel = 54, pre = { 4223 }, optional = { 4224 } }, -- Alliance_BurningSteppes2.route:41
-        { complete = 4224, title = "The True Masters", text = "Kill Ragged John.", x = 65, y = 23.8, optional = { 4224 }, targets = { "Ragged John" } }, -- Alliance_BurningSteppes2.route:42
+        { accept = 3824, title = "Gor'tesh the Brute Lord", npc = "Oralius", x = 84.6, y = 68.7, qlevel = 53, pre = { 3823 } }, -- Alliance_BurningSteppes2.route:12
+        { accept = 4182, title = "Dragonkin Menace", npc = "Helendis Riverhorn", x = 85.8, y = 69, qlevel = 54, optional = { 4182 }, elite = true }, -- Alliance_BurningSteppes2.route:13
+        { complete = 4182, title = "Dragonkin Menace", text = "Kill 15 Black Broodlings, 10 Black Dragonspawn, Black Drake and 4 Black Wyrmkin.", x = 92, y = 54.6, optional = { 4182 }, elite = true, targets = { "Black Broodling", "Black Dragonspawn", "Black Drake" }, area = { 92.2, 54.6, 92.8, 53.8, 91.4, 55.9, 93.9, 55.4, 90.5, 52.3, 92.8, 57.5, 89.5, 57, 90.6, 47.4, 84.6, 62.1, 89.9, 43.9 } }, -- Alliance_BurningSteppes2.route:14
+        { accept = 4022, title = "A Taste of Flame", npc = "Cyrus Therepentous", x = 95.1, y = 31.6, qlevel = 54, pre = { 3481 }, optional = { 4022 }, elite = true }, -- Alliance_BurningSteppes2.route:15
+        { complete = 4022, title = "A Taste of Flame", text = "Collect Black Dragonflight Molt (Frenzied Black Drake).", x = 94.7, y = 31.7, optional = { 4022 }, elite = true, targets = { "Cyrus Therepentous", "Frenzied Black Drake" }, area = { 94.4, 31.8, 95.1, 31.6 } }, -- Alliance_BurningSteppes2.route:16
+        { turnin = 4022, title = "A Taste of Flame", npc = "Cyrus Therepentous", x = 95.1, y = 31.6, optional = { 4022 } }, -- Alliance_BurningSteppes2.route:17
+        { turnin = 4810, title = "Return to Tinkee", npc = "Tinkee Steamboil", x = 65.2, y = 24 }, -- Alliance_BurningSteppes2.route:18
+        { complete = 4283, title = "FIFTY! YEP!", text = "Collect 50 Blackrock Medallions (Blackrock Soldier, Blackrock Sorcerer).", x = 54.3, y = 53.8, tip = "On the way you pass objectives of \"Gor'tesh the Brute Lord\" (Gor'tesh's Lopped Off Head) - do them as you go.", targets = { "Blackrock Slayer", "Blackrock Warlock", "Blackrock Soldier" }, area = { 55.3, 54, 53.5, 52.8, 51.7, 54.3, 49.8, 54, 49, 57, 48.7, 57.6, 50.7, 60.9, 63, 54.3, 61.5, 59.9, 45, 51.1 } }, -- Alliance_BurningSteppes2.route:19
+        { complete = 3824, title = "Gor'tesh the Brute Lord", text = "Collect Gor'tesh's Lopped Off Head (Gor'tesh, Grubbub).", x = 54.7, y = 53.5, targets = { "Grubbub", "Gor'tesh" }, area = { 54.2, 52.6, 55.6, 54 } }, -- Alliance_BurningSteppes2.route:20
+        { turnin = 4283, title = "FIFTY! YEP!", npc = "Oralius", x = 84.6, y = 68.7 }, -- Alliance_BurningSteppes2.route:21
+        { turnin = 3824, title = "Gor'tesh the Brute Lord", npc = "Oralius", x = 84.6, y = 68.7 }, -- Alliance_BurningSteppes2.route:22
+        { accept = 3825, title = "Ogre Head On A Stick = Party", npc = "Oralius", x = 84.6, y = 68.7, qlevel = 53, pre = { 3824 } }, -- Alliance_BurningSteppes2.route:23
+        { turnin = 4182, title = "Dragonkin Menace", npc = "Helendis Riverhorn", x = 85.8, y = 69, optional = { 4182 } }, -- Alliance_BurningSteppes2.route:24
+        { accept = 4183, title = "The True Masters", npc = "Helendis Riverhorn", x = 85.8, y = 69, qlevel = 54, pre = { 4182 }, optional = { 4183 } }, -- Alliance_BurningSteppes2.route:25
+        { turnin = 4183, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, optional = { 4183 } }, -- Alliance_BurningSteppes2.route:26
+        { accept = 4184, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, qlevel = 54, pre = { 4183 }, optional = { 4184 } }, -- Alliance_BurningSteppes2.route:27
+        { turnin = 4184, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, optional = { 4184 } }, -- Alliance_BurningSteppes2.route:28
+        { accept = 4185, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, qlevel = 54, pre = { 4184 }, optional = { 4185 } }, -- Alliance_BurningSteppes2.route:29
+        { complete = 4185, title = "The True Masters", text = "Talk to Lady Katrana Prestor.", map = 1453, x = 80.1, y = 38.2, optional = { 4185 }, targets = { "Lady Katrana Prestor" } }, -- Alliance_BurningSteppes2.route:30
+        { turnin = 4185, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, optional = { 4185 } }, -- Alliance_BurningSteppes2.route:31
+        { accept = 4186, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, qlevel = 54, pre = { 4185 }, optional = { 4186 } }, -- Alliance_BurningSteppes2.route:32
+        { turnin = 4186, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, optional = { 4186 } }, -- Alliance_BurningSteppes2.route:33
+        { accept = 4223, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, qlevel = 54, pre = { 4186 }, optional = { 4223 } }, -- Alliance_BurningSteppes2.route:34
+        { complete = 3825, title = "Ogre Head On A Stick = Party", text = "Take Gor'tesh's Lopped Off Head and place it at the top of Dreadmaul Rock.", x = 81, y = 46.8, items = { 11079 } }, -- Alliance_BurningSteppes2.route:35
+        { turnin = 3825, title = "Ogre Head On A Stick = Party", npc = "Oralius", x = 84.6, y = 68.7 }, -- Alliance_BurningSteppes2.route:36
+        { turnin = 4223, title = "The True Masters", npc = "Marshal Maxwell", x = 84.7, y = 69, optional = { 4223 } }, -- Alliance_BurningSteppes2.route:37
+        { accept = 4224, title = "The True Masters", npc = "Marshal Maxwell", x = 84.7, y = 69, qlevel = 54, pre = { 4223 }, optional = { 4224 } }, -- Alliance_BurningSteppes2.route:38
+        { level = 60, text = "Kill Flamekin Torcher and Flamekin Rager here until level 60 (the end of the route).", x = 70.3, y = 31.6 }, -- Alliance_BurningSteppes2.route:41
+        { complete = 4224, title = "The True Masters", text = "Talk to Ragged John.", x = 65, y = 23.8, optional = { 4224 }, targets = { "Ragged John" } }, -- Alliance_BurningSteppes2.route:42
         { turnin = 4224, title = "The True Masters", npc = "Marshal Maxwell", x = 84.7, y = 69, optional = { 4224 } }, -- Alliance_BurningSteppes2.route:43
     },
 })

@@ -16,49 +16,49 @@ QF:RegisterGuide({
     steps = {
         { accept = 2766, title = "Find OOX-22/FE!", text = "Loot the OOX-22/FE Distress Beacon (Gordunni Ogre, Gordunni Brute) and use it to start the quest", x = 70.8, y = 55.1, qlevel = 45, items = { 8705 } }, -- Alliance_Feralas.route:12
         { turnin = 2766, title = "Find OOX-22/FE!", npc = "Homing Robot OOX-22/FE", x = 53.4, y = 55.7 }, -- Alliance_Feralas.route:13
-        { accept = 2982, title = "The High Wilderness", npc = "Angelas Moonbreeze", x = 31.8, y = 45.6, qlevel = 44 }, -- Alliance_Feralas.route:14
+        { accept = 2982, title = "The High Wilderness", npc = "Angelas Moonbreeze", x = 31.8, y = 45.6, tip = "Careful: The straight way here passes mobs well above your level near 47,53: Sea Elemental (49). Go around them.", qlevel = 44 }, -- Alliance_Feralas.route:14
         { accept = 4124, title = "The Missing Courier", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, qlevel = 43 }, -- Alliance_Feralas.route:15
         { accept = 2866, title = "The Ruins of Solarsal", npc = "Shandris Feathermoon", x = 30.3, y = 46.2, qlevel = 43 }, -- Alliance_Feralas.route:16
         { turnin = 4124, title = "The Missing Courier", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:17
-        { accept = 2821, title = "The Mark of Quality", npc = "Pratt McGrubben", x = 30.6, y = 42.7, qlevel = 46 }, -- Alliance_Feralas.route:18
+        { accept = 4125, title = "The Missing Courier", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 43, pre = { 4124 } }, -- Alliance_Feralas.route:18
         { turnin = 95219, title = "From Port to Port", npc = "Mardrack Greenwell", x = 31, y = 43.1 }, -- Alliance_Feralas.route:19
-        { turnin = 2866, title = "The Ruins of Solarsal", npc = "Solarsal Gazebo", x = 26.3, y = 52.3 }, -- Alliance_Feralas.route:20
-        { accept = 2867, title = "Return to Feathermoon Stronghold", npc = "Solarsal Gazebo", x = 26.3, y = 52.3, qlevel = 43, pre = { 2866 } }, -- Alliance_Feralas.route:21
-        { turnin = 2867, title = "Return to Feathermoon Stronghold", npc = "Shandris Feathermoon", x = 30.3, y = 46.2 }, -- Alliance_Feralas.route:22
-        { accept = 3130, title = "Against the Hatecrest", npc = "Shandris Feathermoon", x = 30.3, y = 46.2, qlevel = 43, pre = { 2867 } }, -- Alliance_Feralas.route:23
-        { turnin = 3130, title = "Against the Hatecrest", npc = "Latronicus Moonspear", x = 30.4, y = 46.2 }, -- Alliance_Feralas.route:24
-        { accept = 2869, title = "Against the Hatecrest", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, qlevel = 43, pre = { 3130 } }, -- Alliance_Feralas.route:25
-        { complete = 2869, title = "Against the Hatecrest", text = "Collect Hatecrest Naga Scale (Hatecrest Warrior, Hatecrest Wave Rider).", x = 27.7, y = 54.3, targets = { "Hatecrest Sorceress", "Hatecrest Serpent Guard", "Hatecrest Screamer" }, area = { 27.8, 54.5, 27.1, 54, 27.8, 55, 26.3, 55.1, 28, 52, 26.7, 52.1, 30.3, 54.3, 30.1, 56.7, 29.7, 57.5, 32.5, 55.9 } }, -- Alliance_Feralas.route:26
-        { turnin = 2869, title = "Against the Hatecrest", npc = "Latronicus Moonspear", x = 30.4, y = 46.2 }, -- Alliance_Feralas.route:27
-        { complete = { 2821, 2982 }, titles = { "The Mark of Quality", "The High Wilderness" }, text = "Collect Thick Yeti Hide (Feral Scar Yeti, Hulking Feral Scar). Kill Gordunni Warlock. Kill Gordunni Shaman. Kill Gordunni Brute.", x = 57.9, y = 58.4, spots = { { 52.3, 58.2 }, { 60.7, 56.6 } }, targets = { "Feral Scar Yeti", "Hulking Feral Scar", "Enraged Feral Scar" }, area = { 59.3, 57.5, 55.9, 58.8, 59.5, 57, 56, 57.2, 60.4, 58.2, 60.4, 57.1, 54.6, 56.2, 60.4, 54.5, 59.7, 62.8, 53.1, 60 } }, -- Alliance_Feralas.route:28
-        { turnin = 2982, title = "The High Wilderness", npc = "Angelas Moonbreeze", x = 31.8, y = 45.6 }, -- Alliance_Feralas.route:29
-        { turnin = 2821, title = "The Mark of Quality", npc = "Pratt McGrubben", x = 30.6, y = 42.7 }, -- Alliance_Feralas.route:30
-        { level = 45, text = "Kill Longtooth Runner here until level 45 (the next quests need it).", x = 28.7, y = 44.9, tip = "Rather not grind? A dungeon run with a group, like Razorfen Downs or Uldaman, gets you there too." }, -- Alliance_Feralas.route:31
-        { accept = 4125, title = "The Missing Courier", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 43, pre = { 4124 } }, -- Alliance_Feralas.route:32
-        { accept = 2870, title = "Against Lord Shalzaru", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, qlevel = 45, pre = { 2869 } }, -- Alliance_Feralas.route:33
+        { accept = 2821, title = "The Mark of Quality", npc = "Pratt McGrubben", x = 30.6, y = 42.7, qlevel = 46 }, -- Alliance_Feralas.route:20
+        { turnin = 2866, title = "The Ruins of Solarsal", npc = "Solarsal Gazebo", x = 26.3, y = 52.3 }, -- Alliance_Feralas.route:21
+        { accept = 2867, title = "Return to Feathermoon Stronghold", npc = "Solarsal Gazebo", x = 26.3, y = 52.3, qlevel = 43, pre = { 2866 } }, -- Alliance_Feralas.route:22
+        { turnin = 2867, title = "Return to Feathermoon Stronghold", npc = "Shandris Feathermoon", x = 30.3, y = 46.2 }, -- Alliance_Feralas.route:23
+        { accept = 3130, title = "Against the Hatecrest", npc = "Shandris Feathermoon", x = 30.3, y = 46.2, qlevel = 43, pre = { 2867 } }, -- Alliance_Feralas.route:24
+        { turnin = 3130, title = "Against the Hatecrest", npc = "Latronicus Moonspear", x = 30.4, y = 46.2 }, -- Alliance_Feralas.route:25
+        { accept = 2869, title = "Against the Hatecrest", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, qlevel = 43, pre = { 3130 } }, -- Alliance_Feralas.route:26
+        { complete = 2869, title = "Against the Hatecrest", text = "Collect 10 Hatecrest Naga Scales (Hatecrest Warrior, Hatecrest Wave Rider).", x = 27.7, y = 54.3, targets = { "Hatecrest Sorceress", "Hatecrest Serpent Guard", "Hatecrest Screamer" }, area = { 27.8, 54.5, 27.1, 54, 27.8, 55, 26.3, 55.1, 28, 52, 26.7, 52.1, 30.3, 54.3, 30.1, 56.7, 29.7, 57.5, 32.5, 55.9 } }, -- Alliance_Feralas.route:27
+        { turnin = 2869, title = "Against the Hatecrest", npc = "Latronicus Moonspear", x = 30.4, y = 46.2 }, -- Alliance_Feralas.route:28
+        { accept = 2870, title = "Against Lord Shalzaru", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, qlevel = 45, pre = { 2869 } }, -- Alliance_Feralas.route:29
+        { complete = { 2821, 2982 }, titles = { "The Mark of Quality", "The High Wilderness" }, text = "Collect 10 Thick Yeti Hides (Feral Scar Yeti, Hulking Feral Scar). Kill 8 Gordunni Warlocks, 8 Gordunni Shaman and 8 Gordunni Brutes.", x = 57.9, y = 58.4, spots = { { 52.3, 58.2 }, { 60.7, 56.6 } }, targets = { "Feral Scar Yeti", "Hulking Feral Scar", "Enraged Feral Scar" }, area = { 59.3, 57.5, 55.9, 58.8, 59.5, 57, 56, 57.2, 60.4, 58.2, 60.4, 57.1, 54.6, 56.2, 60.4, 54.5, 59.7, 62.8, 53.1, 60 } }, -- Alliance_Feralas.route:30
+        { turnin = 2982, title = "The High Wilderness", npc = "Angelas Moonbreeze", x = 31.8, y = 45.6 }, -- Alliance_Feralas.route:31
+        { turnin = 2821, title = "The Mark of Quality", npc = "Pratt McGrubben", x = 30.6, y = 42.7 }, -- Alliance_Feralas.route:32
+        { level = 45, text = "Kill Longtooth Runner here until level 45 (the next quests need it).", x = 28.7, y = 44.9, tip = "Rather not grind? A dungeon run with a group, like Razorfen Downs or Uldaman, gets you there too." }, -- Alliance_Feralas.route:33
         { complete = 2870, title = "Against Lord Shalzaru", text = "Collect Mysterious Relic (Lord Shalzaru).", x = 28.5, y = 70.5, tip = "Elite nearby, well above you: Lord Lakmaeran (62). Keep an eye out.", targets = { "Lord Shalzaru" } }, -- Alliance_Feralas.route:34
-        { turnin = 2870, title = "Against Lord Shalzaru", npc = "Latronicus Moonspear", x = 30.4, y = 46.2 }, -- Alliance_Feralas.route:35
-        { accept = 2871, title = "Delivering the Relic", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, qlevel = 45, pre = { 2870 } }, -- Alliance_Feralas.route:36
-        { turnin = 2871, title = "Delivering the Relic", npc = "Vestia Moonspear", x = 30.1, y = 45.1 }, -- Alliance_Feralas.route:37
-        { turnin = 4125, title = "The Missing Courier", npc = "Wrecked Row Boat", x = 45.4, y = 65 }, -- Alliance_Feralas.route:38
-        { accept = 4127, title = "Boat Wreckage", npc = "Wrecked Row Boat", x = 45.4, y = 65, qlevel = 44, pre = { 4125 } }, -- Alliance_Feralas.route:39
-        { turnin = 4127, title = "Boat Wreckage", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:40
-        { accept = 4129, title = "The Knife Revealed", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 44, pre = { 4127 } }, -- Alliance_Feralas.route:41
-        { turnin = 4129, title = "The Knife Revealed", npc = "Quintis Jonespyre", x = 32.5, y = 43.8 }, -- Alliance_Feralas.route:42
-        { accept = 4130, title = "Psychometric Reading", npc = "Quintis Jonespyre", x = 32.5, y = 43.8, qlevel = 44, pre = { 4129 } }, -- Alliance_Feralas.route:43
-        { turnin = 4130, title = "Psychometric Reading", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:44
-        { accept = 4131, title = "The Woodpaw Gnolls", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 44, pre = { 4130 } }, -- Alliance_Feralas.route:45
-        { turnin = 4131, title = "The Woodpaw Gnolls", npc = "Large Leather Backpacks", x = 73.3, y = 56.3 }, -- Alliance_Feralas.route:46
-        { accept = 4135, title = "The Writhing Deep", npc = "Large Leather Backpacks", x = 73.3, y = 56.3, qlevel = 46, pre = { 4131 } }, -- Alliance_Feralas.route:47
-        { accept = 4281, title = "Thalanaar Delivery", text = "Loot the Undelivered Parcel (Large Leather Backpacks) and use it to start the quest", x = 73.3, y = 56.3, qlevel = 44, pre = { 4131 }, items = { 11463 } }, -- Alliance_Feralas.route:48
-        { turnin = 4135, title = "The Writhing Deep", npc = "Zukk'ash Pod", x = 72.1, y = 63.7 }, -- Alliance_Feralas.route:49
-        { accept = 4265, title = "Freed from the Hive", npc = "Zukk'ash Pod", x = 72.1, y = 63.7, qlevel = 46, pre = { 4135 } }, -- Alliance_Feralas.route:50
-        { complete = 4265, title = "Freed from the Hive", text = "Free Raschal..", x = 72.1, y = 63.8 }, -- Alliance_Feralas.route:51
-        { getfp = "Thalanaar", npc = "Thyssiana", x = 89.5, y = 45.9 }, -- Alliance_Feralas.route:52
-        { turnin = 4281, title = "Thalanaar Delivery", npc = "Falfindel Waywarder", x = 89.6, y = 46.6 }, -- Alliance_Feralas.route:53
-        { turnin = 4265, title = "Freed from the Hive", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:54
-        { accept = 4266, title = "A Hero's Welcome", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 46, pre = { 4265 } }, -- Alliance_Feralas.route:55
-        { turnin = 4266, title = "A Hero's Welcome", npc = "Shandris Feathermoon", x = 30.3, y = 46.2 }, -- Alliance_Feralas.route:56
+        { turnin = 4125, title = "The Missing Courier", npc = "Wrecked Row Boat", x = 45.4, y = 65 }, -- Alliance_Feralas.route:35
+        { accept = 4127, title = "Boat Wreckage", npc = "Wrecked Row Boat", x = 45.4, y = 65, qlevel = 44, pre = { 4125 } }, -- Alliance_Feralas.route:36
+        { turnin = 4127, title = "Boat Wreckage", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:37
+        { accept = 4129, title = "The Knife Revealed", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 44, pre = { 4127 } }, -- Alliance_Feralas.route:38
+        { turnin = 4129, title = "The Knife Revealed", npc = "Quintis Jonespyre", x = 32.5, y = 43.8 }, -- Alliance_Feralas.route:39
+        { accept = 4130, title = "Psychometric Reading", npc = "Quintis Jonespyre", x = 32.5, y = 43.8, qlevel = 44, pre = { 4129 } }, -- Alliance_Feralas.route:40
+        { turnin = 4130, title = "Psychometric Reading", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:41
+        { accept = 4131, title = "The Woodpaw Gnolls", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 44, pre = { 4130 } }, -- Alliance_Feralas.route:42
+        { turnin = 4131, title = "The Woodpaw Gnolls", npc = "Large Leather Backpacks", x = 73.3, y = 56.3 }, -- Alliance_Feralas.route:43
+        { accept = 4135, title = "The Writhing Deep", npc = "Large Leather Backpacks", x = 73.3, y = 56.3, qlevel = 46, pre = { 4131 } }, -- Alliance_Feralas.route:44
+        { accept = 4281, title = "Thalanaar Delivery", text = "Loot the Undelivered Parcel (Large Leather Backpacks) and use it to start the quest", x = 73.3, y = 56.3, qlevel = 44, pre = { 4131 }, items = { 11463 } }, -- Alliance_Feralas.route:45
+        { turnin = 4135, title = "The Writhing Deep", npc = "Zukk'ash Pod", x = 72.1, y = 63.7 }, -- Alliance_Feralas.route:46
+        { accept = 4265, title = "Freed from the Hive", npc = "Zukk'ash Pod", x = 72.1, y = 63.7, qlevel = 46, pre = { 4135 } }, -- Alliance_Feralas.route:47
+        { complete = 4265, title = "Freed from the Hive", text = "Free Raschal.", x = 72.1, y = 63.8 }, -- Alliance_Feralas.route:48
+        { turnin = 4281, title = "Thalanaar Delivery", npc = "Falfindel Waywarder", x = 89.6, y = 46.6 }, -- Alliance_Feralas.route:49
+        { getfp = "Thalanaar", npc = "Thyssiana", x = 89.5, y = 45.9 }, -- Alliance_Feralas.route:50
+        { turnin = 4265, title = "Freed from the Hive", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:51
+        { accept = 4266, title = "A Hero's Welcome", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 46, pre = { 4265 } }, -- Alliance_Feralas.route:52
+        { turnin = 2870, title = "Against Lord Shalzaru", npc = "Latronicus Moonspear", x = 30.4, y = 46.2 }, -- Alliance_Feralas.route:53
+        { accept = 2871, title = "Delivering the Relic", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, qlevel = 45, pre = { 2870 } }, -- Alliance_Feralas.route:54
+        { turnin = 4266, title = "A Hero's Welcome", npc = "Shandris Feathermoon", x = 30.3, y = 46.2 }, -- Alliance_Feralas.route:55
+        { turnin = 2871, title = "Delivering the Relic", npc = "Vestia Moonspear", x = 30.1, y = 45.1 }, -- Alliance_Feralas.route:56
         { hearth = "Gadgetzan" }, -- Alliance_Feralas.route:59
         { fly = "Theramore", npc = "Bera Stonehammer", map = 1446, x = 51, y = 29.3 }, -- Alliance_Feralas.route:60
         { note = "Run to the Barrens." }, -- Alliance_Feralas.route:61

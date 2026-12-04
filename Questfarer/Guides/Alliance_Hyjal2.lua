@@ -14,53 +14,53 @@ QF:RegisterGuide({
     map = 2482,
     next = "Alliance 58 Winterspring",
     steps = {
-        { sethearth = "Mount Hyjal", npc = "Caitir Flinthew", x = 15.7, y = 50.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Hyjal2.route:13
-        { accept = 92017, title = "Cleansing Winds", npc = "Marn Euhorn", x = 68.3, y = 46.7, qlevel = 59 }, -- Alliance_Hyjal2.route:15
-        { complete = 92017, title = "Cleansing Winds", text = "Collect Grand Hippogryph Feather (Mountain Squallclimber). Collect Oily Chimaera Hair (Wildbreath Chimaerok).", x = 70.7, y = 47.7, tip = "Elite nearby, well above you: Bannerwing Survivor (60). Keep an eye out.", targets = { "Mountain Squallclimber", "Wildbreath Chimaerok" }, area = { 70.6, 47.6, 70.7, 47.4, 69.9, 47, 69.6, 48.8, 72.7, 47.8, 71.4, 50.4, 73.3, 46.3, 69.6, 44.8, 73, 50.4, 73.2, 43.9 } }, -- Alliance_Hyjal2.route:16
-        { turnin = 92017, title = "Cleansing Winds", npc = "Marn Euhorn", x = 68.3, y = 46.7 }, -- Alliance_Hyjal2.route:17
-        { accept = 92016, title = "Rootwork", npc = "Marn Euhorn", x = 68.3, y = 46.7, qlevel = 60, pre = { 92017 } }, -- Alliance_Hyjal2.route:18
-        { accept = 96302, title = "Arch Absolution", npc = "Marn Euhorn", x = 68.3, y = 46.7, qlevel = 60, pre = { 92017 } }, -- Alliance_Hyjal2.route:19
-        { complete = 96302, title = "Arch Absolution", text = "Use Marn's Warding Incense at Archimonde's remains." }, -- Alliance_Hyjal2.route:20
-        { turnin = 96302, title = "Arch Absolution", npc = "Marn Euhorn", x = 68.3, y = 46.7 }, -- Alliance_Hyjal2.route:21
-        { complete = 92016, title = "Rootwork", text = "Nordrassil's deep roots examined.", x = 74.3, y = 36.2 }, -- Alliance_Hyjal2.route:22
-        { turnin = 92016, title = "Rootwork", npc = "Marn Euhorn", x = 68.3, y = 46.7 }, -- Alliance_Hyjal2.route:23
-        { accept = 97009, title = "Maerion's Misery", npc = "Maerion Thaelemaches", x = 63.3, y = 25.9, qlevel = 59 }, -- Alliance_Hyjal2.route:24
-        { complete = 97009, title = "Maerion's Misery", text = "Collect Felhound Spike (Defiling Hound).", x = 61.5, y = 29.7, targets = { "Defiling Hound" }, area = { 61.5, 29.6, 62.3, 30.2, 63.2, 29.8, 62.9, 31.1, 59.6, 30.5, 59.4, 30, 60.7, 27.3, 59.4, 27.3, 61.6, 33.1, 63, 32.7 } }, -- Alliance_Hyjal2.route:25
-        { turnin = 97009, title = "Maerion's Misery", npc = "Maerion Thaelemaches", x = 63.3, y = 25.9 }, -- Alliance_Hyjal2.route:26
-        { accept = 95793, title = "Stemming the Demon Tide", npc = "Witherbeard", x = 43.7, y = 31.9, qlevel = 59 }, -- Alliance_Hyjal2.route:27
-        { accept = 92960, title = "Siphoned Ephemeral Essence", npc = "Elaena Moonwhisper", x = 43.8, y = 32.2, qlevel = 59 }, -- Alliance_Hyjal2.route:28
-        { complete = { 95793, 92960 }, titles = { "Stemming the Demon Tide", "Siphoned Ephemeral Essence" }, text = "Kill Felguard Sentinel. Collect Ephemeral Essence (Defiling Hound).", x = 58.5, y = 35.3, tip = "Elite nearby, well above you: Bannerwing Survivor (60). Keep an eye out.", spots = { { 57.2, 37.2 }, { 61.5, 29.7 } }, targets = { "Felguard Sentinel", "Defiling Hound" }, area = { 58.3, 35.5, 58, 34.9, 57.1, 35.4, 57.4, 34.3, 60.2, 35.7, 60.3, 34.5, 57.6, 37.9, 60.5, 37.5, 56.5, 37.5, 58.1, 32.3 } }, -- Alliance_Hyjal2.route:29
-        { turnin = 92960, title = "Siphoned Ephemeral Essence", npc = "Elaena Moonwhisper", x = 43.8, y = 32.2 }, -- Alliance_Hyjal2.route:30
-        { turnin = 95793, title = "Stemming the Demon Tide", npc = "Witherbeard", x = 43.7, y = 31.9 }, -- Alliance_Hyjal2.route:31
-        { accept = 96296, title = "Fetid Corruption", npc = "Corrupted Growth", x = 48.5, y = 56.4, qlevel = 58 }, -- Alliance_Hyjal2.route:32
-        { complete = 96296, title = "Fetid Corruption", text = "Use Corrupted Growth.", x = 48.5, y = 56.4 }, -- Alliance_Hyjal2.route:33
-        { turnin = 96296, title = "Fetid Corruption", npc = "Phoebe Highfeather", x = 54.5, y = 63.9 }, -- Alliance_Hyjal2.route:34
-        { level = 58, text = "Kill Subjugated Assistant and Ashen Acolyte here until level 58 (the next quests need it).", x = 50.5, y = 68.9, tip = "Rather not grind? A dungeon run with a group, like Blackrock Depths, gets you there too." }, -- Alliance_Hyjal2.route:35
-        { accept = 93584, title = "Cult Closure", npc = "Thisalee Crow", x = 69, y = 50, qlevel = 60 }, -- Alliance_Hyjal2.route:36
-        { accept = 93197, title = "Mending Communications", npc = "Sebelia", x = 70.9, y = 51.5, qlevel = 58 }, -- Alliance_Hyjal2.route:37
-        { accept = 92533, title = "Twisted Tools", npc = "Toron Rockhoof", x = 68.9, y = 48.4, qlevel = 60 }, -- Alliance_Hyjal2.route:38
-        { accept = 92612, title = "Aid from Moonglade", npc = "Ketharas", x = 73.3, y = 81.9, qlevel = 58, pre = { 96131 } }, -- Alliance_Hyjal2.route:39
-        { turnin = 92612, title = "Aid from Moonglade", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6 }, -- Alliance_Hyjal2.route:40
-        { accept = 96209, title = "The Ancient, Orokai", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, qlevel = 58, pre = { 92612 } }, -- Alliance_Hyjal2.route:41
-        { turnin = 96209, title = "The Ancient, Orokai", npc = "Orokai", map = 1450, x = 41.5, y = 43.6 }, -- Alliance_Hyjal2.route:42
-        { accept = 95006, title = "Stolen Power", npc = "Orokai", map = 1450, x = 41.5, y = 43.6, qlevel = 58, pre = { 96209 } }, -- Alliance_Hyjal2.route:43
-        { turnin = 95006, title = "Stolen Power", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6 }, -- Alliance_Hyjal2.route:44
-        { accept = 93773, title = "The Pact", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, qlevel = 58, pre = { 95006 } }, -- Alliance_Hyjal2.route:45
-        { complete = { 92533, 93584 }, titles = { "Twisted Tools", "Cult Closure" }, text = "Collect Wicked Ritualist's Kris (Blackthorne Cultist). Collect Recoiling Gnarlybark Staff (Blackthorne Adept). Kill Blackthorne Cultist. Kill Blackthorne Adept.", x = 77.5, y = 45, spots = { { 74.1, 43.2 }, { 74.4, 43.9 } }, targets = { "Blackthorne Cultist", "Blackthorne Outrunner", "Blackthorne Adept" }, area = { 77.5, 45, 77.4, 45.4, 77.9, 45.5, 76.9, 44.3, 74.7, 45.5, 74.6, 44.8, 75.8, 42.2, 79.6, 42.2, 74.9, 42.2, 81.2, 43.9 } }, -- Alliance_Hyjal2.route:46
-        { turnin = 92533, title = "Twisted Tools", npc = "Toron Rockhoof", x = 68.9, y = 48.4 }, -- Alliance_Hyjal2.route:47
-        { turnin = 93584, title = "Cult Closure", npc = "Thisalee Crow", x = 69, y = 50 }, -- Alliance_Hyjal2.route:48
-        { turnin = 93773, title = "The Pact", npc = "Ketharas", x = 73.3, y = 81.9 }, -- Alliance_Hyjal2.route:49
-        { accept = 96930, title = "The Capricious Corvid", npc = "Ketharas", x = 73.3, y = 81.9, qlevel = 58, pre = { 93773 } }, -- Alliance_Hyjal2.route:50
-        { turnin = 96930, title = "The Capricious Corvid", npc = "Curious Crow", x = 48.3, y = 85.7 }, -- Alliance_Hyjal2.route:51
-        { accept = 96931, title = "Heading Up the Mountain", npc = "Curious Crow", x = 48.3, y = 85.7, qlevel = 58, pre = { 96930 } }, -- Alliance_Hyjal2.route:52
-        { accept = 92591, title = "Final Death", npc = "Sefira Everbright", x = 15.7, y = 54.7, qlevel = 59 }, -- Alliance_Hyjal2.route:53
-        { complete = 92591, title = "Final Death", text = "Collect Reanimator's Amulet (Scourge Reanimator).", x = 27.7, y = 57.7, tip = "Use the Survivor's Torch on the Bone Pile, then collect the Reanimator's Amulet.", items = { 274411 }, targets = { "Scourge Reanimator" }, area = { 27.9, 57.7, 27.4, 57.8 } }, -- Alliance_Hyjal2.route:54
-        { turnin = 96931, title = "Heading Up the Mountain", npc = "Jereman", x = 41.3, y = 45.3 }, -- Alliance_Hyjal2.route:55
-        { accept = 96978, title = "Violent Venison", npc = "Jereman", x = 41.3, y = 45.3, qlevel = 57, pre = { 96931 } }, -- Alliance_Hyjal2.route:56
-        { turnin = 96978, title = "Violent Venison", npc = "Kala'th", x = 28.7, y = 43 }, -- Alliance_Hyjal2.route:57
-        { accept = 93617, title = "Prey and Predator", npc = "Kala'th", x = 28.7, y = 43, qlevel = 57, pre = { 96978 } }, -- Alliance_Hyjal2.route:58
-        { complete = 93617, title = "Prey and Predator", text = "Kill Predatory Hyjal Stag.", x = 33.1, y = 43.7, targets = { "Predatory Hyjal Stag" }, area = { 33.3, 43.6, 32.4, 44.1, 33.1, 42.4, 33.1, 45.1, 32.4, 45, 35.2, 43.3, 32, 41.8, 35.2, 41.8, 35.6, 45.2, 29.7, 43.3 } }, -- Alliance_Hyjal2.route:59
-        { turnin = 93617, title = "Prey and Predator", npc = "Kala'th", x = 28.7, y = 43 }, -- Alliance_Hyjal2.route:60
+        { accept = 92017, title = "Cleansing Winds", npc = "Marn Euhorn", x = 68.3, y = 46.7, qlevel = 59 }, -- Alliance_Hyjal2.route:14
+        { accept = 92533, title = "Twisted Tools", npc = "Toron Rockhoof", x = 68.9, y = 48.4, qlevel = 60 }, -- Alliance_Hyjal2.route:15
+        { accept = 93584, title = "Cult Closure", npc = "Thisalee Crow", x = 69, y = 50, qlevel = 60 }, -- Alliance_Hyjal2.route:16
+        { complete = 92017, title = "Cleansing Winds", text = "Collect 5 Grand Hippogryph Feathers (Mountain Squallclimber). Collect 3 Oily Chimaera Hair (Wildbreath Chimaerok).", x = 70.7, y = 47.7, tip = "Elite nearby, well above you: Bannerwing Survivor (60). Keep an eye out.", targets = { "Mountain Squallclimber", "Wildbreath Chimaerok" }, area = { 70.6, 47.6, 70.7, 47.4, 69.9, 47, 69.6, 48.8, 72.7, 47.8, 71.4, 50.4, 73.3, 46.3, 69.6, 44.8, 73, 50.4, 73.2, 43.9 } }, -- Alliance_Hyjal2.route:17
+        { turnin = 92017, title = "Cleansing Winds", npc = "Marn Euhorn", x = 68.3, y = 46.7 }, -- Alliance_Hyjal2.route:18
+        { accept = 92016, title = "Rootwork", npc = "Marn Euhorn", x = 68.3, y = 46.7, qlevel = 60, pre = { 92017 } }, -- Alliance_Hyjal2.route:19
+        { accept = 96302, title = "Arch Absolution", npc = "Marn Euhorn", x = 68.3, y = 46.7, qlevel = 60, pre = { 92017 } }, -- Alliance_Hyjal2.route:20
+        { complete = 96302, title = "Arch Absolution", text = "Use Marn's Warding Incense at Archimonde's remains." }, -- Alliance_Hyjal2.route:21
+        { turnin = 96302, title = "Arch Absolution", npc = "Marn Euhorn", x = 68.3, y = 46.7 }, -- Alliance_Hyjal2.route:22
+        { complete = 92016, title = "Rootwork", text = "Enter the Well of Eternity and examine the roots of Nordrassil.", x = 74.3, y = 36.2, tip = "On the way you pass objectives of \"Twisted Tools\", \"Cult Closure\" (Recoiling Gnarlybark Staff, Wicked Ritualist's Kris, Blackthorne Cultist, Blackthorne Adept) - do them as you go. Careful: The straight way here passes mobs well above your level near 72,40: Blackthorne Priest (60, elite). Go around them." }, -- Alliance_Hyjal2.route:23
+        { turnin = 92016, title = "Rootwork", npc = "Marn Euhorn", x = 68.3, y = 46.7, tip = "On the way you pass objectives of \"Twisted Tools\", \"Cult Closure\" (Recoiling Gnarlybark Staff, Wicked Ritualist's Kris, Blackthorne Cultist, Blackthorne Adept) - do them as you go. Careful: The straight way here passes mobs well above your level near 72,40: Blackthorne Priest (60, elite). Go around them." }, -- Alliance_Hyjal2.route:24
+        { accept = 97009, title = "Maerion's Misery", npc = "Maerion Thaelemaches", x = 63.3, y = 25.9, qlevel = 59 }, -- Alliance_Hyjal2.route:25
+        { complete = 97009, title = "Maerion's Misery", text = "Collect 12 Felhound Spikes (Defiling Hound).", x = 61.5, y = 29.7, targets = { "Defiling Hound" }, area = { 61.5, 29.6, 62.3, 30.2, 63.2, 29.8, 62.9, 31.1, 59.6, 30.5, 59.4, 30, 60.7, 27.3, 59.4, 27.3, 61.6, 33.1, 63, 32.7 } }, -- Alliance_Hyjal2.route:26
+        { turnin = 97009, title = "Maerion's Misery", npc = "Maerion Thaelemaches", x = 63.3, y = 25.9 }, -- Alliance_Hyjal2.route:27
+        { accept = 95793, title = "Stemming the Demon Tide", npc = "Witherbeard", x = 43.7, y = 31.9, qlevel = 59 }, -- Alliance_Hyjal2.route:28
+        { accept = 92960, title = "Siphoned Ephemeral Essence", npc = "Elaena Moonwhisper", x = 43.8, y = 32.2, qlevel = 59 }, -- Alliance_Hyjal2.route:29
+        { complete = { 95793, 92960 }, titles = { "Stemming the Demon Tide", "Siphoned Ephemeral Essence" }, text = "Kill 12 Felguard Sentinels. Collect 6 Ephemeral Essences (Defiling Hound).", x = 58.5, y = 35.3, tip = "Elite nearby, well above you: Bannerwing Survivor (60). Keep an eye out. Careful: The straight way here passes mobs well above your level near 50,33: Doomguard (59, elite). Go around them.", spots = { { 57.2, 37.2 }, { 61.5, 29.7 } }, targets = { "Felguard Sentinel", "Defiling Hound" }, area = { 58.3, 35.5, 58, 34.9, 57.1, 35.4, 57.4, 34.3, 60.2, 35.7, 60.3, 34.5, 57.6, 37.9, 60.5, 37.5, 56.5, 37.5, 58.1, 32.3 } }, -- Alliance_Hyjal2.route:30
+        { turnin = 92960, title = "Siphoned Ephemeral Essence", npc = "Elaena Moonwhisper", x = 43.8, y = 32.2, tip = "Careful: The straight way here passes mobs well above your level near 51,34: Doomguard (59, elite). Go around them." }, -- Alliance_Hyjal2.route:31
+        { turnin = 95793, title = "Stemming the Demon Tide", npc = "Witherbeard", x = 43.7, y = 31.9 }, -- Alliance_Hyjal2.route:32
+        { accept = 96296, title = "Fetid Corruption", npc = "Corrupted Growth", x = 48.5, y = 56.4, qlevel = 58 }, -- Alliance_Hyjal2.route:33
+        { complete = 96296, title = "Fetid Corruption", text = "Use Corrupted Growth.", x = 48.5, y = 56.4 }, -- Alliance_Hyjal2.route:34
+        { turnin = 96296, title = "Fetid Corruption", npc = "Phoebe Highfeather", x = 54.5, y = 63.9 }, -- Alliance_Hyjal2.route:35
+        { level = 58, text = "Kill Subjugated Assistant and Ashen Acolyte here until level 58 (the next quests need it).", x = 50.5, y = 68.9, tip = "Rather not grind? A dungeon run with a group, like Blackrock Depths, gets you there too." }, -- Alliance_Hyjal2.route:36
+        { accept = 92612, title = "Aid from Moonglade", npc = "Ketharas", x = 73.3, y = 81.9, qlevel = 58, pre = { 96131 } }, -- Alliance_Hyjal2.route:37
+        { turnin = 92612, title = "Aid from Moonglade", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6 }, -- Alliance_Hyjal2.route:38
+        { accept = 96209, title = "The Ancient, Orokai", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, qlevel = 58, pre = { 92612 } }, -- Alliance_Hyjal2.route:39
+        { turnin = 96209, title = "The Ancient, Orokai", npc = "Orokai", map = 1450, x = 41.5, y = 43.6 }, -- Alliance_Hyjal2.route:40
+        { accept = 95006, title = "Stolen Power", npc = "Orokai", map = 1450, x = 41.5, y = 43.6, qlevel = 58, pre = { 96209 } }, -- Alliance_Hyjal2.route:41
+        { turnin = 95006, title = "Stolen Power", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6 }, -- Alliance_Hyjal2.route:42
+        { accept = 93773, title = "The Pact", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, qlevel = 58, pre = { 95006 } }, -- Alliance_Hyjal2.route:43
+        { complete = { 92533, 93584 }, titles = { "Twisted Tools", "Cult Closure" }, text = "Collect Wicked Ritualist's Kris (Blackthorne Cultist). Collect Recoiling Gnarlybark Staff (Blackthorne Adept). Kill Blackthorne Cultist and 10 Blackthorne Adepts.", x = 77.5, y = 45, spots = { { 74.1, 43.2 }, { 74.4, 43.9 } }, targets = { "Blackthorne Cultist", "Blackthorne Outrunner", "Blackthorne Adept" }, area = { 77.5, 45, 77.4, 45.4, 77.9, 45.5, 76.9, 44.3, 74.7, 45.5, 74.6, 44.8, 75.8, 42.2, 79.6, 42.2, 74.9, 42.2, 81.2, 43.9 } }, -- Alliance_Hyjal2.route:44
+        { turnin = 92533, title = "Twisted Tools", npc = "Toron Rockhoof", x = 68.9, y = 48.4 }, -- Alliance_Hyjal2.route:45
+        { turnin = 93584, title = "Cult Closure", npc = "Thisalee Crow", x = 69, y = 50 }, -- Alliance_Hyjal2.route:46
+        { accept = 93197, title = "Mending Communications", npc = "Sebelia", x = 70.9, y = 51.5, qlevel = 58 }, -- Alliance_Hyjal2.route:47
+        { turnin = 93773, title = "The Pact", npc = "Ketharas", x = 73.3, y = 81.9 }, -- Alliance_Hyjal2.route:48
+        { accept = 96930, title = "The Capricious Corvid", npc = "Ketharas", x = 73.3, y = 81.9, qlevel = 58, pre = { 93773 } }, -- Alliance_Hyjal2.route:49
+        { turnin = 96930, title = "The Capricious Corvid", npc = "Curious Crow", x = 48.3, y = 85.7 }, -- Alliance_Hyjal2.route:50
+        { accept = 96931, title = "Heading Up the Mountain", npc = "Curious Crow", x = 48.3, y = 85.7, qlevel = 58, pre = { 96930 } }, -- Alliance_Hyjal2.route:51
+        { turnin = 96931, title = "Heading Up the Mountain", npc = "Jereman", x = 41.3, y = 45.3 }, -- Alliance_Hyjal2.route:52
+        { accept = 96978, title = "Violent Venison", npc = "Jereman", x = 41.3, y = 45.3, qlevel = 57, pre = { 96931 } }, -- Alliance_Hyjal2.route:53
+        { turnin = 96978, title = "Violent Venison", npc = "Kala'th", x = 28.7, y = 43 }, -- Alliance_Hyjal2.route:54
+        { accept = 93617, title = "Prey and Predator", npc = "Kala'th", x = 28.7, y = 43, qlevel = 57, pre = { 96978 } }, -- Alliance_Hyjal2.route:55
+        { complete = 93617, title = "Prey and Predator", text = "Kill Predatory Hyjal Stag.", x = 33.1, y = 43.7, targets = { "Predatory Hyjal Stag" }, area = { 33.3, 43.6, 32.4, 44.1, 33.1, 42.4, 33.1, 45.1, 32.4, 45, 35.2, 43.3, 32, 41.8, 35.2, 41.8, 35.6, 45.2, 29.7, 43.3 } }, -- Alliance_Hyjal2.route:56
+        { turnin = 93617, title = "Prey and Predator", npc = "Kala'th", x = 28.7, y = 43 }, -- Alliance_Hyjal2.route:57
+        { sethearth = "Mount Hyjal", npc = "Caitir Flinthew", x = 15.7, y = 50.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Hyjal2.route:58
+        { accept = 92591, title = "Final Death", npc = "Sefira Everbright", x = 15.7, y = 54.7, qlevel = 59 }, -- Alliance_Hyjal2.route:59
+        { complete = 92591, title = "Final Death", text = "Collect Reanimator's Amulet (Scourge Reanimator).", x = 27.7, y = 57.7, tip = "Use the Survivor's Torch on the Bone Pile, then collect the Reanimator's Amulet.", items = { 274411 }, targets = { "Scourge Reanimator" }, area = { 27.9, 57.7, 27.4, 57.8 } }, -- Alliance_Hyjal2.route:60
         { turnin = 92591, title = "Final Death", npc = "Sefira Everbright", x = 15.7, y = 54.7 }, -- Alliance_Hyjal2.route:61
         { hearth = "Mount Hyjal" }, -- Alliance_Hyjal2.route:64
         { note = "Run to Winterspring." }, -- Alliance_Hyjal2.route:65

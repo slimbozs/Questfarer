@@ -9,49 +9,49 @@ levels 57 60
 map 1422
 next Alliance 59 Burning Steppes (part 2)
 
-level 59 @42.6,74.9 | Kill Soulless Ghoul and Searing Ghoul here until level 59 (the next quests need it).
 accept   5216
 accept   5904
-accept   4984
-complete 4984 @49.3,60.2
-turnin   4984
-accept   4985
-complete 4985 @56.4,61.8
-turnin   4985
+turnin   6028
+level 59 @42.6,74.9 | Kill Soulless Ghoul and Searing Ghoul here until level 59 (the next quests need it).
 complete 5216 @36.9,57.4
 turnin   5216
 accept   5217
+turnin   5904
+accept   6389
+accept   5542
+complete 5542
+turnin   5542
+accept   4984
 turnin   5217
 accept   5219
+turnin   6389
 complete 5219 @46.1,52.6
 turnin   5219
 accept   5220
-accept   5542
-turnin   5904
-accept   6389
-complete 5542
-turnin   5542
+complete 4984 @49.3,60.2
 turnin   5220
-turnin   6389
 accept   5222
-complete 5222 @52.9,66.1
-turnin   5222
-accept   5223
-turnin   5223
-accept   5225
-complete 5225 @62.2,59.1
-turnin   5225
-accept   5226
 turnin   5152
 accept   5153
 complete 5153
-turnin   5226
-accept   5237
-turnin   6028
+complete 5222 @52.9,66.1
+turnin   5222
+accept   5223
+turnin   4984
+accept   4985
+turnin   5223
+accept   5225
 turnin   5153
 accept   5154
 complete 5154
 turnin   5154
+complete 5225 @62.2,59.1
+turnin   5225
+accept   5226
+complete 4985 @56.4,61.8
+turnin   4985
+turnin   5226
+accept   5237
 turnin   5237
 
 # On to Burning Steppes (the best zone from here)

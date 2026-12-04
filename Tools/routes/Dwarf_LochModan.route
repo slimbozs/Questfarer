@@ -26,9 +26,9 @@ turnin   307
 turnin   1339
 complete 416 @26.5,43.5
 turnin   416
+turnin   418
 getfp Thelsamar @33.9,51.0 {npc=Thorgrum Borrelson}
 turnin   6387
-turnin   418
 accept   224
 accept   267
 complete 224, 267 @32.5,72.3
@@ -40,9 +40,9 @@ accept   263
 complete 263 @35.4,92.8
 accept   86585
 complete 86585 @29.8,84.0
+turnin   263
 turnin   267
 turnin   86585
-turnin   263
 accept   217
 complete 217 @34.7,90.6
 turnin   217
@@ -67,13 +67,13 @@ accept   250
 turnin   250
 accept   199
 turnin   199
-turnin   298
 turnin   2038
 turnin   86758
 turnin   258
 
 # On to Darkshore (the best zone from here)
 hearth Thelsamar
+turnin   298
 fly Stormwind @33.9,51.0 {npc=Thorgrum Borrelson}
 train Stormwind
 note Take the boat from Stormwind Harbor to Auberdine. @36.3,45.6,1439

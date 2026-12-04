@@ -22,9 +22,9 @@ QF:RegisterGuide({
         { accept = 7, title = "Kobold Camp Cleanup", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 2, pre = { 783 } }, -- Human_Northshire.route:16
         { accept = 33, title = "Wolves Across the Border", npc = "Eagan Peltskinner", x = 48.9, y = 40.2, qlevel = 2 }, -- Human_Northshire.route:17
         { turnin = 5261, title = "Eagan Peltskinner", npc = "Eagan Peltskinner", x = 48.9, y = 40.2, tip = "Eagan is behind the abbey." }, -- Human_Northshire.route:18
-        { complete = 7, title = "Kobold Camp Cleanup", text = "Kill Kobold Vermin north of the abbey.", x = 49.2, y = 36.3, targets = { "Kobold Vermin" }, area = { 49.2, 36.5, 50, 35.5, 50.5, 37.6, 47.2, 36, 47.7, 34.9 } }, -- Human_Northshire.route:19
+        { complete = 7, title = "Kobold Camp Cleanup", text = "Kill 10 Kobold Vermin north of the abbey.", x = 49.2, y = 36.3, targets = { "Kobold Vermin" }, area = { 49.2, 36.5, 50, 35.5, 50.5, 37.6, 47.2, 36, 47.7, 34.9 } }, -- Human_Northshire.route:19
         { accept = 91741, title = "Nibbled-On Book", text = "Loot the Nibbled-On Book (Kobold Vermin, Kobold Laborer) and use it to start the quest", x = 49.4, y = 35.9, qlevel = 2, items = { 247834 } }, -- Human_Northshire.route:20
-        { complete = 33, title = "Wolves Across the Border", text = "Kill wolves around the valley for Tough Wolf Meat.", x = 46.8, y = 39.1, area = { 46.7, 39.4, 48, 39.6, 45.9, 40.3, 47.5, 40.5, 48.4, 37.4, 46.2, 36.7, 45.3, 42.6, 45.7, 35, 48.1, 34.9, 51.2, 40.5 } }, -- Human_Northshire.route:22
+        { complete = 33, title = "Wolves Across the Border", text = "Kill wolves around the valley for 8 Tough Wolf Meat.", x = 46.8, y = 39.1, area = { 46.7, 39.4, 48, 39.6, 45.9, 40.3, 47.5, 40.5, 48.4, 37.4, 46.2, 36.7, 45.3, 42.6, 45.7, 35, 48.1, 34.9, 51.2, 40.5 } }, -- Human_Northshire.route:22
         { turnin = 33, title = "Wolves Across the Border", npc = "Eagan Peltskinner", x = 48.9, y = 40.2 }, -- Human_Northshire.route:23
         { turnin = 7, title = "Kobold Camp Cleanup", npc = "Marshal McBride", x = 48.9, y = 41.6 }, -- Human_Northshire.route:24
         { accept = 3100, title = "Simple Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "WARRIOR", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:27
@@ -41,7 +41,7 @@ QF:RegisterGuide({
         { train = "Northshire" }, -- Human_Northshire.route:33
         { turnin = 92124, title = "Book Inventory", npc = "Daniel", x = 49.5, y = 40.7 }, -- Human_Northshire.route:34
         { accept = 91743, title = "Rascally Rodents", npc = "Brother Paxton", x = 49.6, y = 40.4, qlevel = 2, pre = { 92124 } }, -- Human_Northshire.route:35
-        { complete = { 91743, 15 }, titles = { "Rascally Rodents", "Investigate Echo Ridge" }, text = "Echo Ridge, north of the abbey: kill Kobold Workers and the rodents.", x = 49.2, y = 35.6, targets = { "Kobold Worker", "Kobold Vermin", "Kobold Laborer" }, area = { 49.3, 35.8, 50, 35.5, 49.3, 34.7, 50.1, 35, 47.5, 35.8, 50.5, 37.6, 47.4, 34, 47.4, 32.3, 47.7, 32, 48.4, 29.9 } }, -- Human_Northshire.route:37
+        { complete = { 91743, 15 }, titles = { "Rascally Rodents", "Investigate Echo Ridge" }, text = "Echo Ridge, north of the abbey: kill 10 Kobold Workers and loot 8 Stolen Books from the kobolds.", x = 49.2, y = 35.6, targets = { "Kobold Worker", "Kobold Vermin", "Kobold Laborer" }, area = { 49.3, 35.8, 50, 35.5, 49.3, 34.7, 50.1, 35, 47.5, 35.8, 50.5, 37.6, 47.4, 34, 47.4, 32.3, 47.7, 32, 48.4, 29.9 } }, -- Human_Northshire.route:37
         { turnin = 15, title = "Investigate Echo Ridge", npc = "Marshal McBride", x = 48.9, y = 41.6 }, -- Human_Northshire.route:38
         { accept = 21, title = "Skirmish at Echo Ridge", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 5, pre = { 15 } }, -- Human_Northshire.route:39
         { turnin = 91743, title = "Rascally Rodents", npc = "Brother Paxton", x = 49.6, y = 40.4 }, -- Human_Northshire.route:40
@@ -55,7 +55,7 @@ QF:RegisterGuide({
         { turnin = 91752, title = "The Big Picture", npc = "Marshal McBride", x = 48.9, y = 41.6, optional = { 91752 } }, -- Human_Northshire.route:50
         { accept = 91758, title = "Follow That Kobold!", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 4, pre = { 91752 }, optional = { 91758 } }, -- Human_Northshire.route:51
         { train = "Northshire" }, -- Human_Northshire.route:52
-        { complete = 18, title = "Brotherhood of Thieves", text = "Kill Defias Thugs in the vineyard for Red Burlap Bandanas.", x = 53.8, y = 48.1, targets = { "Defias Thug" }, area = { 53.6, 48.3, 54, 47, 55.2, 47.8, 52.5, 47.4, 55.3, 47, 52, 48.5, 54.5, 50.2, 52.2, 50.1, 54, 44.9, 55.5, 51.2 } }, -- Human_Northshire.route:55
+        { complete = 18, title = "Brotherhood of Thieves", text = "Kill Defias Thugs in the vineyard for 12 Red Burlap Bandanas.", x = 53.8, y = 48.1, targets = { "Defias Thug" }, area = { 53.6, 48.3, 54, 47, 55.2, 47.8, 52.5, 47.4, 55.3, 47, 52, 48.5, 54.5, 50.2, 52.2, 50.1, 54, 44.9, 55.5, 51.2 } }, -- Human_Northshire.route:55
         { complete = 1598, title = "The Stolen Tome", text = "Loot the Stolen Books in the vineyard.", x = 56.7, y = 44, class = "WARLOCK" }, -- Human_Northshire.route:56
         { turnin = 18, title = "Brotherhood of Thieves", npc = "Deputy Willem", x = 48.2, y = 42.9 }, -- Human_Northshire.route:57
         { accept = 3903, title = "Milly Osworth", npc = "Deputy Willem", x = 48.2, y = 42.9, qlevel = 4, pre = { 18 } }, -- Human_Northshire.route:58
@@ -88,7 +88,7 @@ QF:RegisterGuide({
         { turnin = 99127, title = "A Net Disaster", npc = "Jason Mathers", x = 47.5, y = 62.2 }, -- Human_Northshire.route:79
         { accept = 99128, title = "Slimy Menace", npc = "Jason Mathers", x = 47.5, y = 62.2, qlevel = 7, pre = { 99127 } }, -- Human_Northshire.route:80
         { turnin = 99143, title = "Bottles and Baubles", npc = "Lee Brown", x = 47.6, y = 62.3 }, -- Human_Northshire.route:81
-        { complete = 99128, title = "Slimy Menace", text = "Kill Murloc. Kill Murloc Streamrunner.", x = 53.3, y = 67.1, targets = { "Murloc", "Murloc Streamrunner" }, area = { 53.7, 66.8, 53, 67.9, 52, 66.2, 52, 68.7, 55.2, 66.1, 55.9, 67.6, 53.1, 70, 52, 64.5, 49.8, 66.4, 53.3, 63.5 } }, -- Human_Northshire.route:82
+        { complete = 99128, title = "Slimy Menace", text = "Kill 7 Murlocs and 4 Murloc Streamrunners.", x = 53.3, y = 67.1, targets = { "Murloc", "Murloc Streamrunner" }, area = { 53.7, 66.8, 53, 67.9, 52, 66.2, 52, 68.7, 55.2, 66.1, 55.9, 67.6, 53.1, 70, 52, 64.5, 49.8, 66.4, 53.3, 63.5 } }, -- Human_Northshire.route:82
         { turnin = 99128, title = "Slimy Menace", npc = "Jason Mathers", x = 47.5, y = 62.2 }, -- Human_Northshire.route:83
     },
 })

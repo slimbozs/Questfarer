@@ -16,49 +16,49 @@ QF:RegisterGuide({
     steps = {
         { turnin = 1243, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:12
         { accept = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1243 }, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:13
-        { turnin = 68, title = "The Legend of Stalvan", npc = "Clerk Daltry", x = 72.5, y = 46.9 }, -- Alliance_Duskwood2.route:14
-        { accept = 69, title = "The Legend of Stalvan", npc = "Clerk Daltry", x = 72.5, y = 46.9, qlevel = 28, pre = { 68 } }, -- Alliance_Duskwood2.route:15
-        { accept = 58, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8, qlevel = 30, pre = { 57 } }, -- Alliance_Duskwood2.route:16
-        { accept = 173, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 28 }, -- Alliance_Duskwood2.route:17
-        { complete = 173, title = "Worgen in the Woods", text = "Kill Nightbane Shadow Weaver.", x = 63.6, y = 44.7, targets = { "Nightbane Shadow Weaver" }, area = { 63.4, 44.2, 65, 45.8, 61.4, 45.9, 62, 47.8, 65.1, 38.6, 63.5, 37.2, 61.9, 52, 61.1, 37.3, 59.7, 52.8 } }, -- Alliance_Duskwood2.route:18
+        { accept = 173, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 28 }, -- Alliance_Duskwood2.route:14
+        { complete = 173, title = "Worgen in the Woods", text = "Kill 6 Nightbane Shadow Weavers.", x = 63.6, y = 44.7, targets = { "Nightbane Shadow Weaver" }, area = { 63.4, 44.2, 65, 45.8, 61.4, 45.9, 62, 47.8, 65.1, 38.6, 63.5, 37.2, 61.9, 52, 61.1, 37.3, 59.7, 52.8 } }, -- Alliance_Duskwood2.route:15
+        { turnin = 68, title = "The Legend of Stalvan", npc = "Clerk Daltry", x = 72.5, y = 46.9 }, -- Alliance_Duskwood2.route:16
+        { accept = 69, title = "The Legend of Stalvan", npc = "Clerk Daltry", x = 72.5, y = 46.9, qlevel = 28, pre = { 68 } }, -- Alliance_Duskwood2.route:17
+        { accept = 58, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8, qlevel = 30, pre = { 57 } }, -- Alliance_Duskwood2.route:18
         { turnin = 173, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6 }, -- Alliance_Duskwood2.route:19
-        { turnin = 174, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood2.route:20
-        { accept = 175, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48, qlevel = 25, pre = { 174 } }, -- Alliance_Duskwood2.route:21
-        { accept = 221, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 29, pre = { 173 } }, -- Alliance_Duskwood2.route:22
-        { complete = 221, title = "Worgen in the Woods", text = "Kill Nightbane Dark Runner.", x = 64, y = 51.1, targets = { "Nightbane Dark Runner" }, area = { 64.3, 50.9, 64, 49.8, 67.1, 49.6, 67.6, 45.9, 66.3, 44.8, 60, 45.2, 62.1, 42.7, 60.4, 42.2, 63.9, 40.9, 60.6, 39.9 } }, -- Alliance_Duskwood2.route:23
-        { turnin = 221, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6 }, -- Alliance_Duskwood2.route:24
-        { accept = 222, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 31, pre = { 221 } }, -- Alliance_Duskwood2.route:25
+        { accept = 221, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 29, pre = { 173 } }, -- Alliance_Duskwood2.route:20
+        { complete = 221, title = "Worgen in the Woods", text = "Kill 12 Nightbane Dark Runners.", x = 64, y = 51.1, targets = { "Nightbane Dark Runner" }, area = { 64.3, 50.9, 64, 49.8, 67.1, 49.6, 67.6, 45.9, 66.3, 44.8, 60, 45.2, 62.1, 42.7, 60.4, 42.2, 63.9, 40.9, 60.6, 39.9 } }, -- Alliance_Duskwood2.route:21
+        { turnin = 221, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6 }, -- Alliance_Duskwood2.route:22
+        { accept = 222, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 31, pre = { 221 } }, -- Alliance_Duskwood2.route:23
+        { turnin = 174, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood2.route:24
+        { accept = 175, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48, qlevel = 25, pre = { 174 } }, -- Alliance_Duskwood2.route:25
         { turnin = 175, title = "Look To The Stars", npc = "Blind Mary", x = 82, y = 59.1 }, -- Alliance_Duskwood2.route:26
         { accept = 177, title = "Look To The Stars", npc = "Blind Mary", x = 82, y = 59.1, qlevel = 25, pre = { 175 } }, -- Alliance_Duskwood2.route:27
         { complete = 177, title = "Look To The Stars", text = "Collect Mary's Looking Glass (Insane Ghoul).", x = 80.9, y = 72, targets = { "Insane Ghoul" } }, -- Alliance_Duskwood2.route:28
-        { complete = 222, title = "Worgen in the Woods", text = "Kill Nightbane Vile Fang. Kill Nightbane Tainted One.", x = 72.5, y = 70.7, targets = { "Nightbane Vile Fang", "Nightbane Tainted One" }, area = { 72.3, 70.2, 73.3, 70.7, 72.5, 69.6, 73.7, 69.9, 73, 72.7, 71.8, 72.8, 72.4, 67.4, 73.1, 75.5, 74.1, 78.7, 62.7, 79.2 } }, -- Alliance_Duskwood2.route:29
-        { turnin = 222, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6 }, -- Alliance_Duskwood2.route:30
-        { accept = 223, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 31, pre = { 222 } }, -- Alliance_Duskwood2.route:31
-        { turnin = 223, title = "Worgen in the Woods", npc = "Jonathan Carevin", x = 75.3, y = 49 }, -- Alliance_Duskwood2.route:32
-        { turnin = 177, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood2.route:33
-        { accept = 181, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48, qlevel = 30, pre = { 177 } }, -- Alliance_Duskwood2.route:34
+        { complete = 222, title = "Worgen in the Woods", text = "Kill 8 Nightbane Vile Fangs and 8 Nightbane Tainted Ones.", x = 72.5, y = 70.7, targets = { "Nightbane Vile Fang", "Nightbane Tainted One" }, area = { 72.3, 70.2, 73.3, 70.7, 72.5, 69.6, 73.7, 69.9, 73, 72.7, 71.8, 72.8, 72.4, 67.4, 73.1, 75.5, 74.1, 78.7, 62.7, 79.2 } }, -- Alliance_Duskwood2.route:29
+        { turnin = 177, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood2.route:30
+        { accept = 181, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48, qlevel = 30, pre = { 177 } }, -- Alliance_Duskwood2.route:31
+        { turnin = 222, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6 }, -- Alliance_Duskwood2.route:32
+        { accept = 223, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 31, pre = { 222 } }, -- Alliance_Duskwood2.route:33
+        { turnin = 223, title = "Worgen in the Woods", npc = "Jonathan Carevin", x = 75.3, y = 49 }, -- Alliance_Duskwood2.route:34
         { accept = 96138, title = "Merrick's Bow", text = "Look for a Lost Watcher and loot Merrick's Bow, then use it to start the quest.", x = 44, y = 67.4, tip = "Lost Watchers are hard to find. Can't see one nearby? Click Onward, the rest of this quest is left out.", qlevel = 30, optional = { 96138 }, items = { 281142 }, targets = { "Lost Watcher" }, area = { 44.1, 67.4, 44.6, 67.9, 45.1, 66.6, 45.3, 67.6, 42.3, 68, 42.2, 67, 43.1, 65, 43.2, 70.3, 46.1, 64.7, 42.1, 64.2 } }, -- Alliance_Duskwood2.route:35
-        { complete = 96138, title = "Merrick's Bow", text = "Kill Splinter Fist Warrior. Kill Splinter Fist Taskmaster.", x = 36.3, y = 78.9, optional = { 96138 }, items = { 281142 }, targets = { "Splinter Fist Warrior", "Splinter Fist Taskmaster" }, area = { 36.8, 78.8, 36.6, 80, 36.6, 77.4, 34.7, 75.7, 39.5, 75, 36.6, 72.4, 32.9, 71.1, 32.4, 70.3, 32.9, 69.6, 32.2, 69.1 } }, -- Alliance_Duskwood2.route:36
+        { complete = 96138, title = "Merrick's Bow", text = "Kill 8 Splinter Fist Warriors and 4 Splinter Fist Taskmasters.", x = 36.3, y = 78.9, optional = { 96138 }, items = { 281142 }, targets = { "Splinter Fist Warrior", "Splinter Fist Taskmaster" }, area = { 36.8, 78.8, 36.6, 80, 36.6, 77.4, 34.7, 75.7, 39.5, 75, 36.6, 72.4, 32.9, 71.1, 32.4, 70.3, 32.9, 69.6, 32.2, 69.1 } }, -- Alliance_Duskwood2.route:36
         { complete = 181, title = "Look To The Stars", text = "Collect Ogre's Monocle (Zzarc' Vul).", x = 36.6, y = 81.3, targets = { "Zzarc' Vul" }, area = { 38, 80, 35, 80, 36.8, 83.8 } }, -- Alliance_Duskwood2.route:37
         { complete = 1244, title = "The Missing Diplomat", text = "Collect Defias Docket (Defias Strongbox).", x = 23.9, y = 72.1 }, -- Alliance_Duskwood2.route:38
-        { accept = 225, title = "The Weathered Grave", npc = "A Weathered Grave", x = 17.7, y = 29.1, tip = "On the way you pass objectives of \"The Night Watch\" (Plague Spreader) - do them as you go.", qlevel = 35 }, -- Alliance_Duskwood2.route:39
-        { accept = 323, title = "Proving Your Worth", npc = "Sven Yorgen", x = 7.8, y = 34.1, tip = "On the way you pass objectives of \"The Night Watch\" (Plague Spreader) - do them as you go.", qlevel = 28, pre = { 268 } }, -- Alliance_Duskwood2.route:40
-        { complete = { 58, 323 }, titles = { "The Night Watch", "Proving Your Worth" }, text = "Kill Plague Spreader. Kill Skeletal Raider. Kill Skeletal Healer. Kill Skeletal Warder.", x = 20, y = 34.4, spots = { { 24.6, 34.8 }, { 16.2, 37.1 } }, targets = { "Plague Spreader", "Skeletal Raider", "Skeletal Healer" }, area = { 18.3, 35.7, 17.9, 34.2, 17.4, 34.2, 17.4, 35.5, 23.4, 35, 23.7, 34.1, 16.3, 32.1, 16.8, 37.6, 14.9, 34.2, 18.1, 39.4 } }, -- Alliance_Duskwood2.route:41
-        { turnin = 323, title = "Proving Your Worth", npc = "Sven Yorgen", x = 7.8, y = 34.1 }, -- Alliance_Duskwood2.route:42
-        { accept = 269, title = "Seeking Wisdom", npc = "Sven Yorgen", x = 7.8, y = 34.1, qlevel = 29, pre = { 323 } }, -- Alliance_Duskwood2.route:43
+        { accept = 323, title = "Proving Your Worth", npc = "Sven Yorgen", x = 7.8, y = 34.1, qlevel = 28, pre = { 268 } }, -- Alliance_Duskwood2.route:39
+        { complete = { 58, 323 }, titles = { "The Night Watch", "Proving Your Worth" }, text = "Kill 20 Plague Spreaders. Kill 15 Skeletal Raiders, 3 Skeletal Healers and 3 Skeletal Warders.", x = 20, y = 34.4, spots = { { 24.6, 34.8 }, { 16.2, 37.1 } }, targets = { "Plague Spreader", "Skeletal Raider", "Skeletal Healer" }, area = { 18.3, 35.7, 17.9, 34.2, 17.4, 34.2, 17.4, 35.5, 23.4, 35, 23.7, 34.1, 16.3, 32.1, 16.8, 37.6, 14.9, 34.2, 18.1, 39.4 } }, -- Alliance_Duskwood2.route:40
+        { turnin = 323, title = "Proving Your Worth", npc = "Sven Yorgen", x = 7.8, y = 34.1 }, -- Alliance_Duskwood2.route:41
+        { accept = 269, title = "Seeking Wisdom", npc = "Sven Yorgen", x = 7.8, y = 34.1, qlevel = 29, pre = { 323 } }, -- Alliance_Duskwood2.route:42
+        { accept = 225, title = "The Weathered Grave", npc = "A Weathered Grave", x = 17.7, y = 29.1, qlevel = 35 }, -- Alliance_Duskwood2.route:43
         { turnin = 225, title = "The Weathered Grave", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood2.route:44
-        { turnin = 96138, title = "Merrick's Bow", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, optional = { 96138 } }, -- Alliance_Duskwood2.route:45
-        { turnin = 58, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood2.route:46
-        { turnin = 181, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood2.route:47
-        { turnin = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:48
-        { accept = 1245, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1244 }, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:49
-        { accept = 227, title = "Morgan Ladimore", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 35, pre = { 225 } }, -- Alliance_Duskwood2.route:50
-        { turnin = 227, title = "Morgan Ladimore", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood2.route:51
+        { accept = 227, title = "Morgan Ladimore", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 35, pre = { 225 } }, -- Alliance_Duskwood2.route:45
+        { turnin = 96138, title = "Merrick's Bow", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, optional = { 96138 } }, -- Alliance_Duskwood2.route:46
+        { turnin = 227, title = "Morgan Ladimore", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood2.route:47
+        { turnin = 58, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood2.route:48
+        { turnin = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:49
+        { accept = 1245, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1244 }, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:50
+        { turnin = 181, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood2.route:51
         { fly = "Stormwind", npc = "Felicia Maline", x = 77.5, y = 44.3 }, -- Alliance_Duskwood2.route:54
         { turnin = 1245, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Duskwood2.route:55
         { accept = 1246, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 31, pre = { 1245 } }, -- Alliance_Duskwood2.route:56
-        { accept = 335, title = "A Noble Brew", npc = "Zardeth of the Black Claw", map = 1453, x = 40.1, y = 85.3, qlevel = 30 }, -- Alliance_Duskwood2.route:57
-        { accept = 690, title = "Malin's Request", npc = "Archmage Malin", map = 1453, x = 50.5, y = 87.5, qlevel = 32 }, -- Alliance_Duskwood2.route:58
+        { accept = 690, title = "Malin's Request", npc = "Archmage Malin", map = 1453, x = 50.5, y = 87.5, qlevel = 32 }, -- Alliance_Duskwood2.route:57
+        { accept = 335, title = "A Noble Brew", npc = "Zardeth of the Black Claw", map = 1453, x = 40.1, y = 85.3, qlevel = 30 }, -- Alliance_Duskwood2.route:58
         { accept = 1301, title = "James Hyal", npc = "Connor Rivers", map = 1453, x = 51.1, y = 95.5, qlevel = 35 }, -- Alliance_Duskwood2.route:59
         { complete = 335, title = "A Noble Brew", text = "Collect Tear of Tilloa. Collect Musquash Root.", x = 78.3, y = 36 }, -- Alliance_Duskwood2.route:60
         { turnin = 1246, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2 }, -- Alliance_Duskwood2.route:61
@@ -73,27 +73,27 @@ QF:RegisterGuide({
         { accept = 70, title = "The Legend of Stalvan", npc = "Innkeeper Farley", map = 1429, x = 43.8, y = 65.8, qlevel = 28, pre = { 69 } }, -- Alliance_Duskwood2.route:70
         { complete = 70, title = "The Legend of Stalvan", text = "Collect An Undelivered Letter (Storage Chest).", map = 1429, x = 44.3, y = 65.8, tip = "The chest is upstairs in the Lion's Pride Inn." }, -- Alliance_Duskwood2.route:71
         { note = "Run back to Stormwind." }, -- Alliance_Duskwood2.route:72
-        { turnin = 70, title = "The Legend of Stalvan", npc = "Caretaker Folsom", map = 1453, x = 42.5, y = 72.4 }, -- Alliance_Duskwood2.route:73
-        { turnin = 335, title = "A Noble Brew", npc = "Zardeth of the Black Claw", map = 1453, x = 40.1, y = 85.3 }, -- Alliance_Duskwood2.route:74
-        { accept = 336, title = "A Noble Brew", npc = "Zardeth of the Black Claw", map = 1453, x = 40.1, y = 85.3, qlevel = 30, pre = { 335 } }, -- Alliance_Duskwood2.route:75
+        { turnin = 335, title = "A Noble Brew", npc = "Zardeth of the Black Claw", map = 1453, x = 40.1, y = 85.3 }, -- Alliance_Duskwood2.route:73
+        { accept = 336, title = "A Noble Brew", npc = "Zardeth of the Black Claw", map = 1453, x = 40.1, y = 85.3, qlevel = 30, pre = { 335 } }, -- Alliance_Duskwood2.route:74
+        { turnin = 70, title = "The Legend of Stalvan", npc = "Caretaker Folsom", map = 1453, x = 42.5, y = 72.4 }, -- Alliance_Duskwood2.route:75
         { accept = 72, title = "The Legend of Stalvan", npc = "Caretaker Folsom", map = 1453, x = 42.5, y = 72.4, qlevel = 28, pre = { 70 } }, -- Alliance_Duskwood2.route:76
         { turnin = 72, title = "The Legend of Stalvan", npc = "Sealed Crate", map = 1453, x = 42.5, y = 72 }, -- Alliance_Duskwood2.route:77
-        { turnin = 269, title = "Seeking Wisdom", npc = "Bishop Farthing", map = 1453, x = 49.9, y = 46 }, -- Alliance_Duskwood2.route:78
-        { accept = 270, title = "The Doomed Fleet", npc = "Bishop Farthing", map = 1453, x = 49.9, y = 46, qlevel = 29, pre = { 269 } }, -- Alliance_Duskwood2.route:79
-        { accept = 74, title = "The Legend of Stalvan", npc = "Sealed Crate", map = 1453, x = 42.5, y = 72, qlevel = 28, pre = { 72 } }, -- Alliance_Duskwood2.route:80
+        { accept = 74, title = "The Legend of Stalvan", npc = "Sealed Crate", map = 1453, x = 42.5, y = 72, qlevel = 28, pre = { 72 } }, -- Alliance_Duskwood2.route:78
+        { turnin = 269, title = "Seeking Wisdom", npc = "Bishop Farthing", map = 1453, x = 49.9, y = 46 }, -- Alliance_Duskwood2.route:79
+        { accept = 270, title = "The Doomed Fleet", npc = "Bishop Farthing", map = 1453, x = 49.9, y = 46, qlevel = 29, pre = { 269 } }, -- Alliance_Duskwood2.route:80
         { train = "Stormwind" }, -- Alliance_Duskwood2.route:81
         { hearth = "Menethil Harbor" }, -- Alliance_Duskwood2.route:82
         { turnin = 1248, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8 }, -- Alliance_Duskwood2.route:83
         { turnin = 270, title = "The Doomed Fleet", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6 }, -- Alliance_Duskwood2.route:84
-        { turnin = 1301, title = "James Hyal", npc = "Vincent Hyal", map = 1437, x = 10.8, y = 60.4 }, -- Alliance_Duskwood2.route:85
-        { accept = 321, title = "Lightforge Iron", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, qlevel = 29, pre = { 270 } }, -- Alliance_Duskwood2.route:86
-        { turnin = 321, title = "Lightforge Iron", npc = "Waterlogged Chest", map = 1437, x = 12.1, y = 64.2 }, -- Alliance_Duskwood2.route:87
-        { accept = 324, title = "The Lost Ingots", npc = "Waterlogged Chest", map = 1437, x = 12.1, y = 64.2, qlevel = 29, pre = { 321 } }, -- Alliance_Duskwood2.route:88
-        { complete = 324, title = "The Lost Ingots", text = "Collect Lightforge Ingot (Bluegill Raider).", map = 1437, x = 11.8, y = 65.4, targets = { "Bluegill Raider" }, area = { 11.8, 65.5, 12.7, 65.3, 11.8, 64.4, 12.6, 64.3, 9.5, 66.7, 9.5, 67.9, 10.2, 70.4, 9.4, 70.1, 9.6, 72.5 } }, -- Alliance_Duskwood2.route:89
-        { turnin = 324, title = "The Lost Ingots", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6 }, -- Alliance_Duskwood2.route:90
-        { accept = 322, title = "Blessed Arm", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, qlevel = 29, pre = { 324 } }, -- Alliance_Duskwood2.route:91
+        { accept = 321, title = "Lightforge Iron", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, qlevel = 29, pre = { 270 } }, -- Alliance_Duskwood2.route:85
+        { turnin = 321, title = "Lightforge Iron", npc = "Waterlogged Chest", map = 1437, x = 12.1, y = 64.2 }, -- Alliance_Duskwood2.route:86
+        { accept = 324, title = "The Lost Ingots", npc = "Waterlogged Chest", map = 1437, x = 12.1, y = 64.2, qlevel = 29, pre = { 321 } }, -- Alliance_Duskwood2.route:87
+        { complete = 324, title = "The Lost Ingots", text = "Collect 5 Lightforge Ingots (Bluegill Raider).", map = 1437, x = 11.8, y = 65.4, targets = { "Bluegill Raider" }, area = { 11.8, 65.5, 12.7, 65.3, 11.8, 64.4, 12.6, 64.3, 9.5, 66.7, 9.5, 67.9, 10.2, 70.4, 9.4, 70.1, 9.6, 72.5 } }, -- Alliance_Duskwood2.route:88
+        { turnin = 324, title = "The Lost Ingots", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6 }, -- Alliance_Duskwood2.route:89
+        { accept = 322, title = "Blessed Arm", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, qlevel = 29, pre = { 324 } }, -- Alliance_Duskwood2.route:90
+        { turnin = 1301, title = "James Hyal", npc = "Vincent Hyal", map = 1437, x = 10.8, y = 60.4 }, -- Alliance_Duskwood2.route:91
         { accept = 633, title = "The Thandol Span", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2, qlevel = 31, pre = { 632 } }, -- Alliance_Duskwood2.route:92
-        { complete = 633, title = "The Thandol Span", text = "Use Cache of Explosives Destroyed.", map = 1417, x = 48.8, y = 88 }, -- Alliance_Duskwood2.route:93
+        { complete = 633, title = "The Thandol Span", text = "Destroy the cache of explosives.", map = 1417, x = 48.8, y = 88 }, -- Alliance_Duskwood2.route:93
         { turnin = 633, title = "The Thandol Span", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2 }, -- Alliance_Duskwood2.route:94
         { accept = 634, title = "Plea To The Alliance", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2, qlevel = 31, pre = { 633 } }, -- Alliance_Duskwood2.route:95
         { turnin = 634, title = "Plea To The Alliance", npc = "Captain Nials", map = 1417, x = 45.8, y = 47.6 }, -- Alliance_Duskwood2.route:96

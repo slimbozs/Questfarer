@@ -18,33 +18,33 @@ accept   95260
 accept   95293
 accept   95120
 accept   95118
+accept   95119
 turnin   95260
 accept   95261
-accept   95119
 complete 95119, 95261 @78.8,50.2
 turnin   95119
+accept   95122
 turnin   95261
 accept   95267
-accept   95122
-complete 95118, 95120, 95267 @73.8,70.2
-turnin   95118
-turnin   95120
-turnin   95267
-complete 95122 @78.4,32.4
-turnin   95122
 turnin   95293
 accept   95294
-turnin   95294
-complete 95912, 95986 @58.8,39.8
+complete 95122 @78.4,32.4
 complete 95991 @62.0,38.7
-turnin   95986
-turnin   95912
-turnin   95991
-complete 94907 @26.6,47.8
+complete 95912, 95986 @58.8,39.8
 turnin   94887
 accept   94892
+complete 94907 @26.6,47.8
+turnin   95986
+turnin   95991
 turnin   94892
 turnin   94907
+turnin   95912
+complete 95118, 95120, 95267 @73.8,70.2
+turnin   95294
+turnin   95118
+turnin   95120
+turnin   95122
+turnin   95267
 
 # On to Blasted Lands (the best zone from here)
 note Run to Blasted Lands, through Swamp of Sorrows.

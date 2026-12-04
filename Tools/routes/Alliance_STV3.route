@@ -9,14 +9,18 @@ levels 37 41
 map 1434
 next Alliance 40-41 Badlands (part 2)
 
-accept   97047
-accept   328
 accept   574
 accept   205
 accept   192
 accept   188
+accept   196
 complete 188 @31.8,16.4
-turnin   188
+complete 705 {via=crosszone}
+complete 601 @20.9,23.3
+complete 192, 205 @44.3,39.5
+complete 96081 @44.3,39.5 {via=crosszone} || Mageweave Cloth drops from humanoids as you quest, or buy it at the Auction House.
+accept   328
+accept   97047
 complete 574, 97047 @47.7,6.9
 turnin   328
 accept   329
@@ -28,52 +32,43 @@ accept   330
 turnin   330
 accept   331
 turnin   331
-complete 192, 205 @44.3,39.5
-complete 96081 @44.3,39.5 {via=crosszone} || Mageweave Cloth drops from humanoids as you quest, or buy it at the Auction House.
-turnin   192
 turnin   205
+turnin   192
+turnin   188
+turnin   1180 {via=crosszone}
+accept   1181 {via=crosszone}
 sethearth Booty Bay @27.0,77.3 {npc=Innkeeper Skindle} || Talk to the innkeeper and choose "Make this inn your home".
-accept   601
 turnin   97048
-complete 601 @20.9,23.3
-complete 705 {via=crosszone}
 turnin   601
+turnin   1181 {via=crosszone}
 level 39 @28.1,70.3 | Kill Bloodsail Mage and Bloodsail Raider here until level 39 (the next quests need it).
-accept   600
-accept   606
 accept   595
 turnin   595
 accept   597
 turnin   597
 accept   599
-turnin   599
 accept   587
+turnin   599
+accept   606
 complete 606, 587 @32.2,59.8
 turnin   606
 accept   607
 turnin   607
 turnin   587
-accept   196
-complete 196, 600 @36.0,42.3
-turnin   196
-turnin   600
 level 40 @28.1,70.3 | Kill Bloodsail Mage and Bloodsail Raider here until level 40 (the next quests need it).
-accept   209
-accept   2864 {via=crosszone}
-accept   576
 accept   8552 @23.2,72.1
 turnin   8552
-turnin   1180 {via=crosszone}
 accept   8553
-accept   1181 {via=crosszone}
 turnin   8553
-complete 576 @30.9,89.0
-turnin   576
-complete 209 @46.4,40.3
-turnin   209
-turnin   1181 {via=crosszone}
+accept   209
+accept   2864 {via=crosszone}
 
 # On to Badlands (the best zone from here)
 accept   2872 {via=crosszone}
+accept   576
+complete 209 @46.4,40.3
+complete 576 @30.9,89.0
+turnin   576
+turnin   209
 fly Farholde Keep @27.5,77.8 {npc=Gyll}
 note Run to Badlands.

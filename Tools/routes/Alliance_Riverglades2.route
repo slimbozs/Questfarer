@@ -17,50 +17,50 @@ turnin   96081 {via=crosszone}
 accept   96082
 complete 96082
 turnin   96082
-accept   94614
-turnin   94613
 accept   94928
 accept   95064
 accept   96125
-accept   94857
-accept   94842
-turnin   95330
-turnin   94857
-accept   94961
-accept   95643
-complete 95643, 94961 @46.7,48.0
-turnin   95643
-turnin   94961
-accept   94963
-turnin   94963
-complete 95064 @59.2,38.6
 accept   95288
 accept   95219 {via=crosszone}
 turnin   94841 {via=crosszone}
-turnin   94928
 accept   95254
 accept   95121
 complete 95121, 95254 @81.0,52.6
-turnin   95121
-turnin   95254
 complete 95288 @87.3,39.6
-turnin   95288
-turnin   95064
-complete 94614, 94842 @44.1,59.1
-turnin   94842
-turnin   94614
 turnin   96125
 accept   96126
 complete 96126 @67.4,15.2
 turnin   96126
 accept   94927
+turnin   95121
+turnin   95254
+turnin   94928
+turnin   95288
+complete 95064 @59.2,38.6
+accept   94614
+turnin   94613
+accept   94857
+accept   94842
+turnin   95330
+complete 94614, 94842 @44.1,59.1
+accept   94961
+accept   95643
+complete 95643, 94961 @46.7,48.0
+turnin   94961
+accept   94963
+turnin   95643
+turnin   94963
+turnin   94842
+turnin   94857
+turnin   94614
+turnin   95064
 turnin   94927
 level 43 @58.9,60.3 | Kill Wildplains Patriarch and Wildplains Huntress here until level 43 (the next quests need it).
 accept   94679
 accept   95792
+complete 94679 @17.3,70.8
 complete 95792 @30.1,73.2
 turnin   95792
-complete 94679 @17.3,70.8
 turnin   94679
 
 # On to Tanaris (the best zone from here)

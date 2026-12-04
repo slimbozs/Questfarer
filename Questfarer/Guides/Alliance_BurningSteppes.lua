@@ -18,14 +18,14 @@ QF:RegisterGuide({
         { turnin = 3801, title = "Dark Iron Legacy", npc = "Franclorn Forgewright", x = 29, y = 28.9 }, -- Alliance_BurningSteppes.route:13
         { accept = 4296, title = "Tablet of the Seven", npc = "Maxwort Uberglint", x = 65.2, y = 23.9, qlevel = 50 }, -- Alliance_BurningSteppes.route:14
         { accept = 4726, title = "Broodling Essence", npc = "Tinkee Steamboil", x = 65.2, y = 24, qlevel = 52 }, -- Alliance_BurningSteppes.route:15
-        { complete = 4726, title = "Broodling Essence", text = "Collect Broodling Essence.", x = 59.3, y = 31.7, items = { 12284 }, area = { 59.2, 32.3, 61.1, 31.2, 52.7, 26, 72.4, 28.2 } }, -- Alliance_BurningSteppes.route:16
-        { turnin = 4726, title = "Broodling Essence", npc = "Tinkee Steamboil", x = 65.2, y = 24 }, -- Alliance_BurningSteppes.route:17
-        { accept = 4808, title = "Felnok Steelspring", npc = "Tinkee Steamboil", x = 65.2, y = 24, qlevel = 54, pre = { 4726 } }, -- Alliance_BurningSteppes.route:18
-        { complete = 4296, title = "Tablet of the Seven", text = "Collect Tablet Transcript (Tablet of the Seven).", x = 54.1, y = 40.8 }, -- Alliance_BurningSteppes.route:19
+        { complete = 4296, title = "Tablet of the Seven", text = "Collect Tablet Transcript (Tablet of the Seven).", x = 54.1, y = 40.8 }, -- Alliance_BurningSteppes.route:16
+        { complete = 4726, title = "Broodling Essence", text = "Collect 8 Broodling Essence.", x = 59.3, y = 31.7, items = { 12284 }, area = { 59.2, 32.3, 61.1, 31.2, 52.7, 26, 72.4, 28.2 } }, -- Alliance_BurningSteppes.route:17
+        { turnin = 4726, title = "Broodling Essence", npc = "Tinkee Steamboil", x = 65.2, y = 24 }, -- Alliance_BurningSteppes.route:18
+        { accept = 4808, title = "Felnok Steelspring", npc = "Tinkee Steamboil", x = 65.2, y = 24, qlevel = 54, pre = { 4726 } }, -- Alliance_BurningSteppes.route:19
         { turnin = 4296, title = "Tablet of the Seven", npc = "Maxwort Uberglint", x = 65.2, y = 23.9 }, -- Alliance_BurningSteppes.route:20
         { getfp = "Morgan's Vigil", npc = "Borgus Stoutarm", x = 84.3, y = 68.3 }, -- Alliance_BurningSteppes.route:21
         { accept = 3823, title = "Extinguish the Firegut", npc = "Oralius", x = 84.6, y = 68.7, qlevel = 52 }, -- Alliance_BurningSteppes.route:22
-        { complete = 3823, title = "Extinguish the Firegut", text = "Kill Firegut Ogre Mage. Kill Firegut Ogre. Kill Firegut Brute.", x = 80.8, y = 43.9, targets = { "Firegut Ogre Mage", "Firegut Ogre", "Firegut Brute" }, area = { 81.4, 44.2, 79.9, 44.6, 80.4, 45.1, 80.2, 42.1, 79.2, 45.1, 79.5, 42.2, 83, 43.4, 83.6, 45.4, 77.1, 43.6, 77.2, 45.2 } }, -- Alliance_BurningSteppes.route:23
+        { complete = 3823, title = "Extinguish the Firegut", text = "Kill Firegut Ogre Mage, 7 Firegut Ogres and Firegut Brute.", x = 80.8, y = 43.9, targets = { "Firegut Ogre Mage", "Firegut Ogre", "Firegut Brute" }, area = { 81.4, 44.2, 79.9, 44.6, 80.4, 45.1, 80.2, 42.1, 79.2, 45.1, 79.5, 42.2, 83, 43.4, 83.6, 45.4, 77.1, 43.6, 77.2, 45.2 } }, -- Alliance_BurningSteppes.route:23
         { turnin = 3823, title = "Extinguish the Firegut", npc = "Oralius", x = 84.6, y = 68.7 }, -- Alliance_BurningSteppes.route:24
         { level = 52, text = "Kill Ember Worg and Venomtip Scorpid here until level 52 (the next quests need it).", x = 86.8, y = 59.7, tip = "Rather not grind? A dungeon run with a group, like Zul'Farrak or Maraudon, gets you there too." }, -- Alliance_BurningSteppes.route:25
         { fly = "Thorium Point", npc = "Borgus Stoutarm", x = 84.3, y = 68.3 }, -- Alliance_BurningSteppes.route:28

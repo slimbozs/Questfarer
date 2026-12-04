@@ -16,14 +16,18 @@ accept   22
 accept   9
 accept   92909
 accept   12
+complete 12, 22 @47.5,42.6
+turnin   12
+accept   13
 accept   102
 accept   153
 accept   92744
 sethearth Sentinel Hill @52.9,53.7 {npc=Innkeeper Heather} || Talk to the innkeeper and choose "Make this inn your home".
+complete 13 @43.8,68.9
 accept   103
 accept   104
 accept   152
-complete 152 @34.5,84.9
+complete 104 @29.3,76.0
 accept   136 @27.0,72.2
 complete 153, 92744 @31.9,55.6
 turnin   136
@@ -31,32 +35,28 @@ accept   138
 complete 92909, 102 @34.7,50.0
 turnin   138
 accept   139
-complete 12, 22 @47.5,42.6
+turnin   102
+turnin   13
+accept   14
+turnin   153
+turnin   92744
 complete 9, 103 @48.7,33.2
 turnin   92909
 complete 151 @54.6,32.2
 turnin   9
 turnin   22
 turnin   151
-turnin   12
-turnin   102
-accept   13
-turnin   153
-turnin   92744
-complete 13 @43.8,68.9
-complete 104 @29.3,76.0
-turnin   152
-turnin   103
-turnin   104
-turnin   13
-accept   14
-getfp Sentinel Hill @56.5,52.6 {npc=Thor}
-complete 14 @51.2,77.7
-turnin   14
 turnin   139
 accept   140
 turnin   140
+complete 14 @51.2,77.7
+complete 152 @34.5,84.9
+turnin   152
+turnin   103
+turnin   104
 
 # On to the shared Alliance route: Alliance 20-22 Redridge Mountains
 hearth Sentinel Hill
+turnin   14
+getfp Sentinel Hill @56.5,52.6 {npc=Thor}
 note Run to Redridge Mountains, through Duskwood.

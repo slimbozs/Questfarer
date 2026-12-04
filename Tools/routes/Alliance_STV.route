@@ -11,44 +11,44 @@ next Alliance 32-33 Thousand Needles
 
 accept   215 {optional=1} | Save Private Thorsen from an ambush on his patrol, then take up Jungle Secrets. || He only offers it after you save him from Kurzen's Agents. Don't want to wait for his patrol? Click Onward, the rest of this quest is left out.
 accept   203
+accept   204
 turnin   215
 accept   200
 accept   583
 turnin   583 || Keep any Green Hills of Stranglethorn pages you loot. They are for an optional quest in part 7.
+accept   194
 accept   185
-accept   190
-turnin   200
-getfp Booty Bay @27.5,77.8 {npc=Gyll}
-sethearth Booty Bay @27.0,77.3 {npc=Innkeeper Skindle} || Talk to the innkeeper and choose "Make this inn your home".
-accept   575
-accept   198
+accept   616
 accept   201
+accept   198
+sethearth Booty Bay @27.0,77.3 {npc=Innkeeper Skindle} || Talk to the innkeeper and choose "Make this inn your home".
+getfp Booty Bay @27.5,77.8 {npc=Gyll}
+accept   575
 complete 185, 201, 575 @34.3,11.2
+accept   190
 turnin   185
 accept   186
 complete 186, 190 @36.8,11.2
+turnin   198
+turnin   200
+complete 203 @44.9,10.3
+complete 204 @45.7,9.2
+turnin   203
+accept   210
+turnin   204
+accept   207
 turnin   186
 turnin   190
 accept   191
-turnin   198
-complete 203 @44.9,10.3
-turnin   203
-complete 191 @29.5,12.5
-turnin   191
-turnin   201
-turnin   575
-level 32 @36.7,18.3 | Kill Mistvale Gorilla and Young Stranglethorn Tiger here until level 32 (the next quests need it).
-accept   616
-turnin   616
-accept   194
-accept   210
-accept   204
-complete 204 @45.7,9.2
-turnin   204
-accept   207
 complete 194, 207 @25.7,16.4
-turnin   194
+complete 191 @29.5,12.5
 turnin   207
+turnin   191
+turnin   194
+level 32 @36.7,18.3 | Kill Mistvale Gorilla and Young Stranglethorn Tiger here until level 32 (the next quests need it).
+turnin   575
+turnin   616
+turnin   201
 turnin   210
 
 # On to Thousand Needles (the best zone from here)

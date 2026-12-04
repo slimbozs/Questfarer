@@ -9,46 +9,42 @@ levels 44 47
 map 1434
 next Alliance 46-47 Searing Gorge
 
+accept   609
+accept   348
+accept   621
 sethearth Booty Bay @27.0,77.3 {npc=Innkeeper Skindle} || Talk to the innkeeper and choose "Make this inn your home".
+accept   604
+accept   600
 
 accept   617
-accept   604
-accept   621
-accept   348
-accept   609
-accept   628
-complete 604 @27.5,82.7
-turnin   604
 complete 617 @26.3,62.3
-accept   7810 @30.5,47.9
-turnin   7810
 complete 621, 609 @34.8,51.4
 complete 348 @35.0,60.9
-turnin   348
+complete 604 @27.5,82.7
+accept   628
 turnin   609
-turnin   621
-turnin   617
 accept   613
+turnin   348
+turnin   621
+turnin   604
+turnin   617
+accept   7810 @30.5,47.9
+turnin   7810
+complete 196, 600 @36.0,42.3
 complete 628 @33.4,32.5
+turnin   196
 accept   193
+accept   197
+accept   338 {optional=1} || Needs 15 Green Hills of Stranglethorn pages: 1, 4, 6, 8, 10, 11, 14, 16, 18, 20, 21, 24, 25, 26 and 27. Mobs all over Stranglethorn drop them, and you may find them on the auction house. Don't have them? Click Onward, the quest is left out.
+complete 338 @35.7,10.5 | Hand in the pages of Chapter I to IV to Barnil Stonepot.
+turnin   338
 accept   202
 complete 202 @48.8,6.2
 turnin   202
 complete 193 @49.5,23.6
 complete 613 @50.7,28.5
 turnin   193
-accept   338 {optional=1} || Needs 15 Green Hills of Stranglethorn pages: 1, 4, 6, 8, 10, 11, 14, 16, 18, 20, 21, 24, 25, 26 and 27. Mobs all over Stranglethorn drop them, and you may find them on the auction house. Don't have them? Click Onward, the quest is left out.
-complete 338 @35.7,10.5 | Hand in the pages of Chapter I to IV to Barnil Stonepot.
-turnin   338
-turnin   613
-turnin   628
-level 46 @29.6,80.8 | Kill Bloodsail Warlock and Bloodsail Swashbuckler here until level 46 (the next quests need it).
-accept   608
-accept   594 @35.2,77.4
-turnin   594
-complete 608 @29.9,89.5
-turnin   608
-accept   197
+level 46 @44.3,41.7 | Kill Skullsplitter Scout and Skullsplitter Hunter here until level 46 (the next quests need it).
 complete 197 @31.9,42.0
 turnin   197
 accept   208
@@ -57,5 +53,13 @@ turnin   208
 
 # On to Searing Gorge (the best zone from here)
 hearth Booty Bay
+turnin   613
+turnin   628
+turnin   600
+accept   608
+complete 608 @29.9,89.5
+turnin   608
+accept   594 @35.2,77.4
+turnin   594
 fly Lakeshire @27.5,77.8 {npc=Gyll}
 note Run to Searing Gorge, through Burning Steppes.

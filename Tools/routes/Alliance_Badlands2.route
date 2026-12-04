@@ -9,12 +9,13 @@ levels 39 42
 map 1418
 next Alliance 41-42 Arathi Highlands
 
+turnin   705 {via=crosszone}
 accept   703
 accept   2418
 complete 1108 {via=crosszone}
-turnin   1108 {via=crosszone}
-turnin   705 {via=crosszone}
+accept   732
 accept   733
+complete 2418 @46.6,11.2
 accept   97617
 complete 97617 @53.2,32.8
 turnin   97617
@@ -22,19 +23,18 @@ complete 733 @66.1,23.4
 turnin   733
 accept   711
 complete 711 @14.5,34.5
-turnin   711
 complete 703 @16.2,60.1
+turnin   711
+turnin   2418
 turnin   703
+turnin   1108 {via=crosszone}
 level 41 @41.4,51.0 | Kill Ridge Huntress and Ridge Stalker here until level 41 (the next quests need it).
-accept   732
+complete 732 @12.6,75.5
 accept   722
 complete 722 @39.0,19.7
-complete 2418 @46.6,11.2
 turnin   722
 accept   723
 turnin   723
-turnin   2418
-complete 732 @12.6,75.5
 turnin   732
 
 # On to Arathi Highlands (the best zone from here)

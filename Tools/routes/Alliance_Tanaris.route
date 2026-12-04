@@ -9,28 +9,30 @@ levels 42 45
 map 1446
 next Alliance 44-45 Feralas
 
-accept   8366
-accept   2873
-turnin   2872 {via=crosszone}
-accept   2875
-accept   8365
-getfp Gadgetzan @51.0,29.3 {npc=Bera Stonehammer}
-sethearth Gadgetzan @52.5,27.9 {npc=Innkeeper Fizzgrimble} || Talk to the innkeeper and choose "Make this inn your home".
-accept   1707
-accept   3520
-accept   1690
-complete 1690, 1707 @60.0,23.4
-turnin   1707
-turnin   1690
-accept   1691
 accept   3161
 complete 3161 @53.5,46.2
 turnin   3161
 accept   95753
 complete 95753 @45.7,37.8
 turnin   95753
-complete 2873, 2875, 8365, 8366 @72.2,46.8
+getfp Gadgetzan @51.0,29.3 {npc=Bera Stonehammer}
+accept   992
+turnin   2864 {via=crosszone}
+accept   1707
+accept   1690
+sethearth Gadgetzan @52.5,27.9 {npc=Innkeeper Fizzgrimble} || Talk to the innkeeper and choose "Make this inn your home".
+complete 1690, 1707 @60.0,23.4
+turnin   1707
+turnin   1690
+accept   1691
+accept   3520
+accept   2875
+accept   8365
+accept   8366
+accept   2873
+turnin   2872 {via=crosszone}
 complete 1691 @63.8,38.4
+complete 2873, 2875, 8365, 8366 @72.2,46.8
 turnin   2873
 turnin   2875
 accept   2874 {via=crosszone}
@@ -38,16 +40,14 @@ turnin   8366
 turnin   8365
 turnin   1691
 level 44 @52.9,30.9 | Kill Scorpid Hunter and Starving Blisterpaw here until level 44 (the next quests need it).
-accept   2781
-turnin   2864 {via=crosszone}
-accept   992
 complete 992 @39.0,29.0
 turnin   992
-complete 2781 @61.8,38.2
-turnin   2781
+accept   2781
 accept   1560
+complete 2781 @61.8,38.2
 complete 1560 @66.6,25.7
 turnin   1560
+turnin   2781
 
 # On to Feralas (the best zone from here)
 hearth Gadgetzan

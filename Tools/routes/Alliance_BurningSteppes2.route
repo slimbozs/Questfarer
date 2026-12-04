@@ -9,10 +9,9 @@ levels 58 60
 map 1428
 
 accept   4283
-accept   4182
 accept   3824
+accept   4182
 complete 4182 @92.0,54.6
-turnin   4182
 accept   4022
 complete 4022 @94.7,31.7
 turnin   4022
@@ -22,8 +21,7 @@ complete 3824 @54.7,53.5
 turnin   4283
 turnin   3824
 accept   3825
-complete 3825 @81.0,46.8
-turnin   3825
+turnin   4182
 accept   4183
 turnin   4183
 accept   4184
@@ -34,10 +32,12 @@ turnin   4185
 accept   4186
 turnin   4186
 accept   4223
+complete 3825 @81.0,46.8
+turnin   3825
+turnin   4223
+accept   4224
 
 # The last level: grinding is faster than travelling to new quests
 level 60 @70.3,31.6 | Kill Flamekin Torcher and Flamekin Rager here until level 60 (the end of the route).
-turnin   4223
-accept   4224
 complete 4224
 turnin   4224

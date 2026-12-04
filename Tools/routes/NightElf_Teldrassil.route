@@ -60,9 +60,10 @@ accept   99047
 turnin   99046
 accept   937
 accept   927 @43.3,28.3 {rare=1}
-turnin   487
 turnin   99047
 accept   99050
+buy      3371
+buy      159
 turnin   932
 turnin   2459
 turnin   476
@@ -73,17 +74,18 @@ accept   929
 complete 929
 turnin   929
 accept   933
-complete 99050 @55.4,68.6
 complete 2561 @45.5,58.6 || Ban'ethil Barrow Den gets crowded: pull one at a time and clear the way back out.
 turnin   2561
 complete 483
 complete 933
+complete 99050 @55.4,68.6
 turnin   933
 accept   7383
 turnin   483
 accept   486
 turnin   99050
 accept   99073
+turnin   487
 accept   9262
 complete 9262 @37.4,55.7
 turnin   9262
@@ -95,18 +97,18 @@ turnin   99073
 complete 937 @35.2,36.6
 turnin   937
 accept   98392
+complete 7383
 accept   931
 complete 98392
 turnin   98392
-complete 7383
 turnin   923
 accept   2498
-train Dolanaar
 complete 486
 accept   930
 
 # On to the boat
 level 11 @50.9,62.0 | Kill Gnarlpine Warrior and Gnarlpine Defender here until level 11 (the first Darkshore quests need it).
+train Dolanaar
 turnin   486
 turnin   7383
 turnin   919

@@ -9,40 +9,37 @@ levels 25 29
 map 1440
 next Alliance 28-29 Wetlands (part 2)
 
-accept   1007
-accept   1010
-getfp Astranaar @34.4,48.0 {npc=Daelyshia}
-sethearth Astranaar @37.0,49.2 {npc=Innkeeper Kimlya} || Talk to the innkeeper and choose "Make this inn your home".
-accept   1008
-accept   95737 {via=crosszone}
-accept   4581
+complete 1275 {via=crosszone}
+accept   1021
 accept   991
 accept   1054
-complete 1054 @39.6,36.3
-turnin   1054
-accept   1021
+accept   95737 {via=crosszone}
+accept   1008
+accept   4581
+getfp Astranaar @34.4,48.0 {npc=Daelyshia}
+accept   1010
 turnin   991
 accept   1023
 complete 1023 @20.4,42.7
+accept   1007
 complete 1007, 1008 @11.8,26.0
 turnin   1007
 accept   1009
 complete 1009 @7.2,13.1
-complete 1275 {via=crosszone}
 turnin   1009
 complete 1010 @31.7,23.0
 turnin   1010
 accept   1020
+complete 1054 @39.6,36.3
 turnin   1008
 accept   1134
-complete 1134
-turnin   1134
+turnin   1054
 turnin   1023
 accept   1024
 accept   1025
+sethearth Astranaar @37.0,49.2 {npc=Innkeeper Kimlya} || Talk to the innkeeper and choose "Make this inn your home".
 turnin   1020
 accept   1033
-complete 1033 @46.4,46.4
 turnin   1024
 accept   1026
 complete 1026 @54.4,35.4
@@ -53,27 +50,30 @@ accept   98027
 accept   1011
 turnin   4581
 accept   98417
-complete 98417 @81.2,49.8
-turnin   1021
-turnin   98417
 complete 1011, 1027 @74.8,72.6
+complete 98417 @81.2,49.8
 turnin   1011
 accept   1012
 complete 1012 @75.1,74.2 {cp=75.9,75.4} || The three druids are inside the barrow den: the arrow takes you to the entrance first. Pull one at a time.
+turnin   98417
 turnin   1012
+turnin   1021
 turnin   1027
 accept   1028
 turnin   1028
 accept   1055
 turnin   1055
 accept   1029
+complete 1033 @46.4,46.4
 turnin   1033
 accept   1034
+complete 1034 @33.3,67.8
+complete 1134
+turnin   1134
 turnin   98027
 turnin   1025
 turnin   1029
 accept   1030
-complete 1034 @33.3,67.8
 turnin   1034
 turnin   1030
 level 28 @51.2,73.4 | Kill Befouled Water Elemental here until level 28 (the next quests need it).

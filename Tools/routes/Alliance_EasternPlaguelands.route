@@ -9,32 +9,32 @@ levels 53 56
 map 1423
 next Alliance 55-56 Mount Hyjal
 
-accept   7790
 accept   5543
 accept   5544
-turnin   7790
-getfp Light's Hope Chapel @71.8,49.6 {npc=Khaelyn Steelwing}
-sethearth Light's Hope Chapel @71.8,48.5 {npc=Jessica Chambers} || Talk to the innkeeper and choose "Make this inn your home".
 accept   6021
 accept   5503
 turnin   5503
 accept   5211
 complete 5211, 5544 @55.9,27.4
-turnin   5211
-complete 5543, 6021 @28.9,71.6
-turnin   5543
-turnin   5544
-turnin   6021
-level 55 @68.8,55.8 | Kill Plaguehound and Putrid Gargoyle here until level 55 (the next quests need it).
-accept   9664
-complete 9664 @34.1,64.1
 accept   5149
 complete 5149 @33.2,78.6 | Find the doll's head, left side and right side in the houses of Darrowshire, then combine them into Pamela's Doll.
 turnin   5149
 accept   5152
 accept   5241
-turnin   9664
+complete 5543, 6021 @28.9,71.6
+accept   7790
+turnin   5543
+turnin   5544
+turnin   7790
+turnin   5211
 turnin   5241
+getfp Light's Hope Chapel @71.8,49.6 {npc=Khaelyn Steelwing}
+sethearth Light's Hope Chapel @71.8,48.5 {npc=Jessica Chambers} || Talk to the innkeeper and choose "Make this inn your home".
+turnin   6021
+level 55 @68.8,55.8 | Kill Plaguehound and Putrid Gargoyle here until level 55 (the next quests need it).
+accept   9664
+complete 9664 @34.1,64.1
+turnin   9664
 
 # On to Mount Hyjal (the best zone from here)
 fly Southshore @71.8,49.6 {npc=Khaelyn Steelwing}

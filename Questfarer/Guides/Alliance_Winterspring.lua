@@ -15,67 +15,64 @@ QF:RegisterGuide({
     next = "Alliance 58 Silithus (part 2)",
     steps = {
         { accept = 5082, title = "Threat of the Winterfall", npc = "Donova Snowden", x = 31.3, y = 45.2, qlevel = 56 }, -- Alliance_Winterspring.route:12
-        { turnin = 5249, title = "To Winterspring!", npc = "Wynd Nightchaser", x = 52, y = 30.4 }, -- Alliance_Winterspring.route:13
-        { accept = 5244, title = "The Ruins of Kel'Theril", npc = "Wynd Nightchaser", x = 52, y = 30.4, qlevel = 56, pre = { 5249, 5250 } }, -- Alliance_Winterspring.route:14
-        { turnin = 5244, title = "The Ruins of Kel'Theril", npc = "Jaron Stoneshaper", x = 52.1, y = 30.4 }, -- Alliance_Winterspring.route:15
-        { accept = 5083, title = "Winterfall Firewater", text = "Loot the Empty Firewater Flask (Winterfall Ursa, Winterfall Shaman) and use it to start the quest", x = 31.8, y = 36.5, tip = "On the way you pass objectives of \"Threat of the Winterfall\" (Winterfall Totemic, Winterfall Pathfinder) - do them as you go.", qlevel = 56, items = { 12771 } }, -- Alliance_Winterspring.route:16
-        { complete = 5082, title = "Threat of the Winterfall", text = "Kill Winterfall Pathfinder. Kill Winterfall Den Watcher. Kill Winterfall Totemic.", x = 31.8, y = 36.5, targets = { "Winterfall Pathfinder", "Winterfall Den Watcher", "Winterfall Totemic" }, area = { 31.4, 36.3, 33, 36.8, 32.4, 37.6, 30.9, 34.9, 33.4, 37.7, 29.7, 37, 39, 42.8, 40.4, 42.7, 42.5, 43 } }, -- Alliance_Winterspring.route:17
-        { accept = 8464, title = "Winterfall Activity", npc = "Salfa", x = 27.7, y = 34.5, qlevel = 58 }, -- Alliance_Winterspring.route:18
-        { turnin = 5082, title = "Threat of the Winterfall", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:19
-        { turnin = 5083, title = "Winterfall Firewater", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:20
-        { turnin = 980, title = "The New Springs", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:21
-        { turnin = 3908, title = "It's a Secret to Everybody", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:22
-        { accept = 5084, title = "Falling to Corruption", npc = "Donova Snowden", x = 31.3, y = 45.2, qlevel = 56, pre = { 5083 } }, -- Alliance_Winterspring.route:23
-        { turnin = 5084, title = "Falling to Corruption", npc = "Deadwood Cauldron", map = 1448, x = 60.2, y = 5.8 }, -- Alliance_Winterspring.route:24
-        { accept = 5085, title = "Mystery Goo", npc = "Deadwood Cauldron", map = 1448, x = 60.2, y = 5.8, qlevel = 56, pre = { 5084 } }, -- Alliance_Winterspring.route:25
-        { turnin = 5085, title = "Mystery Goo", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:26
-        { accept = 5086, title = "Toxic Horrors", npc = "Donova Snowden", x = 31.3, y = 45.2, qlevel = 56, pre = { 5085 } }, -- Alliance_Winterspring.route:27
-        { complete = 5086, title = "Toxic Horrors", text = "Collect Toxic Horror Droplet (Toxic Horror).", map = 1448, x = 49.5, y = 24.6, targets = { "Toxic Horror" }, area = { 48.9, 24.7, 50.4, 23.8, 49.7, 26.5, 50.6, 22.4, 50.8, 27 } }, -- Alliance_Winterspring.route:28
-        { turnin = 5086, title = "Toxic Horrors", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:29
-        { accept = 5087, title = "Winterfall Runners", npc = "Donova Snowden", x = 31.3, y = 45.2, qlevel = 57, pre = { 5086 } }, -- Alliance_Winterspring.route:30
-        { accept = 4861, title = "Enraged Wildkin", npc = "Jaron Stoneshaper", x = 52.1, y = 30.4, qlevel = 59 }, -- Alliance_Winterspring.route:31
-        { turnin = 4808, title = "Felnok Steelspring", npc = "Felnok Steelspring", x = 61.6, y = 38.6 }, -- Alliance_Winterspring.route:32
-        { accept = 4809, title = "Chillwind Horns", npc = "Felnok Steelspring", x = 61.6, y = 38.6, qlevel = 54, pre = { 4808 } }, -- Alliance_Winterspring.route:33
-        { getfp = "Everlook", npc = "Maethrya", x = 62.3, y = 36.6 }, -- Alliance_Winterspring.route:34
-        { sethearth = "Everlook", npc = "Innkeeper Vizzie", x = 61.4, y = 38.8, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Winterspring.route:35
-        { turnin = 93197, title = "Mending Communications", npc = "Innkeeper Vizzie", x = 61.4, y = 38.8 }, -- Alliance_Winterspring.route:36
-        { accept = 92859, title = "Shroud of the Winter Wilds", npc = "Evie Whirlbrew", x = 60.8, y = 37.8, qlevel = 60 }, -- Alliance_Winterspring.route:37
-        { accept = 3783, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6, qlevel = 56 }, -- Alliance_Winterspring.route:38
-        { accept = 6603, title = "Trouble in Winterspring!", npc = "Meggi Peppinrocker", x = 60.7, y = 38.2, qlevel = 56 }, -- Alliance_Winterspring.route:39
-        { accept = 6604, title = "Enraged Wildkin", npc = "Harlo Wigglesworth", x = 61.1, y = 38.4, qlevel = 59 }, -- Alliance_Winterspring.route:40
-        { accept = 6606, title = "A Little Luck", npc = "Harlo Wigglesworth", x = 61.1, y = 38.4, qlevel = 60 }, -- Alliance_Winterspring.route:41
-        { turnin = 6606, title = "A Little Luck", npc = "Witch Doctor Mau'ari", x = 61.9, y = 38.3 }, -- Alliance_Winterspring.route:42
-        { complete = 8464, title = "Winterfall Activity", text = "Kill Winterfall Shaman. Kill Winterfall Den Watcher. Kill Winterfall Ursa.", x = 67.2, y = 36.8, targets = { "Winterfall Shaman", "Winterfall Den Watcher", "Winterfall Ursa" }, area = { 66.8, 37, 68.1, 36.9, 67.9, 38.1, 65.8, 37.6, 66, 35, 68, 34.4 } }, -- Alliance_Winterspring.route:43
-        { complete = 3783, title = "Are We There, Yeti?", text = "Collect Thick Yeti Fur (Rogue Ice Thistle, Ice Thistle Yeti).", x = 67.2, y = 41.9, targets = { "Ice Thistle Yeti", "Rogue Ice Thistle" }, area = { 67.5, 41.8, 68, 41.5, 67.7, 42.9, 66.1, 42.6, 69.2, 39.9, 65.3, 39.6, 67.6, 45, 67, 45.6, 64, 39.8, 70.8, 39.4 } }, -- Alliance_Winterspring.route:44
-        { complete = 92859, title = "Shroud of the Winter Wilds", text = "Collect Chillwind Chimaera Fur (Fledgling Chillwind, Chillwind Chimaera). Collect Winterspring Owl Feather (Winterspring Owl, Winterspring Screecher).", x = 67.1, y = 51.5, tip = "On the way you pass objectives of \"Chillwind Horns\" (Uncracked Chillwind Horn) - do them as you go.", targets = { "Chillwind Ravager", "Chillwind Chimaera", "Fledgling Chillwind" }, area = { 66.5, 51.2, 68.2, 51.8, 66.2, 52.5, 66.7, 49.8, 68.5, 52.8, 67.6, 48.7, 66.8, 47.4, 63.5, 48.3, 62.4, 53, 62.8, 54.5 } }, -- Alliance_Winterspring.route:45
-        { turnin = 4861, title = "Enraged Wildkin", npc = "Damaged Crate", x = 59, y = 59.8, tip = "On the way you pass objectives of \"Chillwind Horns\" (Uncracked Chillwind Horn) - do them as you go." }, -- Alliance_Winterspring.route:46
-        { accept = 4863, title = "Enraged Wildkin", npc = "Damaged Crate", x = 59, y = 59.8, qlevel = 59, pre = { 4861 } }, -- Alliance_Winterspring.route:47
-        { turnin = 4863, title = "Enraged Wildkin", npc = "Jaron's Wagon", x = 61.4, y = 60.7 }, -- Alliance_Winterspring.route:48
-        { complete = 4809, title = "Chillwind Horns", text = "Kill Chillwind Chimaeras here. The Ravagers further north are higher level.", x = 70, y = 49.5, targets = { "Chillwind Ravager", "Chillwind Chimaera", "Fledgling Chillwind" }, area = { 67.6, 48.7, 68.2, 51.8, 66.7, 49.8, 68.5, 52.8, 66.8, 47.4, 66.5, 51.2, 66.2, 52.5, 63.4, 47.1, 62.8, 54.5, 61.9, 54.7 } }, -- Alliance_Winterspring.route:49
-        { turnin = 4809, title = "Chillwind Horns", npc = "Felnok Steelspring", x = 61.6, y = 38.6 }, -- Alliance_Winterspring.route:50
-        { accept = 4810, title = "Return to Tinkee", npc = "Felnok Steelspring", x = 61.6, y = 38.6, qlevel = 54, pre = { 4809 } }, -- Alliance_Winterspring.route:51
-        { accept = 6028, title = "The Everlook Report", npc = "Gregor Greystone", x = 61.4, y = 39, qlevel = 52 }, -- Alliance_Winterspring.route:52
-        { accept = 4864, title = "Enraged Wildkin", npc = "Jaron's Wagon", x = 61.4, y = 60.7, qlevel = 59, pre = { 4863 } }, -- Alliance_Winterspring.route:53
-        { complete = 4864, title = "Enraged Wildkin", text = "Collect Jaron's Supplies. Collect Blue-feathered Amulet (Crazed Owlbeast, Moontouched Owlbeast).", x = 65.1, y = 60.3, targets = { "Moontouched Owlbeast", "Crazed Owlbeast", "Berserk Owlbeast" }, area = { 65, 60.3, 65.3, 60.2, 64.8, 59.5, 65.7, 59.4, 65.6, 62.7, 61.4, 60.7, 64, 64.4, 64.8, 65, 59.4, 59.8, 59.2, 60.3 } }, -- Alliance_Winterspring.route:54
-        { turnin = 92859, title = "Shroud of the Winter Wilds", npc = "Evie Whirlbrew", x = 60.8, y = 37.8 }, -- Alliance_Winterspring.route:55
-        { turnin = 3783, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6 }, -- Alliance_Winterspring.route:56
-        { accept = 977, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6, qlevel = 58, pre = { 3783 } }, -- Alliance_Winterspring.route:57
-        { complete = 977, title = "Are We There, Yeti?", text = "Collect Pristine Yeti Horn (Ice Thistle Matriarch, Ice Thistle Patriarch).", x = 70.3, y = 40, targets = { "Ice Thistle Matriarch", "Ice Thistle Patriarch" }, area = { 70, 39.8, 70.3, 40.6, 70.2, 38.8, 68.9, 41, 66.8, 41, 64.9, 40.4, 65.9, 43.6, 67.7, 46.3 } }, -- Alliance_Winterspring.route:58
-        { turnin = 977, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6 }, -- Alliance_Winterspring.route:59
-        { accept = 5163, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6, qlevel = 58, pre = { 977 } }, -- Alliance_Winterspring.route:60
-        { complete = 5163, title = "Are We There, Yeti?", text = "Kill Legacki. Kill Sprinkle. Kill Quixxil.", x = 61.5, y = 38.6, items = { 12928 }, targets = { "Legacki", "Sprinkle", "Quixxil" } }, -- Alliance_Winterspring.route:61
-        { turnin = 5163, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6 }, -- Alliance_Winterspring.route:62
-        { turnin = 4864, title = "Enraged Wildkin", npc = "Jaron Stoneshaper", x = 52.1, y = 30.4 }, -- Alliance_Winterspring.route:63
-        { turnin = 6604, title = "Enraged Wildkin", npc = "Jaron Stoneshaper", x = 52.1, y = 30.4 }, -- Alliance_Winterspring.route:64
-        { turnin = 6603, title = "Trouble in Winterspring!", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:65
-        { turnin = 8464, title = "Winterfall Activity", npc = "Salfa", x = 27.7, y = 34.5 }, -- Alliance_Winterspring.route:66
-        { complete = 5087, title = "Winterfall Runners", text = "Collect Winterfall Crate (Winterfall Runner).", x = 27.9, y = 34.5, targets = { "Winterfall Runner" } }, -- Alliance_Winterspring.route:67
-        { turnin = 5087, title = "Winterfall Runners", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:68
-        { accept = 5123, title = "The Final Piece", text = "Loot the Crudely-written Log (High Chief Winterfall) and use it to start the quest", x = 69.6, y = 38.3, qlevel = 59, pre = { 5087 }, items = { 12842 } }, -- Alliance_Winterspring.route:69
-        { turnin = 5123, title = "The Final Piece", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:70
-        { accept = 5128, title = "Words of the High Chief", npc = "Donova Snowden", x = 31.3, y = 45.2, qlevel = 59, pre = { 5123 } }, -- Alliance_Winterspring.route:71
-        { turnin = 5128, title = "Words of the High Chief", npc = "Kelek Skykeeper", map = 1448, x = 51.1, y = 81.8 }, -- Alliance_Winterspring.route:72
-        { hearth = "Everlook" }, -- Alliance_Winterspring.route:75
-        { fly = "Cenarion Hold", npc = "Maethrya", x = 62.3, y = 36.6 }, -- Alliance_Winterspring.route:76
+        { accept = 5083, title = "Winterfall Firewater", text = "Loot the Empty Firewater Flask (Winterfall Ursa, Winterfall Shaman) and use it to start the quest", x = 31.8, y = 36.5, tip = "On the way you pass objectives of \"Threat of the Winterfall\" (Winterfall Totemic, Winterfall Pathfinder) - do them as you go.", qlevel = 56, items = { 12771 } }, -- Alliance_Winterspring.route:13
+        { complete = 5082, title = "Threat of the Winterfall", text = "Kill 8 Winterfall Pathfinders, 8 Winterfall Den Watchers and 8 Winterfall Totemics.", x = 31.8, y = 36.5, targets = { "Winterfall Pathfinder", "Winterfall Den Watcher", "Winterfall Totemic" }, area = { 31.4, 36.3, 33, 36.8, 32.4, 37.6, 30.9, 34.9, 33.4, 37.7, 29.7, 37, 39, 42.8, 40.4, 42.7, 42.5, 43 } }, -- Alliance_Winterspring.route:14
+        { turnin = 5082, title = "Threat of the Winterfall", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:15
+        { turnin = 5083, title = "Winterfall Firewater", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:16
+        { turnin = 980, title = "The New Springs", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:17
+        { turnin = 3908, title = "It's a Secret to Everybody", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:18
+        { accept = 5084, title = "Falling to Corruption", npc = "Donova Snowden", x = 31.3, y = 45.2, qlevel = 56, pre = { 5083 } }, -- Alliance_Winterspring.route:19
+        { turnin = 5084, title = "Falling to Corruption", npc = "Deadwood Cauldron", map = 1448, x = 60.2, y = 5.8 }, -- Alliance_Winterspring.route:20
+        { accept = 5085, title = "Mystery Goo", npc = "Deadwood Cauldron", map = 1448, x = 60.2, y = 5.8, qlevel = 56, pre = { 5084 } }, -- Alliance_Winterspring.route:21
+        { turnin = 5085, title = "Mystery Goo", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:22
+        { accept = 5086, title = "Toxic Horrors", npc = "Donova Snowden", x = 31.3, y = 45.2, qlevel = 56, pre = { 5085 } }, -- Alliance_Winterspring.route:23
+        { complete = 5086, title = "Toxic Horrors", text = "Collect 3 Toxic Horror Droplets (Toxic Horror).", map = 1448, x = 49.5, y = 24.6, targets = { "Toxic Horror" }, area = { 48.9, 24.7, 50.4, 23.8, 49.7, 26.5, 50.6, 22.4, 50.8, 27 } }, -- Alliance_Winterspring.route:24
+        { turnin = 5086, title = "Toxic Horrors", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:25
+        { accept = 5087, title = "Winterfall Runners", npc = "Donova Snowden", x = 31.3, y = 45.2, qlevel = 57, pre = { 5086 } }, -- Alliance_Winterspring.route:26
+        { complete = 5087, title = "Winterfall Runners", text = "Collect Winterfall Crate (Winterfall Runner).", x = 27.9, y = 34.5, targets = { "Winterfall Runner" } }, -- Alliance_Winterspring.route:27
+        { accept = 8464, title = "Winterfall Activity", npc = "Salfa", x = 27.7, y = 34.5, qlevel = 58 }, -- Alliance_Winterspring.route:28
+        { turnin = 5249, title = "To Winterspring!", npc = "Wynd Nightchaser", x = 52, y = 30.4 }, -- Alliance_Winterspring.route:29
+        { accept = 5244, title = "The Ruins of Kel'Theril", npc = "Wynd Nightchaser", x = 52, y = 30.4, qlevel = 56, pre = { 5249, 5250 } }, -- Alliance_Winterspring.route:30
+        { turnin = 5244, title = "The Ruins of Kel'Theril", npc = "Jaron Stoneshaper", x = 52.1, y = 30.4 }, -- Alliance_Winterspring.route:31
+        { accept = 4861, title = "Enraged Wildkin", npc = "Jaron Stoneshaper", x = 52.1, y = 30.4, qlevel = 59 }, -- Alliance_Winterspring.route:32
+        { accept = 92859, title = "Shroud of the Winter Wilds", npc = "Evie Whirlbrew", x = 60.8, y = 37.8, qlevel = 60 }, -- Alliance_Winterspring.route:33
+        { accept = 3783, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6, qlevel = 56 }, -- Alliance_Winterspring.route:34
+        { accept = 6603, title = "Trouble in Winterspring!", npc = "Meggi Peppinrocker", x = 60.7, y = 38.2, qlevel = 56 }, -- Alliance_Winterspring.route:35
+        { accept = 6604, title = "Enraged Wildkin", npc = "Harlo Wigglesworth", x = 61.1, y = 38.4, qlevel = 59 }, -- Alliance_Winterspring.route:36
+        { accept = 6606, title = "A Little Luck", npc = "Harlo Wigglesworth", x = 61.1, y = 38.4, qlevel = 60 }, -- Alliance_Winterspring.route:37
+        { sethearth = "Everlook", npc = "Innkeeper Vizzie", x = 61.4, y = 38.8, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Winterspring.route:38
+        { turnin = 93197, title = "Mending Communications", npc = "Innkeeper Vizzie", x = 61.4, y = 38.8 }, -- Alliance_Winterspring.route:39
+        { accept = 6028, title = "The Everlook Report", npc = "Gregor Greystone", x = 61.4, y = 39, qlevel = 52 }, -- Alliance_Winterspring.route:40
+        { turnin = 4808, title = "Felnok Steelspring", npc = "Felnok Steelspring", x = 61.6, y = 38.6 }, -- Alliance_Winterspring.route:41
+        { accept = 4809, title = "Chillwind Horns", npc = "Felnok Steelspring", x = 61.6, y = 38.6, qlevel = 54, pre = { 4808 } }, -- Alliance_Winterspring.route:42
+        { turnin = 6606, title = "A Little Luck", npc = "Witch Doctor Mau'ari", x = 61.9, y = 38.3 }, -- Alliance_Winterspring.route:43
+        { complete = 8464, title = "Winterfall Activity", text = "Kill 8 Winterfall Shaman, 8 Winterfall Den Watchers and 8 Winterfall Ursa.", x = 67.2, y = 36.8, targets = { "Winterfall Shaman", "Winterfall Den Watcher", "Winterfall Ursa" }, area = { 66.8, 37, 68.1, 36.9, 67.9, 38.1, 65.8, 37.6, 66, 35, 68, 34.4 } }, -- Alliance_Winterspring.route:44
+        { complete = 3783, title = "Are We There, Yeti?", text = "Collect 10 Thick Yeti Furs (Rogue Ice Thistle, Ice Thistle Yeti).", x = 67.2, y = 41.9, targets = { "Ice Thistle Yeti", "Rogue Ice Thistle" }, area = { 67.5, 41.8, 68, 41.5, 67.7, 42.9, 66.1, 42.6, 69.2, 39.9, 65.3, 39.6, 67.6, 45, 67, 45.6, 64, 39.8, 70.8, 39.4 } }, -- Alliance_Winterspring.route:45
+        { complete = 4809, title = "Chillwind Horns", text = "Kill Chillwind Chimaeras here for 8 Uncracked Chillwind Horns. The Ravagers further north are higher level.", x = 70, y = 49.5, targets = { "Chillwind Ravager", "Chillwind Chimaera", "Fledgling Chillwind" }, area = { 67.6, 48.7, 68.2, 51.8, 66.7, 49.8, 68.5, 52.8, 66.8, 47.4, 66.5, 51.2, 66.2, 52.5, 63.4, 47.1, 62.8, 54.5, 61.9, 54.7 } }, -- Alliance_Winterspring.route:46
+        { complete = 92859, title = "Shroud of the Winter Wilds", text = "Collect Chillwind Chimaera Fur (Fledgling Chillwind, Chillwind Chimaera). Collect 5 Winterspring Owl Feathers (Winterspring Owl, Winterspring Screecher).", x = 67.1, y = 51.5, targets = { "Chillwind Ravager", "Chillwind Chimaera", "Fledgling Chillwind" }, area = { 66.5, 51.2, 68.2, 51.8, 66.2, 52.5, 66.7, 49.8, 68.5, 52.8, 67.6, 48.7, 66.8, 47.4, 63.5, 48.3, 62.4, 53, 62.8, 54.5 } }, -- Alliance_Winterspring.route:47
+        { turnin = 4861, title = "Enraged Wildkin", npc = "Damaged Crate", x = 59, y = 59.8 }, -- Alliance_Winterspring.route:48
+        { accept = 4863, title = "Enraged Wildkin", npc = "Damaged Crate", x = 59, y = 59.8, qlevel = 59, pre = { 4861 } }, -- Alliance_Winterspring.route:49
+        { turnin = 4863, title = "Enraged Wildkin", npc = "Jaron's Wagon", x = 61.4, y = 60.7 }, -- Alliance_Winterspring.route:50
+        { accept = 4864, title = "Enraged Wildkin", npc = "Jaron's Wagon", x = 61.4, y = 60.7, qlevel = 59, pre = { 4863 } }, -- Alliance_Winterspring.route:51
+        { complete = 4864, title = "Enraged Wildkin", text = "Collect Jaron's Supplies. Collect Blue-feathered Amulet (Crazed Owlbeast, Moontouched Owlbeast).", x = 65.1, y = 60.3, targets = { "Moontouched Owlbeast", "Crazed Owlbeast", "Berserk Owlbeast" }, area = { 65, 60.3, 65.3, 60.2, 64.8, 59.5, 65.7, 59.4, 65.6, 62.7, 61.4, 60.7, 64, 64.4, 64.8, 65, 59.4, 59.8, 59.2, 60.3 } }, -- Alliance_Winterspring.route:52
+        { turnin = 6603, title = "Trouble in Winterspring!", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:53
+        { turnin = 5087, title = "Winterfall Runners", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:54
+        { turnin = 8464, title = "Winterfall Activity", npc = "Salfa", x = 27.7, y = 34.5 }, -- Alliance_Winterspring.route:55
+        { turnin = 4864, title = "Enraged Wildkin", npc = "Jaron Stoneshaper", x = 52.1, y = 30.4 }, -- Alliance_Winterspring.route:56
+        { turnin = 6604, title = "Enraged Wildkin", npc = "Jaron Stoneshaper", x = 52.1, y = 30.4 }, -- Alliance_Winterspring.route:57
+        { turnin = 3783, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6 }, -- Alliance_Winterspring.route:58
+        { accept = 977, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6, qlevel = 58, pre = { 3783 } }, -- Alliance_Winterspring.route:59
+        { turnin = 4809, title = "Chillwind Horns", npc = "Felnok Steelspring", x = 61.6, y = 38.6 }, -- Alliance_Winterspring.route:60
+        { accept = 4810, title = "Return to Tinkee", npc = "Felnok Steelspring", x = 61.6, y = 38.6, qlevel = 54, pre = { 4809 } }, -- Alliance_Winterspring.route:61
+        { accept = 5123, title = "The Final Piece", text = "Loot the Crudely-written Log (High Chief Winterfall) and use it to start the quest", x = 69.6, y = 38.3, tip = "On the way you pass objectives of \"Are We There, Yeti?\" (Pristine Yeti Horn) - do them as you go.", qlevel = 59, pre = { 5087 }, items = { 12842 } }, -- Alliance_Winterspring.route:62
+        { complete = 977, title = "Are We There, Yeti?", text = "Collect 2 Pristine Yeti Horns (Ice Thistle Matriarch, Ice Thistle Patriarch).", x = 70.3, y = 40, targets = { "Ice Thistle Matriarch", "Ice Thistle Patriarch" }, area = { 70, 39.8, 70.3, 40.6, 70.2, 38.8, 68.9, 41, 66.8, 41, 64.9, 40.4, 65.9, 43.6, 67.7, 46.3 } }, -- Alliance_Winterspring.route:63
+        { getfp = "Everlook", npc = "Maethrya", x = 62.3, y = 36.6 }, -- Alliance_Winterspring.route:64
+        { turnin = 977, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6 }, -- Alliance_Winterspring.route:65
+        { turnin = 92859, title = "Shroud of the Winter Wilds", npc = "Evie Whirlbrew", x = 60.8, y = 37.8 }, -- Alliance_Winterspring.route:66
+        { turnin = 5123, title = "The Final Piece", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:67
+        { accept = 5128, title = "Words of the High Chief", npc = "Donova Snowden", x = 31.3, y = 45.2, qlevel = 59, pre = { 5123 } }, -- Alliance_Winterspring.route:68
+        { turnin = 5128, title = "Words of the High Chief", npc = "Kelek Skykeeper", map = 1448, x = 51.1, y = 81.8 }, -- Alliance_Winterspring.route:69
+        { hearth = "Everlook" }, -- Alliance_Winterspring.route:72
+        { fly = "Cenarion Hold", npc = "Maethrya", x = 62.3, y = 36.6 }, -- Alliance_Winterspring.route:73
     },
 })

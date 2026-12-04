@@ -9,29 +9,29 @@ levels 53 55
 map 1449
 next Alliance 54-55 Eastern Plaguelands
 
-level 54 @45.7,15.5 | Kill Tar Lurker and Tar Lord here until level 54 (nothing beats grinding now).
+accept   4288
 
 accept   4501
-accept   4288
-complete 4501 @57.0,10.2
-turnin   4501
+level 54 @45.7,15.5 | Kill Tar Lurker and Tar Lord here until level 54 (nothing beats grinding now).
 accept   974
 complete 4288 @23.9,59.2
 complete 974 @49.7,45.6
-turnin   974
-accept   980
-turnin   4288
-accept   4321
-turnin   4321
 accept   4289
 accept   4292
-complete 4292 @79.7,49.8
-turnin   4292
 complete 4289 @67.5,15.5
 turnin   4244 {via=crosszone}
+complete 4292 @79.7,49.8
+turnin   4292
 turnin   4289
 accept   4301
 complete 4301 @68.1,12.6
+complete 4501 @57.0,10.2
+turnin   4288
+accept   4321
+turnin   4321
+turnin   4501
+turnin   974
+accept   980
 turnin   4301
 
 # On to Eastern Plaguelands (the best zone from here)

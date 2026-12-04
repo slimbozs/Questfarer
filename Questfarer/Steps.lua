@@ -5,12 +5,13 @@ local QF = ns.QF
 
 QF.failedQuests = {} -- questID -> true once the player was told
 
-local TYPE_ORDER = { "accept", "turnin", "complete", "train", "getfp", "fly", "sethearth", "hearth", "level", "go", "note" }
+local TYPE_ORDER = { "accept", "turnin", "complete", "buy", "train", "getfp", "fly", "sethearth", "hearth", "level", "go", "note" }
 
 local TYPE_LABEL = {
     accept    = "|cffffd100Accept|r",
     complete  = "|cffff9933Complete|r",
     turnin    = "|cff33ff33Turn in|r",
+    buy       = "|cffffcc66Buy|r",
     train     = "|cffcc77ffTrain|r",
     getfp     = "|cff66ccffFlight path|r",
     fly       = "|cff66ccffFly|r",
@@ -30,6 +31,8 @@ local function travelRadius(text)
         if text and text:find(t[1]) then return t[2] end
     end
 end
+
+local getItemCount = (C_Item and C_Item.GetItemCount) or GetItemCount
 
 local function Q(title)
     return "|cffffd100" .. tostring(title) .. "|r"
@@ -114,6 +117,15 @@ function QF:IsStepDone(step)
             end
         end
         return true
+    elseif t == "buy" then
+        -- bought already, or the quest needs it no more
+        if step.quest and (self:IsQuestObjectivesDone(step.quest) or self:PassedOptional(step, step.quest)) then
+            return true
+        end
+        for i, id in ipairs(step.buy) do
+            if getItemCount(id) < ((step.counts and step.counts[i]) or 1) then return false end
+        end
+        return true
     elseif t == "train" then
         return not self:NeedsTraining()
     elseif t == "fly" then
@@ -177,7 +189,7 @@ end
 function QF:StepText(step)
     local t = step.type
     local label = TYPE_LABEL[t] or ""
-    if step.text and t ~= "complete" and t ~= "level" and t ~= "go" then
+    if step.text and t ~= "complete" and t ~= "level" and t ~= "go" and t ~= "buy" then
         -- custom text replaces the default, except where it describes the objective
         if t == "note" and self.Nav and self.Nav:Active() then
             -- the routes may fly or sail you there
@@ -195,6 +207,8 @@ function QF:StepText(step)
             table.insert(names, Q(self:QuestTitle(q.id, q.title)))
         end
         return label .. " " .. table.concat(names, " + ")
+    elseif t == "buy" then
+        return label .. " " .. Q(step.title or "the items") .. (step.npc and (" from " .. step.npc) or "")
     elseif t == "train" then
         local word = "|cffcc77fftrain|r"
         if step.npc then
@@ -260,6 +274,14 @@ function QF:StepRows(step)
                 add("|cffff6666Quest is not in your quest log - accept it first (or click Next).|r")
             end
         end
+    elseif t == "buy" then
+        if step.text then add(step.text) end
+        for i, id in ipairs(step.buy) do
+            local need = (step.counts and step.counts[i]) or 1
+            local have = math.min(getItemCount(id), need)
+            local name = (#step.buy == 1 and step.title) or (C_Item and C_Item.GetItemNameByID and C_Item.GetItemNameByID(id)) or ("Item " .. id)
+            add(("%s: %d/%d"):format(name, have, need), have >= need)
+        end
     elseif t == "level" then
         local cur, max = UnitXP("player"), UnitXPMax("player")
         local hidden = issecretvalue and (issecretvalue(cur) or issecretvalue(max))
@@ -317,12 +339,15 @@ function QF:StepRows(step)
         add(("|cffffcc66Elite: if you can't solo %s or find a group, abandon it and the guide moves on.|r"):format(what))
     end
     if step.tip then
-        add("|cff99ccffTip: " .. step.tip .. "|r")
+        -- the Careful warning goes on its own line so it isn't lost in the tip
+        local tip, danger = step.tip:match("^(.-)%s*Careful: (.+)$")
+        if not danger then tip = step.tip end
+        if tip ~= "" then add("|cff99ccffTip: " .. tip .. "|r") end
+        if danger then add("|cffff7a5cCareful: " .. danger .. "|r") end
     end
     return rows
 end
 
--- returns coords text, yards (when known)
 -- the far end of a patrolling NPC's walk
 function QF:PatrolEnd(step)
     local path, best, far = step.patrol, 0, nil
@@ -333,6 +358,7 @@ function QF:PatrolEnd(step)
     return far
 end
 
+-- returns coords text, yards (when known)
 function QF:StepLocation(step)
     if not (step.x and step.y) then return nil end
     local coords = ("%.1f, %.1f"):format(step.x, step.y)

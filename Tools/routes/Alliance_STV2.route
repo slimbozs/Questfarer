@@ -9,29 +9,30 @@ levels 32 35
 map 1434
 next Alliance 34-35 Badlands
 
-accept   578
 accept   605
+accept   213
 accept   189
+accept   578
 complete 605 @24.8,17.6
-accept   187
-complete 187 @33.4,18.5
-turnin   187
 accept   97329
 complete 189, 97329 @24.7,10.9
 turnin   97329
 complete 578 @20.8,23.1
 turnin   578
-turnin   605
+accept   601
 turnin   189
-level 34 @29.8,21.6 | Kill Bloodscalp Shaman and Bloodscalp Axe Thrower here until level 34 (the next quests need it).
-accept   213
+turnin   605
 accept   577
 complete 577 @39.2,30.2
 complete 213 @44.3,19.9
-accept   195
+accept   187
 turnin   5762 {via=crosszone}
+accept   195
+complete 187 @33.4,18.5
 complete 195 @31.8,23.5
+turnin   187
 turnin   195
+level 34 @29.8,21.6 | Kill Bloodscalp Shaman and Bloodscalp Axe Thrower here until level 34 (the next quests need it).
 turnin   213
 turnin   577
 

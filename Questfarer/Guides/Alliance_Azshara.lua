@@ -14,28 +14,28 @@ QF:RegisterGuide({
     map = 1447,
     next = "Alliance 47-48 Tanaris (part 2)",
     steps = {
-        { getfp = "Talrendis Point", npc = "Jarrodenus", x = 11.9, y = 77.6 }, -- Alliance_Azshara.route:12
-        { sethearth = "Talrendis Point", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Azshara.route:13
-        { accept = 5535, title = "Spiritual Unrest", npc = "Loh'atu", x = 11.4, y = 78.2, qlevel = 47 }, -- Alliance_Azshara.route:15
-        { accept = 5536, title = "A Land Filled with Hatred", npc = "Loh'atu", x = 11.4, y = 78.2, qlevel = 47 }, -- Alliance_Azshara.route:16
-        { accept = 88807, title = "Slay the Spitelash", npc = "Commander Truesong", x = 11.8, y = 78.4, qlevel = 48 }, -- Alliance_Azshara.route:17
-        { accept = 89001, title = "Home on the Range", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, qlevel = 48 }, -- Alliance_Azshara.route:18
-        { complete = { 5535, 5536, 89001 }, titles = { "Spiritual Unrest", "A Land Filled with Hatred", "Home on the Range" }, text = "Kill Highborne Apparition. Kill Highborne Lichling. Kill Haldarr Satyr. Kill Haldarr Trickster. Kill Haldarr Felsworn. Collect Mosshoof Hide (Mosshoof Runner, Mosshoof Stag).", x = 18, y = 67.9, spots = { { 17.2, 68.6 }, { 20.1, 61.8 }, { 21.2, 56 } }, targets = { "Highborne Apparition", "Highborne Lichling", "Haldarr Satyr" }, area = { 17.8, 67.7, 17.3, 67.6, 17.7, 66.8, 17.1, 66.6, 20.7, 68.5, 17.3, 70.7, 19.7, 70.9, 20.4, 65.2, 19.1, 64, 20.4, 63.7 } }, -- Alliance_Azshara.route:19
-        { accept = 88857, title = "Saving a Sentinel", npc = "Sentinel Keldara Sunblade", x = 20.6, y = 61.9, qlevel = 47 }, -- Alliance_Azshara.route:20
-        { complete = 88807, title = "Slay the Spitelash", text = "Kill Spitelash Warrior. Kill Spitelash Screamer.", x = 30.5, y = 52.7, targets = { "Spitelash Warrior", "Spitelash Screamer" }, area = { 30.5, 52.3, 31.1, 52.9, 29.8, 53, 29.5, 52, 31, 55.1, 29, 49.8, 32.9, 49.8, 27.1, 54.7, 33.6, 55.6, 27.4, 56.2 } }, -- Alliance_Azshara.route:21
-        { turnin = 89001, title = "Home on the Range", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4 }, -- Alliance_Azshara.route:22
-        { accept = 89013, title = "Gettin' Buzzed", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, qlevel = 48, pre = { 89001, 91488 } }, -- Alliance_Azshara.route:23
-        { turnin = 88807, title = "Slay the Spitelash", npc = "Commander Truesong", x = 11.8, y = 78.4 }, -- Alliance_Azshara.route:24
-        { turnin = 88857, title = "Saving a Sentinel", npc = "Commander Truesong", x = 11.8, y = 78.4 }, -- Alliance_Azshara.route:25
-        { turnin = 5535, title = "Spiritual Unrest", npc = "Loh'atu", x = 11.4, y = 78.2 }, -- Alliance_Azshara.route:26
-        { turnin = 5536, title = "A Land Filled with Hatred", npc = "Loh'atu", x = 11.4, y = 78.2 }, -- Alliance_Azshara.route:27
+        { accept = 5535, title = "Spiritual Unrest", npc = "Loh'atu", x = 11.4, y = 78.2, qlevel = 47 }, -- Alliance_Azshara.route:13
+        { accept = 5536, title = "A Land Filled with Hatred", npc = "Loh'atu", x = 11.4, y = 78.2, qlevel = 47 }, -- Alliance_Azshara.route:14
+        { accept = 88807, title = "Slay the Spitelash", npc = "Commander Truesong", x = 11.8, y = 78.4, qlevel = 48 }, -- Alliance_Azshara.route:15
+        { getfp = "Talrendis Point", npc = "Jarrodenus", x = 11.9, y = 77.6 }, -- Alliance_Azshara.route:16
+        { accept = 89001, title = "Home on the Range", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, qlevel = 48 }, -- Alliance_Azshara.route:17
+        { sethearth = "Talrendis Point", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Azshara.route:18
+        { complete = { 5535, 5536, 89001 }, titles = { "Spiritual Unrest", "A Land Filled with Hatred", "Home on the Range" }, text = "Kill 6 Highborne Apparitions and 6 Highborne Lichlings. Kill 6 Haldarr Satyr, 2 Haldarr Tricksters and 2 Haldarr Felsworn. Collect 5 Mosshoof Hides (Mosshoof Runner, Mosshoof Stag).", x = 18, y = 67.9, spots = { { 17.2, 68.6 }, { 20.1, 61.8 }, { 21.2, 56 } }, targets = { "Highborne Apparition", "Highborne Lichling", "Haldarr Satyr" }, area = { 17.8, 67.7, 17.3, 67.6, 17.7, 66.8, 17.1, 66.6, 20.7, 68.5, 17.3, 70.7, 19.7, 70.9, 20.4, 65.2, 19.1, 64, 20.4, 63.7 } }, -- Alliance_Azshara.route:19
+        { turnin = 89001, title = "Home on the Range", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4 }, -- Alliance_Azshara.route:20
+        { accept = 89013, title = "Gettin' Buzzed", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, qlevel = 48, pre = { 89001, 91488 } }, -- Alliance_Azshara.route:21
+        { complete = 89013, title = "Gettin' Buzzed", text = "Collect 5 Wild Honey (Honey Wasp).", x = 19.5, y = 56, items = { 238501 }, targets = { "Honey Wasp" }, area = { 19.2, 55.9, 20.4, 55.8, 18.6, 57.8, 19.9, 54, 20.6, 53.7, 21.6, 57.7, 16.8, 54.8, 22.7, 57, 19.2, 52.4, 20.4, 52.3 } }, -- Alliance_Azshara.route:22
+        { complete = 88807, title = "Slay the Spitelash", text = "Kill 8 Spitelash Warriors and 8 Spitelash Screamers.", x = 30.5, y = 52.7, targets = { "Spitelash Warrior", "Spitelash Screamer" }, area = { 30.5, 52.3, 31.1, 52.9, 29.8, 53, 29.5, 52, 31, 55.1, 29, 49.8, 32.9, 49.8, 27.1, 54.7, 33.6, 55.6, 27.4, 56.2 } }, -- Alliance_Azshara.route:23
+        { accept = 88857, title = "Saving a Sentinel", npc = "Sentinel Keldara Sunblade", x = 20.6, y = 61.9, qlevel = 47 }, -- Alliance_Azshara.route:24
+        { turnin = 89013, title = "Gettin' Buzzed", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4 }, -- Alliance_Azshara.route:25
+        { turnin = 88807, title = "Slay the Spitelash", npc = "Commander Truesong", x = 11.8, y = 78.4 }, -- Alliance_Azshara.route:26
+        { turnin = 88857, title = "Saving a Sentinel", npc = "Commander Truesong", x = 11.8, y = 78.4 }, -- Alliance_Azshara.route:27
         { accept = 88821, title = "Making Contact", npc = "Commander Truesong", x = 11.8, y = 78.4, qlevel = 51, pre = { 88807 } }, -- Alliance_Azshara.route:28
-        { complete = 89013, title = "Gettin' Buzzed", text = "Collect Wild Honey (Honey Wasp).", x = 19.5, y = 56, items = { 238501 }, targets = { "Honey Wasp" }, area = { 19.2, 55.9, 20.4, 55.8, 18.6, 57.8, 19.9, 54, 20.6, 53.7, 21.6, 57.7, 16.8, 54.8, 22.7, 57, 19.2, 52.4, 20.4, 52.3 } }, -- Alliance_Azshara.route:29
-        { turnin = 89013, title = "Gettin' Buzzed", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4 }, -- Alliance_Azshara.route:30
-        { accept = 3601, title = "Kim'jael Indeed!", npc = "Kim'jael", x = 53.5, y = 21.8, qlevel = 53 }, -- Alliance_Azshara.route:31
-        { complete = 3601, title = "Kim'jael Indeed!", text = "Collect Kim'Jael's Compass (Kim'jael's Equipment). Collect Kim'Jael's Scope (Kim'jael's Equipment). Collect Kim'Jael's Stuffed Chicken (Kim'jael's Equipment). Collect Kim'Jael's Wizzlegoober (Kim'jael's Equipment).", x = 58.7, y = 24.8, area = { 58.5, 25, 59.2, 23, 58.2, 27.7, 57, 28.4, 56.1, 30.1, 59.6, 30.9 } }, -- Alliance_Azshara.route:32
-        { turnin = 3601, title = "Kim'jael Indeed!", npc = "Kim'jael", x = 53.5, y = 21.8 }, -- Alliance_Azshara.route:33
-        { turnin = 88821, title = "Making Contact", npc = "Saria Fairmoon", x = 50.6, y = 42.7 }, -- Alliance_Azshara.route:34
+        { turnin = 5535, title = "Spiritual Unrest", npc = "Loh'atu", x = 11.4, y = 78.2 }, -- Alliance_Azshara.route:29
+        { turnin = 5536, title = "A Land Filled with Hatred", npc = "Loh'atu", x = 11.4, y = 78.2 }, -- Alliance_Azshara.route:30
+        { turnin = 88821, title = "Making Contact", npc = "Saria Fairmoon", x = 50.6, y = 42.7 }, -- Alliance_Azshara.route:31
+        { accept = 3601, title = "Kim'jael Indeed!", npc = "Kim'jael", x = 53.5, y = 21.8, qlevel = 53 }, -- Alliance_Azshara.route:32
+        { complete = 3601, title = "Kim'jael Indeed!", text = "Collect Kim'Jael's Compass (Kim'jael's Equipment). Collect Kim'Jael's Scope (Kim'jael's Equipment). Collect Kim'Jael's Stuffed Chicken (Kim'jael's Equipment). Collect Kim'Jael's Wizzlegoober (Kim'jael's Equipment).", x = 58.7, y = 24.8, tip = "Careful: Mobs well above your level stand close to this spot: Legashi Rogue (53). Come in from the quiet side and pull one at a time.", area = { 58.5, 25, 59.2, 23, 58.2, 27.7, 57, 28.4, 56.1, 30.1, 59.6, 30.9 } }, -- Alliance_Azshara.route:33
+        { turnin = 3601, title = "Kim'jael Indeed!", npc = "Kim'jael", x = 53.5, y = 21.8 }, -- Alliance_Azshara.route:34
         { hearth = "Talrendis Point" }, -- Alliance_Azshara.route:37
         { fly = "Gadgetzan", npc = "Jarrodenus", x = 11.9, y = 77.6 }, -- Alliance_Azshara.route:38
     },

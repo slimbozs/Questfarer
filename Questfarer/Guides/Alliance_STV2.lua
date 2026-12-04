@@ -14,32 +14,33 @@ QF:RegisterGuide({
     map = 1434,
     next = "Alliance 34-35 Badlands",
     steps = {
-        { accept = 578, title = "The Stone of the Tides", npc = "Baron Revilgaz", x = 27.2, y = 76.9, qlevel = 37, pre = { 616 } }, -- Alliance_STV2.route:12
-        { accept = 605, title = "Singing Blue Shards", npc = "Crank Fizzlebub", x = 27.1, y = 77.2, qlevel = 35 }, -- Alliance_STV2.route:13
+        { accept = 605, title = "Singing Blue Shards", npc = "Crank Fizzlebub", x = 27.1, y = 77.2, qlevel = 35 }, -- Alliance_STV2.route:12
+        { accept = 213, title = "Hostile Takeover", npc = "Kebok", x = 27, y = 77.1, qlevel = 36 }, -- Alliance_STV2.route:13
         { accept = 189, title = "Bloodscalp Ears", npc = "Kebok", x = 27, y = 77.1, qlevel = 35 }, -- Alliance_STV2.route:14
-        { complete = 605, title = "Singing Blue Shards", text = "Collect Singing Crystal Shard (Stone Maw Basilisk, Crystal Spine Basilisk).", x = 24.8, y = 17.6, tip = "Elite nearby, well above you: Elder Saltwater Crocolisk (38). Keep an eye out.", targets = { "Ironjaw Basilisk", "Cold Eye Basilisk", "Crystal Spine Basilisk" }, area = { 25.1, 17.7, 24.6, 18.2, 24.7, 17 } }, -- Alliance_STV2.route:15
-        { accept = 187, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6, tip = "On the way you pass objectives of \"Bloodscalp Ears\" (Bloodscalp Ear) - do them as you go.", qlevel = 35, pre = { 186 } }, -- Alliance_STV2.route:16
-        { complete = 187, title = "Tiger Mastery", text = "Kill Elder Stranglethorn Tiger.", x = 33.4, y = 18.5, tip = "On the way you pass objectives of \"Bloodscalp Ears\" (Bloodscalp Ear) - do them as you go.", targets = { "Elder Stranglethorn Tiger" }, area = { 33.5, 18.3, 32.4, 18.4, 35, 19.2, 31.5, 20.1, 31.3, 16.6 } }, -- Alliance_STV2.route:17
-        { turnin = 187, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6, tip = "On the way you pass objectives of \"Bloodscalp Ears\" (Bloodscalp Ear) - do them as you go." }, -- Alliance_STV2.route:18
-        { accept = 97329, title = "Where's the Key?", npc = "Zimmix Sputterspark", x = 23.5, y = 12.8, tip = "On the way you pass objectives of \"Bloodscalp Ears\" (Bloodscalp Ear) - do them as you go.", qlevel = 35 }, -- Alliance_STV2.route:19
-        { complete = { 189, 97329 }, titles = { "Bloodscalp Ears", "Where's the Key?" }, text = "Collect Bloodscalp Ear (Bloodscalp Warrior, Bloodscalp Scout). Collect Primitive Key (Bloodscalp Scout, Bloodscalp Hunter).", x = 24.7, y = 10.9, targets = { "Bloodscalp Mystic", "Bloodscalp Scout", "Bloodscalp Headhunter" }, area = { 24.8, 11, 25.1, 10.6, 24.5, 9.9, 25.1, 9.9, 24.8, 12.6, 25.3, 12.9, 27.5, 11.3, 22.4, 12.8, 21.4, 10.3, 20, 12.1 } }, -- Alliance_STV2.route:20
-        { turnin = 97329, title = "Where's the Key?", npc = "Zimmix Sputterspark", x = 23.5, y = 12.8 }, -- Alliance_STV2.route:21
-        { complete = 578, title = "The Stone of the Tides", text = "Locate the haunted island.", x = 20.8, y = 23.1, items = { 3898 } }, -- Alliance_STV2.route:22
-        { turnin = 578, title = "The Stone of the Tides", npc = "Baron Revilgaz", x = 27.2, y = 76.9 }, -- Alliance_STV2.route:23
+        { accept = 578, title = "The Stone of the Tides", npc = "Baron Revilgaz", x = 27.2, y = 76.9, qlevel = 37, pre = { 616 } }, -- Alliance_STV2.route:15
+        { complete = 605, title = "Singing Blue Shards", text = "Collect 10 Singing Crystal Shards (Stone Maw Basilisk, Crystal Spine Basilisk).", x = 24.8, y = 17.6, tip = "Elite nearby, well above you: Elder Saltwater Crocolisk (38). Keep an eye out.", targets = { "Ironjaw Basilisk", "Cold Eye Basilisk", "Crystal Spine Basilisk" }, area = { 25.1, 17.7, 24.6, 18.2, 24.7, 17 } }, -- Alliance_STV2.route:16
+        { accept = 97329, title = "Where's the Key?", npc = "Zimmix Sputterspark", x = 23.5, y = 12.8, tip = "On the way you pass objectives of \"Bloodscalp Ears\" (Bloodscalp Ear) - do them as you go.", qlevel = 35 }, -- Alliance_STV2.route:17
+        { complete = { 189, 97329 }, titles = { "Bloodscalp Ears", "Where's the Key?" }, text = "Collect 15 Bloodscalp Ears (Bloodscalp Warrior, Bloodscalp Scout). Collect Primitive Key (Bloodscalp Scout, Bloodscalp Hunter).", x = 24.7, y = 10.9, targets = { "Bloodscalp Mystic", "Bloodscalp Scout", "Bloodscalp Headhunter" }, area = { 24.8, 11, 25.1, 10.6, 24.5, 9.9, 25.1, 9.9, 24.8, 12.6, 25.3, 12.9, 27.5, 11.3, 22.4, 12.8, 21.4, 10.3, 20, 12.1 } }, -- Alliance_STV2.route:18
+        { turnin = 97329, title = "Where's the Key?", npc = "Zimmix Sputterspark", x = 23.5, y = 12.8 }, -- Alliance_STV2.route:19
+        { complete = 578, title = "The Stone of the Tides", text = "Locate the haunted island.", x = 20.8, y = 23.1, items = { 3898 } }, -- Alliance_STV2.route:20
+        { turnin = 578, title = "The Stone of the Tides", npc = "Baron Revilgaz", x = 27.2, y = 76.9 }, -- Alliance_STV2.route:21
+        { accept = 601, title = "Water Elementals", npc = "Baron Revilgaz", x = 27.2, y = 76.9, qlevel = 37, pre = { 578 } }, -- Alliance_STV2.route:22
+        { turnin = 189, title = "Bloodscalp Ears", npc = "Kebok", x = 27, y = 77.1 }, -- Alliance_STV2.route:23
         { turnin = 605, title = "Singing Blue Shards", npc = "Crank Fizzlebub", x = 27.1, y = 77.2 }, -- Alliance_STV2.route:24
-        { turnin = 189, title = "Bloodscalp Ears", npc = "Kebok", x = 27, y = 77.1 }, -- Alliance_STV2.route:25
-        { level = 34, text = "Kill Bloodscalp Shaman and Bloodscalp Axe Thrower here until level 34 (the next quests need it).", x = 29.8, y = 21.6, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_STV2.route:26
-        { accept = 213, title = "Hostile Takeover", npc = "Kebok", x = 27, y = 77.1, qlevel = 36 }, -- Alliance_STV2.route:27
-        { accept = 577, title = "Some Assembly Required", npc = "Drizzlik", x = 28.3, y = 77.6, qlevel = 36, pre = { 575 } }, -- Alliance_STV2.route:28
-        { complete = 577, title = "Some Assembly Required", text = "Collect Snapjaw Crocolisk Skin (Snapjaw Crocolisk).", x = 39.2, y = 30.2, targets = { "Snapjaw Crocolisk" }, area = { 38.6, 29.8, 39.9, 30.7, 40.1, 29.5, 37.9, 32.6, 40.2, 27.2, 39.4, 25, 40.8, 24.7, 40.7, 22.2, 39.7, 21.5, 40.4, 19.4 } }, -- Alliance_STV2.route:29
-        { complete = 213, title = "Hostile Takeover", text = "Collect Tumbled Crystal (Venture Co. Geologist).", x = 44.3, y = 19.9, targets = { "Venture Co. Geologist" }, area = { 44.2, 20.1, 45.2, 20.4, 44.2, 18.6, 45.9, 19.6, 42.5, 19.1, 44, 17.4, 44.8, 22.7, 42.4, 22.2, 47.7, 19, 46.4, 22.8 } }, -- Alliance_STV2.route:30
-        { accept = 195, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, qlevel = 36, pre = { 194 } }, -- Alliance_STV2.route:31
-        { turnin = 5762, title = "Hemet Nesingwary", npc = "Hemet Nesingwary", x = 35.7, y = 10.8 }, -- Alliance_STV2.route:32
-        { complete = 195, title = "Raptor Mastery", text = "Kill Lashtail Raptor.", x = 31.8, y = 23.5, tip = "Elite nearby, well above you: Elder Saltwater Crocolisk (38). Keep an eye out.", targets = { "Lashtail Raptor" }, area = { 32.1, 23.8, 33, 23.9, 30.6, 22.5, 32.5, 21.4, 34, 25.5, 35.6, 26.3, 37.7, 21.5, 38.4, 25.2, 37.8, 19.8, 38.9, 24.6 } }, -- Alliance_STV2.route:33
+        { accept = 577, title = "Some Assembly Required", npc = "Drizzlik", x = 28.3, y = 77.6, qlevel = 36, pre = { 575 } }, -- Alliance_STV2.route:25
+        { complete = 577, title = "Some Assembly Required", text = "Collect 5 Snapjaw Crocolisk Skins (Snapjaw Crocolisk).", x = 39.2, y = 30.2, targets = { "Snapjaw Crocolisk" }, area = { 38.6, 29.8, 39.9, 30.7, 40.1, 29.5, 37.9, 32.6, 40.2, 27.2, 39.4, 25, 40.8, 24.7, 40.7, 22.2, 39.7, 21.5, 40.4, 19.4 } }, -- Alliance_STV2.route:26
+        { complete = 213, title = "Hostile Takeover", text = "Collect 8 Tumbled Crystals (Venture Co. Geologist).", x = 44.3, y = 19.9, targets = { "Venture Co. Geologist" }, area = { 44.2, 20.1, 45.2, 20.4, 44.2, 18.6, 45.9, 19.6, 42.5, 19.1, 44, 17.4, 44.8, 22.7, 42.4, 22.2, 47.7, 19, 46.4, 22.8 } }, -- Alliance_STV2.route:27
+        { accept = 187, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6, qlevel = 35, pre = { 186 } }, -- Alliance_STV2.route:28
+        { turnin = 5762, title = "Hemet Nesingwary", npc = "Hemet Nesingwary", x = 35.7, y = 10.8 }, -- Alliance_STV2.route:29
+        { accept = 195, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, qlevel = 36, pre = { 194 } }, -- Alliance_STV2.route:30
+        { complete = 187, title = "Tiger Mastery", text = "Kill 10 Elder Stranglethorn Tigers.", x = 33.4, y = 18.5, targets = { "Elder Stranglethorn Tiger" }, area = { 33.5, 18.3, 32.4, 18.4, 35, 19.2, 31.5, 20.1, 31.3, 16.6 } }, -- Alliance_STV2.route:31
+        { complete = 195, title = "Raptor Mastery", text = "Kill 10 Lashtail Raptors.", x = 31.8, y = 23.5, tip = "Elite nearby, well above you: Elder Saltwater Crocolisk (38). Keep an eye out.", targets = { "Lashtail Raptor" }, area = { 32.1, 23.8, 33, 23.9, 30.6, 22.5, 32.5, 21.4, 34, 25.5, 35.6, 26.3, 37.7, 21.5, 38.4, 25.2, 37.8, 19.8, 38.9, 24.6 } }, -- Alliance_STV2.route:32
+        { turnin = 187, title = "Tiger Mastery", npc = "Ajeck Rouack", x = 35.6, y = 10.6 }, -- Alliance_STV2.route:33
         { turnin = 195, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8 }, -- Alliance_STV2.route:34
-        { turnin = 213, title = "Hostile Takeover", npc = "Kebok", x = 27, y = 77.1 }, -- Alliance_STV2.route:35
-        { turnin = 577, title = "Some Assembly Required", npc = "Drizzlik", x = 28.3, y = 77.6 }, -- Alliance_STV2.route:36
-        { fly = "Lakeshire", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV2.route:39
-        { note = "Run to Badlands, through Riverglades." }, -- Alliance_STV2.route:40
+        { level = 34, text = "Kill Bloodscalp Shaman and Bloodscalp Axe Thrower here until level 34 (the next quests need it).", x = 29.8, y = 21.6, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_STV2.route:35
+        { turnin = 213, title = "Hostile Takeover", npc = "Kebok", x = 27, y = 77.1 }, -- Alliance_STV2.route:36
+        { turnin = 577, title = "Some Assembly Required", npc = "Drizzlik", x = 28.3, y = 77.6 }, -- Alliance_STV2.route:37
+        { fly = "Lakeshire", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV2.route:40
+        { note = "Run to Badlands, through Riverglades." }, -- Alliance_STV2.route:41
     },
 })

@@ -9,11 +9,11 @@ levels 49 52
 map 1447
 next Alliance 51 Un'Goro Crater (part 2)
 
-sethearth Talrendis Point @12.6,77.4 {npc=Berdun Cliffbrew} || Talk to the innkeeper and choose "Make this inn your home".
 
 accept   88809
 complete 88809 @37.5,55.9
 turnin   88809
+sethearth Talrendis Point @12.6,77.4 {npc=Berdun Cliffbrew} || Talk to the innkeeper and choose "Make this inn your home".
 level 51 @16.7,70.8 | Kill Highborne Lichling here until level 51 (the next quests need it).
 accept   86746
 accept   5534

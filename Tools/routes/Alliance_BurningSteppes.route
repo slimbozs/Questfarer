@@ -13,10 +13,10 @@ accept   3801
 turnin   3801
 accept   4296
 accept   4726
+complete 4296 @54.1,40.8
 complete 4726 @59.3,31.7
 turnin   4726
 accept   4808
-complete 4296 @54.1,40.8
 turnin   4296
 getfp Morgan's Vigil @84.3,68.3 {npc=Borgus Stoutarm}
 accept   3823

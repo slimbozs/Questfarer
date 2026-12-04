@@ -12,19 +12,19 @@ next Alliance 47 Azshara
 accept   4449
 complete 4449 @63.1,60.9
 turnin   4449
-getfp Thorium Point @37.9,30.9 {npc=Lanie Reed}
-accept   3441
 accept   7728
 accept   7729
+getfp Thorium Point @37.9,30.9 {npc=Lanie Reed}
+accept   3441
 complete 3441, 7729 @42.7,35.9
 turnin   3441
 accept   3442
-turnin   7729
 complete 3442, 7728 @47.2,56.2
 turnin   3442
 accept   3443
 complete 3443 @36.0,41.8
 turnin   3443
+turnin   7729
 turnin   7728
 level 47 @41.6,29.3 | Kill Dark Iron Taskmaster and Dark Iron Slaver here until level 47 (the next quests need it).
 accept   7723

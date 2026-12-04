@@ -21,7 +21,7 @@ QF:RegisterGuide({
         { accept = 983, title = "Buzzbox 827", npc = "Wizbang Cranktoggle", x = 37, y = 44.1, qlevel = 10 }, -- NightElf_Darkshore.route:17
         { accept = 954, title = "Bashal'Aran", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 12 }, -- NightElf_Darkshore.route:18
         { accept = 958, title = "Tools of the Highborne", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 12 }, -- NightElf_Darkshore.route:19
-        { complete = { 954, 983 }, titles = { "Bashal'Aran", "Buzzbox 827" }, text = "Find the source of the strange blue aura in the ruins of Bashal'Aran.. Collect Crawler Leg (Pygmy Tide Crawler, Tide Crawler).", x = 36.7, y = 40.3, spots = { { 44.3, 36.4 }, { 36.7, 38.8 } }, area = { 36.9, 40.5, 36.1, 39.8, 35.2, 43, 37.1, 37.1, 35, 44.4, 37.7, 35.8, 35.9, 45.9, 37, 34.3, 37.8, 33.9, 35.4, 47.5 } }, -- NightElf_Darkshore.route:20
+        { complete = 983, title = "Buzzbox 827", text = "Collect 6 Crawler Legs (Pygmy Tide Crawler, Tide Crawler).", x = 36.7, y = 40.3, area = { 36.9, 40.5, 36.1, 39.8, 35.2, 43, 37.1, 37.1, 35, 44.4, 37.7, 35.8, 35.9, 45.9, 37, 34.3, 37.8, 33.9, 35.4, 47.5 } }, -- NightElf_Darkshore.route:20
         { turnin = 983, title = "Buzzbox 827", npc = "Buzzbox 827", x = 36.6, y = 46.3 }, -- NightElf_Darkshore.route:21
         { accept = 1001, title = "Buzzbox 411", npc = "Buzzbox 827", x = 36.6, y = 46.3, qlevel = 12, pre = { 983 } }, -- NightElf_Darkshore.route:22
         { complete = 3524, title = "Washed Ashore", text = "Collect Sea Creature Bones (Beached Sea Creature).", x = 36.4, y = 50.9 }, -- NightElf_Darkshore.route:23
@@ -29,76 +29,77 @@ QF:RegisterGuide({
         { accept = 4681, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, qlevel = 14, pre = { 3524 } }, -- NightElf_Darkshore.route:25
         { complete = 4681, title = "Washed Ashore", text = "Collect Sea Turtle Remains (Skeletal Sea Turtle).", x = 31.8, y = 46.3 }, -- NightElf_Darkshore.route:26
         { turnin = 4681, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:27
-        { accept = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6, qlevel = 17 }, -- NightElf_Darkshore.route:28
-        { accept = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14 }, -- NightElf_Darkshore.route:29
-        { accept = 2118, title = "Plagued Lands", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 14 }, -- NightElf_Darkshore.route:30
-        { accept = 984, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 14 }, -- NightElf_Darkshore.route:31
-        { turnin = 954, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- NightElf_Darkshore.route:32
-        { accept = 955, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 12, pre = { 954 } }, -- NightElf_Darkshore.route:33
-        { complete = 984, title = "How Big a Threat?", text = "Find a corrupt furbolg camp.", x = 50.9, y = 34.7, tip = "On the way you pass objectives of \"Bashal'Aran\", \"Plagued Lands\" (Grell Earring, Rabid Thistle Bear) - do them as you go." }, -- NightElf_Darkshore.route:34
-        { complete = 955, title = "Bashal'Aran", text = "Collect Grell Earring (Vile Sprite, Wild Grell).", x = 46, y = 38, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go.", targets = { "Wild Grell", "Vile Sprite" }, area = { 46.2, 37.9, 44.8, 37.7, 46.7, 36.9, 44.7, 37.2, 47.8, 37.5, 45.8, 40.2 } }, -- NightElf_Darkshore.route:35
-        { turnin = 984, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5 }, -- NightElf_Darkshore.route:36
-        { accept = 985, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 14, pre = { 984 } }, -- NightElf_Darkshore.route:37
-        { accept = 4761, title = "Thundris Windweaver", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 15, pre = { 984 } }, -- NightElf_Darkshore.route:38
-        { turnin = 4761, title = "Thundris Windweaver", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- NightElf_Darkshore.route:39
-        { accept = 4762, title = "The Cliffspring River", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 15, pre = { 4761 } }, -- NightElf_Darkshore.route:40
-        { turnin = 955, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- NightElf_Darkshore.route:41
-        { accept = 956, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 13, pre = { 955 } }, -- NightElf_Darkshore.route:42
-        { complete = { 947, 956 }, titles = { "Cave Mushrooms", "Bashal'Aran" }, text = "Collect Scaber Stalk. Collect Death Cap. Collect Ancient Moonstone Seal (Deth'ryll Satyr).", x = 52.5, y = 36.4, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go.", spots = { { 55.7, 35.1 }, { 46.7, 37.8 } }, targets = { "Deth'ryll Satyr" }, area = { 55, 36.8, 55, 35.6, 55.1, 34.7, 48, 37.1, 47.5, 36.7, 47.3, 37.7 } }, -- NightElf_Darkshore.route:43
-        { complete = 4762, title = "The Cliffspring River", text = "Collect Cliffspring River Sample (Cliffspring River Waterfall).", x = 50.8, y = 25.6, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go.", items = { 12350 } }, -- NightElf_Darkshore.route:44
-        { accept = 4727, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 53.1, y = 18.1, qlevel = 15, pre = { 4681 } }, -- NightElf_Darkshore.route:45
-        { accept = 4725, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 44.2, y = 20.6, qlevel = 15, pre = { 4681 } }, -- NightElf_Darkshore.route:46
-        { accept = 4723, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 41.9, y = 31.5, qlevel = 13, pre = { 4681 } }, -- NightElf_Darkshore.route:47
-        { turnin = 956, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- NightElf_Darkshore.route:48
-        { accept = 957, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 13, pre = { 956 } }, -- NightElf_Darkshore.route:49
-        { turnin = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6 }, -- NightElf_Darkshore.route:50
-        { accept = 948, title = "Onu", npc = "Barithras Moonshade", x = 37.3, y = 43.6, qlevel = 17, pre = { 947 } }, -- NightElf_Darkshore.route:51
-        { accept = 98025, title = "WANTED: Jai'vhanel", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, qlevel = 13 }, -- NightElf_Darkshore.route:52
-        { turnin = 4723, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:53
-        { turnin = 4725, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:54
-        { turnin = 4727, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:55
-        { complete = { 985, 1001 }, titles = { "How Big a Threat?", "Buzzbox 411" }, text = "Kill Blackwood Pathfinder. Kill Blackwood Windtalker. Collect Thresher Eye (Darkshore Thresher, Elder Darkshore Thresher).", x = 37.9, y = 55.3, spots = { { 39.6, 54.4 }, { 33, 58.5 } }, targets = { "Blackwood Pathfinder", "Blackwood Windtalker", "Darkshore Thresher" }, area = { 39.2, 56.4, 39, 53.8, 40.1, 56, 40.2, 54.4, 35.5, 57.5, 39.3, 52.2, 34.6, 53.7, 34.4, 56.5, 34.6, 58.8, 32.4, 57 } }, -- NightElf_Darkshore.route:56
-        { accept = 953, title = "The Fall of Ameth'Aran", npc = "Sentinel Tysha Moonblade", x = 40.3, y = 59.7, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go.", qlevel = 12 }, -- NightElf_Darkshore.route:57
-        { complete = { 953, 957, 958 }, titles = { "The Fall of Ameth'Aran", "Bashal'Aran", "Tools of the Highborne" }, text = "Use Read the Lay of Ameth'Aran. Use Read the Fall of Ameth'Aran. Use Destroy the seal at the ancient flame. Collect Highborne Relic (Cursed Highborne, Writhing Highborne).", x = 42.7, y = 60.4, items = { 5338 }, targets = { "Writhing Highborne", "Wailing Highborne", "Cursed Highborne" }, area = { 42.8, 60.2, 42.4, 60.6, 42.7, 59.6, 42.2, 59.3, 41.9, 62.5, 42.8, 62.8, 42.5, 57.4, 41.9, 57.3 } }, -- NightElf_Darkshore.route:58
-        { turnin = 953, title = "The Fall of Ameth'Aran", npc = "Sentinel Tysha Moonblade", x = 40.3, y = 59.7 }, -- NightElf_Darkshore.route:59
-        { accept = 4722, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 37.1, y = 62.2, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go.", qlevel = 13, pre = { 4681 } }, -- NightElf_Darkshore.route:60
-        { accept = 4728, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 36, y = 70.9, qlevel = 14, pre = { 4681 } }, -- NightElf_Darkshore.route:61
-        { accept = 4730, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 32.7, y = 80.8, qlevel = 16, pre = { 4681 } }, -- NightElf_Darkshore.route:62
-        { accept = 4731, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 31.7, y = 83.7, qlevel = 19, pre = { 4681 } }, -- NightElf_Darkshore.route:63
-        { accept = 4732, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 31.2, y = 85.6, qlevel = 19, pre = { 4681 } }, -- NightElf_Darkshore.route:64
-        { accept = 4733, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 31.3, y = 87.4, qlevel = 19, pre = { 4681 } }, -- NightElf_Darkshore.route:65
-        { turnin = 948, title = "Onu", npc = "Onu", x = 43.5, y = 76.3 }, -- NightElf_Darkshore.route:66
-        { complete = 98025, title = "WANTED: Jai'vhanel", text = "Collect Feather of Jai'vhanel (Jai'vhanel).", x = 44.6, y = 58.4, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go.", targets = { "Jai'vhanel" }, area = { 44.9, 58.6, 45, 58.1, 43.9, 57.5, 45.2, 57.3, 44.4, 60.1 } }, -- NightElf_Darkshore.route:67
-        { complete = 4811, title = "The Red Crystal", text = "Use Mysterious Red Crystal. Locate the large, red crystal on Darkshore's eastern mountain range.", x = 47.3, y = 48.7 }, -- NightElf_Darkshore.route:68
-        { turnin = 98025, title = "WANTED: Jai'vhanel", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- NightElf_Darkshore.route:69
-        { turnin = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- NightElf_Darkshore.route:70
-        { accept = 4812, title = "As Water Cascades", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14, pre = { 4811 } }, -- NightElf_Darkshore.route:71
-        { complete = 4812, title = "As Water Cascades", text = "Collect Moonwell Water Tube (Auberdine Moonwell).", x = 37.8, y = 44, items = { 14338 } }, -- NightElf_Darkshore.route:72
-        { turnin = 4731, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:73
-        { turnin = 4732, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:74
-        { turnin = 4733, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:75
-        { turnin = 4722, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:76
-        { turnin = 4728, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:77
-        { turnin = 4730, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:78
-        { accept = 982, title = "Deep Ocean, Vast Sea", npc = "Gorbold Steelhand", x = 38.1, y = 41.2, qlevel = 17 }, -- NightElf_Darkshore.route:79
-        { accept = 965, title = "The Tower of Althalaxx", npc = "Sentinel Elissa Starbreeze", x = 39, y = 43.5, qlevel = 18 }, -- NightElf_Darkshore.route:80
-        { turnin = 985, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5 }, -- NightElf_Darkshore.route:81
-        { turnin = 4812, title = "As Water Cascades", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7 }, -- NightElf_Darkshore.route:82
-        { accept = 4813, title = "The Fragments Within", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7, qlevel = 14, pre = { 4812 } }, -- NightElf_Darkshore.route:83
-        { turnin = 957, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- NightElf_Darkshore.route:84
-        { complete = { 982, 2118 }, titles = { "Deep Ocean, Vast Sea", "Plagued Lands" }, text = "Collect Silver Dawning's Lockbox. Collect Mist Veil's Lockbox. Kill Rabid Thistle Bear.", x = 43.2, y = 28.4, spots = { { 38.9, 28.1 }, { 49.1, 33.3 } }, items = { 7586 }, targets = { "Rabid Thistle Bear" }, area = { 44.7, 29.4, 45.1, 26.5, 44, 31.1, 43.7, 25.4, 45.5, 31.1, 39.6, 27.5, 47.2, 28.2, 44.7, 33, 46.6, 24.9, 44.4, 23.6 } }, -- NightElf_Darkshore.route:85
-        { turnin = 1001, title = "Buzzbox 411", npc = "Buzzbox 411", x = 42, y = 28.6 }, -- NightElf_Darkshore.route:86
-        { accept = 1002, title = "Buzzbox 323", npc = "Buzzbox 411", x = 42, y = 28.6, qlevel = 14, pre = { 1001 } }, -- NightElf_Darkshore.route:87
-        { turnin = 982, title = "Deep Ocean, Vast Sea", npc = "Gorbold Steelhand", x = 38.1, y = 41.2, tip = "On the way you pass objectives of \"Buzzbox 323\" (Moonstalker Fang) - do them as you go." }, -- NightElf_Darkshore.route:88
-        { turnin = 2118, title = "Plagued Lands", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- NightElf_Darkshore.route:89
-        { turnin = 4813, title = "The Fragments Within", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- NightElf_Darkshore.route:90
-        { turnin = 4762, title = "The Cliffspring River", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- NightElf_Darkshore.route:91
-        { turnin = 958, title = "Tools of the Highborne", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- NightElf_Darkshore.route:92
-        { complete = 1002, title = "Buzzbox 323", text = "Collect Moonstalker Fang (Moonstalker, Moonstalker Runt).", x = 44.5, y = 25.1, targets = { "Moonstalker Runt", "Moonstalker", "Moonstalker Sire" }, area = { 44.6, 24.8, 45.1, 24.8, 43, 26.1, 44.3, 27.7, 45.2, 28, 48.7, 24.3, 48.9, 25.5, 49, 27.8, 50.5, 27, 45.7, 31.7 } }, -- NightElf_Darkshore.route:93
-        { turnin = 1002, title = "Buzzbox 323", npc = "Buzzbox 323", x = 51.3, y = 24.6 }, -- NightElf_Darkshore.route:94
-        { turnin = 965, title = "The Tower of Althalaxx", npc = "Balthule Shadowstrike", x = 55, y = 24.9 }, -- NightElf_Darkshore.route:95
-        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- NightElf_Darkshore.route:98
-        { getfp = "Menethil Harbor", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- NightElf_Darkshore.route:99
-        { note = "Run to Loch Modan." }, -- NightElf_Darkshore.route:100
+        { accept = 98025, title = "WANTED: Jai'vhanel", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, qlevel = 13 }, -- NightElf_Darkshore.route:28
+        { accept = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6, qlevel = 17 }, -- NightElf_Darkshore.route:29
+        { accept = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14 }, -- NightElf_Darkshore.route:30
+        { accept = 2118, title = "Plagued Lands", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 14 }, -- NightElf_Darkshore.route:31
+        { accept = 984, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 14 }, -- NightElf_Darkshore.route:32
+        { complete = 954, title = "Bashal'Aran", text = "Find the source of the strange blue aura in the ruins of Bashal'Aran.", x = 44.3, y = 36.4 }, -- NightElf_Darkshore.route:33
+        { turnin = 954, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- NightElf_Darkshore.route:34
+        { accept = 955, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 12, pre = { 954 } }, -- NightElf_Darkshore.route:35
+        { complete = 984, title = "How Big a Threat?", text = "Find a corrupt furbolg camp.", x = 50.9, y = 34.7, tip = "On the way you pass objectives of \"Bashal'Aran\", \"Plagued Lands\" (Grell Earring, Rabid Thistle Bear) - do them as you go. Careful: Mobs well above your level stand close to this spot: Blackwood Totemic (18). Come in from the quiet side and pull one at a time." }, -- NightElf_Darkshore.route:36
+        { complete = 955, title = "Bashal'Aran", text = "Collect 8 Grell Earrings (Vile Sprite, Wild Grell).", x = 46, y = 38, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go. Careful: The straight way here passes mobs well above your level near 50,35: Blackwood Totemic (18). Go around them.", targets = { "Wild Grell", "Vile Sprite" }, area = { 46.2, 37.9, 44.8, 37.7, 46.7, 36.9, 44.7, 37.2, 47.8, 37.5, 45.8, 40.2 } }, -- NightElf_Darkshore.route:37
+        { turnin = 984, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5 }, -- NightElf_Darkshore.route:38
+        { accept = 985, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 14, pre = { 984 } }, -- NightElf_Darkshore.route:39
+        { accept = 4761, title = "Thundris Windweaver", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 15, pre = { 984 } }, -- NightElf_Darkshore.route:40
+        { turnin = 4761, title = "Thundris Windweaver", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- NightElf_Darkshore.route:41
+        { accept = 4762, title = "The Cliffspring River", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 15, pre = { 4761 } }, -- NightElf_Darkshore.route:42
+        { turnin = 955, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- NightElf_Darkshore.route:43
+        { accept = 956, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 13, pre = { 955 } }, -- NightElf_Darkshore.route:44
+        { complete = { 947, 956 }, titles = { "Cave Mushrooms", "Bashal'Aran" }, text = "Collect 5 Scaber Stalks. Collect Death Cap. Collect Ancient Moonstone Seal (Deth'ryll Satyr).", x = 52.5, y = 36.4, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go.", spots = { { 55.7, 35.1 }, { 46.7, 37.8 } }, targets = { "Deth'ryll Satyr" }, area = { 55, 36.8, 55, 35.6, 55.1, 34.7, 48, 37.1, 47.5, 36.7, 47.3, 37.7 } }, -- NightElf_Darkshore.route:45
+        { complete = 4762, title = "The Cliffspring River", text = "Collect Cliffspring River Sample (Cliffspring River Waterfall).", x = 50.8, y = 25.6, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go. Careful: The straight way here passes mobs well above your level near 52,34: Blackwood Totemic (18). Go around them.", items = { 12350 } }, -- NightElf_Darkshore.route:46
+        { accept = 4727, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 53.1, y = 18.1, qlevel = 15, pre = { 4681 } }, -- NightElf_Darkshore.route:47
+        { accept = 4725, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 44.2, y = 20.6, qlevel = 15, pre = { 4681 } }, -- NightElf_Darkshore.route:48
+        { accept = 4723, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 41.9, y = 31.5, qlevel = 13, pre = { 4681 } }, -- NightElf_Darkshore.route:49
+        { turnin = 956, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- NightElf_Darkshore.route:50
+        { accept = 957, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 13, pre = { 956 } }, -- NightElf_Darkshore.route:51
+        { turnin = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6, tip = "Careful: The straight way here passes mobs well above your level near 40,41: Moonstalker Runt (17). Go around them." }, -- NightElf_Darkshore.route:52
+        { accept = 948, title = "Onu", npc = "Barithras Moonshade", x = 37.3, y = 43.6, qlevel = 17, pre = { 947 } }, -- NightElf_Darkshore.route:53
+        { turnin = 4723, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:54
+        { turnin = 4725, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:55
+        { turnin = 4727, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:56
+        { complete = { 985, 1001 }, titles = { "How Big a Threat?", "Buzzbox 411" }, text = "Kill 8 Blackwood Pathfinders and Blackwood Windtalker. Collect 3 Thresher Eyes (Darkshore Thresher, Elder Darkshore Thresher).", x = 37.9, y = 55.3, spots = { { 39.6, 54.4 }, { 33, 58.5 } }, targets = { "Blackwood Pathfinder", "Blackwood Windtalker", "Darkshore Thresher" }, area = { 39.2, 56.4, 39, 53.8, 40.1, 56, 40.2, 54.4, 35.5, 57.5, 39.3, 52.2, 34.6, 53.7, 34.4, 56.5, 34.6, 58.8, 32.4, 57 } }, -- NightElf_Darkshore.route:57
+        { accept = 953, title = "The Fall of Ameth'Aran", npc = "Sentinel Tysha Moonblade", x = 40.3, y = 59.7, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go.", qlevel = 12 }, -- NightElf_Darkshore.route:58
+        { complete = { 953, 957, 958 }, titles = { "The Fall of Ameth'Aran", "Bashal'Aran", "Tools of the Highborne" }, text = "Read the Lay of Ameth'Aran. Read the Fall of Ameth'Aran. Destroy the seal at the ancient flame. Collect 7 Highborne Relics (Cursed Highborne, Writhing Highborne).", x = 42.7, y = 60.4, items = { 5338 }, targets = { "Writhing Highborne", "Wailing Highborne", "Cursed Highborne" }, area = { 42.8, 60.2, 42.4, 60.6, 42.7, 59.6, 42.2, 59.3, 41.9, 62.5, 42.8, 62.8, 42.5, 57.4, 41.9, 57.3 } }, -- NightElf_Darkshore.route:59
+        { turnin = 953, title = "The Fall of Ameth'Aran", npc = "Sentinel Tysha Moonblade", x = 40.3, y = 59.7 }, -- NightElf_Darkshore.route:60
+        { accept = 4722, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 37.1, y = 62.2, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go.", qlevel = 13, pre = { 4681 } }, -- NightElf_Darkshore.route:61
+        { accept = 4728, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 36, y = 70.9, qlevel = 14, pre = { 4681 } }, -- NightElf_Darkshore.route:62
+        { accept = 4730, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 32.7, y = 80.8, tip = "Careful: Mobs well above your level stand close to this spot: Elder Darkshore Thresher (18). Come in from the quiet side and pull one at a time.", qlevel = 16, pre = { 4681 } }, -- NightElf_Darkshore.route:63
+        { accept = 4731, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 31.7, y = 83.7, tip = "Careful: Mobs well above your level stand close to this spot: Greymist Tidehunter (20). Come in from the quiet side and pull one at a time.", qlevel = 19, pre = { 4681 } }, -- NightElf_Darkshore.route:64
+        { accept = 4732, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 31.2, y = 85.6, tip = "Careful: Mobs well above your level stand close to this spot: Greymist Tidehunter (20). Come in from the quiet side and pull one at a time.", qlevel = 19, pre = { 4681 } }, -- NightElf_Darkshore.route:65
+        { accept = 4733, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 31.3, y = 87.4, tip = "Careful: Mobs well above your level stand close to this spot: Greymist Tidehunter (20). Come in from the quiet side and pull one at a time.", qlevel = 19, pre = { 4681 } }, -- NightElf_Darkshore.route:66
+        { turnin = 948, title = "Onu", npc = "Onu", x = 43.5, y = 76.3, tip = "Careful: The straight way here passes mobs well above your level near 35,84: Cracked Golem (19). Go around them." }, -- NightElf_Darkshore.route:67
+        { complete = 98025, title = "WANTED: Jai'vhanel", text = "Collect Feather of Jai'vhanel (Jai'vhanel).", x = 44.6, y = 58.4, tip = "On the way you pass objectives of \"Plagued Lands\" (Rabid Thistle Bear) - do them as you go.", targets = { "Jai'vhanel" }, area = { 44.9, 58.6, 45, 58.1, 43.9, 57.5, 45.2, 57.3, 44.4, 60.1 } }, -- NightElf_Darkshore.route:68
+        { complete = 4811, title = "The Red Crystal", text = "Use Mysterious Red Crystal. Locate the large, red crystal on Darkshore's eastern mountain range.", x = 47.3, y = 48.7 }, -- NightElf_Darkshore.route:69
+        { turnin = 98025, title = "WANTED: Jai'vhanel", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- NightElf_Darkshore.route:70
+        { turnin = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- NightElf_Darkshore.route:71
+        { accept = 4812, title = "As Water Cascades", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14, pre = { 4811 } }, -- NightElf_Darkshore.route:72
+        { complete = 4812, title = "As Water Cascades", text = "Collect Moonwell Water Tube (Auberdine Moonwell).", x = 37.8, y = 44, items = { 14338 } }, -- NightElf_Darkshore.route:73
+        { turnin = 4731, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:74
+        { turnin = 4732, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:75
+        { turnin = 4733, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:76
+        { turnin = 4722, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:77
+        { turnin = 4728, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:78
+        { turnin = 4730, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- NightElf_Darkshore.route:79
+        { accept = 982, title = "Deep Ocean, Vast Sea", npc = "Gorbold Steelhand", x = 38.1, y = 41.2, qlevel = 17 }, -- NightElf_Darkshore.route:80
+        { accept = 965, title = "The Tower of Althalaxx", npc = "Sentinel Elissa Starbreeze", x = 39, y = 43.5, qlevel = 18 }, -- NightElf_Darkshore.route:81
+        { turnin = 985, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5 }, -- NightElf_Darkshore.route:82
+        { turnin = 4812, title = "As Water Cascades", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7 }, -- NightElf_Darkshore.route:83
+        { accept = 4813, title = "The Fragments Within", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7, qlevel = 14, pre = { 4812 } }, -- NightElf_Darkshore.route:84
+        { turnin = 957, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- NightElf_Darkshore.route:85
+        { complete = { 982, 2118 }, titles = { "Deep Ocean, Vast Sea", "Plagued Lands" }, text = "Collect Silver Dawning's Lockbox. Collect Mist Veil's Lockbox. Capture a living Rabid Thistle Bear and bring it back to Tharnariun.", x = 43.2, y = 28.4, spots = { { 38.9, 28.1 }, { 49.1, 33.3 } }, items = { 7586 }, targets = { "Rabid Thistle Bear" }, area = { 44.7, 29.4, 45.1, 26.5, 44, 31.1, 43.7, 25.4, 45.5, 31.1, 39.6, 27.5, 47.2, 28.2, 44.7, 33, 46.6, 24.9, 44.4, 23.6 } }, -- NightElf_Darkshore.route:86
+        { turnin = 1001, title = "Buzzbox 411", npc = "Buzzbox 411", x = 42, y = 28.6 }, -- NightElf_Darkshore.route:87
+        { accept = 1002, title = "Buzzbox 323", npc = "Buzzbox 411", x = 42, y = 28.6, qlevel = 14, pre = { 1001 } }, -- NightElf_Darkshore.route:88
+        { complete = 1002, title = "Buzzbox 323", text = "Collect 6 Moonstalker Fangs (Moonstalker, Moonstalker Runt).", x = 44.5, y = 25.1, targets = { "Moonstalker Runt", "Moonstalker", "Moonstalker Sire" }, area = { 44.6, 24.8, 45.1, 24.8, 43, 26.1, 44.3, 27.7, 45.2, 28, 48.7, 24.3, 48.9, 25.5, 49, 27.8, 50.5, 27, 45.7, 31.7 } }, -- NightElf_Darkshore.route:89
+        { turnin = 1002, title = "Buzzbox 323", npc = "Buzzbox 323", x = 51.3, y = 24.6 }, -- NightElf_Darkshore.route:90
+        { turnin = 965, title = "The Tower of Althalaxx", npc = "Balthule Shadowstrike", x = 55, y = 24.9, tip = "Careful: Mobs well above your level stand close to this spot: Dark Strand Voidcaller (29). Come in from the quiet side and pull one at a time." }, -- NightElf_Darkshore.route:91
+        { turnin = 2118, title = "Plagued Lands", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- NightElf_Darkshore.route:92
+        { turnin = 4813, title = "The Fragments Within", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- NightElf_Darkshore.route:93
+        { turnin = 982, title = "Deep Ocean, Vast Sea", npc = "Gorbold Steelhand", x = 38.1, y = 41.2 }, -- NightElf_Darkshore.route:94
+        { turnin = 4762, title = "The Cliffspring River", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- NightElf_Darkshore.route:95
+        { turnin = 958, title = "Tools of the Highborne", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- NightElf_Darkshore.route:96
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- NightElf_Darkshore.route:99
+        { getfp = "Menethil Harbor", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- NightElf_Darkshore.route:100
+        { note = "Run to Loch Modan." }, -- NightElf_Darkshore.route:101
     },
 })

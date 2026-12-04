@@ -10,23 +10,23 @@ map 1441
 next Alliance 33-34 Stranglethorn Vale (part 2)
 
 accept   1176
+accept   1175
+complete 1175 @78.2,88.4
 accept   1105
 accept   1104
 accept   1110
 accept   5762 {via=crosszone}
 accept   1111 {via=crosszone}
-complete 1104, 1176 @83.3,66.8
-turnin   1176
-turnin   1104
 complete 1105, 1110 @73.2,59.5
+complete 1104, 1176 @83.3,66.8
+turnin   1175
+turnin   1176
+accept   1178 {via=crosszone}
+turnin   1104
 turnin   1110
 turnin   1105
-level 33 @77.3,71.4 | Kill Scorpid Reaver and Saltstone Crystalhide here until level 33 (the next quests need it).
-accept   1175
-accept   1178 {via=crosszone}
 accept   1106 {via=crosszone}
-complete 1175 @78.2,88.4
-turnin   1175
+level 33 @77.3,71.4 | Kill Scorpid Reaver and Saltstone Crystalhide here until level 33 (the next quests need it).
 
 # On to Stranglethorn Vale (the best zone from here)
 hearth Booty Bay

@@ -9,37 +9,37 @@ levels 27 30
 map 1437
 next Alliance 29 Duskwood (part 2)
 
-sethearth Menethil Harbor @10.7,61.0 {npc=Innkeeper Helbrek} || Talk to the innkeeper and choose "Make this inn your home".
 
 accept   471
+sethearth Menethil Harbor @10.7,61.0 {npc=Innkeeper Helbrek} || Talk to the innkeeper and choose "Make this inn your home".
 complete 471 @17.6,59.9
 turnin   471
 accept   98072
+accept   472
 accept   295 {cp=34.4,41.4/37.2,43.0}
 complete 295 @33.9,48.5
 turnin   295 {cp=34.4,41.4/37.2,43.0}
 accept   296 {cp=34.4,41.4/37.2,43.0}
-complete 296 @33.3,51.5
-turnin   296 {cp=34.4,41.4/37.2,43.0}
 accept   98245
 accept   275
 complete 98072 @62.0,33.1
 complete 98245 @68.3,31.0
-accept   631
-accept   87318
-turnin   87318
-turnin   631
-accept   632
-turnin   632
-turnin   98245
 accept   98223
 complete 275 @26.6,37.3
-turnin   98223
 turnin   98072
 accept   98240
+turnin   98223
+complete 296 @33.3,51.5
+turnin   296 {cp=34.4,41.4/37.2,43.0}
+turnin   98245
 turnin   98240
 turnin   275
-accept   472
+accept   631
+accept   87318
+turnin   631
+accept   632
+turnin   87318
+turnin   632
 turnin   472
 
 # On to Duskwood (the best zone from here)

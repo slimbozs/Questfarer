@@ -25,7 +25,8 @@ accept   958
 accept   982
 accept   2118
 accept   984
-complete 954, 983 @38.4,34.7
+complete 983 @38.4,34.7
+complete 954 @44.3,36.4
 turnin   954
 accept   955
 complete 955, 2118 @46.6,36.5
@@ -53,7 +54,6 @@ complete 1138, 1002 @50.5,22.5
 turnin   1002
 accept   1003
 complete 4762, 2138 @48.0,29.8
-turnin   982
 turnin   4762
 accept   4763
 
@@ -134,20 +134,21 @@ turnin   2098
 accept   2078
 complete 2078
 turnin   2078
+level 20 @57.9,19.3 | Kill Stormscale Myrmidon and Stormscale Sorceress here until level 20 (the next quests need it).
+complete 98013 @59.4,21.6
 complete 87760 @49.5,13.1
 turnin   986
 accept   993
 turnin   87760
+turnin   98013
 turnin   951
 turnin   993
 accept   995
 complete 995
-level 20 @44.5,84.8 | Kill Blackwood Ursa and Blackwood Shaman here until level 20 (the next quests need it).
 complete 731 @35.7,84.0
 turnin   731
+turnin   982
 turnin   995
-complete 98013 @59.4,21.6
-turnin   98013
 
 # On to Redridge Mountains (the best zone from here)
 hearth Auberdine

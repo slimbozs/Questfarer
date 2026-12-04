@@ -32,16 +32,16 @@ QF:RegisterGuide({
         { accept = 98574, title = "Hallowed Memorandum", npc = "Sten Stoutarm", x = 29.9, y = 71.2, class = "PRIEST", race = "Gnome", qlevel = 1, pre = { 179 } }, -- Dwarf_Coldridge.route:20
         { accept = 170, title = "A New Threat", npc = "Balir Frosthammer", x = 29.7, y = 71.2, qlevel = 2, pre = { 179 } }, -- Dwarf_Coldridge.route:21
         { train = "Coldridge" }, -- Dwarf_Coldridge.route:22
-        { complete = 170, title = "A New Threat", text = "Kill Rockjaw Trogg. Kill Burly Rockjaw Trogg.", x = 30.6, y = 75.9, targets = { "Rockjaw Trogg", "Burly Rockjaw Trogg" }, area = { 30.7, 75.7, 30.5, 74.9, 29.6, 76.3, 30.4, 77.6, 29.8, 77.7, 32.8, 75.2, 27.4, 73.4, 27.2, 72.1, 24.8, 74.2, 24.1, 77.3 } }, -- Dwarf_Coldridge.route:23
+        { complete = 170, title = "A New Threat", text = "Kill 6 Rockjaw Troggs and 6 Burly Rockjaw Troggs.", x = 30.6, y = 75.9, targets = { "Rockjaw Trogg", "Burly Rockjaw Trogg" }, area = { 30.7, 75.7, 30.5, 74.9, 29.6, 76.3, 30.4, 77.6, 29.8, 77.7, 32.8, 75.2, 27.4, 73.4, 27.2, 72.1, 24.8, 74.2, 24.1, 77.3 } }, -- Dwarf_Coldridge.route:23
         { accept = 183, title = "The Boar Hunter", npc = "Talin Keeneye", x = 22.6, y = 71.4, qlevel = 3 }, -- Dwarf_Coldridge.route:24
         { turnin = 233, title = "Coldridge Valley Mail Delivery", npc = "Talin Keeneye", x = 22.6, y = 71.4 }, -- Dwarf_Coldridge.route:25
         { accept = 234, title = "Coldridge Valley Mail Delivery", npc = "Talin Keeneye", x = 22.6, y = 71.4, qlevel = 4, pre = { 233 } }, -- Dwarf_Coldridge.route:26
-        { complete = 183, title = "The Boar Hunter", text = "Kill Small Crag Boar.", x = 21.7, y = 71.1, targets = { "Small Crag Boar" }, area = { 21.9, 71.3, 22.6, 70.2, 22.2, 69.5, 22.7, 69.6, 19.9, 72.3, 20.7, 73.3, 24, 72.5, 19.9, 73.4, 25.4, 70.2, 20.8, 75.3 } }, -- Dwarf_Coldridge.route:27
+        { complete = 183, title = "The Boar Hunter", text = "Kill 12 Small Crag Boars.", x = 21.7, y = 71.1, targets = { "Small Crag Boar" }, area = { 21.9, 71.3, 22.6, 70.2, 22.2, 69.5, 22.7, 69.6, 19.9, 72.3, 20.7, 73.3, 24, 72.5, 19.9, 73.4, 25.4, 70.2, 20.8, 75.3 } }, -- Dwarf_Coldridge.route:27
         { turnin = 183, title = "The Boar Hunter", npc = "Talin Keeneye", x = 22.6, y = 71.4 }, -- Dwarf_Coldridge.route:28
         { accept = 182, title = "The Troll Cave", npc = "Grelin Whitebeard", x = 25.1, y = 75.7, qlevel = 4 }, -- Dwarf_Coldridge.route:29
         { turnin = 234, title = "Coldridge Valley Mail Delivery", npc = "Grelin Whitebeard", x = 25.1, y = 75.7 }, -- Dwarf_Coldridge.route:30
         { accept = 3364, title = "Scalding Mornbrew Delivery", npc = "Nori Pridedrift", x = 25, y = 76, qlevel = 5 }, -- Dwarf_Coldridge.route:31
-        { complete = 182, title = "The Troll Cave", text = "Kill Frostmane Troll Whelp.", x = 28.4, y = 80.2, targets = { "Frostmane Troll Whelp" }, area = { 28.1, 80.2, 28.5, 79.6, 27.1, 80.5, 26.8, 79.9, 30.1, 79.8, 30.5, 80.7, 28.7, 83, 23.8, 80.3, 23.3, 80, 22.3, 79.3 } }, -- Dwarf_Coldridge.route:32
+        { complete = 182, title = "The Troll Cave", text = "Kill 14 Frostmane Troll Whelps.", x = 28.4, y = 80.2, targets = { "Frostmane Troll Whelp" }, area = { 28.1, 80.2, 28.5, 79.6, 27.1, 80.5, 26.8, 79.9, 30.1, 79.8, 30.5, 80.7, 28.7, 83, 23.8, 80.3, 23.3, 80, 22.3, 79.3 } }, -- Dwarf_Coldridge.route:32
         { turnin = 182, title = "The Troll Cave", npc = "Grelin Whitebeard", x = 25.1, y = 75.7 }, -- Dwarf_Coldridge.route:33
         { accept = 218, title = "The Stolen Journal", npc = "Grelin Whitebeard", x = 25.1, y = 75.7, qlevel = 5, pre = { 182 } }, -- Dwarf_Coldridge.route:34
         { complete = 218, title = "The Stolen Journal", text = "Collect Grelin Whitebeard's Journal (Grik'nir the Cold).", x = 30.5, y = 80.2, targets = { "Grik'nir the Cold" } }, -- Dwarf_Coldridge.route:35
@@ -70,10 +70,10 @@ QF:RegisterGuide({
         { complete = 97277, title = "Grund and Gozwin", text = "Kill Snow Leopard Prowler. Collect Gozwin's Mechanic's Log.", x = 27.3, y = 62.9, targets = { "Snow Leopard Prowler" } }, -- Dwarf_Coldridge.route:50
         { turnin = 3361, title = "A Refugee's Quandary", npc = "Felix Whindlebolt", x = 28.6, y = 67.6 }, -- Dwarf_Coldridge.route:51
         { turnin = 97277, title = "Grund and Gozwin", npc = "Grund Drokda", x = 28.7, y = 67.5 }, -- Dwarf_Coldridge.route:52
-        { accept = 2160, title = "Supplies to Tannok", npc = "Hands Springsprocket", x = 33.9, y = 72.2, qlevel = 5 }, -- Dwarf_Coldridge.route:53
-        { turnin = 282, title = "Senir's Observations", npc = "Mountaineer Thalos", x = 33.5, y = 71.8 }, -- Dwarf_Coldridge.route:54
-        { accept = 96628, title = "The Adventurer", npc = "Mountaineer Thalos", x = 33.5, y = 71.8, qlevel = 6, pre = { 282 } }, -- Dwarf_Coldridge.route:55
-        { accept = 420, title = "Senir's Observations", npc = "Mountaineer Thalos", x = 33.5, y = 71.8, qlevel = 5, pre = { 282 } }, -- Dwarf_Coldridge.route:56
+        { turnin = 282, title = "Senir's Observations", npc = "Mountaineer Thalos", x = 33.5, y = 71.8 }, -- Dwarf_Coldridge.route:53
+        { accept = 96628, title = "The Adventurer", npc = "Mountaineer Thalos", x = 33.5, y = 71.8, qlevel = 6, pre = { 282 } }, -- Dwarf_Coldridge.route:54
+        { accept = 420, title = "Senir's Observations", npc = "Mountaineer Thalos", x = 33.5, y = 71.8, qlevel = 5, pre = { 282 } }, -- Dwarf_Coldridge.route:55
+        { accept = 2160, title = "Supplies to Tannok", npc = "Hands Springsprocket", x = 33.9, y = 72.2, qlevel = 5 }, -- Dwarf_Coldridge.route:56
         { accept = 5541, title = "Ammo for Rumbleshot", npc = "Loslor Rudge", x = 50.1, y = 49.4, qlevel = 6 }, -- Dwarf_Coldridge.route:57
         { accept = 99159, title = "Finding Warmth", npc = "Father Gavin", x = 57.7, y = 44.9, qlevel = 8 }, -- Dwarf_Coldridge.route:58
         { complete = 99159, title = "Finding Warmth", text = "Collect Mostly Dry Firewood (Fallen Log).", x = 57, y = 54, area = { 57, 53.5, 58.3, 54.4, 56.4, 55.4, 56, 52.2, 58.2, 52, 58.3, 56.2, 60.1, 53, 58.4, 58.6, 57.6, 48.6, 55.9, 48.6 } }, -- Dwarf_Coldridge.route:59

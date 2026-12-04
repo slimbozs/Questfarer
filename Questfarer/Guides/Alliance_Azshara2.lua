@@ -14,14 +14,14 @@ QF:RegisterGuide({
     map = 1447,
     next = "Alliance 51 Un'Goro Crater (part 2)",
     steps = {
-        { sethearth = "Talrendis Point", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Azshara2.route:12
-        { accept = 88809, title = "Preserving Eldarath", npc = "Commander Truesong", x = 11.8, y = 78.4, qlevel = 52, pre = { 88807 } }, -- Alliance_Azshara2.route:14
-        { complete = 88809, title = "Preserving Eldarath", text = "Collect Eldarath Relic (Spitelash Serpent Guard, Spitelash Siren). Collect Lord Sarthiss' Head (Lord Sarthiss).", x = 37.5, y = 55.9, targets = { "Spitelash Siren", "Spitelash Myrmidon", "Spitelash Serpent Guard" }, area = { 37.6, 56, 37, 56, 38.2, 54.8, 37.2, 54.4, 36.8, 57.6, 39, 57.8, 35, 56.2, 40.2, 56, 38.9, 52.3, 40.9, 54 } }, -- Alliance_Azshara2.route:15
-        { turnin = 88809, title = "Preserving Eldarath", npc = "Commander Truesong", x = 11.8, y = 78.4 }, -- Alliance_Azshara2.route:16
+        { accept = 88809, title = "Preserving Eldarath", npc = "Commander Truesong", x = 11.8, y = 78.4, qlevel = 52, pre = { 88807 } }, -- Alliance_Azshara2.route:13
+        { complete = 88809, title = "Preserving Eldarath", text = "Collect 12 Eldarath Relics (Spitelash Serpent Guard, Spitelash Siren). Collect Lord Sarthiss' Head (Lord Sarthiss).", x = 37.5, y = 55.9, targets = { "Spitelash Siren", "Spitelash Myrmidon", "Spitelash Serpent Guard" }, area = { 37.6, 56, 37, 56, 38.2, 54.8, 37.2, 54.4, 36.8, 57.6, 39, 57.8, 35, 56.2, 40.2, 56, 38.9, 52.3, 40.9, 54 } }, -- Alliance_Azshara2.route:14
+        { turnin = 88809, title = "Preserving Eldarath", npc = "Commander Truesong", x = 11.8, y = 78.4 }, -- Alliance_Azshara2.route:15
+        { sethearth = "Talrendis Point", npc = "Berdun Cliffbrew", x = 12.6, y = 77.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Azshara2.route:16
         { level = 51, text = "Kill Highborne Lichling here until level 51 (the next quests need it).", x = 16.7, y = 70.8, tip = "Rather not grind? A dungeon run with a group, like Zul'Farrak or Maraudon, gets you there too." }, -- Alliance_Azshara2.route:17
         { accept = 86746, title = "The Legashi Threat", npc = "Ekkal", x = 42, y = 38.9, qlevel = 53 }, -- Alliance_Azshara2.route:18
         { accept = 5534, title = "Kim'jael's \"Missing\" Equipment", npc = "Kim'jael", x = 53.5, y = 21.8, qlevel = 53, pre = { 3601 } }, -- Alliance_Azshara2.route:19
-        { complete = 86746, title = "The Legashi Threat", text = "Kill Legashi Satyr. Kill Legashi Rogue. Kill Legashi Hellcaller.", x = 51.6, y = 18.8, targets = { "Legashi Satyr", "Legashi Rogue", "Legashi Hellcaller" }, area = { 52.1, 18.7, 51.3, 17.5, 52.1, 20.4, 60, 24.3, 60.7, 25, 62.6, 23.4, 62.8, 25.5, 65.2, 17.4 } }, -- Alliance_Azshara2.route:20
+        { complete = 86746, title = "The Legashi Threat", text = "Kill 5 Legashi Satyr, 5 Legashi Rogues and 5 Legashi Hellcallers.", x = 51.6, y = 18.8, targets = { "Legashi Satyr", "Legashi Rogue", "Legashi Hellcaller" }, area = { 52.1, 18.7, 51.3, 17.5, 52.1, 20.4, 60, 24.3, 60.7, 25, 62.6, 23.4, 62.8, 25.5, 65.2, 17.4 } }, -- Alliance_Azshara2.route:20
         { turnin = 86746, title = "The Legashi Threat", npc = "Ekkal", x = 42, y = 38.9 }, -- Alliance_Azshara2.route:21
         { complete = 5534, title = "Kim'jael's \"Missing\" Equipment", text = "Collect Some Rune (Spitelash Siren, Spitelash Myrmidon).", x = 46.6, y = 49.2, targets = { "Spitelash Siren", "Spitelash Myrmidon", "Spitelash Battlemaster" }, area = { 46.2, 48.8, 47.5, 49, 47.1, 50, 48.1, 50, 44.8, 49, 45.5, 47.5, 47.7, 47.2, 44.9, 50.9, 47.5, 52.9, 43.4, 46.9 } }, -- Alliance_Azshara2.route:22
         { turnin = 5534, title = "Kim'jael's \"Missing\" Equipment", npc = "Kim'jael", x = 53.5, y = 21.8 }, -- Alliance_Azshara2.route:23

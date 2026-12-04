@@ -14,52 +14,56 @@ QF:RegisterGuide({
     map = 1434,
     next = "Alliance 46-47 Searing Gorge",
     steps = {
-        { sethearth = "Booty Bay", npc = "Innkeeper Skindle", x = 27, y = 77.3, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_STV4.route:12
-        { accept = 617, title = "Akiris by the Bundle", npc = "Privateer Bloads", x = 26.8, y = 76.4, qlevel = 43 }, -- Alliance_STV4.route:14
-        { accept = 604, title = "The Bloodsail Buccaneers", npc = "Fleet Master Seahorn", x = 27.2, y = 77, qlevel = 43, pre = { 599 } }, -- Alliance_STV4.route:15
-        { accept = 621, title = "Zanzil's Secret", npc = "Crank Fizzlebub", x = 27.1, y = 77.2, qlevel = 44 }, -- Alliance_STV4.route:16
-        { accept = 348, title = "Stranglethorn Fever", npc = "Fin Fizracket", x = 27.6, y = 76.7, qlevel = 45 }, -- Alliance_STV4.route:17
-        { accept = 609, title = "Voodoo Dues", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 44, pre = { 607 } }, -- Alliance_STV4.route:18
-        { accept = 628, title = "Excelsior", npc = "Drizzlik", x = 28.3, y = 77.6, qlevel = 38, pre = { 577 }, optional = { 628 }, elite = true }, -- Alliance_STV4.route:19
-        { complete = 604, title = "The Bloodsail Buccaneers", text = "Kill Bloodsail Swashbuckler. Collect Bloodsail Charts. Collect Bloodsail Orders.", x = 27.5, y = 82.7, targets = { "Bloodsail Swashbuckler" }, area = { 27.2, 82.7, 27.7, 83.1, 28.2, 82.4, 31, 81.1, 30.1, 87.5, 31.9, 79.5, 33.9, 86.2, 33, 77.2 } }, -- Alliance_STV4.route:20
-        { turnin = 604, title = "The Bloodsail Buccaneers", npc = "Fleet Master Seahorn", x = 27.2, y = 77 }, -- Alliance_STV4.route:21
-        { complete = 617, title = "Akiris by the Bundle", text = "Collect Akiris Reed (Naga Explorer, Brinescale Skirmisher).", x = 26.3, y = 62.3, targets = { "Brinescale Skirmisher", "Naga Explorer" }, area = { 26.2, 62.4, 25.7, 63.2, 27.8, 62.3, 24.7, 63, 24.7, 61.5, 28, 63.1, 26.4, 60, 24.9, 59.5 } }, -- Alliance_STV4.route:22
-        { accept = 7810, title = "Arena Master", text = "Loot the Arena Master (Arena Treasure Chest) and use it to start the quest", x = 30.5, y = 47.9, qlevel = 55, items = { 18706 } }, -- Alliance_STV4.route:23
-        { turnin = 7810, title = "Arena Master", npc = "Short John Mithril", x = 29.6, y = 47.4 }, -- Alliance_STV4.route:24
-        { complete = { 621, 609 }, titles = { "Zanzil's Secret", "Voodoo Dues" }, text = "Collect Zanzil's Mixture (Zanzil Zombie, Zanzil Hunter). Collect Maury's Clubbed Foot (Maury \"Club Foot\" Wilkins). Collect Jon-Jon's Golden Spyglass (Jon-Jon the Crow). Collect Chucky's Huge Ring (Chucky \"Ten Thumbs\").", x = 34.8, y = 51.4, spots = { { 39.7, 58.2 }, { 35.1, 51.6 } }, targets = { "Zanzil Naga", "Zanzil Zombie", "Zanzil Witch Doctor" }, area = { 34.8, 51.4, 35.1, 51.1, 38.7, 56.6, 38.9, 57.6, 40.1, 58, 41.3, 57 } }, -- Alliance_STV4.route:25
-        { complete = 348, title = "Stranglethorn Fever", text = "Collect Heart of Mokk (Mokk the Savage).", x = 35, y = 60.9, targets = { "Mokk the Savage" } }, -- Alliance_STV4.route:26
+        { accept = 609, title = "Voodoo Dues", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 44, pre = { 607 } }, -- Alliance_STV4.route:12
+        { accept = 348, title = "Stranglethorn Fever", npc = "Fin Fizracket", x = 27.6, y = 76.7, qlevel = 45 }, -- Alliance_STV4.route:13
+        { accept = 621, title = "Zanzil's Secret", npc = "Crank Fizzlebub", x = 27.1, y = 77.2, qlevel = 44 }, -- Alliance_STV4.route:14
+        { sethearth = "Booty Bay", npc = "Innkeeper Skindle", x = 27, y = 77.3, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_STV4.route:15
+        { accept = 604, title = "The Bloodsail Buccaneers", npc = "Fleet Master Seahorn", x = 27.2, y = 77, qlevel = 43, pre = { 599 } }, -- Alliance_STV4.route:16
+        { accept = 600, title = "Venture Company Mining", npc = "Crank Fizzlebub", x = 27.1, y = 77.2, qlevel = 41, pre = { 605 } }, -- Alliance_STV4.route:17
+        { accept = 617, title = "Akiris by the Bundle", npc = "Privateer Bloads", x = 26.8, y = 76.4, qlevel = 43 }, -- Alliance_STV4.route:19
+        { complete = 617, title = "Akiris by the Bundle", text = "Collect Akiris Reed (Naga Explorer, Brinescale Skirmisher).", x = 26.3, y = 62.3, targets = { "Brinescale Skirmisher", "Naga Explorer" }, area = { 26.2, 62.4, 25.7, 63.2, 27.8, 62.3, 24.7, 63, 24.7, 61.5, 28, 63.1, 26.4, 60, 24.9, 59.5 } }, -- Alliance_STV4.route:20
+        { complete = { 621, 609 }, titles = { "Zanzil's Secret", "Voodoo Dues" }, text = "Collect Zanzil's Mixture (Zanzil Zombie, Zanzil Hunter). Collect Maury's Clubbed Foot (Maury \"Club Foot\" Wilkins). Collect Jon-Jon's Golden Spyglass (Jon-Jon the Crow). Collect Chucky's Huge Ring (Chucky \"Ten Thumbs\").", x = 34.8, y = 51.4, spots = { { 39.7, 58.2 }, { 35.1, 51.6 } }, targets = { "Zanzil Naga", "Zanzil Zombie", "Zanzil Witch Doctor" }, area = { 34.8, 51.4, 35.1, 51.1, 38.7, 56.6, 38.9, 57.6, 40.1, 58, 41.3, 57 } }, -- Alliance_STV4.route:21
+        { complete = 348, title = "Stranglethorn Fever", text = "Collect Heart of Mokk (Mokk the Savage).", x = 35, y = 60.9, targets = { "Mokk the Savage" } }, -- Alliance_STV4.route:22
+        { complete = 604, title = "The Bloodsail Buccaneers", text = "Kill 10 Bloodsail Swashbucklers. Collect Bloodsail Charts. Collect Bloodsail Orders.", x = 27.5, y = 82.7, targets = { "Bloodsail Swashbuckler" }, area = { 27.2, 82.7, 27.7, 83.1, 28.2, 82.4, 31, 81.1, 30.1, 87.5, 31.9, 79.5, 33.9, 86.2, 33, 77.2 } }, -- Alliance_STV4.route:23
+        { accept = 628, title = "Excelsior", npc = "Drizzlik", x = 28.3, y = 77.6, qlevel = 38, pre = { 577 }, optional = { 628 }, elite = true }, -- Alliance_STV4.route:24
+        { turnin = 609, title = "Voodoo Dues", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1 }, -- Alliance_STV4.route:25
+        { accept = 613, title = "Cracking Maury's Foot", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 44, pre = { 609 }, optional = { 613 }, elite = true }, -- Alliance_STV4.route:26
         { turnin = 348, title = "Stranglethorn Fever", npc = "Fin Fizracket", x = 27.6, y = 76.7 }, -- Alliance_STV4.route:27
-        { turnin = 609, title = "Voodoo Dues", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1 }, -- Alliance_STV4.route:28
-        { turnin = 621, title = "Zanzil's Secret", npc = "Crank Fizzlebub", x = 27.1, y = 77.2 }, -- Alliance_STV4.route:29
+        { turnin = 621, title = "Zanzil's Secret", npc = "Crank Fizzlebub", x = 27.1, y = 77.2 }, -- Alliance_STV4.route:28
+        { turnin = 604, title = "The Bloodsail Buccaneers", npc = "Fleet Master Seahorn", x = 27.2, y = 77 }, -- Alliance_STV4.route:29
         { turnin = 617, title = "Akiris by the Bundle", npc = "Privateer Bloads", x = 26.8, y = 76.4 }, -- Alliance_STV4.route:30
-        { accept = 613, title = "Cracking Maury's Foot", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 44, pre = { 609 }, optional = { 613 }, elite = true }, -- Alliance_STV4.route:31
-        { complete = 628, title = "Excelsior", text = "Collect Elder Crocolisk Skin (Elder Saltwater Crocolisk).", x = 33.4, y = 32.5, optional = { 628 }, elite = true, targets = { "Elder Saltwater Crocolisk" }, area = { 33.4, 32.5, 29.8, 25.5, 29.3, 22.3 } }, -- Alliance_STV4.route:32
-        { accept = 193, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, qlevel = 40, pre = { 192 }, optional = { 193 }, elite = true }, -- Alliance_STV4.route:33
-        { accept = 202, title = "Colonel Kurzen", npc = "Lieutenant Doren", x = 38, y = 3, qlevel = 40, pre = { 574 }, optional = { 202 }, elite = true }, -- Alliance_STV4.route:34
-        { complete = 202, title = "Colonel Kurzen", text = "Kill Kurzen Elite. Kill Kurzen Subchief. Collect Kurzen's Head (Colonel Kurzen).", x = 48.8, y = 6.2, optional = { 202 }, elite = true, targets = { "Kurzen Elite", "Kurzen Subchief", "Colonel Kurzen" }, area = { 49, 5.9, 49.3, 7.5, 47.4, 6.6, 48.8, 4.5 } }, -- Alliance_STV4.route:35
-        { turnin = 202, title = "Colonel Kurzen", npc = "Lieutenant Doren", x = 38, y = 3, optional = { 202 } }, -- Alliance_STV4.route:36
-        { complete = 193, title = "Panther Mastery", text = "Collect Fang of Bhag'thera (Bhag'thera).", x = 49.5, y = 23.6, optional = { 193 }, elite = true, targets = { "Bhag'thera" }, area = { 49.6, 23.4, 50.6, 23.6, 49, 20.6, 48.8, 19.4, 47.6, 28.2, 47.2, 28.4 } }, -- Alliance_STV4.route:37
-        { complete = 613, title = "Cracking Maury's Foot", text = "Collect Maury's Key (Mosh'Ogg Mauler, Mosh'Ogg Shaman).", x = 50.7, y = 28.5, optional = { 613 }, elite = true, targets = { "Mosh'Ogg Warmonger", "Mosh'Ogg Shaman", "Mosh'Ogg Mauler" }, area = { 50.6, 27.8, 49.9, 28.2, 50.9, 27.1, 52.5, 28.2, 50.4, 30.4, 49.2, 26.9, 48.9, 30.1, 47.1, 24.8, 46.4, 25.3 } }, -- Alliance_STV4.route:38
-        { turnin = 193, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, optional = { 193 } }, -- Alliance_STV4.route:39
-        { accept = 338, title = "The Green Hills of Stranglethorn", npc = "Barnil Stonepot", x = 35.7, y = 10.5, tip = "Needs 15 Green Hills of Stranglethorn pages: 1, 4, 6, 8, 10, 11, 14, 16, 18, 20, 21, 24, 25, 26 and 27. Mobs all over Stranglethorn drop them, and you may find them on the auction house. Don't have them? Click Onward, the quest is left out.", qlevel = 40, pre = { 583 }, optional = { 338 } }, -- Alliance_STV4.route:40
-        { complete = 338, title = "The Green Hills of Stranglethorn", text = "Hand in the pages of Chapter I to IV to Barnil Stonepot.", x = 35.7, y = 10.5, optional = { 338 } }, -- Alliance_STV4.route:41
-        { turnin = 338, title = "The Green Hills of Stranglethorn", npc = "Barnil Stonepot", x = 35.7, y = 10.5, optional = { 338 } }, -- Alliance_STV4.route:42
-        { turnin = 613, title = "Cracking Maury's Foot", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, optional = { 613 } }, -- Alliance_STV4.route:43
-        { turnin = 628, title = "Excelsior", npc = "Drizzlik", x = 28.3, y = 77.6, optional = { 628 } }, -- Alliance_STV4.route:44
-        { level = 46, text = "Kill Bloodsail Warlock and Bloodsail Swashbuckler here until level 46 (the next quests need it).", x = 29.6, y = 80.8, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_STV4.route:45
-        { accept = 608, title = "The Bloodsail Buccaneers", npc = "Fleet Master Seahorn", x = 27.2, y = 77, qlevel = 45, pre = { 604 } }, -- Alliance_STV4.route:46
-        { accept = 594, title = "Message in a Bottle", text = "Loot the Carefully Folded Note (Half-Buried Bottle) and use it to start the quest", x = 35.2, y = 77.4, qlevel = 45, items = { 4098 } }, -- Alliance_STV4.route:47
-        { turnin = 594, title = "Message in a Bottle", npc = "Princess Poobah", x = 38.5, y = 80.6 }, -- Alliance_STV4.route:48
-        { complete = 608, title = "The Bloodsail Buccaneers", text = "Kill Captain Stillwater. Kill Captain Keelhaul. Kill Fleet Master Firallon.", x = 29.9, y = 89.5, targets = { "Captain Stillwater", "Captain Keelhaul", "Fleet Master Firallon" }, area = { 30.6, 90.6, 29.3, 88.3, 32.9, 88.2 } }, -- Alliance_STV4.route:49
-        { turnin = 608, title = "The Bloodsail Buccaneers", npc = "Fleet Master Seahorn", x = 27.2, y = 77 }, -- Alliance_STV4.route:50
-        { accept = 197, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, qlevel = 43, pre = { 196 }, optional = { 197 }, elite = true }, -- Alliance_STV4.route:51
-        { complete = 197, title = "Raptor Mastery", text = "Collect Talon of Tethis (Tethis).", x = 31.9, y = 42, optional = { 197 }, elite = true, targets = { "Tethis" }, area = { 32.2, 42.8, 31.5, 41.2, 28.7, 44.9 } }, -- Alliance_STV4.route:52
-        { turnin = 197, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, optional = { 197 } }, -- Alliance_STV4.route:53
-        { accept = 208, title = "Big Game Hunter", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, qlevel = 43, preall = { 188, 193, 197 }, optional = { 208 }, elite = true }, -- Alliance_STV4.route:54
-        { complete = 208, title = "Big Game Hunter", text = "Collect Head of Bangalash (King Bangalash).", x = 38.2, y = 35.6, optional = { 208 }, elite = true, targets = { "King Bangalash" } }, -- Alliance_STV4.route:55
-        { turnin = 208, title = "Big Game Hunter", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, optional = { 208 } }, -- Alliance_STV4.route:56
-        { hearth = "Booty Bay" }, -- Alliance_STV4.route:59
-        { fly = "Lakeshire", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV4.route:60
-        { note = "Run to Searing Gorge, through Burning Steppes." }, -- Alliance_STV4.route:61
+        { accept = 7810, title = "Arena Master", text = "Loot the Arena Master (Arena Treasure Chest) and use it to start the quest", x = 30.5, y = 47.9, qlevel = 55, items = { 18706 } }, -- Alliance_STV4.route:31
+        { turnin = 7810, title = "Arena Master", npc = "Short John Mithril", x = 29.6, y = 47.4 }, -- Alliance_STV4.route:32
+        { complete = { 196, 600 }, titles = { "Raptor Mastery", "Venture Company Mining" }, text = "Kill 10 Jungle Stalkers. Collect 10 Singing Blue Crystals (Venture Co. Strip Miner, Venture Co. Foreman).", x = 36, y = 42.3, spots = { { 30.1, 43.4 }, { 41.7, 43.7 } }, targets = { "Jungle Stalker", "Venture Co. Strip Miner", "Venture Co. Tinkerer" }, area = { 34.6, 40.1, 32.4, 41.7, 34.6, 38.9, 32.1, 43.1, 40.4, 43.3, 41.2, 41.9, 33.4, 37.2, 29.9, 44.1, 41.8, 45.2, 28.8, 45.6 } }, -- Alliance_STV4.route:33
+        { complete = 628, title = "Excelsior", text = "Collect Elder Crocolisk Skin (Elder Saltwater Crocolisk).", x = 33.4, y = 32.5, optional = { 628 }, elite = true, targets = { "Elder Saltwater Crocolisk" }, area = { 33.4, 32.5, 29.8, 25.5, 29.3, 22.3 } }, -- Alliance_STV4.route:34
+        { turnin = 196, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8 }, -- Alliance_STV4.route:35
+        { accept = 193, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, qlevel = 40, pre = { 192 }, optional = { 193 }, elite = true }, -- Alliance_STV4.route:36
+        { accept = 197, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, qlevel = 43, pre = { 196 }, optional = { 197 }, elite = true }, -- Alliance_STV4.route:37
+        { accept = 338, title = "The Green Hills of Stranglethorn", npc = "Barnil Stonepot", x = 35.7, y = 10.5, tip = "Needs 15 Green Hills of Stranglethorn pages: 1, 4, 6, 8, 10, 11, 14, 16, 18, 20, 21, 24, 25, 26 and 27. Mobs all over Stranglethorn drop them, and you may find them on the auction house. Don't have them? Click Onward, the quest is left out.", qlevel = 40, pre = { 583 }, optional = { 338 } }, -- Alliance_STV4.route:38
+        { complete = 338, title = "The Green Hills of Stranglethorn", text = "Hand in the pages of Chapter I to IV to Barnil Stonepot.", x = 35.7, y = 10.5, optional = { 338 } }, -- Alliance_STV4.route:39
+        { turnin = 338, title = "The Green Hills of Stranglethorn", npc = "Barnil Stonepot", x = 35.7, y = 10.5, optional = { 338 } }, -- Alliance_STV4.route:40
+        { accept = 202, title = "Colonel Kurzen", npc = "Lieutenant Doren", x = 38, y = 3, qlevel = 40, pre = { 574 }, optional = { 202 }, elite = true }, -- Alliance_STV4.route:41
+        { complete = 202, title = "Colonel Kurzen", text = "Kill 6 Kurzen Elite and 4 Kurzen Subchiefs. Collect Kurzen's Head (Colonel Kurzen).", x = 48.8, y = 6.2, optional = { 202 }, elite = true, targets = { "Kurzen Elite", "Kurzen Subchief", "Colonel Kurzen" }, area = { 49, 5.9, 49.3, 7.5, 47.4, 6.6, 48.8, 4.5 } }, -- Alliance_STV4.route:42
+        { turnin = 202, title = "Colonel Kurzen", npc = "Lieutenant Doren", x = 38, y = 3, optional = { 202 } }, -- Alliance_STV4.route:43
+        { complete = 193, title = "Panther Mastery", text = "Collect Fang of Bhag'thera (Bhag'thera).", x = 49.5, y = 23.6, optional = { 193 }, elite = true, targets = { "Bhag'thera" }, area = { 49.6, 23.4, 50.6, 23.6, 49, 20.6, 48.8, 19.4, 47.6, 28.2, 47.2, 28.4 } }, -- Alliance_STV4.route:44
+        { complete = 613, title = "Cracking Maury's Foot", text = "Collect Maury's Key (Mosh'Ogg Mauler, Mosh'Ogg Shaman).", x = 50.7, y = 28.5, optional = { 613 }, elite = true, targets = { "Mosh'Ogg Warmonger", "Mosh'Ogg Shaman", "Mosh'Ogg Mauler" }, area = { 50.6, 27.8, 49.9, 28.2, 50.9, 27.1, 52.5, 28.2, 50.4, 30.4, 49.2, 26.9, 48.9, 30.1, 47.1, 24.8, 46.4, 25.3 } }, -- Alliance_STV4.route:45
+        { turnin = 193, title = "Panther Mastery", npc = "Sir S. J. Erlgadin", x = 35.5, y = 10.6, optional = { 193 } }, -- Alliance_STV4.route:46
+        { level = 46, text = "Kill Skullsplitter Scout and Skullsplitter Hunter here until level 46 (the next quests need it).", x = 44.3, y = 41.7, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_STV4.route:47
+        { complete = 197, title = "Raptor Mastery", text = "Collect Talon of Tethis (Tethis).", x = 31.9, y = 42, optional = { 197 }, elite = true, targets = { "Tethis" }, area = { 32.2, 42.8, 31.5, 41.2, 28.7, 44.9 } }, -- Alliance_STV4.route:48
+        { turnin = 197, title = "Raptor Mastery", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, optional = { 197 } }, -- Alliance_STV4.route:49
+        { accept = 208, title = "Big Game Hunter", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, qlevel = 43, preall = { 188, 193, 197 }, optional = { 208 }, elite = true }, -- Alliance_STV4.route:50
+        { complete = 208, title = "Big Game Hunter", text = "Collect Head of Bangalash (King Bangalash).", x = 38.2, y = 35.6, optional = { 208 }, elite = true, targets = { "King Bangalash" } }, -- Alliance_STV4.route:51
+        { turnin = 208, title = "Big Game Hunter", npc = "Hemet Nesingwary", x = 35.7, y = 10.8, optional = { 208 } }, -- Alliance_STV4.route:52
+        { hearth = "Booty Bay" }, -- Alliance_STV4.route:55
+        { turnin = 613, title = "Cracking Maury's Foot", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, optional = { 613 } }, -- Alliance_STV4.route:56
+        { turnin = 628, title = "Excelsior", npc = "Drizzlik", x = 28.3, y = 77.6, optional = { 628 } }, -- Alliance_STV4.route:57
+        { turnin = 600, title = "Venture Company Mining", npc = "Crank Fizzlebub", x = 27.1, y = 77.2 }, -- Alliance_STV4.route:58
+        { accept = 608, title = "The Bloodsail Buccaneers", npc = "Fleet Master Seahorn", x = 27.2, y = 77, qlevel = 45, pre = { 604 } }, -- Alliance_STV4.route:59
+        { complete = 608, title = "The Bloodsail Buccaneers", text = "Kill Captain Stillwater, Captain Keelhaul and Fleet Master Firallon.", x = 29.9, y = 89.5, targets = { "Captain Stillwater", "Captain Keelhaul", "Fleet Master Firallon" }, area = { 30.6, 90.6, 29.3, 88.3, 32.9, 88.2 } }, -- Alliance_STV4.route:60
+        { turnin = 608, title = "The Bloodsail Buccaneers", npc = "Fleet Master Seahorn", x = 27.2, y = 77 }, -- Alliance_STV4.route:61
+        { accept = 594, title = "Message in a Bottle", text = "Loot the Carefully Folded Note (Half-Buried Bottle) and use it to start the quest", x = 35.2, y = 77.4, qlevel = 45, items = { 4098 } }, -- Alliance_STV4.route:62
+        { turnin = 594, title = "Message in a Bottle", npc = "Princess Poobah", x = 38.5, y = 80.6 }, -- Alliance_STV4.route:63
+        { fly = "Lakeshire", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV4.route:64
+        { note = "Run to Searing Gorge, through Burning Steppes." }, -- Alliance_STV4.route:65
     },
 })

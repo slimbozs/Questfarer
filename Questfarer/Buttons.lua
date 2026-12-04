@@ -153,7 +153,7 @@ local function stepItem(step)
     return nil
 end
 
-local NPC_STEPS = { accept = true, turnin = true, train = true, getfp = true, fly = true, sethearth = true }
+local NPC_STEPS = { accept = true, turnin = true, buy = true, train = true, getfp = true, fly = true, sethearth = true }
 
 local function stepNames(step)
     if step.targets and #step.targets > 0 then return step.targets end

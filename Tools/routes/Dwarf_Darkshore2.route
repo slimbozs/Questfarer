@@ -24,9 +24,9 @@ accept   98028 @59.6,22.5
 complete 966 @56.3,26.7
 turnin   966
 complete 4763 @52.5,33.4
-accept   1275
-accept   2139
 accept   986
+accept   2139
+accept   1275
 accept   944
 turnin   98028
 complete 1003 @39.2,81.0
@@ -40,6 +40,7 @@ complete 98042 @38.8,86.6
 complete 1275 @32.3,92.9
 turnin   729
 complete 4740 @36.4,76.5
+turnin   1003
 turnin   950
 accept   951
 accept   87760
@@ -60,7 +61,6 @@ accept   993
 turnin   2139
 turnin   87760
 turnin   951
-turnin   1003
 turnin   993
 
 # Catch up with the shared route's quest levels

@@ -11,51 +11,51 @@ next Alliance 29-30 Ashenvale (part 2)
 
 turnin   1243
 accept   1244
+accept   173
+complete 173 @63.6,44.7
 turnin   68
 accept   69
 accept   58
-accept   173
-complete 173 @63.6,44.7
 turnin   173
-turnin   174
-accept   175
 accept   221
 complete 221 @64.0,51.1
 turnin   221
 accept   222
+turnin   174
+accept   175
 turnin   175
 accept   177
 complete 177 @80.9,72.0
 complete 222 @72.5,70.7
+turnin   177
+accept   181
 turnin   222
 accept   223
 turnin   223
-turnin   177
-accept   181
 accept   96138 @44.0,67.4 {optional=1} | Look for a Lost Watcher and loot Merrick's Bow, then use it to start the quest. || Lost Watchers are hard to find. Can't see one nearby? Click Onward, the rest of this quest is left out.
 complete 96138 @36.3,78.9
 complete 181 @36.6,81.3
 complete 1244 @23.9,72.1
-accept   225
 accept   323
 complete 58, 323 @20.0,34.4
 turnin   323
 accept   269
+accept   225
 turnin   225
+accept   227
 turnin   96138
+turnin   227
 turnin   58
-turnin   181
 turnin   1244
 accept   1245
-accept   227
-turnin   227
+turnin   181
 
 # On to Ashenvale (the best zone from here)
 fly Stormwind @77.5,44.3 {npc=Felicia Maline}
 turnin   1245
 accept   1246
-accept   335
 accept   690
+accept   335
 accept   1301
 complete 335
 turnin   1246
@@ -70,25 +70,25 @@ turnin   69
 accept   70
 complete 70 @44.3,65.8,1429 || The chest is upstairs in the Lion's Pride Inn.
 note Run back to Stormwind.
-turnin   70
 turnin   335
 accept   336
+turnin   70
 accept   72
 turnin   72
+accept   74
 turnin   269
 accept   270
-accept   74
 train Stormwind
 hearth Menethil Harbor
 turnin   1248
 turnin   270
-turnin   1301
 accept   321
 turnin   321
 accept   324
 complete 324
 turnin   324
 accept   322
+turnin   1301
 accept   633
 complete 633
 turnin   633

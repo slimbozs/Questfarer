@@ -17,7 +17,7 @@ sethearth Auberdine @37.0,44.1 {npc=Innkeeper Shaussiy} || Talk to the innkeeper
 accept   983
 accept   954
 accept   958
-complete 954, 983 @36.7,40.3
+complete 983 @36.7,40.3
 turnin   983
 accept   1001
 complete 3524 @36.4,50.9
@@ -25,10 +25,12 @@ turnin   3524
 accept   4681
 complete 4681 @31.8,46.3
 turnin   4681
+accept   98025
 accept   947
 accept   4811
 accept   2118
 accept   984
+complete 954 @44.3,36.4
 turnin   954
 accept   955
 complete 984 @50.9,34.7
@@ -49,7 +51,6 @@ turnin   956
 accept   957
 turnin   947
 accept   948
-accept   98025
 turnin   4723
 turnin   4725
 turnin   4727
@@ -85,14 +86,14 @@ turnin   957
 complete 982, 2118 @43.2,28.4
 turnin   1001
 accept   1002
-turnin   982
-turnin   2118
-turnin   4813
-turnin   4762
-turnin   958
 complete 1002 @44.5,25.1
 turnin   1002
 turnin   965
+turnin   2118
+turnin   4813
+turnin   982
+turnin   4762
+turnin   958
 
 # On to Loch Modan (the best zone from here)
 note Take the boat from Auberdine to Menethil Harbor. @9.5,59.7,1437

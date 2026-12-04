@@ -9,20 +9,20 @@ levels 57 59
 map 1451
 next Alliance 58-59 Western Plaguelands (part 2)
 
-sethearth Cenarion Hold @51.9,39.2 {npc=Calandrath} || Talk to the innkeeper and choose "Make this inn your home".
 
 accept   8304
 accept   8318
-complete 8318 @39.5,44.7
-turnin   8318
 accept   8279
 complete 8304 @41.0,88.7
-turnin   8304
 complete 8279 @26.4,36.6
+complete 8318 @39.5,44.7
 turnin   8279
 accept   8287
 accept   8323
+sethearth Cenarion Hold @51.9,39.2 {npc=Calandrath} || Talk to the innkeeper and choose "Make this inn your home".
+turnin   8304
 turnin   8287
+turnin   8318
 complete 8323 @39.5,44.7
 turnin   8323
 

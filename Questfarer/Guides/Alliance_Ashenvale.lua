@@ -14,76 +14,76 @@ QF:RegisterGuide({
     map = 1440,
     next = "Alliance 28-29 Wetlands (part 2)",
     steps = {
-        { accept = 1007, title = "The Ancient Statuette", npc = "Talen", x = 14.8, y = 31.3, qlevel = 20 }, -- Alliance_Ashenvale.route:12
-        { accept = 1010, title = "Bathran's Hair", npc = "Orendil Broadleaf", x = 26.4, y = 38.6, qlevel = 20 }, -- Alliance_Ashenvale.route:13
-        { getfp = "Astranaar", npc = "Daelyshia", x = 34.4, y = 48 }, -- Alliance_Ashenvale.route:14
-        { sethearth = "Astranaar", npc = "Innkeeper Kimlya", x = 37, y = 49.2, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Ashenvale.route:15
-        { accept = 1008, title = "The Zoram Strand", npc = "Shindrell Swiftfire", x = 34.7, y = 48.8, qlevel = 19 }, -- Alliance_Ashenvale.route:16
-        { accept = 95737, title = "Seeking Caitlin", npc = "Llana", x = 35, y = 48.5, qlevel = 31 }, -- Alliance_Ashenvale.route:17
+        { complete = 1275, title = "Researching the Corruption", text = "Collect 8 Corrupted Brain Stems (Fallenroot Satyr, Blackfathom Tide Priestess).", x = 13.6, y = 11.8, targets = { "Fallenroot Satyr", "Blackfathom Tide Priestess" }, area = { 13.8, 11.7, 13.3, 12.6 } }, -- Alliance_Ashenvale.route:12
+        { accept = 1021, title = "Vile Satyr! Dryads in Danger!", npc = "Illiyana", x = 21.7, y = 53.3, qlevel = 32 }, -- Alliance_Ashenvale.route:13
+        { accept = 991, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6, qlevel = 19 }, -- Alliance_Ashenvale.route:14
+        { accept = 1054, title = "Culling the Threat", npc = "Raene Wolfrunner", x = 36.6, y = 49.6, qlevel = 25 }, -- Alliance_Ashenvale.route:15
+        { accept = 95737, title = "Seeking Caitlin", npc = "Llana", x = 35, y = 48.5, qlevel = 31 }, -- Alliance_Ashenvale.route:16
+        { accept = 1008, title = "The Zoram Strand", npc = "Shindrell Swiftfire", x = 34.7, y = 48.8, qlevel = 19 }, -- Alliance_Ashenvale.route:17
         { accept = 4581, title = "Kayneth Stillwind", npc = "Shindrell Swiftfire", x = 34.7, y = 48.8, qlevel = 29 }, -- Alliance_Ashenvale.route:18
-        { accept = 991, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6, qlevel = 19 }, -- Alliance_Ashenvale.route:19
-        { accept = 1054, title = "Culling the Threat", npc = "Raene Wolfrunner", x = 36.6, y = 49.6, qlevel = 25 }, -- Alliance_Ashenvale.route:20
-        { complete = 1054, title = "Culling the Threat", text = "Collect Dal Bloodclaw's Skull (Dal Bloodclaw).", x = 39.6, y = 36.3, targets = { "Dal Bloodclaw" } }, -- Alliance_Ashenvale.route:21
-        { turnin = 1054, title = "Culling the Threat", npc = "Raene Wolfrunner", x = 36.6, y = 49.6 }, -- Alliance_Ashenvale.route:22
-        { accept = 1021, title = "Vile Satyr! Dryads in Danger!", npc = "Illiyana", x = 21.7, y = 53.3, qlevel = 32 }, -- Alliance_Ashenvale.route:23
-        { turnin = 991, title = "Raene's Cleansing", npc = "Teronis' Corpse", x = 20.3, y = 42.3 }, -- Alliance_Ashenvale.route:24
-        { accept = 1023, title = "Raene's Cleansing", npc = "Teronis' Corpse", x = 20.3, y = 42.3, qlevel = 21, pre = { 991 } }, -- Alliance_Ashenvale.route:25
-        { complete = 1023, title = "Raene's Cleansing", text = "Collect Glowing Gem (Saltspittle Puddlejumper, Saltspittle Warrior).", x = 20.4, y = 42.7, items = { 5505 }, targets = { "Saltspittle Puddlejumper", "Saltspittle Warrior", "Saltspittle Oracle" }, area = { 20.6, 42.2, 20.5, 43.2, 19.4, 42.2, 19.3, 43.1, 20, 45.1 } }, -- Alliance_Ashenvale.route:26
-        { complete = { 1007, 1008 }, titles = { "The Ancient Statuette", "The Zoram Strand" }, text = "Collect Ancient Statuette. Collect Wrathtail Head (Wrathtail Myrmidon, Wrathtail Razortail).", x = 11.8, y = 26, spots = { { 14.2, 20.6 }, { 10.7, 27.1 } }, targets = { "Wrathtail Sorceress", "Wrathtail Priestess", "Wrathtail Myrmidon" }, area = { 11.8, 26.5, 11.8, 24.8, 11.3, 28, 9.5, 25.7, 14.2, 25.8, 12.9, 28.2, 9.5, 24.7, 15.3, 26.5, 15.2, 24.9, 14.3, 23.1 } }, -- Alliance_Ashenvale.route:27
-        { turnin = 1007, title = "The Ancient Statuette", npc = "Talen", x = 14.8, y = 31.3 }, -- Alliance_Ashenvale.route:28
-        { accept = 1009, title = "Ruuzel", npc = "Talen", x = 14.8, y = 31.3, qlevel = 25, pre = { 1007 } }, -- Alliance_Ashenvale.route:29
-        { complete = 1009, title = "Ruuzel", text = "Collect Ring of Zoram (Ruuzel).", x = 7.2, y = 13.1, targets = { "Ruuzel" } }, -- Alliance_Ashenvale.route:30
-        { complete = 1275, title = "Researching the Corruption", text = "Collect Corrupted Brain Stem (Fallenroot Satyr, Blackfathom Tide Priestess).", x = 13.6, y = 11.8, targets = { "Fallenroot Satyr", "Blackfathom Tide Priestess" }, area = { 13.8, 11.7, 13.3, 12.6 } }, -- Alliance_Ashenvale.route:31
-        { turnin = 1009, title = "Ruuzel", npc = "Talen", x = 14.8, y = 31.3 }, -- Alliance_Ashenvale.route:32
-        { complete = 1010, title = "Bathran's Hair", text = "Collect Bathran's Hair (Plant Bundle).", x = 31.7, y = 23, area = { 31.9, 22.9, 32.6, 23.2, 31.4, 21.7, 33.1, 22.1, 30.4, 25.5 } }, -- Alliance_Ashenvale.route:33
-        { turnin = 1010, title = "Bathran's Hair", npc = "Orendil Broadleaf", x = 26.4, y = 38.6 }, -- Alliance_Ashenvale.route:34
-        { accept = 1020, title = "Orendil's Cure", npc = "Orendil Broadleaf", x = 26.4, y = 38.6, qlevel = 20, pre = { 1010 } }, -- Alliance_Ashenvale.route:35
-        { turnin = 1008, title = "The Zoram Strand", npc = "Shindrell Swiftfire", x = 34.7, y = 48.8 }, -- Alliance_Ashenvale.route:36
-        { accept = 1134, title = "Pridewings of Stonetalon", npc = "Shindrell Swiftfire", x = 34.7, y = 48.8, qlevel = 21, pre = { 1008 } }, -- Alliance_Ashenvale.route:37
-        { complete = 1134, title = "Pridewings of Stonetalon", text = "Collect Pridewing Venom Sac (Young Pridewing, Pridewing Wyvern).", map = 1442, x = 53.7, y = 37.5, targets = { "Pridewing Wyvern", "Pridewing Consort", "Pridewing Skyhunter" }, area = { 54.2, 37.8, 53.1, 37, 55.4, 38, 54.8, 40.4, 55.3, 41.8, 49.3, 36.2, 54.2, 42.6, 49, 40.2, 55.6, 43.1, 51.8, 43.2 } }, -- Alliance_Ashenvale.route:38
-        { turnin = 1134, title = "Pridewings of Stonetalon", npc = "Shindrell Swiftfire", x = 34.7, y = 48.8 }, -- Alliance_Ashenvale.route:39
-        { turnin = 1023, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6 }, -- Alliance_Ashenvale.route:40
-        { accept = 1024, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6, qlevel = 21, pre = { 1023 } }, -- Alliance_Ashenvale.route:41
-        { accept = 1025, title = "An Aggressive Defense", npc = "Raene Wolfrunner", x = 36.6, y = 49.6, qlevel = 24, pre = { 1023 } }, -- Alliance_Ashenvale.route:42
-        { turnin = 1020, title = "Orendil's Cure", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8 }, -- Alliance_Ashenvale.route:43
-        { accept = 1033, title = "Elune's Tear", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8, qlevel = 22, pre = { 1020 } }, -- Alliance_Ashenvale.route:44
-        { complete = 1033, title = "Elune's Tear", text = "Collect Elune's Tear.", x = 46.4, y = 46.4 }, -- Alliance_Ashenvale.route:45
-        { turnin = 1024, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2 }, -- Alliance_Ashenvale.route:46
-        { accept = 1026, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2, qlevel = 27, pre = { 1024 } }, -- Alliance_Ashenvale.route:47
-        { complete = 1026, title = "Raene's Cleansing", text = "Collect Iron Shaft (Worn Chest).", x = 54.4, y = 35.4, items = { 5475 } }, -- Alliance_Ashenvale.route:48
-        { turnin = 1026, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2 }, -- Alliance_Ashenvale.route:49
-        { accept = 1027, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2, qlevel = 28, pre = { 1026 } }, -- Alliance_Ashenvale.route:50
-        { complete = 1025, title = "An Aggressive Defense", text = "Kill Foulweald Den Watcher. Kill Foulweald Ursa. Kill Foulweald Totemic. Kill Foulweald Warrior.", x = 54.8, y = 63.1, targets = { "Foulweald Den Watcher", "Foulweald Ursa", "Foulweald Totemic" }, area = { 54.6, 63, 55.2, 62.9, 55.3, 62.3, 54.7, 61.9, 57.6, 64, 51.6, 60.5, 50, 61.3, 50.2, 59.6, 50, 59.9 } }, -- Alliance_Ashenvale.route:51
-        { accept = 98027, title = "Gleaming Crescent Necklace", npc = "Gleaming Crescent Pendant", x = 63, y = 71.6, qlevel = 26 }, -- Alliance_Ashenvale.route:52
-        { accept = 1011, title = "Forsaken Diseases", npc = "Kayneth Stillwind", x = 85.2, y = 44.7, qlevel = 29 }, -- Alliance_Ashenvale.route:53
-        { turnin = 4581, title = "Kayneth Stillwind", npc = "Kayneth Stillwind", x = 85.2, y = 44.7 }, -- Alliance_Ashenvale.route:54
-        { accept = 98417, title = "Vengeful Trail", npc = "Maseara Autumnmoon", x = 86.2, y = 45.9, qlevel = 28 }, -- Alliance_Ashenvale.route:55
-        { complete = 98417, title = "Vengeful Trail", text = "Collect Vine-Wrapped Scroll (Kurothel's Knapsack).", x = 81.2, y = 49.8, area = { 81.3, 50.3, 81.7, 49.2 } }, -- Alliance_Ashenvale.route:56
-        { turnin = 1021, title = "Vile Satyr! Dryads in Danger!", npc = "Anilia", x = 78.3, y = 44.8 }, -- Alliance_Ashenvale.route:57
+        { getfp = "Astranaar", npc = "Daelyshia", x = 34.4, y = 48 }, -- Alliance_Ashenvale.route:19
+        { accept = 1010, title = "Bathran's Hair", npc = "Orendil Broadleaf", x = 26.4, y = 38.6, qlevel = 20 }, -- Alliance_Ashenvale.route:20
+        { turnin = 991, title = "Raene's Cleansing", npc = "Teronis' Corpse", x = 20.3, y = 42.3 }, -- Alliance_Ashenvale.route:21
+        { accept = 1023, title = "Raene's Cleansing", npc = "Teronis' Corpse", x = 20.3, y = 42.3, qlevel = 21, pre = { 991 } }, -- Alliance_Ashenvale.route:22
+        { complete = 1023, title = "Raene's Cleansing", text = "Collect Glowing Gem (Saltspittle Puddlejumper, Saltspittle Warrior).", x = 20.4, y = 42.7, items = { 5505 }, targets = { "Saltspittle Puddlejumper", "Saltspittle Warrior", "Saltspittle Oracle" }, area = { 20.6, 42.2, 20.5, 43.2, 19.4, 42.2, 19.3, 43.1, 20, 45.1 } }, -- Alliance_Ashenvale.route:23
+        { accept = 1007, title = "The Ancient Statuette", npc = "Talen", x = 14.8, y = 31.3, qlevel = 20 }, -- Alliance_Ashenvale.route:24
+        { complete = { 1007, 1008 }, titles = { "The Ancient Statuette", "The Zoram Strand" }, text = "Collect Ancient Statuette. Collect 20 Wrathtail Heads (Wrathtail Myrmidon, Wrathtail Razortail).", x = 11.8, y = 26, spots = { { 14.2, 20.6 }, { 10.7, 27.1 } }, targets = { "Wrathtail Sorceress", "Wrathtail Priestess", "Wrathtail Myrmidon" }, area = { 11.8, 26.5, 11.8, 24.8, 11.3, 28, 9.5, 25.7, 14.2, 25.8, 12.9, 28.2, 9.5, 24.7, 15.3, 26.5, 15.2, 24.9, 14.3, 23.1 } }, -- Alliance_Ashenvale.route:25
+        { turnin = 1007, title = "The Ancient Statuette", npc = "Talen", x = 14.8, y = 31.3 }, -- Alliance_Ashenvale.route:26
+        { accept = 1009, title = "Ruuzel", npc = "Talen", x = 14.8, y = 31.3, qlevel = 25, pre = { 1007 } }, -- Alliance_Ashenvale.route:27
+        { complete = 1009, title = "Ruuzel", text = "Collect Ring of Zoram (Ruuzel).", x = 7.2, y = 13.1, targets = { "Ruuzel" } }, -- Alliance_Ashenvale.route:28
+        { turnin = 1009, title = "Ruuzel", npc = "Talen", x = 14.8, y = 31.3 }, -- Alliance_Ashenvale.route:29
+        { complete = 1010, title = "Bathran's Hair", text = "Collect 5 Bathran's Hair (Plant Bundle).", x = 31.7, y = 23, area = { 31.9, 22.9, 32.6, 23.2, 31.4, 21.7, 33.1, 22.1, 30.4, 25.5 } }, -- Alliance_Ashenvale.route:30
+        { turnin = 1010, title = "Bathran's Hair", npc = "Orendil Broadleaf", x = 26.4, y = 38.6 }, -- Alliance_Ashenvale.route:31
+        { accept = 1020, title = "Orendil's Cure", npc = "Orendil Broadleaf", x = 26.4, y = 38.6, qlevel = 20, pre = { 1010 } }, -- Alliance_Ashenvale.route:32
+        { complete = 1054, title = "Culling the Threat", text = "Collect Dal Bloodclaw's Skull (Dal Bloodclaw).", x = 39.6, y = 36.3, targets = { "Dal Bloodclaw" } }, -- Alliance_Ashenvale.route:33
+        { turnin = 1008, title = "The Zoram Strand", npc = "Shindrell Swiftfire", x = 34.7, y = 48.8 }, -- Alliance_Ashenvale.route:34
+        { accept = 1134, title = "Pridewings of Stonetalon", npc = "Shindrell Swiftfire", x = 34.7, y = 48.8, qlevel = 21, pre = { 1008 } }, -- Alliance_Ashenvale.route:35
+        { turnin = 1054, title = "Culling the Threat", npc = "Raene Wolfrunner", x = 36.6, y = 49.6 }, -- Alliance_Ashenvale.route:36
+        { turnin = 1023, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6 }, -- Alliance_Ashenvale.route:37
+        { accept = 1024, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6, qlevel = 21, pre = { 1023 } }, -- Alliance_Ashenvale.route:38
+        { accept = 1025, title = "An Aggressive Defense", npc = "Raene Wolfrunner", x = 36.6, y = 49.6, qlevel = 24, pre = { 1023 } }, -- Alliance_Ashenvale.route:39
+        { sethearth = "Astranaar", npc = "Innkeeper Kimlya", x = 37, y = 49.2, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Ashenvale.route:40
+        { turnin = 1020, title = "Orendil's Cure", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8 }, -- Alliance_Ashenvale.route:41
+        { accept = 1033, title = "Elune's Tear", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8, qlevel = 22, pre = { 1020 } }, -- Alliance_Ashenvale.route:42
+        { turnin = 1024, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2, tip = "On the way you pass objectives of \"Elune's Tear\" (Elune's Tear) - do them as you go." }, -- Alliance_Ashenvale.route:43
+        { accept = 1026, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2, qlevel = 27, pre = { 1024 } }, -- Alliance_Ashenvale.route:44
+        { complete = 1026, title = "Raene's Cleansing", text = "Collect Iron Shaft (Worn Chest).", x = 54.4, y = 35.4, items = { 5475 } }, -- Alliance_Ashenvale.route:45
+        { turnin = 1026, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2 }, -- Alliance_Ashenvale.route:46
+        { accept = 1027, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2, qlevel = 28, pre = { 1026 } }, -- Alliance_Ashenvale.route:47
+        { complete = 1025, title = "An Aggressive Defense", text = "Kill Foulweald Den Watcher, Foulweald Ursa, Foulweald Totemic and Foulweald Warrior.", x = 54.8, y = 63.1, targets = { "Foulweald Den Watcher", "Foulweald Ursa", "Foulweald Totemic" }, area = { 54.6, 63, 55.2, 62.9, 55.3, 62.3, 54.7, 61.9, 57.6, 64, 51.6, 60.5, 50, 61.3, 50.2, 59.6, 50, 59.9 } }, -- Alliance_Ashenvale.route:48
+        { accept = 98027, title = "Gleaming Crescent Necklace", npc = "Gleaming Crescent Pendant", x = 63, y = 71.6, qlevel = 26 }, -- Alliance_Ashenvale.route:49
+        { accept = 1011, title = "Forsaken Diseases", npc = "Kayneth Stillwind", x = 85.2, y = 44.7, qlevel = 29 }, -- Alliance_Ashenvale.route:50
+        { turnin = 4581, title = "Kayneth Stillwind", npc = "Kayneth Stillwind", x = 85.2, y = 44.7 }, -- Alliance_Ashenvale.route:51
+        { accept = 98417, title = "Vengeful Trail", npc = "Maseara Autumnmoon", x = 86.2, y = 45.9, qlevel = 28 }, -- Alliance_Ashenvale.route:52
+        { complete = { 1011, 1027 }, titles = { "Forsaken Diseases", "Raene's Cleansing" }, text = "Collect Bottle of Disease. Collect Iron Pommel (Rusty Chest).", x = 74.8, y = 72.6, spots = { { 75.3, 72 }, { 72.3, 75.3 } }, area = { 75.3, 72.2, 74.4, 73.4, 75.9, 73.5, 74.4, 70.2, 74.7, 75.4, 75.9, 70, 77.7, 72.6, 74.8, 69.6, 71, 73.8, 78.3, 69.7 } }, -- Alliance_Ashenvale.route:53
+        { complete = 98417, title = "Vengeful Trail", text = "Collect Vine-Wrapped Scroll (Kurothel's Knapsack).", x = 81.2, y = 49.8, area = { 81.3, 50.3, 81.7, 49.2 } }, -- Alliance_Ashenvale.route:54
+        { turnin = 1011, title = "Forsaken Diseases", npc = "Kayneth Stillwind", x = 85.2, y = 44.7 }, -- Alliance_Ashenvale.route:55
+        { accept = 1012, title = "Insane Druids", npc = "Kayneth Stillwind", x = 85.2, y = 44.7, qlevel = 32, pre = { 1011 } }, -- Alliance_Ashenvale.route:56
+        { complete = 1012, title = "Insane Druids", text = "Kill Taneel Darkwood, Uthil Mooncall and Mavoris Cloudsbreak.", x = 75.1, y = 74.2, tip = "The three druids are inside the barrow den: the arrow takes you to the entrance first. Pull one at a time.", via = { { 75.9, 75.4 } }, targets = { "Taneel Darkwood", "Uthil Mooncall", "Mavoris Cloudsbreak" }, area = { 75, 74.2, 78, 72.7 } }, -- Alliance_Ashenvale.route:57
         { turnin = 98417, title = "Vengeful Trail", npc = "Maseara Autumnmoon", x = 86.2, y = 45.9 }, -- Alliance_Ashenvale.route:58
-        { complete = { 1011, 1027 }, titles = { "Forsaken Diseases", "Raene's Cleansing" }, text = "Collect Bottle of Disease. Collect Iron Pommel (Rusty Chest).", x = 74.8, y = 72.6, spots = { { 75.3, 72 }, { 72.3, 75.3 } }, area = { 75.3, 72.2, 74.4, 73.4, 75.9, 73.5, 74.4, 70.2, 74.7, 75.4, 75.9, 70, 77.7, 72.6, 74.8, 69.6, 71, 73.8, 78.3, 69.7 } }, -- Alliance_Ashenvale.route:59
-        { turnin = 1011, title = "Forsaken Diseases", npc = "Kayneth Stillwind", x = 85.2, y = 44.7 }, -- Alliance_Ashenvale.route:60
-        { accept = 1012, title = "Insane Druids", npc = "Kayneth Stillwind", x = 85.2, y = 44.7, qlevel = 32, pre = { 1011 } }, -- Alliance_Ashenvale.route:61
-        { complete = 1012, title = "Insane Druids", text = "Kill Taneel Darkwood. Kill Uthil Mooncall. Kill Mavoris Cloudsbreak.", x = 75.1, y = 74.2, tip = "The three druids are inside the barrow den: the arrow takes you to the entrance first. Pull one at a time.", via = { { 75.9, 75.4 } }, targets = { "Taneel Darkwood", "Uthil Mooncall", "Mavoris Cloudsbreak" }, area = { 75, 74.2, 78, 72.7 } }, -- Alliance_Ashenvale.route:62
-        { turnin = 1012, title = "Insane Druids", npc = "Kayneth Stillwind", x = 85.2, y = 44.7 }, -- Alliance_Ashenvale.route:63
-        { turnin = 1027, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2 }, -- Alliance_Ashenvale.route:64
-        { accept = 1028, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2, qlevel = 28, pre = { 1027 } }, -- Alliance_Ashenvale.route:65
-        { turnin = 1028, title = "Raene's Cleansing", npc = "Hidden Shrine", x = 56.4, y = 49.2 }, -- Alliance_Ashenvale.route:66
-        { accept = 1055, title = "Raene's Cleansing", npc = "Hidden Shrine", x = 56.4, y = 49.2, qlevel = 28, pre = { 1028 } }, -- Alliance_Ashenvale.route:67
-        { turnin = 1055, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2 }, -- Alliance_Ashenvale.route:68
-        { accept = 1029, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2, qlevel = 28, pre = { 1055 } }, -- Alliance_Ashenvale.route:69
-        { turnin = 1033, title = "Elune's Tear", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8 }, -- Alliance_Ashenvale.route:70
-        { accept = 1034, title = "The Ruins of Stardust", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8, qlevel = 23, pre = { 1033 } }, -- Alliance_Ashenvale.route:71
-        { turnin = 98027, title = "Gleaming Crescent Necklace", npc = "Maliynn", x = 36.6, y = 50 }, -- Alliance_Ashenvale.route:72
-        { turnin = 1025, title = "An Aggressive Defense", npc = "Raene Wolfrunner", x = 36.6, y = 49.6 }, -- Alliance_Ashenvale.route:73
-        { turnin = 1029, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6 }, -- Alliance_Ashenvale.route:74
-        { accept = 1030, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6, qlevel = 28, pre = { 1029 } }, -- Alliance_Ashenvale.route:75
-        { complete = 1034, title = "The Ruins of Stardust", text = "Collect Handful of Stardust (Stardust Covered Bush).", x = 33.3, y = 67.8, area = { 33.3, 68, 33.3, 67.2 } }, -- Alliance_Ashenvale.route:76
+        { turnin = 1012, title = "Insane Druids", npc = "Kayneth Stillwind", x = 85.2, y = 44.7 }, -- Alliance_Ashenvale.route:59
+        { turnin = 1021, title = "Vile Satyr! Dryads in Danger!", npc = "Anilia", x = 78.3, y = 44.8 }, -- Alliance_Ashenvale.route:60
+        { turnin = 1027, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2 }, -- Alliance_Ashenvale.route:61
+        { accept = 1028, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2, qlevel = 28, pre = { 1027 } }, -- Alliance_Ashenvale.route:62
+        { turnin = 1028, title = "Raene's Cleansing", npc = "Hidden Shrine", x = 56.4, y = 49.2 }, -- Alliance_Ashenvale.route:63
+        { accept = 1055, title = "Raene's Cleansing", npc = "Hidden Shrine", x = 56.4, y = 49.2, qlevel = 28, pre = { 1028 } }, -- Alliance_Ashenvale.route:64
+        { turnin = 1055, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2 }, -- Alliance_Ashenvale.route:65
+        { accept = 1029, title = "Raene's Cleansing", npc = "Shael'dryn", x = 53.5, y = 46.2, qlevel = 28, pre = { 1055 } }, -- Alliance_Ashenvale.route:66
+        { complete = 1033, title = "Elune's Tear", text = "Collect Elune's Tear.", x = 46.4, y = 46.4 }, -- Alliance_Ashenvale.route:67
+        { turnin = 1033, title = "Elune's Tear", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8 }, -- Alliance_Ashenvale.route:68
+        { accept = 1034, title = "The Ruins of Stardust", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8, qlevel = 23, pre = { 1033 } }, -- Alliance_Ashenvale.route:69
+        { complete = 1034, title = "The Ruins of Stardust", text = "Collect 5 Handfuls of Stardust (Stardust Covered Bush).", x = 33.3, y = 67.8, area = { 33.3, 68, 33.3, 67.2 } }, -- Alliance_Ashenvale.route:70
+        { complete = 1134, title = "Pridewings of Stonetalon", text = "Collect 12 Pridewing Venom Sacs (Young Pridewing, Pridewing Wyvern).", map = 1442, x = 53.7, y = 37.5, targets = { "Pridewing Wyvern", "Pridewing Consort", "Pridewing Skyhunter" }, area = { 54.2, 37.8, 53.1, 37, 55.4, 38, 54.8, 40.4, 55.3, 41.8, 49.3, 36.2, 54.2, 42.6, 49, 40.2, 55.6, 43.1, 51.8, 43.2 } }, -- Alliance_Ashenvale.route:71
+        { turnin = 1134, title = "Pridewings of Stonetalon", npc = "Shindrell Swiftfire", x = 34.7, y = 48.8 }, -- Alliance_Ashenvale.route:72
+        { turnin = 98027, title = "Gleaming Crescent Necklace", npc = "Maliynn", x = 36.6, y = 50 }, -- Alliance_Ashenvale.route:73
+        { turnin = 1025, title = "An Aggressive Defense", npc = "Raene Wolfrunner", x = 36.6, y = 49.6 }, -- Alliance_Ashenvale.route:74
+        { turnin = 1029, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6 }, -- Alliance_Ashenvale.route:75
+        { accept = 1030, title = "Raene's Cleansing", npc = "Raene Wolfrunner", x = 36.6, y = 49.6, qlevel = 28, pre = { 1029 } }, -- Alliance_Ashenvale.route:76
         { turnin = 1034, title = "The Ruins of Stardust", npc = "Pelturas Whitemoon", x = 37.4, y = 51.8 }, -- Alliance_Ashenvale.route:77
         { turnin = 1030, title = "Raene's Cleansing", npc = "Krolg", x = 50.8, y = 75.1 }, -- Alliance_Ashenvale.route:78
         { level = 28, text = "Kill Befouled Water Elemental here until level 28 (the next quests need it).", x = 51.2, y = 73.4, tip = "Rather not grind? A dungeon run with a group, like the Stockade or Blackfathom Deeps, gets you there too." }, -- Alliance_Ashenvale.route:79
         { accept = 1022, title = "The Howling Vale", npc = "Sentinel Melyria Frostshadow", x = 22.2, y = 53, qlevel = 30 }, -- Alliance_Ashenvale.route:80
-        { complete = 1022, title = "The Howling Vale", text = "Use View the Tome of Mel'Thandris.", x = 50.5, y = 39.1 }, -- Alliance_Ashenvale.route:81
+        { complete = 1022, title = "The Howling Vale", text = "View the Tome of Mel'Thandris.", x = 50.5, y = 39.1 }, -- Alliance_Ashenvale.route:81
         { turnin = 1022, title = "The Howling Vale", npc = "Sentinel Melyria Frostshadow", x = 22.2, y = 53 }, -- Alliance_Ashenvale.route:82
         { hearth = "Astranaar" }, -- Alliance_Ashenvale.route:85
         { fly = "Auberdine", npc = "Daelyshia", x = 34.4, y = 48 }, -- Alliance_Ashenvale.route:86

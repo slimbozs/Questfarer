@@ -11,14 +11,16 @@ map 1424
 next Alliance 31-32 Stranglethorn Vale
 
 getfp Southshore @49.3,52.3 {npc=Darla Harris}
-sethearth Southshore @51.2,58.9 {npc=Innkeeper Anderson} || Talk to the innkeeper and choose "Make this inn your home".
+accept   98071
+accept   555
+accept   536
+buy      3713
 
 accept   522 @50.1,57.9 {rare=1} || It walks around these hills: the dots on the map show where. If it drops later, use it: you hand it in at the end of this guide.
-accept   536
-accept   555
-accept   98071
 turnin   522
+accept   505
 complete 536 @43.5,68.3
+sethearth Southshore @51.2,58.9 {npc=Innkeeper Anderson} || Talk to the innkeeper and choose "Make this inn your home".
 turnin   536
 accept   559
 complete 559 @42.8,68.7
@@ -37,14 +39,13 @@ accept   564
 accept   510
 accept   511
 complete 555 @68.2,18.1
-turnin   511
+complete 505
 complete 564
+turnin   510
+turnin   505
+turnin   511
 turnin   555
 turnin   564
-turnin   510
-accept   505
-complete 505
-turnin   505
 
 # On to Stranglethorn Vale (the best zone from here)
 fly Menethil Harbor @49.3,52.3 {npc=Darla Harris}

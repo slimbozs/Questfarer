@@ -34,7 +34,7 @@ local TEXT_X = ICON_X + MEDALLION + 8
 
 -- journal wording: the step's own text with a verb in front
 local VERB = {
-    accept = "Take up ", turnin = "Hand in ", complete = "Finish ", train = "Train ", fly = "Fly ",
+    accept = "Take up ", turnin = "Hand in ", complete = "Finish ", buy = "Buy ", train = "Train ", fly = "Fly ",
     sethearth = "Set your hearth ", hearth = "Hearth ", go = "Travel ",
 }
 
@@ -54,7 +54,7 @@ local function entryText(step)
     local body = QF:StepBody(step)
     local verb = VERB[step.type]
     -- custom step text is already a full sentence
-    if verb and not (step.text and step.type ~= "complete") then
+    if verb and not (step.text and step.type ~= "complete" and step.type ~= "buy") then
         return verb .. lowerFirst(body)
     end
     return body

@@ -52,6 +52,9 @@ function QF:IsObsolete(step, planned)
             end
         end
         return true
+    elseif t == "buy" and step.quest then
+        local q = step.quest
+        return not (planned[q] or self:FindInLog(q) or self:IsTurnedIn(q))
     end
     return false
 end

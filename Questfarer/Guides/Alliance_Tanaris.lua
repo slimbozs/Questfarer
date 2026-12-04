@@ -14,45 +14,45 @@ QF:RegisterGuide({
     map = 1446,
     next = "Alliance 44-45 Feralas",
     steps = {
-        { accept = 8366, title = "Southsea Shakedown", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9, qlevel = 45 }, -- Alliance_Tanaris.route:12
-        { accept = 2873, title = "Stoley's Shipment", npc = "Stoley", x = 67.1, y = 24, qlevel = 45 }, -- Alliance_Tanaris.route:13
-        { turnin = 2872, title = "Stoley's Debt", npc = "Stoley", x = 67.1, y = 24 }, -- Alliance_Tanaris.route:14
-        { accept = 2875, title = "WANTED: Andre Firebeard", npc = "Wanted Poster", x = 66.8, y = 22.3, qlevel = 45 }, -- Alliance_Tanaris.route:15
-        { accept = 8365, title = "Pirate Hats Ahoy!", npc = "Haughty Modiste", x = 66.6, y = 22.3, qlevel = 45 }, -- Alliance_Tanaris.route:16
-        { getfp = "Gadgetzan", npc = "Bera Stonehammer", x = 51, y = 29.3 }, -- Alliance_Tanaris.route:17
-        { sethearth = "Gadgetzan", npc = "Innkeeper Fizzgrimble", x = 52.5, y = 27.9, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Tanaris.route:18
-        { accept = 1707, title = "Water Pouch Bounty", npc = "Spigot Operator Luglunket", x = 52.5, y = 28.4, qlevel = 44 }, -- Alliance_Tanaris.route:19
-        { accept = 3520, title = "Screecher Spirits", npc = "Yeh'kinya", x = 67, y = 22.4, tip = "On the way you pass objectives of \"Water Pouch Bounty\" (Wastewander Water Pouch) - do them as you go.", qlevel = 44 }, -- Alliance_Tanaris.route:20
-        { accept = 1690, title = "Wastewander Justice", npc = "Chief Engineer Bilgewhizzle", x = 52.5, y = 28.5, tip = "On the way you pass objectives of \"Water Pouch Bounty\" (Wastewander Water Pouch) - do them as you go.", qlevel = 43 }, -- Alliance_Tanaris.route:21
-        { complete = { 1690, 1707 }, titles = { "Wastewander Justice", "Water Pouch Bounty" }, text = "Kill Wastewander Bandit. Kill Wastewander Thief. Collect Wastewander Water Pouch (Wastewander Rogue, Wastewander Thief).", x = 60, y = 23.4, spots = { { 63.7, 31.6 }, { 62.8, 32.8 } }, targets = { "Wastewander Bandit", "Wastewander Thief", "Wastewander Shadow Mage" }, area = { 60, 23.4, 60.4, 23.4, 63.4, 29.4, 62.7, 30.1, 60.9, 32.1, 60.8, 32.5, 62.9, 32.9, 65.6, 32.1, 65.1, 32.7, 61.8, 35 } }, -- Alliance_Tanaris.route:22
-        { turnin = 1707, title = "Water Pouch Bounty", npc = "Spigot Operator Luglunket", x = 52.5, y = 28.4 }, -- Alliance_Tanaris.route:23
-        { turnin = 1690, title = "Wastewander Justice", npc = "Chief Engineer Bilgewhizzle", x = 52.5, y = 28.5 }, -- Alliance_Tanaris.route:24
-        { accept = 1691, title = "More Wastewander Justice", npc = "Chief Engineer Bilgewhizzle", x = 52.5, y = 28.5, qlevel = 44, pre = { 1690 } }, -- Alliance_Tanaris.route:25
-        { accept = 3161, title = "Gahz'ridian", npc = "Marvon Rivetseeker", x = 52.7, y = 45.9, qlevel = 48 }, -- Alliance_Tanaris.route:26
-        { complete = 3161, title = "Gahz'ridian", text = "Collect Gahz'ridian Ornament (Gahz'ridian).", x = 53.5, y = 46.2, items = { 9978 }, area = { 53.7, 46.2, 53.5, 47.6, 52.3, 45.3, 53, 44, 55.6, 47.7, 52.4, 50.8, 48.5, 44.5, 58.1, 48.8, 52.9, 52.7, 56.7, 52.4 } }, -- Alliance_Tanaris.route:27
-        { turnin = 3161, title = "Gahz'ridian", npc = "Marvon Rivetseeker", x = 52.7, y = 45.9 }, -- Alliance_Tanaris.route:28
-        { accept = 95753, title = "Challenge of the Desert Wolf", npc = "Odd Totem", x = 43, y = 41.3, qlevel = 45 }, -- Alliance_Tanaris.route:29
-        { complete = 95753, title = "Challenge of the Desert Wolf", text = "Reach Old Totem.", x = 45.7, y = 37.8 }, -- Alliance_Tanaris.route:30
-        { turnin = 95753, title = "Challenge of the Desert Wolf", npc = "Odd Totem", x = 45.7, y = 37.7 }, -- Alliance_Tanaris.route:31
-        { complete = { 2873, 2875, 8365, 8366 }, titles = { "Stoley's Shipment", "WANTED: Andre Firebeard", "Pirate Hats Ahoy!", "Southsea Shakedown" }, text = "Collect Stoley's Shipment (Stolen Cargo). Collect Firebeard's Head (Andre Firebeard). Collect Southsea Pirate Hat (Southsea Pirate, Southsea Freebooter). Kill Southsea Pirate. Kill Southsea Freebooter. Kill Southsea Dock Worker. Kill Southsea Swashbuckler.", x = 72.2, y = 46.8, targets = { "Andre Firebeard", "Southsea Swashbuckler", "Southsea Dock Worker" }, area = { 72.2, 46.8, 73, 46.5, 72.7, 47.8, 72.5, 48.1, 73.3, 45, 71.9, 44.4, 75.3, 46, 75.6, 44.9, 70.9, 42.5 } }, -- Alliance_Tanaris.route:32
-        { complete = 1691, title = "More Wastewander Justice", text = "Kill Wastewander Rogue. Kill Wastewander Assassin. Kill Wastewander Shadow Mage.", x = 63.8, y = 38.4, targets = { "Wastewander Rogue", "Wastewander Assassin", "Wastewander Shadow Mage" }, area = { 63.7, 38.6, 63.3, 37.4, 65.2, 37.9, 63.4, 40, 65.2, 37, 61.7, 38.2, 62, 35.5, 59.9, 37.2, 61.8, 34.4, 59, 38.5 } }, -- Alliance_Tanaris.route:33
-        { turnin = 2873, title = "Stoley's Shipment", npc = "Stoley", x = 67.1, y = 24 }, -- Alliance_Tanaris.route:34
-        { turnin = 2875, title = "WANTED: Andre Firebeard", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9 }, -- Alliance_Tanaris.route:35
-        { accept = 2874, title = "Deliver to MacKinley", npc = "Stoley", x = 67.1, y = 24, qlevel = 45, pre = { 2873 } }, -- Alliance_Tanaris.route:36
-        { turnin = 8366, title = "Southsea Shakedown", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9 }, -- Alliance_Tanaris.route:37
-        { turnin = 8365, title = "Pirate Hats Ahoy!", npc = "Haughty Modiste", x = 66.6, y = 22.3 }, -- Alliance_Tanaris.route:38
-        { turnin = 1691, title = "More Wastewander Justice", npc = "Chief Engineer Bilgewhizzle", x = 52.5, y = 28.5 }, -- Alliance_Tanaris.route:39
-        { level = 44, text = "Kill Scorpid Hunter and Starving Blisterpaw here until level 44 (the next quests need it).", x = 52.9, y = 30.9, tip = "Rather not grind? A dungeon run with a group, like Razorfen Downs or Uldaman, gets you there too." }, -- Alliance_Tanaris.route:40
-        { accept = 2781, title = "WANTED: Caliph Scorpidsting", npc = "Wanted Poster", x = 51.8, y = 27, qlevel = 46 }, -- Alliance_Tanaris.route:41
-        { turnin = 2864, title = "Tran'rek", npc = "Tran'rek", x = 51.6, y = 26.8 }, -- Alliance_Tanaris.route:42
-        { accept = 992, title = "Gadgetzan Water Survey", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 46 }, -- Alliance_Tanaris.route:43
-        { complete = 992, title = "Gadgetzan Water Survey", text = "Collect Tapped Dowsing Widget (Sandsorrow Watch Water Hole).", x = 39, y = 29, tip = "Use the untapped dowsing widget near the pool of water by Sandsorrow Watch.", items = { 8584 } }, -- Alliance_Tanaris.route:44
-        { turnin = 992, title = "Gadgetzan Water Survey", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5 }, -- Alliance_Tanaris.route:45
-        { complete = 2781, title = "WANTED: Caliph Scorpidsting", text = "Collect Caliph Scorpidsting's Head (Caliph Scorpidsting).", x = 61.8, y = 38.2, targets = { "Caliph Scorpidsting" } }, -- Alliance_Tanaris.route:46
-        { turnin = 2781, title = "WANTED: Caliph Scorpidsting", npc = "Chief Engineer Bilgewhizzle", x = 52.5, y = 28.5 }, -- Alliance_Tanaris.route:47
-        { accept = 1560, title = "Tooga's Quest", npc = "Tooga", x = 29.5, y = 60.5, qlevel = 50 }, -- Alliance_Tanaris.route:48
-        { complete = 1560, title = "Tooga's Quest", text = "Kill Torta.", x = 66.6, y = 25.7, targets = { "Torta" } }, -- Alliance_Tanaris.route:49
-        { turnin = 1560, title = "Tooga's Quest", npc = "Torta", x = 66.6, y = 25.7 }, -- Alliance_Tanaris.route:50
+        { accept = 3161, title = "Gahz'ridian", npc = "Marvon Rivetseeker", x = 52.7, y = 45.9, qlevel = 48 }, -- Alliance_Tanaris.route:12
+        { complete = 3161, title = "Gahz'ridian", text = "Collect 30 Gahz'ridian Ornaments (Gahz'ridian).", x = 53.5, y = 46.2, items = { 9978 }, area = { 53.7, 46.2, 53.5, 47.6, 52.3, 45.3, 53, 44, 55.6, 47.7, 52.4, 50.8, 48.5, 44.5, 58.1, 48.8, 52.9, 52.7, 56.7, 52.4 } }, -- Alliance_Tanaris.route:13
+        { turnin = 3161, title = "Gahz'ridian", npc = "Marvon Rivetseeker", x = 52.7, y = 45.9 }, -- Alliance_Tanaris.route:14
+        { accept = 95753, title = "Challenge of the Desert Wolf", npc = "Odd Totem", x = 43, y = 41.3, qlevel = 45 }, -- Alliance_Tanaris.route:15
+        { complete = 95753, title = "Challenge of the Desert Wolf", text = "Reach Old Totem.", x = 45.7, y = 37.8 }, -- Alliance_Tanaris.route:16
+        { turnin = 95753, title = "Challenge of the Desert Wolf", npc = "Odd Totem", x = 45.7, y = 37.7 }, -- Alliance_Tanaris.route:17
+        { getfp = "Gadgetzan", npc = "Bera Stonehammer", x = 51, y = 29.3 }, -- Alliance_Tanaris.route:18
+        { accept = 992, title = "Gadgetzan Water Survey", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 46 }, -- Alliance_Tanaris.route:19
+        { turnin = 2864, title = "Tran'rek", npc = "Tran'rek", x = 51.6, y = 26.8 }, -- Alliance_Tanaris.route:20
+        { accept = 1707, title = "Water Pouch Bounty", npc = "Spigot Operator Luglunket", x = 52.5, y = 28.4, qlevel = 44 }, -- Alliance_Tanaris.route:21
+        { accept = 1690, title = "Wastewander Justice", npc = "Chief Engineer Bilgewhizzle", x = 52.5, y = 28.5, qlevel = 43 }, -- Alliance_Tanaris.route:22
+        { sethearth = "Gadgetzan", npc = "Innkeeper Fizzgrimble", x = 52.5, y = 27.9, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Tanaris.route:23
+        { complete = { 1690, 1707 }, titles = { "Wastewander Justice", "Water Pouch Bounty" }, text = "Kill 10 Wastewander Bandits and Wastewander Thief. Collect 5 Wastewander Water Pouches (Wastewander Rogue, Wastewander Thief).", x = 60, y = 23.4, spots = { { 63.7, 31.6 }, { 62.8, 32.8 } }, targets = { "Wastewander Bandit", "Wastewander Thief", "Wastewander Shadow Mage" }, area = { 60, 23.4, 60.4, 23.4, 63.4, 29.4, 62.7, 30.1, 60.9, 32.1, 60.8, 32.5, 62.9, 32.9, 65.6, 32.1, 65.1, 32.7, 61.8, 35 } }, -- Alliance_Tanaris.route:24
+        { turnin = 1707, title = "Water Pouch Bounty", npc = "Spigot Operator Luglunket", x = 52.5, y = 28.4 }, -- Alliance_Tanaris.route:25
+        { turnin = 1690, title = "Wastewander Justice", npc = "Chief Engineer Bilgewhizzle", x = 52.5, y = 28.5 }, -- Alliance_Tanaris.route:26
+        { accept = 1691, title = "More Wastewander Justice", npc = "Chief Engineer Bilgewhizzle", x = 52.5, y = 28.5, qlevel = 44, pre = { 1690 } }, -- Alliance_Tanaris.route:27
+        { accept = 3520, title = "Screecher Spirits", npc = "Yeh'kinya", x = 67, y = 22.4, qlevel = 44 }, -- Alliance_Tanaris.route:28
+        { accept = 2875, title = "WANTED: Andre Firebeard", npc = "Wanted Poster", x = 66.8, y = 22.3, qlevel = 45 }, -- Alliance_Tanaris.route:29
+        { accept = 8365, title = "Pirate Hats Ahoy!", npc = "Haughty Modiste", x = 66.6, y = 22.3, qlevel = 45 }, -- Alliance_Tanaris.route:30
+        { accept = 8366, title = "Southsea Shakedown", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9, qlevel = 45 }, -- Alliance_Tanaris.route:31
+        { accept = 2873, title = "Stoley's Shipment", npc = "Stoley", x = 67.1, y = 24, qlevel = 45 }, -- Alliance_Tanaris.route:32
+        { turnin = 2872, title = "Stoley's Debt", npc = "Stoley", x = 67.1, y = 24 }, -- Alliance_Tanaris.route:33
+        { complete = 1691, title = "More Wastewander Justice", text = "Kill 8 Wastewander Rogues, 6 Wastewander Assassins and 10 Wastewander Shadow Mages.", x = 63.8, y = 38.4, targets = { "Wastewander Rogue", "Wastewander Assassin", "Wastewander Shadow Mage" }, area = { 63.7, 38.6, 63.3, 37.4, 65.2, 37.9, 63.4, 40, 65.2, 37, 61.7, 38.2, 62, 35.5, 59.9, 37.2, 61.8, 34.4, 59, 38.5 } }, -- Alliance_Tanaris.route:34
+        { complete = { 2873, 2875, 8365, 8366 }, titles = { "Stoley's Shipment", "WANTED: Andre Firebeard", "Pirate Hats Ahoy!", "Southsea Shakedown" }, text = "Collect Stoley's Shipment (Stolen Cargo). Collect Firebeard's Head (Andre Firebeard). Collect 20 Southsea Pirate Hats (Southsea Pirate, Southsea Freebooter). Kill 10 Southsea Pirates, 10 Southsea Freebooters, 10 Southsea Dock Workers and 10 Southsea Swashbucklers.", x = 72.2, y = 46.8, targets = { "Andre Firebeard", "Southsea Swashbuckler", "Southsea Dock Worker" }, area = { 72.2, 46.8, 73, 46.5, 72.7, 47.8, 72.5, 48.1, 73.3, 45, 71.9, 44.4, 75.3, 46, 75.6, 44.9, 70.9, 42.5 } }, -- Alliance_Tanaris.route:35
+        { turnin = 2873, title = "Stoley's Shipment", npc = "Stoley", x = 67.1, y = 24 }, -- Alliance_Tanaris.route:36
+        { turnin = 2875, title = "WANTED: Andre Firebeard", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9 }, -- Alliance_Tanaris.route:37
+        { accept = 2874, title = "Deliver to MacKinley", npc = "Stoley", x = 67.1, y = 24, qlevel = 45, pre = { 2873 } }, -- Alliance_Tanaris.route:38
+        { turnin = 8366, title = "Southsea Shakedown", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9 }, -- Alliance_Tanaris.route:39
+        { turnin = 8365, title = "Pirate Hats Ahoy!", npc = "Haughty Modiste", x = 66.6, y = 22.3 }, -- Alliance_Tanaris.route:40
+        { turnin = 1691, title = "More Wastewander Justice", npc = "Chief Engineer Bilgewhizzle", x = 52.5, y = 28.5 }, -- Alliance_Tanaris.route:41
+        { level = 44, text = "Kill Scorpid Hunter and Starving Blisterpaw here until level 44 (the next quests need it).", x = 52.9, y = 30.9, tip = "Rather not grind? A dungeon run with a group, like Razorfen Downs or Uldaman, gets you there too." }, -- Alliance_Tanaris.route:42
+        { complete = 992, title = "Gadgetzan Water Survey", text = "Collect Tapped Dowsing Widget (Sandsorrow Watch Water Hole).", x = 39, y = 29, tip = "Use the untapped dowsing widget near the pool of water by Sandsorrow Watch.", items = { 8584 } }, -- Alliance_Tanaris.route:43
+        { turnin = 992, title = "Gadgetzan Water Survey", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5 }, -- Alliance_Tanaris.route:44
+        { accept = 2781, title = "WANTED: Caliph Scorpidsting", npc = "Wanted Poster", x = 51.8, y = 27, qlevel = 46 }, -- Alliance_Tanaris.route:45
+        { accept = 1560, title = "Tooga's Quest", npc = "Tooga", x = 29.5, y = 60.5, qlevel = 50 }, -- Alliance_Tanaris.route:46
+        { complete = 2781, title = "WANTED: Caliph Scorpidsting", text = "Collect Caliph Scorpidsting's Head (Caliph Scorpidsting).", x = 61.8, y = 38.2, targets = { "Caliph Scorpidsting" } }, -- Alliance_Tanaris.route:47
+        { complete = 1560, title = "Tooga's Quest", text = "Show Tooga the way back to his wife, Torta.", x = 66.6, y = 25.7, targets = { "Torta" } }, -- Alliance_Tanaris.route:48
+        { turnin = 1560, title = "Tooga's Quest", npc = "Torta", x = 66.6, y = 25.7 }, -- Alliance_Tanaris.route:49
+        { turnin = 2781, title = "WANTED: Caliph Scorpidsting", npc = "Chief Engineer Bilgewhizzle", x = 52.5, y = 28.5 }, -- Alliance_Tanaris.route:50
         { hearth = "Gadgetzan" }, -- Alliance_Tanaris.route:53
         { note = "Run to Feralas, through Thousand Needles." }, -- Alliance_Tanaris.route:54
     },

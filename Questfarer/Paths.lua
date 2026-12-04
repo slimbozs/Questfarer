@@ -384,7 +384,7 @@ local function simplify(pts, tol)
     return out
 end
 
-local LEARN_TYPES = { accept = true, turnin = true, getfp = true, fly = true, sethearth = true, go = true, train = true }
+local LEARN_TYPES = { accept = true, turnin = true, buy = true, getfp = true, fly = true, sethearth = true, go = true, train = true }
 
 -- keep the path if you ran to the old step the long way around
 function Paths:FinishTrack(step)

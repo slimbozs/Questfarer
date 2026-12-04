@@ -76,6 +76,7 @@ turnin   4733
 accept   4811
 turnin   98025
 accept   982
+turnin   958
 turnin   4761
 accept   4762
 complete 1001 @33.7,37.5
@@ -83,9 +84,9 @@ complete 982 @38.9,28.1
 turnin   1001
 accept   1002
 complete 1002 @44.5,25.1
+complete 4762 @50.8,25.6
 turnin   1002
 turnin   965
-complete 4762 @50.8,25.6
 turnin   957
 complete 4811 @47.3,48.7
 turnin   985
@@ -93,9 +94,8 @@ turnin   4811
 accept   4812
 complete 4812 @37.8,44.0
 turnin   982
-turnin   958
-turnin   4762
 level 15 @38.4,38.8 | Kill Thistle Bear here until level 15 (the next quests need it).
+turnin   4762
 accept   963
 complete 2138 @38.9,58.4
 turnin   953

@@ -9,7 +9,6 @@ levels 47 49
 map 1425
 next Alliance 48-49 Un'Goro Crater
 
-getfp Aerie Peak @11.1,46.1 {npc=Guthrum Thunderfist}
 
 accept   2988
 accept   86616
@@ -17,13 +16,14 @@ accept   2877
 accept   2880
 accept   485 @18.8,50.4
 complete 2880, 2988 @26.4,57.7
-turnin   2880
 turnin   2988
 accept   2989
+getfp Aerie Peak @11.1,46.1 {npc=Guthrum Thunderfist}
 complete 2877 @46.3,41.3
 turnin   485
 complete 2989, 86616 @47.6,66.5
 complete 2641 {via=crosszone}
+turnin   2880
 turnin   2877
 turnin   86616
 turnin   2989

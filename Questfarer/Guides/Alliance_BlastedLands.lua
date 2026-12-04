@@ -20,7 +20,7 @@ QF:RegisterGuide({
         { accept = 2783, title = "Petty Squabbles", npc = "Ambassador Ardalan", x = 67.6, y = 19.3, qlevel = 57 }, -- Alliance_BlastedLands.route:16
         { turnin = 2783, title = "Petty Squabbles", npc = "Fallen Hero of the Horde", map = 1435, x = 34.3, y = 66.1 }, -- Alliance_BlastedLands.route:17
         { accept = 2801, title = "A Tale of Sorrow", npc = "Fallen Hero of the Horde", map = 1435, x = 34.3, y = 66.1, qlevel = 57, pre = { 2623, 2783 } }, -- Alliance_BlastedLands.route:18
-        { complete = 2801, title = "A Tale of Sorrow", text = "Kill Fallen Hero of the Horde.", map = 1435, x = 34.3, y = 66.1, targets = { "Fallen Hero of the Horde" } }, -- Alliance_BlastedLands.route:19
+        { complete = 2801, title = "A Tale of Sorrow", text = "Talk to Fallen Hero of the Horde.", map = 1435, x = 34.3, y = 66.1, targets = { "Fallen Hero of the Horde" } }, -- Alliance_BlastedLands.route:19
         { turnin = 2801, title = "A Tale of Sorrow", npc = "Fallen Hero of the Horde", map = 1435, x = 34.3, y = 66.1 }, -- Alliance_BlastedLands.route:20
         { accept = 2601, title = "The Basilisk's Bite", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3, qlevel = 50 }, -- Alliance_BlastedLands.route:21
         { accept = 2603, title = "Vulture's Vigor", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3, qlevel = 50 }, -- Alliance_BlastedLands.route:22
@@ -33,7 +33,7 @@ QF:RegisterGuide({
         { turnin = 2581, title = "Snickerfang Jowls", npc = "Bloodmage Drazial", x = 50.5, y = 14.2 }, -- Alliance_BlastedLands.route:29
         { turnin = 2583, title = "A Boar's Vitality", npc = "Bloodmage Drazial", x = 50.5, y = 14.2 }, -- Alliance_BlastedLands.route:30
         { turnin = 2585, title = "The Decisive Striker", npc = "Bloodmage Drazial", x = 50.5, y = 14.2 }, -- Alliance_BlastedLands.route:31
-        { complete = 87295, title = "Deflective Surface", text = "Collect Redstone Basilisk Scale (Redstone Basilisk, Redstone Crystalhide).", x = 61.3, y = 28.1, targets = { "Redstone Crystalhide", "Redstone Basilisk" }, area = { 60.9, 27.8, 61.8, 26.2, 61.1, 30.4, 55, 29.1, 60.1, 35.1, 59.5, 37.8, 60.2, 38.3, 58.6, 41 } }, -- Alliance_BlastedLands.route:32
+        { complete = 87295, title = "Deflective Surface", text = "Collect 10 Redstone Basilisk Scales (Redstone Basilisk, Redstone Crystalhide).", x = 61.3, y = 28.1, targets = { "Redstone Crystalhide", "Redstone Basilisk" }, area = { 60.9, 27.8, 61.8, 26.2, 61.1, 30.4, 55, 29.1, 60.1, 35.1, 59.5, 37.8, 60.2, 38.3, 58.6, 41 } }, -- Alliance_BlastedLands.route:32
         { turnin = 87295, title = "Deflective Surface", npc = "Bernie Heisten", x = 63.5, y = 17 }, -- Alliance_BlastedLands.route:33
         { hearth = "Gadgetzan" }, -- Alliance_BlastedLands.route:36
         { fly = "Talrendis Point", npc = "Bera Stonehammer", map = 1446, x = 51, y = 29.3 }, -- Alliance_BlastedLands.route:37

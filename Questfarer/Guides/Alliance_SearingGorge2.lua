@@ -16,30 +16,30 @@ QF:RegisterGuide({
     steps = {
         { accept = 3452, title = "The Flame's Casing", npc = "Kalaran Windblade", x = 39.1, y = 39, qlevel = 50, pre = { 3443 }, optional = { 3452 }, elite = true }, -- Alliance_SearingGorge2.route:12
         { accept = 3377, title = "Prayer to Elune", npc = "Zamael Lunthistle", x = 29.6, y = 26.3, tip = "On the way you pass objectives of \"The Flame's Casing\" (Symbol of Ragnaros) - do them as you go.", qlevel = 50 }, -- Alliance_SearingGorge2.route:13
-        { complete = 3377, title = "Prayer to Elune", text = "Kill Zamael Lunthistle.", x = 29.6, y = 26.3, targets = { "Zamael Lunthistle" } }, -- Alliance_SearingGorge2.route:14
+        { complete = 3377, title = "Prayer to Elune", text = "Talk to Zamael Lunthistle.", x = 29.6, y = 26.3, targets = { "Zamael Lunthistle" } }, -- Alliance_SearingGorge2.route:14
         { turnin = 3377, title = "Prayer to Elune", npc = "Zamael Lunthistle", x = 29.6, y = 26.3 }, -- Alliance_SearingGorge2.route:15
         { complete = 3452, title = "The Flame's Casing", text = "Collect Symbol of Ragnaros (Twilight Dark Shaman, Twilight Fire Guard).", x = 28.6, y = 25.8, optional = { 3452 }, elite = true, targets = { "Twilight Fire Guard", "Twilight Geomancer", "Twilight Dark Shaman" }, area = { 28.6, 25.4, 26.8, 25.5, 30.8, 26.3, 27.5, 23.8, 25.6, 24.9, 24.7, 26.2, 23.5, 27.7, 22.2, 26.2, 25.2, 34.5, 24.1, 34.2 } }, -- Alliance_SearingGorge2.route:16
         { turnin = 3452, title = "The Flame's Casing", npc = "Kalaran Windblade", x = 39.1, y = 39, optional = { 3452 } }, -- Alliance_SearingGorge2.route:17
         { accept = 3453, title = "The Torch of Retribution", npc = "Kalaran Windblade", x = 39.1, y = 39, qlevel = 50, pre = { 3452 }, optional = { 3453 } }, -- Alliance_SearingGorge2.route:18
-        { complete = 3453, title = "The Torch of Retribution", text = "Kill Kalaran Windblade.", x = 39.1, y = 39, optional = { 3453 }, targets = { "Kalaran Windblade" } }, -- Alliance_SearingGorge2.route:19
+        { complete = 3453, title = "The Torch of Retribution", text = "Wait for Kalaran Windblade to complete the Torch of Retribution.", x = 39.1, y = 39, optional = { 3453 }, targets = { "Kalaran Windblade" } }, -- Alliance_SearingGorge2.route:19
         { turnin = 3453, title = "The Torch of Retribution", npc = "Kalaran Windblade", x = 39.1, y = 39, optional = { 3453 } }, -- Alliance_SearingGorge2.route:20
         { accept = 3454, title = "The Torch of Retribution", npc = "Kalaran Windblade", x = 39.1, y = 39, qlevel = 50, pre = { 3453 }, optional = { 3454 } }, -- Alliance_SearingGorge2.route:21
         { turnin = 3454, title = "The Torch of Retribution", npc = "Torch of Retribution", x = 39.1, y = 39.1, optional = { 3454 } }, -- Alliance_SearingGorge2.route:22
         { accept = 3462, title = "Squire Maltrake", npc = "Kalaran Windblade", x = 39.1, y = 39, qlevel = 50, pre = { 3454 }, optional = { 3462 } }, -- Alliance_SearingGorge2.route:23
         { turnin = 3462, title = "Squire Maltrake", npc = "Squire Maltrake", x = 39.2, y = 39, optional = { 3462 } }, -- Alliance_SearingGorge2.route:24
         { accept = 3463, title = "Set Them Ablaze!", npc = "Squire Maltrake", x = 39.2, y = 39, qlevel = 52, pre = { 3462 }, optional = { 3463 } }, -- Alliance_SearingGorge2.route:25
-        { accept = 3367, title = "Suntara Stones", npc = "Dorius Stonetender", x = 63.9, y = 61, qlevel = 48 }, -- Alliance_SearingGorge2.route:26
-        { complete = 3367, title = "Suntara Stones", text = "Dorius Escort.", x = 74.5, y = 19.4 }, -- Alliance_SearingGorge2.route:27
-        { turnin = 3367, title = "Suntara Stones", npc = "Singed Letter", x = 74.5, y = 19.3 }, -- Alliance_SearingGorge2.route:28
-        { complete = 3463, title = "Set Them Ablaze!", text = "Use Western Tower Ablaze. Use Southern Tower Ablaze. Use Eastern Tower Ablaze. Use Northern Tower Ablaze.", x = 35.7, y = 60.7, optional = { 3463 }, items = { 10515 }, area = { 35.7, 60.7, 33.3, 54.5, 44, 60.9 } }, -- Alliance_SearingGorge2.route:29
-        { complete = 4244, title = "Chasing A-Me 01", text = "Collect Mithril Casing (Clunk).", x = 34.7, y = 51.9, targets = { "Clunk" } }, -- Alliance_SearingGorge2.route:30
-        { turnin = 3463, title = "Set Them Ablaze!", npc = "Squire Maltrake", x = 39.2, y = 39, optional = { 3463 } }, -- Alliance_SearingGorge2.route:31
-        { accept = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, qlevel = 50, pre = { 3463 }, optional = { 3481 } }, -- Alliance_SearingGorge2.route:32
-        { turnin = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, optional = { 3481 } }, -- Alliance_SearingGorge2.route:33
+        { complete = 4244, title = "Chasing A-Me 01", text = "Collect Mithril Casing (Clunk).", x = 34.7, y = 51.9, targets = { "Clunk" } }, -- Alliance_SearingGorge2.route:26
+        { complete = 3463, title = "Set Them Ablaze!", text = "Set the North, South, East, and West Sentry Towers on fire by using the Torch of Retribution inside each of the buildings.", x = 35.7, y = 60.7, optional = { 3463 }, items = { 10515 }, area = { 35.7, 60.7, 33.3, 54.5, 44, 60.9 } }, -- Alliance_SearingGorge2.route:27
+        { turnin = 3463, title = "Set Them Ablaze!", npc = "Squire Maltrake", x = 39.2, y = 39, optional = { 3463 } }, -- Alliance_SearingGorge2.route:28
+        { accept = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, qlevel = 50, pre = { 3463 }, optional = { 3481 } }, -- Alliance_SearingGorge2.route:29
+        { turnin = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, optional = { 3481 } }, -- Alliance_SearingGorge2.route:30
+        { accept = 3367, title = "Suntara Stones", npc = "Dorius Stonetender", x = 63.9, y = 61, qlevel = 48 }, -- Alliance_SearingGorge2.route:31
+        { complete = 3367, title = "Suntara Stones", text = "Help Dorius get back to Ironforge.", x = 74.5, y = 19.4 }, -- Alliance_SearingGorge2.route:32
+        { turnin = 3367, title = "Suntara Stones", npc = "Singed Letter", x = 74.5, y = 19.3 }, -- Alliance_SearingGorge2.route:33
         { accept = 3368, title = "Suntara Stones", npc = "Singed Letter", x = 74.5, y = 19.3, qlevel = 48, pre = { 3367 } }, -- Alliance_SearingGorge2.route:34
         { turnin = 3368, title = "Suntara Stones", npc = "Curator Thorius", map = 1455, x = 71.5, y = 15.7, patrol = { 71.5, 15.7, 71.5, 15.1, 71.5, 14.4, 71.4, 13.7, 71.4, 13.1, 71.4, 12.4, 71.4, 11.7, 70.8, 11.3, 70.2, 10.9, 69.6, 10.5, 69, 10.1, 68.5, 9, 68, 7.9, 68, 7.2, 68, 6.6, 67.5, 6.2, 67, 5.8, 66.5, 5.4, 66.1, 4.9, 65.6, 4.4, 65, 4.1, 64.3, 3.8, 63.5, 4, 63.7, 5.1, 64.3, 6.1, 64.8, 6.6, 65.2, 7.1, 65.7, 7.5, 66.3, 7.7, 66.9, 7.9, 69.2, 9.1, 69.8, 9.5, 70.1, 10.1, 72, 14.6, 72.3, 15.3, 72.5, 16, 72.7, 16.7, 73, 17.4, 73.2, 18, 73.4, 18.7, 73.6, 19.5, 73.7, 20.2, 73.9, 20.9, 74.1, 21.6, 74.2, 22.3, 74.5, 22.9, 74.7, 23.5, 74.9, 24.1, 75.2, 24.7, 75.4, 25.3, 76.2, 26.1, 77, 26.9, 77.1, 26.2, 77.3, 25.5, 77.4, 24.7, 77.4, 23.6, 77.1, 23, 76.8, 22.4, 76.2, 21.8, 76, 21.2, 75.8, 20.6, 75.6, 20, 75.4, 19.4, 75.2, 18.8, 74.8, 18.3, 74.4, 17.8, 73.8, 17.6 } }, -- Alliance_SearingGorge2.route:35
         { accept = 3702, title = "The Smoldering Ruins of Thaurissan", npc = "Royal Historian Archesonus", map = 1455, x = 38.4, y = 55.3, qlevel = 54 }, -- Alliance_SearingGorge2.route:36
-        { complete = 3702, title = "The Smoldering Ruins of Thaurissan", text = "Kill Royal Historian Archesonus.", map = 1455, x = 38.4, y = 55.3, targets = { "Royal Historian Archesonus" } }, -- Alliance_SearingGorge2.route:37
+        { complete = 3702, title = "The Smoldering Ruins of Thaurissan", text = "Talk to Royal Historian Archesonus.", map = 1455, x = 38.4, y = 55.3, targets = { "Royal Historian Archesonus" } }, -- Alliance_SearingGorge2.route:37
         { turnin = 3702, title = "The Smoldering Ruins of Thaurissan", npc = "Royal Historian Archesonus", map = 1455, x = 38.4, y = 55.3 }, -- Alliance_SearingGorge2.route:38
         { hearth = "Talrendis Point" }, -- Alliance_SearingGorge2.route:41
         { fly = "Talonbranch Glade", npc = "Jarrodenus", map = 1447, x = 11.9, y = 77.6 }, -- Alliance_SearingGorge2.route:42

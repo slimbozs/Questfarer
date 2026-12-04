@@ -19,25 +19,25 @@ QF:RegisterGuide({
         { turnin = 96628, title = "The Adventurer", npc = "Eric Brighthammer", x = 46.6, y = 53.9 }, -- Dwarf_DunMorogh.route:14
         { turnin = 420, title = "Senir's Observations", npc = "Senir Whitebeard", x = 46.7, y = 53.8 }, -- Dwarf_DunMorogh.route:15
         { accept = 98322, title = "Secure the Mountain", npc = "Senir Whitebeard", x = 46.7, y = 53.8, qlevel = 8 }, -- Dwarf_DunMorogh.route:16
-        { complete = 96608, title = "The Great Outdoors", text = "Use Basic Campfire. Use Basic Campfire.", x = 46.7, y = 53.8 }, -- Dwarf_DunMorogh.route:17
+        { complete = 96608, title = "The Great Outdoors", text = "Use Basic Campfire.", x = 46.7, y = 53.8 }, -- Dwarf_DunMorogh.route:17
         { turnin = 96608, title = "The Great Outdoors", npc = "Eric Brighthammer", x = 46.6, y = 53.9 }, -- Dwarf_DunMorogh.route:18
         { accept = 96629, title = "Camping 101: Cooking", npc = "Eric Brighthammer", x = 46.6, y = 53.9, qlevel = 6, pre = { 95998, 96101, 96604, 96605, 96606, 96607, 96608 } }, -- Dwarf_DunMorogh.route:19
-        { turnin = 5626, title = "In Favor of the Light", npc = "Maxan Anvol", x = 47.3, y = 52.2, class = "PRIEST" }, -- Dwarf_DunMorogh.route:20
-        { sethearth = "Kharanos", npc = "Innkeeper Belm", x = 47.4, y = 52.5, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Dwarf_DunMorogh.route:21
-        { train = "Kharanos" }, -- Dwarf_DunMorogh.route:22
-        { complete = 96629, title = "Camping 101: Cooking", text = "Kill Gremlock Pilsnor.", x = 47.7, y = 52.3, targets = { "Gremlock Pilsnor" } }, -- Dwarf_DunMorogh.route:23
-        { turnin = 96629, title = "Camping 101: Cooking", npc = "Gremlock Pilsnor", x = 47.7, y = 52.3 }, -- Dwarf_DunMorogh.route:24
-        { accept = 317, title = "Stocking Jetsteam", npc = "Pilot Bellowfiz", x = 49.4, y = 48.4, qlevel = 6 }, -- Dwarf_DunMorogh.route:25
-        { accept = 313, title = "The Grizzled Den", npc = "Pilot Stonegear", x = 49.6, y = 48.6, qlevel = 7 }, -- Dwarf_DunMorogh.route:26
-        { turnin = 2160, title = "Supplies to Tannok", npc = "Tannok Frosthammer", x = 47.2, y = 52.2 }, -- Dwarf_DunMorogh.route:27
-        { accept = 400, title = "Tools for Steelgrill", npc = "Tharek Blackstone", x = 46, y = 51.7, qlevel = 5 }, -- Dwarf_DunMorogh.route:28
+        { turnin = 2160, title = "Supplies to Tannok", npc = "Tannok Frosthammer", x = 47.2, y = 52.2 }, -- Dwarf_DunMorogh.route:20
+        { turnin = 5626, title = "In Favor of the Light", npc = "Maxan Anvol", x = 47.3, y = 52.2, class = "PRIEST" }, -- Dwarf_DunMorogh.route:21
+        { sethearth = "Kharanos", npc = "Innkeeper Belm", x = 47.4, y = 52.5, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Dwarf_DunMorogh.route:22
+        { train = "Kharanos" }, -- Dwarf_DunMorogh.route:23
+        { complete = 96629, title = "Camping 101: Cooking", text = "Talk to Gremlock Pilsnor.", x = 47.7, y = 52.3, targets = { "Gremlock Pilsnor" } }, -- Dwarf_DunMorogh.route:24
+        { turnin = 96629, title = "Camping 101: Cooking", npc = "Gremlock Pilsnor", x = 47.7, y = 52.3 }, -- Dwarf_DunMorogh.route:25
+        { accept = 317, title = "Stocking Jetsteam", npc = "Pilot Bellowfiz", x = 49.4, y = 48.4, qlevel = 6 }, -- Dwarf_DunMorogh.route:26
+        { accept = 313, title = "The Grizzled Den", npc = "Pilot Stonegear", x = 49.6, y = 48.6, qlevel = 7 }, -- Dwarf_DunMorogh.route:27
+        { accept = 400, title = "Tools for Steelgrill", npc = "Tharek Blackstone", x = 46, y = 51.7, tip = "On the way you pass objectives of \"Stocking Jetsteam\" (Thick Bear Fur, Chunk of Boar Meat) - do them as you go.", qlevel = 5 }, -- Dwarf_DunMorogh.route:28
         { accept = 98321, title = "Flintfire's Shipment", npc = "Tognus Flintfire", x = 45.3, y = 51.9, qlevel = 7 }, -- Dwarf_DunMorogh.route:29
         { turnin = 98322, title = "Secure the Mountain", npc = "Mountaineer Gretchen", x = 44.1, y = 57.1 }, -- Dwarf_DunMorogh.route:30
         { accept = 98319, title = "Secure the Mountain", npc = "Mountaineer Gretchen", x = 44.1, y = 57.1, qlevel = 8, pre = { 98322 } }, -- Dwarf_DunMorogh.route:31
         { complete = { 98319, 98321, 313 }, titles = { "Secure the Mountain", "Flintfire's Shipment", "The Grizzled Den" }, text = "Find Mountaineer Cornelius in the Grizzled Den, collect 8 Flintfire's Shipments and 8 Wendigo Manes.", x = 43, y = 49.6, tip = "The Grizzled Den is a cave: pull one wendigo at a time and clear the way back out. On the way you pass objectives of \"Stocking Jetsteam\" (Thick Bear Fur, Chunk of Boar Meat) - do them as you go.", targets = { "Mountaineer Cornelius", "Wendigo", "Elder Wendigo" }, area = { 43, 49.6, 43, 50, 42.4, 49.2, 42.5, 50.5, 42.2, 47.5, 42.6, 47.1, 42.2, 52.6, 39.9, 48.4, 39.9, 47.2, 42.9, 54.6 } }, -- Dwarf_DunMorogh.route:32
         { turnin = 98319, title = "Secure the Mountain", npc = "Mountaineer Gretchen", x = 44.1, y = 57.1, tip = "On the way you pass objectives of \"Stocking Jetsteam\" (Thick Bear Fur, Chunk of Boar Meat) - do them as you go." }, -- Dwarf_DunMorogh.route:33
         { accept = 98323, title = "Secure the Mountain", npc = "Mountaineer Gretchen", x = 44.1, y = 57.1, qlevel = 8, pre = { 98319 } }, -- Dwarf_DunMorogh.route:34
-        { complete = 317, title = "Stocking Jetsteam", text = "Kill Crag Boars for Chunks of Boar Meat and Young Black Bears for Thick Bear Fur.", x = 43, y = 61.5, tip = "They roam most of the valley, so pick them off on your way.", targets = { "Ice Claw Bear", "Young Black Bear", "Black Bear" }, area = { 41.7, 60.9, 42.3, 59.9, 44.9, 62.1, 44.3, 63.2, 44.2, 59.4, 45.9, 61.7, 39.9, 60.9, 45.4, 64, 46, 59, 42.4, 65.4 } }, -- Dwarf_DunMorogh.route:35
+        { complete = 317, title = "Stocking Jetsteam", text = "Kill Crag Boars for 4 Chunks of Boar Meat and Young Black Bears for 2 Thick Bear Furs.", x = 43, y = 61.5, tip = "They roam most of the valley, so pick them off on your way.", targets = { "Ice Claw Bear", "Young Black Bear", "Black Bear" }, area = { 41.7, 60.9, 42.3, 59.9, 44.9, 62.1, 44.3, 63.2, 44.2, 59.4, 45.9, 61.7, 39.9, 60.9, 45.4, 64, 46, 59, 42.4, 65.4 } }, -- Dwarf_DunMorogh.route:35
         { turnin = 98323, title = "Secure the Mountain", npc = "Senir Whitebeard", x = 46.7, y = 53.8 }, -- Dwarf_DunMorogh.route:36
         { accept = 287, title = "Frostmane Hold", npc = "Senir Whitebeard", x = 46.7, y = 53.8, qlevel = 9 }, -- Dwarf_DunMorogh.route:37
         { turnin = 313, title = "The Grizzled Den", npc = "Pilot Stonegear", x = 49.6, y = 48.6 }, -- Dwarf_DunMorogh.route:38
@@ -48,68 +48,68 @@ QF:RegisterGuide({
         { turnin = 318, title = "Evershine", npc = "Rejold Barleybrew", x = 30.2, y = 45.7 }, -- Dwarf_DunMorogh.route:43
         { accept = 319, title = "A Favor for Evershine", npc = "Rejold Barleybrew", x = 30.2, y = 45.7, qlevel = 8, pre = { 318 } }, -- Dwarf_DunMorogh.route:44
         { accept = 310, title = "Bitter Rivals", npc = "Marleth Barleybrew", x = 30.2, y = 45.5, qlevel = 6 }, -- Dwarf_DunMorogh.route:45
-        { complete = 319, title = "A Favor for Evershine", text = "Kill Ice Claw Bear. Kill Elder Crag Boar. Kill Snow Leopard.", x = 29.1, y = 41.4, targets = { "Ice Claw Bear", "Elder Crag Boar", "Snow Leopard" }, area = { 29.3, 41.5, 29.1, 42.7, 30.2, 42.3, 29.2, 40, 31.2, 39.6, 26.7, 42.9, 27.5, 45.7, 33.1, 37.8, 31, 35.7, 27.7, 47.4 } }, -- Dwarf_DunMorogh.route:46
-        { complete = 287, title = "Frostmane Hold", text = "Kill Frostmane Headhunter. Fully explore Frostmane Hold.", x = 23.8, y = 51.3, targets = { "Frostmane Headhunter" }, area = { 23.4, 51.4, 22.4, 51.8, 25.5, 50.9, 23.9, 53.2, 21.2, 54 } }, -- Dwarf_DunMorogh.route:47
+        { complete = 319, title = "A Favor for Evershine", text = "Kill 6 Ice Claw Bears, 8 Elder Crag Boars and 8 Snow Leopards.", x = 29.1, y = 41.4, targets = { "Ice Claw Bear", "Elder Crag Boar", "Snow Leopard" }, area = { 29.3, 41.5, 29.1, 42.7, 30.2, 42.3, 29.2, 40, 31.2, 39.6, 26.7, 42.9, 27.5, 45.7, 33.1, 37.8, 31, 35.7, 27.7, 47.4 } }, -- Dwarf_DunMorogh.route:46
+        { complete = 287, title = "Frostmane Hold", text = "Kill 5 Frostmane Headhunters. Fully explore Frostmane Hold.", x = 23.8, y = 51.3, targets = { "Frostmane Headhunter" }, area = { 23.4, 51.4, 22.4, 51.8, 25.5, 50.9, 23.9, 53.2, 21.2, 54 } }, -- Dwarf_DunMorogh.route:47
         { accept = 312, title = "Tundra MacGrann's Stolen Stash", npc = "Tundra MacGrann", x = 34.6, y = 51.6, qlevel = 12 }, -- Dwarf_DunMorogh.route:48
-        { complete = 98326, title = "Frosthowl", text = "Collect Sack of Fish (Frosthowl).", x = 39.3, y = 48.8, targets = { "Frosthowl" } }, -- Dwarf_DunMorogh.route:49
-        { complete = 315, title = "The Perfect Stout", text = "Collect Shimmerweed (Frostmane Seer, Shimmerweed Basket).", x = 41.4, y = 44.5, targets = { "Frostmane Seer" }, area = { 41.4, 44.4, 41.5, 45, 42.2, 36.6, 42.8, 36.6, 40.7, 35, 42.5, 33.8 } }, -- Dwarf_DunMorogh.route:50
-        { accept = 412, title = "Operation Recombobulation", npc = "Razzle Sprysprocket", x = 45.9, y = 49.4, qlevel = 10 }, -- Dwarf_DunMorogh.route:51
-        { turnin = 310, title = "Bitter Rivals", npc = "Unguarded Thunder Ale Barrel", x = 47.7, y = 52.7 }, -- Dwarf_DunMorogh.route:52
-        { accept = 311, title = "Return to Marleth", npc = "Unguarded Thunder Ale Barrel", x = 47.7, y = 52.7, qlevel = 7, pre = { 310 } }, -- Dwarf_DunMorogh.route:53
-        { turnin = 287, title = "Frostmane Hold", npc = "Senir Whitebeard", x = 46.7, y = 53.8 }, -- Dwarf_DunMorogh.route:54
-        { accept = 291, title = "The Reports", npc = "Senir Whitebeard", x = 46.7, y = 53.8, qlevel = 10, preall = { 287, 98323 } }, -- Dwarf_DunMorogh.route:55
-        { complete = 312, title = "Tundra MacGrann's Stolen Stash", text = "Collect MacGrann's Dried Meats (MacGrann's Meat Locker).", x = 38.5, y = 53.9, tip = "Elite nearby, well above you: Old Icebeard (11). Keep an eye out." }, -- Dwarf_DunMorogh.route:56
+        { complete = 312, title = "Tundra MacGrann's Stolen Stash", text = "Collect MacGrann's Dried Meats (MacGrann's Meat Locker).", x = 38.5, y = 53.9, tip = "Elite nearby, well above you: Old Icebeard (11). Keep an eye out." }, -- Dwarf_DunMorogh.route:49
+        { complete = 98326, title = "Frosthowl", text = "Collect Sack of Fish (Frosthowl).", x = 39.3, y = 48.8, targets = { "Frosthowl" } }, -- Dwarf_DunMorogh.route:50
+        { complete = 315, title = "The Perfect Stout", text = "Collect 6 Shimmerweeds (Frostmane Seer, Shimmerweed Basket).", x = 41.4, y = 44.5, targets = { "Frostmane Seer" }, area = { 41.4, 44.4, 41.5, 45, 42.2, 36.6, 42.8, 36.6, 40.7, 35, 42.5, 33.8 } }, -- Dwarf_DunMorogh.route:51
+        { turnin = 98326, title = "Frosthowl", npc = "Gretta Ganter", x = 31.5, y = 44.6 }, -- Dwarf_DunMorogh.route:52
+        { turnin = 315, title = "The Perfect Stout", npc = "Rejold Barleybrew", x = 30.2, y = 45.7 }, -- Dwarf_DunMorogh.route:53
+        { accept = 413, title = "Shimmer Stout", npc = "Rejold Barleybrew", x = 30.2, y = 45.7, qlevel = 10, pre = { 315 } }, -- Dwarf_DunMorogh.route:54
+        { turnin = 319, title = "A Favor for Evershine", npc = "Rejold Barleybrew", x = 30.2, y = 45.7 }, -- Dwarf_DunMorogh.route:55
+        { accept = 320, title = "Return to Bellowfiz", npc = "Rejold Barleybrew", x = 30.2, y = 45.7, qlevel = 8, pre = { 319 } }, -- Dwarf_DunMorogh.route:56
         { turnin = 312, title = "Tundra MacGrann's Stolen Stash", npc = "Tundra MacGrann", x = 34.6, y = 51.6 }, -- Dwarf_DunMorogh.route:57
-        { turnin = 98326, title = "Frosthowl", npc = "Gretta Ganter", x = 31.5, y = 44.6 }, -- Dwarf_DunMorogh.route:58
-        { turnin = 311, title = "Return to Marleth", npc = "Marleth Barleybrew", x = 30.2, y = 45.5 }, -- Dwarf_DunMorogh.route:59
-        { turnin = 319, title = "A Favor for Evershine", npc = "Rejold Barleybrew", x = 30.2, y = 45.7 }, -- Dwarf_DunMorogh.route:60
-        { accept = 320, title = "Return to Bellowfiz", npc = "Rejold Barleybrew", x = 30.2, y = 45.7, qlevel = 8, pre = { 319 } }, -- Dwarf_DunMorogh.route:61
-        { turnin = 315, title = "The Perfect Stout", npc = "Rejold Barleybrew", x = 30.2, y = 45.7 }, -- Dwarf_DunMorogh.route:62
-        { accept = 413, title = "Shimmer Stout", npc = "Rejold Barleybrew", x = 30.2, y = 45.7, qlevel = 10, pre = { 315 } }, -- Dwarf_DunMorogh.route:63
-        { turnin = 98321, title = "Flintfire's Shipment", npc = "Tognus Flintfire", x = 45.3, y = 51.9 }, -- Dwarf_DunMorogh.route:64
-        { accept = 415, title = "Rejold's New Brew", npc = "Tharek Blackstone", x = 46, y = 51.7, qlevel = 10, pre = { 315 } }, -- Dwarf_DunMorogh.route:65
-        { turnin = 320, title = "Return to Bellowfiz", npc = "Pilot Bellowfiz", x = 49.4, y = 48.4 }, -- Dwarf_DunMorogh.route:66
-        { turnin = 400, title = "Tools for Steelgrill", npc = "Beldin Steelgrill", x = 50.4, y = 49.1 }, -- Dwarf_DunMorogh.route:67
-        { accept = 96408, title = "A Visitor to Dun Morogh", npc = "Beldin Steelgrill", x = 50.4, y = 49.1, qlevel = 13 }, -- Dwarf_DunMorogh.route:68
-        { accept = 99160, title = "Rime's Wrath", npc = "Father Gavin", x = 57.7, y = 44.9, qlevel = 8, pre = { 99159 } }, -- Dwarf_DunMorogh.route:69
-        { complete = 99160, title = "Rime's Wrath", text = "Kill Minor Ice Elemental.", x = 55.5, y = 45.3, targets = { "Minor Ice Elemental" }, area = { 55.3, 45.3, 55.1, 44.6, 54.8, 46, 54.5, 44.8, 57.5, 45, 57.9, 45.4, 56.7, 47.7, 54.7, 42.5, 53.5, 47.5, 55, 42 } }, -- Dwarf_DunMorogh.route:70
-        { turnin = 99160, title = "Rime's Wrath", npc = "Father Gavin", x = 57.7, y = 44.9 }, -- Dwarf_DunMorogh.route:71
-        { accept = 99161, title = "Rime's Wrath", npc = "Father Gavin", x = 57.7, y = 44.9, qlevel = 8, pre = { 99160 } }, -- Dwarf_DunMorogh.route:72
-        { complete = 99161, title = "Rime's Wrath", text = "Collect Avala's Core (Avala).", x = 58.3, y = 42.1, targets = { "Avala" } }, -- Dwarf_DunMorogh.route:73
-        { turnin = 99161, title = "Rime's Wrath", npc = "Father Gavin", x = 57.7, y = 44.9 }, -- Dwarf_DunMorogh.route:74
-        { accept = 95212, title = "Never Saddle on Quality", npc = "Rudra Amberstill", x = 63.1, y = 49.9, qlevel = 10 }, -- Dwarf_DunMorogh.route:75
-        { train = "Kharanos" }, -- Dwarf_DunMorogh.route:76
-        { accept = 433, title = "The Public Servant", npc = "Senator Mehr Stonehallow", x = 68.7, y = 56, qlevel = 11 }, -- Dwarf_DunMorogh.route:77
-        { accept = 432, title = "Those Blasted Troggs!", npc = "Foreman Stonebrow", x = 69.1, y = 56.3, qlevel = 9 }, -- Dwarf_DunMorogh.route:78
-        { complete = 432, title = "Those Blasted Troggs!", text = "Kill Rockjaw Skullthumper.", x = 69.1, y = 58.8, targets = { "Rockjaw Skullthumper" }, area = { 69.5, 58.8, 70.3, 59.3, 69.7, 57.1, 67.2, 58.6, 70.3, 57.1, 67.5, 60.2, 70.8, 54, 73.2, 53.3, 72.2, 52.2, 72.6, 52.4 } }, -- Dwarf_DunMorogh.route:79
-        { accept = 96391, title = "Underground Map", text = "Loot the Dark Iron Map (Dark Iron Spy, Captain Beld) and use it to start the quest", x = 77.6, y = 61.3, tip = "On the way you pass objectives of \"The Public Servant\", \"Never Saddle on Quality\" (Rockjaw Bonesnapper, Pristine Leopard Pelt) - do them as you go.", qlevel = 15, items = { 274268 } }, -- Dwarf_DunMorogh.route:80
-        { complete = 95212, title = "Never Saddle on Quality", text = "Collect Pristine Leopard Pelt (Elder Snow Leopard).", x = 78.4, y = 57.3, targets = { "Elder Snow Leopard" }, area = { 78.6, 57.2, 78.8, 57.8, 77.1, 57.2, 77, 57.9, 80.1, 57.2, 80.4, 57.6, 77.9, 54.7, 77.1, 54.9, 79, 60, 76.8, 60.4 } }, -- Dwarf_DunMorogh.route:81
-        { turnin = 413, title = "Shimmer Stout", npc = "Mountaineer Barleybrew", x = 86.3, y = 48.8, tip = "On the way you pass objectives of \"The Public Servant\" (Rockjaw Bonesnapper) - do them as you go." }, -- Dwarf_DunMorogh.route:82
-        { accept = 419, title = "The Lost Pilot", npc = "Pilot Hammerfoot", x = 83.9, y = 39.2, qlevel = 10 }, -- Dwarf_DunMorogh.route:83
-        { turnin = 419, title = "The Lost Pilot", npc = "A Dwarven Corpse", x = 79.7, y = 36.2 }, -- Dwarf_DunMorogh.route:84
-        { accept = 417, title = "A Pilot's Revenge", npc = "A Dwarven Corpse", x = 79.7, y = 36.2, qlevel = 11, pre = { 419 } }, -- Dwarf_DunMorogh.route:85
-        { complete = 417, title = "A Pilot's Revenge", text = "Collect Mangy Claw (Mangeclaw).", x = 78.3, y = 37.8, items = { 3117 }, targets = { "Mangeclaw" } }, -- Dwarf_DunMorogh.route:86
-        { turnin = 417, title = "A Pilot's Revenge", npc = "Pilot Hammerfoot", x = 83.9, y = 39.2 }, -- Dwarf_DunMorogh.route:87
-        { complete = 433, title = "The Public Servant", text = "Kill Rockjaw Bonesnapper.", x = 71.4, y = 52.5, targets = { "Rockjaw Bonesnapper" }, area = { 71.2, 52.7, 71.8, 52.4, 72.9, 52.2, 72.9, 54.1, 72, 49.9, 70.6, 55.3, 74.7, 55.9, 79.7, 54, 79.6, 55.1, 76.2, 60.3 } }, -- Dwarf_DunMorogh.route:88
-        { accept = 95213, title = "Stolen Blasting Powder", text = "Loot the Empty Powder Keg (Rockjaw Skullthumper, Rockjaw Ambusher) and use it to start the quest", x = 71.7, y = 52.6, qlevel = 10, items = { 268548 } }, -- Dwarf_DunMorogh.route:89
-        { complete = 95213, title = "Stolen Blasting Powder", text = "Collect Empty Powder Keg (Rockjaw Skullthumper, Rockjaw Ambusher).", x = 71.7, y = 52.6, targets = { "Rockjaw Skullthumper", "Rockjaw Bonesnapper", "Rockjaw Ambusher" }, area = { 71.8, 52.4, 71.2, 52.7, 72.6, 52.4, 72.9, 52.7, 72.1, 55, 72, 49.9, 73.4, 55.1, 69.7, 57.1, 70, 57.9, 70.5, 58.4 } }, -- Dwarf_DunMorogh.route:90
-        { turnin = 95213, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8 }, -- Dwarf_DunMorogh.route:91
-        { accept = 95214, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8, qlevel = 10, pre = { 95213 } }, -- Dwarf_DunMorogh.route:92
-        { complete = 95214, title = "Stolen Blasting Powder", text = "Collect Stolen Blasting Powder (Rockjaw Ambusher, Rockjaw Backbreaker).", x = 72.5, y = 53.7, targets = { "Rockjaw Ambusher", "Rockjaw Backbreaker" }, area = { 72.6, 53.9, 71.3, 54.3, 72.1, 55, 73.4, 55.1, 73.4, 51.3, 70.3, 52.3, 75.7, 57.7, 79.4, 54.1, 79.5, 55.7, 79.4, 57.8 } }, -- Dwarf_DunMorogh.route:93
-        { turnin = 95214, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8 }, -- Dwarf_DunMorogh.route:94
-        { turnin = 433, title = "The Public Servant", npc = "Senator Mehr Stonehallow", x = 68.7, y = 56 }, -- Dwarf_DunMorogh.route:95
-        { turnin = 432, title = "Those Blasted Troggs!", npc = "Foreman Stonebrow", x = 69.1, y = 56.3 }, -- Dwarf_DunMorogh.route:96
-        { accept = 96392, title = "Farsen's Watch", npc = "Earthseer Farsen", x = 64.9, y = 58.5, qlevel = 13 }, -- Dwarf_DunMorogh.route:97
-        { turnin = 96408, title = "A Visitor to Dun Morogh", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:98
-        { complete = 96392, title = "Farsen's Watch", text = "Kill Earthseer Farsen.", x = 64.9, y = 58.5, targets = { "Earthseer Farsen" } }, -- Dwarf_DunMorogh.route:99
-        { turnin = 96392, title = "Farsen's Watch", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:100
-        { turnin = 96391, title = "Underground Map", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:101
-        { turnin = 95212, title = "Never Saddle on Quality", npc = "Rudra Amberstill", x = 63.1, y = 49.9 }, -- Dwarf_DunMorogh.route:102
-        { turnin = 291, title = "The Reports", npc = "Senator Barin Redstone", map = 1455, x = 39.5, y = 57.5 }, -- Dwarf_DunMorogh.route:103
-        { complete = 412, title = "Operation Recombobulation", text = "Collect Restabilization Cog (Leper Gnome). Collect Gyromechanic Gear (Leper Gnome).", x = 25.3, y = 42.4, targets = { "Leper Gnome", "Gibblewilt" }, area = { 24.8, 42.8, 25.7, 43, 24.7, 41.7, 26.7, 41.9, 25.3, 39.8, 24.2, 39.9, 25.6, 45.3, 27.2, 37.3, 27.7, 37 } }, -- Dwarf_DunMorogh.route:104
-        { turnin = 415, title = "Rejold's New Brew", npc = "Rejold Barleybrew", x = 30.2, y = 45.7 }, -- Dwarf_DunMorogh.route:105
-        { turnin = 412, title = "Operation Recombobulation", npc = "Razzle Sprysprocket", x = 45.9, y = 49.4 }, -- Dwarf_DunMorogh.route:106
-        { train = "Kharanos" }, -- Dwarf_DunMorogh.route:108
+        { accept = 412, title = "Operation Recombobulation", npc = "Razzle Sprysprocket", x = 45.9, y = 49.4, qlevel = 10 }, -- Dwarf_DunMorogh.route:58
+        { turnin = 310, title = "Bitter Rivals", npc = "Unguarded Thunder Ale Barrel", x = 47.7, y = 52.7 }, -- Dwarf_DunMorogh.route:59
+        { accept = 311, title = "Return to Marleth", npc = "Unguarded Thunder Ale Barrel", x = 47.7, y = 52.7, qlevel = 7, pre = { 310 } }, -- Dwarf_DunMorogh.route:60
+        { turnin = 287, title = "Frostmane Hold", npc = "Senir Whitebeard", x = 46.7, y = 53.8 }, -- Dwarf_DunMorogh.route:61
+        { accept = 291, title = "The Reports", npc = "Senir Whitebeard", x = 46.7, y = 53.8, qlevel = 10, preall = { 287, 98323 } }, -- Dwarf_DunMorogh.route:62
+        { turnin = 98321, title = "Flintfire's Shipment", npc = "Tognus Flintfire", x = 45.3, y = 51.9 }, -- Dwarf_DunMorogh.route:63
+        { accept = 415, title = "Rejold's New Brew", npc = "Tharek Blackstone", x = 46, y = 51.7, qlevel = 10, pre = { 315 } }, -- Dwarf_DunMorogh.route:64
+        { turnin = 320, title = "Return to Bellowfiz", npc = "Pilot Bellowfiz", x = 49.4, y = 48.4 }, -- Dwarf_DunMorogh.route:65
+        { turnin = 400, title = "Tools for Steelgrill", npc = "Beldin Steelgrill", x = 50.4, y = 49.1 }, -- Dwarf_DunMorogh.route:66
+        { accept = 96408, title = "A Visitor to Dun Morogh", npc = "Beldin Steelgrill", x = 50.4, y = 49.1, qlevel = 13 }, -- Dwarf_DunMorogh.route:67
+        { turnin = 311, title = "Return to Marleth", npc = "Marleth Barleybrew", x = 30.2, y = 45.5 }, -- Dwarf_DunMorogh.route:68
+        { turnin = 415, title = "Rejold's New Brew", npc = "Rejold Barleybrew", x = 30.2, y = 45.7 }, -- Dwarf_DunMorogh.route:69
+        { complete = 412, title = "Operation Recombobulation", text = "Collect 8 Restabilization Cogs (Leper Gnome). Collect 8 Gyromechanic Gears (Leper Gnome).", x = 25.3, y = 42.4, targets = { "Leper Gnome", "Gibblewilt" }, area = { 24.8, 42.8, 25.7, 43, 24.7, 41.7, 26.7, 41.9, 25.3, 39.8, 24.2, 39.9, 25.6, 45.3, 27.2, 37.3, 27.7, 37 } }, -- Dwarf_DunMorogh.route:70
+        { turnin = 412, title = "Operation Recombobulation", npc = "Razzle Sprysprocket", x = 45.9, y = 49.4 }, -- Dwarf_DunMorogh.route:71
+        { train = "Kharanos" }, -- Dwarf_DunMorogh.route:72
+        { accept = 99160, title = "Rime's Wrath", npc = "Father Gavin", x = 57.7, y = 44.9, qlevel = 8, pre = { 99159 } }, -- Dwarf_DunMorogh.route:73
+        { complete = 99160, title = "Rime's Wrath", text = "Kill 10 Minor Ice Elementals.", x = 55.5, y = 45.3, targets = { "Minor Ice Elemental" }, area = { 55.3, 45.3, 55.1, 44.6, 54.8, 46, 54.5, 44.8, 57.5, 45, 57.9, 45.4, 56.7, 47.7, 54.7, 42.5, 53.5, 47.5, 55, 42 } }, -- Dwarf_DunMorogh.route:74
+        { turnin = 99160, title = "Rime's Wrath", npc = "Father Gavin", x = 57.7, y = 44.9 }, -- Dwarf_DunMorogh.route:75
+        { accept = 99161, title = "Rime's Wrath", npc = "Father Gavin", x = 57.7, y = 44.9, qlevel = 8, pre = { 99160 } }, -- Dwarf_DunMorogh.route:76
+        { complete = 99161, title = "Rime's Wrath", text = "Collect Avala's Core (Avala).", x = 58.3, y = 42.1, targets = { "Avala" } }, -- Dwarf_DunMorogh.route:77
+        { turnin = 99161, title = "Rime's Wrath", npc = "Father Gavin", x = 57.7, y = 44.9 }, -- Dwarf_DunMorogh.route:78
+        { accept = 95212, title = "Never Saddle on Quality", npc = "Rudra Amberstill", x = 63.1, y = 49.9, qlevel = 10 }, -- Dwarf_DunMorogh.route:79
+        { accept = 433, title = "The Public Servant", npc = "Senator Mehr Stonehallow", x = 68.7, y = 56, qlevel = 11 }, -- Dwarf_DunMorogh.route:80
+        { accept = 432, title = "Those Blasted Troggs!", npc = "Foreman Stonebrow", x = 69.1, y = 56.3, qlevel = 9 }, -- Dwarf_DunMorogh.route:81
+        { complete = 432, title = "Those Blasted Troggs!", text = "Kill 6 Rockjaw Skullthumpers.", x = 69.1, y = 58.8, targets = { "Rockjaw Skullthumper" }, area = { 69.5, 58.8, 70.3, 59.3, 69.7, 57.1, 67.2, 58.6, 70.3, 57.1, 67.5, 60.2, 70.8, 54, 73.2, 53.3, 72.2, 52.2, 72.6, 52.4 } }, -- Dwarf_DunMorogh.route:82
+        { accept = 96391, title = "Underground Map", text = "Loot the Dark Iron Map (Dark Iron Spy, Captain Beld) and use it to start the quest", x = 77.6, y = 61.3, tip = "On the way you pass objectives of \"The Public Servant\", \"Never Saddle on Quality\" (Rockjaw Bonesnapper, Pristine Leopard Pelt) - do them as you go.", qlevel = 15, items = { 274268 } }, -- Dwarf_DunMorogh.route:83
+        { complete = 95212, title = "Never Saddle on Quality", text = "Collect 6 Pristine Leopard Pelts (Elder Snow Leopard).", x = 78.4, y = 57.3, targets = { "Elder Snow Leopard" }, area = { 78.6, 57.2, 78.8, 57.8, 77.1, 57.2, 77, 57.9, 80.1, 57.2, 80.4, 57.6, 77.9, 54.7, 77.1, 54.9, 79, 60, 76.8, 60.4 } }, -- Dwarf_DunMorogh.route:84
+        { turnin = 413, title = "Shimmer Stout", npc = "Mountaineer Barleybrew", x = 86.3, y = 48.8, tip = "On the way you pass objectives of \"The Public Servant\" (Rockjaw Bonesnapper) - do them as you go." }, -- Dwarf_DunMorogh.route:85
+        { accept = 419, title = "The Lost Pilot", npc = "Pilot Hammerfoot", x = 83.9, y = 39.2, qlevel = 10 }, -- Dwarf_DunMorogh.route:86
+        { turnin = 419, title = "The Lost Pilot", npc = "A Dwarven Corpse", x = 79.7, y = 36.2 }, -- Dwarf_DunMorogh.route:87
+        { accept = 417, title = "A Pilot's Revenge", npc = "A Dwarven Corpse", x = 79.7, y = 36.2, qlevel = 11, pre = { 419 } }, -- Dwarf_DunMorogh.route:88
+        { complete = 417, title = "A Pilot's Revenge", text = "Collect Mangy Claw (Mangeclaw).", x = 78.3, y = 37.8, items = { 3117 }, targets = { "Mangeclaw" } }, -- Dwarf_DunMorogh.route:89
+        { turnin = 417, title = "A Pilot's Revenge", npc = "Pilot Hammerfoot", x = 83.9, y = 39.2 }, -- Dwarf_DunMorogh.route:90
+        { accept = 95213, title = "Stolen Blasting Powder", text = "Loot the Empty Powder Keg (Rockjaw Skullthumper, Rockjaw Ambusher) and use it to start the quest", x = 71.7, y = 52.6, tip = "On the way you pass objectives of \"The Public Servant\" (Rockjaw Bonesnapper) - do them as you go.", qlevel = 10, items = { 268548 } }, -- Dwarf_DunMorogh.route:91
+        { complete = 95213, title = "Stolen Blasting Powder", text = "Collect Empty Powder Keg (Rockjaw Skullthumper, Rockjaw Ambusher).", x = 71.7, y = 52.6, targets = { "Rockjaw Skullthumper", "Rockjaw Bonesnapper", "Rockjaw Ambusher" }, area = { 71.8, 52.4, 71.2, 52.7, 72.6, 52.4, 72.9, 52.7, 72.1, 55, 72, 49.9, 73.4, 55.1, 69.7, 57.1, 70, 57.9, 70.5, 58.4 } }, -- Dwarf_DunMorogh.route:92
+        { complete = 433, title = "The Public Servant", text = "Kill 10 Rockjaw Bonesnappers.", x = 71.4, y = 52.5, targets = { "Rockjaw Bonesnapper" }, area = { 71.2, 52.7, 71.8, 52.4, 72.9, 52.2, 72.9, 54.1, 72, 49.9, 70.6, 55.3, 74.7, 55.9, 79.7, 54, 79.6, 55.1, 76.2, 60.3 } }, -- Dwarf_DunMorogh.route:93
+        { turnin = 95213, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8 }, -- Dwarf_DunMorogh.route:94
+        { accept = 95214, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8, qlevel = 10, pre = { 95213 } }, -- Dwarf_DunMorogh.route:95
+        { complete = 95214, title = "Stolen Blasting Powder", text = "Collect 16 Stolen Blasting Powder (Rockjaw Ambusher, Rockjaw Backbreaker).", x = 72.5, y = 53.7, targets = { "Rockjaw Ambusher", "Rockjaw Backbreaker" }, area = { 72.6, 53.9, 71.3, 54.3, 72.1, 55, 73.4, 55.1, 73.4, 51.3, 70.3, 52.3, 75.7, 57.7, 79.4, 54.1, 79.5, 55.7, 79.4, 57.8 } }, -- Dwarf_DunMorogh.route:96
+        { turnin = 95214, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8 }, -- Dwarf_DunMorogh.route:97
+        { turnin = 432, title = "Those Blasted Troggs!", npc = "Foreman Stonebrow", x = 69.1, y = 56.3 }, -- Dwarf_DunMorogh.route:98
+        { turnin = 433, title = "The Public Servant", npc = "Senator Mehr Stonehallow", x = 68.7, y = 56 }, -- Dwarf_DunMorogh.route:99
+        { accept = 96392, title = "Farsen's Watch", npc = "Earthseer Farsen", x = 64.9, y = 58.5, qlevel = 13 }, -- Dwarf_DunMorogh.route:100
+        { turnin = 96408, title = "A Visitor to Dun Morogh", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:101
+        { complete = 96392, title = "Farsen's Watch", text = "Talk to Earthseer Farsen.", x = 64.9, y = 58.5, targets = { "Earthseer Farsen" } }, -- Dwarf_DunMorogh.route:102
+        { turnin = 96392, title = "Farsen's Watch", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:103
+        { turnin = 96391, title = "Underground Map", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:104
+        { turnin = 95212, title = "Never Saddle on Quality", npc = "Rudra Amberstill", x = 63.1, y = 49.9 }, -- Dwarf_DunMorogh.route:105
+        { train = "Kharanos" }, -- Dwarf_DunMorogh.route:107
+        { turnin = 291, title = "The Reports", npc = "Senator Barin Redstone", map = 1455, x = 39.5, y = 57.5 }, -- Dwarf_DunMorogh.route:108
         { note = "Run to Stormwind, through Ironforge (take the Deeprun Tram to Stormwind)." }, -- Dwarf_DunMorogh.route:111
         { train = "Stormwind" }, -- Dwarf_DunMorogh.route:112
         { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Dwarf_DunMorogh.route:113
