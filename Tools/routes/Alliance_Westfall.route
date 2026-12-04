@@ -9,49 +9,51 @@ levels 9 17
 map 1436
 next Alliance 16-20 Darkshore
 
+accept   153
 sethearth Sentinel Hill @52.9,53.7 {npc=Innkeeper Heather} || Talk to the innkeeper and choose "Make this inn your home".
-accept 6181
+accept   92744
 
 accept   92742
+accept   102
+accept   12
+accept 6181
 accept   36
 accept   151
 accept   64
 complete 151, 92742 @57.3,18.6
-turnin   151
-turnin   36
 complete 64 @49.3,19.3
+turnin   151
 turnin   64
-accept   92744
-turnin   92742
-accept   103
-complete 92744 @34.2,16.7
-complete 103 @38.4,50.9
-turnin   92744
-turnin   103
-level 12 @34.3,47.8 | Kill Harvest Golem and Coyote Packleader here until level 12 (the next quests need it).
-accept   12
-complete 12 @49.1,46.5
-turnin   12
-accept   22
+turnin   36
 accept   38 {race=Human,NightElf}
-complete 22 @54.0,42.2
-turnin   22
-complete 38 @28.6,34.8 {race=Human,NightElf}
-turnin   38 {race=Human,NightElf}
-accept   102
-complete 102 @31.7,70.2
-turnin   102
-level 14 @53.7,43.9 | Kill Defias Smuggler and Coyote here until level 14 (the next quests need it).
-accept   13
-accept   153
-accept   92745
+accept   22
 accept   92909
+complete 12 @49.1,46.5
+accept   103
+complete 102 @31.7,70.2
+complete 38 @28.6,34.8 {race=Human,NightElf}
+complete 92744 @34.2,16.7
+level 12 @34.3,47.8 | Kill Harvest Golem and Coyote Packleader here until level 12 (the next quests need it).
+complete 103 @38.4,50.9
+turnin   103
+turnin   92742
+turnin   92744
+accept   92745
+turnin 6181
+accept 6281
+turnin   102
+turnin   12
+accept   13
+complete 22 @54.0,42.2
 accept   9
-complete 92909 @55.8,34.5
-turnin   92909
+turnin   22
+turnin   38 {race=Human,NightElf}
 complete 9 @51.3,22.5
 complete 92745, 153 @45.3,20.0
 turnin   9
+complete 92909 @55.8,34.5
+turnin   92909
+level 14 @53.7,43.9 | Kill Defias Smuggler and Coyote here until level 14 (the next quests need it).
 turnin   153
 turnin   92745
 accept   92747
@@ -60,8 +62,6 @@ turnin   92747
 turnin   13
 
 # Quick trip to Stormwind: XP, the Stormwind flight path and class training
-turnin 6181
-accept 6281
 fly Stormwind @56.5,52.6 {npc=Thor} || If Stormwind isn't offered yet, run east through Elwynn Forest to Stormwind instead.
 turnin 6281 || Osric Strang is in the Limited Immunity shop in Old Town.
 accept 6261

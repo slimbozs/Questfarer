@@ -15,6 +15,14 @@ accept   5156
 accept   4421
 complete 939, 4421 @35.8,67.5
 turnin   939
+accept   4441
+accept   5158
+turnin   5158
+accept   5159
+complete 4441
+turnin   4441
+accept   4442
+turnin   4442
 turnin   4421
 complete 5156 @42.1,40.1
 turnin   5156
@@ -24,19 +32,25 @@ accept   8461
 accept   4906
 accept   5249
 accept   86577
+turnin   5159
+accept   5165
 accept   8462
 accept   4101
 complete 4101, 86577 @56.5,18.1
 complete 8461 @62.3,9.0
 turnin   8461
 turnin   8462
+accept   8465
+turnin   8465
 complete 4906 @40.9,20.4
 turnin   4906
 turnin   86577
 turnin   4101
 accept   5882
 complete 5882 @41.9,86.1
+complete 5165
 turnin   5882
+turnin   5165
 
 # On to Un'Goro Crater (the best zone from here)
 hearth Talrendis Point

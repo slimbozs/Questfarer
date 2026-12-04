@@ -20,128 +20,215 @@ QF:RegisterGuide({
         { accept = 92461, title = "Harmony in Balance", npc = "Rorian the Dayseeker", x = 42, y = 23.5, qlevel = 1, pre = { 92460 } }, -- SkyborneA_ZephrasIsle.route:17
         { accept = 92462, title = "Infestation Investigation", npc = "Elatrell Featherlight", x = 43.4, y = 24.8, qlevel = 2, pre = { 92460 } }, -- SkyborneA_ZephrasIsle.route:18
         { complete = { 92461, 92462 }, titles = { "Harmony in Balance", "Infestation Investigation" }, text = "Kill Juvenile Vuldren. Kill Pesky Cirrusfly.", x = 45.1, y = 25.8, targets = { "Juvenile Vuldren", "Pesky Cirrusfly" }, area = { 44.9, 25.9, 45.6, 25.4, 45.2, 24.9, 45, 27.6, 44.4, 27.8, 43.3, 23.9, 47.8, 26.2, 42, 26.6, 47.9, 27.9, 42.3, 27.9 } }, -- SkyborneA_ZephrasIsle.route:19
-        { accept = 92465, title = "Agitators", npc = "Yala Windwatcher", x = 47.2, y = 22, qlevel = 3 }, -- SkyborneA_ZephrasIsle.route:20
-        { complete = 92465, title = "Agitators", text = "Kill Al'Aketh Convert. Kill Roiling Winds.", x = 47.2, y = 20, targets = { "Al'Aketh Convert", "Roiling Winds" }, area = { 47.5, 20.1, 46.8, 20.1, 47.8, 19.5, 46.5, 19.4, 45, 20.4, 47, 22.7, 43.8, 24.1 } }, -- SkyborneA_ZephrasIsle.route:21
-        { turnin = 92465, title = "Agitators", npc = "Yala Windwatcher", x = 47.2, y = 22 }, -- SkyborneA_ZephrasIsle.route:22
-        { turnin = 92462, title = "Infestation Investigation", npc = "Elatrell Featherlight", x = 43.4, y = 24.8 }, -- SkyborneA_ZephrasIsle.route:23
-        { turnin = 92461, title = "Harmony in Balance", npc = "Rorian the Dayseeker", x = 42, y = 23.5 }, -- SkyborneA_ZephrasIsle.route:24
-        { accept = 92481, title = "A Student of the Arcane", npc = "Rorian the Dayseeker", x = 42, y = 23.5, class = "MAGE", qlevel = 2, pre = { 92461 } }, -- SkyborneA_ZephrasIsle.route:27
-        { accept = 92482, title = "The Way of the Hunter", npc = "Rorian the Dayseeker", x = 42, y = 23.5, class = "HUNTER", qlevel = 2, pre = { 92461 } }, -- SkyborneA_ZephrasIsle.route:27
-        { accept = 92483, title = "At Home in the Shadows", npc = "Rorian the Dayseeker", x = 42, y = 23.5, class = "ROGUE", qlevel = 2, pre = { 92461 } }, -- SkyborneA_ZephrasIsle.route:27
-        { accept = 92485, title = "A Student of Nature", npc = "Rorian the Dayseeker", x = 42, y = 23.5, class = "DRUID", qlevel = 2, pre = { 92461 } }, -- SkyborneA_ZephrasIsle.route:27
-        { accept = 92532, title = "The Warrior's Path", npc = "Rorian the Dayseeker", x = 42, y = 23.5, class = "WARRIOR", qlevel = 2, pre = { 92461 } }, -- SkyborneA_ZephrasIsle.route:27
-        { turnin = 92481, title = "A Student of the Arcane", npc = "Dorii Brightwhisper", x = 41.5, y = 23.7, class = "MAGE" }, -- SkyborneA_ZephrasIsle.route:28
-        { turnin = 92482, title = "The Way of the Hunter", npc = "Tai'ree Farsight", x = 42.5, y = 23.8, class = "HUNTER" }, -- SkyborneA_ZephrasIsle.route:28
-        { turnin = 92483, title = "At Home in the Shadows", npc = "Akeri Duskblade", x = 43.7, y = 24.4, class = "ROGUE" }, -- SkyborneA_ZephrasIsle.route:28
-        { turnin = 92485, title = "A Student of Nature", npc = "Xyton Silverwind", x = 41.9, y = 23.4, class = "DRUID" }, -- SkyborneA_ZephrasIsle.route:28
-        { turnin = 92532, title = "The Warrior's Path", npc = "Blademaster Ren", x = 43.6, y = 24.1, class = "WARRIOR" }, -- SkyborneA_ZephrasIsle.route:28
-        { train = "ZephrasNorth" }, -- SkyborneA_ZephrasIsle.route:29
-        { accept = 92544, title = "Al'Aketh Thugs", npc = "Hanaa Nightwind", x = 38.3, y = 30.2, qlevel = 5 }, -- SkyborneA_ZephrasIsle.route:31
-        { complete = 92544, title = "Al'Aketh Thugs", text = "Kill Al'Aketh Brute. Kill Al'Aketh Neophyte. Kill Malduko Cloudcrush.", x = 37.2, y = 32.7, targets = { "Al'Aketh Brute", "Al'Aketh Neophyte", "Malduko Cloudcrush" }, area = { 37.1, 32.7, 37.5, 32.5, 36.9, 32.1, 37.9, 32.1, 37.9, 35.1, 36.1, 35.1, 37, 29.7, 38.9, 30 } }, -- SkyborneA_ZephrasIsle.route:32
-        { turnin = 92544, title = "Al'Aketh Thugs", npc = "Hanaa Nightwind", x = 38.3, y = 30.2 }, -- SkyborneA_ZephrasIsle.route:33
-        { accept = 92471, title = "Aetheen of the Gales", npc = "Rorian the Dayseeker", x = 42, y = 23.5, qlevel = 4 }, -- SkyborneA_ZephrasIsle.route:34
+        { turnin = 92462, title = "Infestation Investigation", npc = "Elatrell Featherlight", x = 43.4, y = 24.8 }, -- SkyborneA_ZephrasIsle.route:20
+        { accept = 92463, title = "The Cirrusfly Queen", npc = "Elatrell Featherlight", x = 43.4, y = 24.8, qlevel = 3, pre = { 92462 } }, -- SkyborneA_ZephrasIsle.route:21
+        { accept = 92465, title = "Agitators", npc = "Yala Windwatcher", x = 47.2, y = 22, qlevel = 3 }, -- SkyborneA_ZephrasIsle.route:22
+        { complete = 92465, title = "Agitators", text = "Kill Al'Aketh Convert. Kill Roiling Winds.", x = 47.2, y = 20, targets = { "Al'Aketh Convert", "Roiling Winds" }, area = { 47.5, 20.1, 46.8, 20.1, 47.8, 19.5, 46.5, 19.4, 45, 20.4, 47, 22.7, 43.8, 24.1 } }, -- SkyborneA_ZephrasIsle.route:23
+        { turnin = 92465, title = "Agitators", npc = "Yala Windwatcher", x = 47.2, y = 22 }, -- SkyborneA_ZephrasIsle.route:24
+        { accept = 92469, title = "Return to Rorian", npc = "Yala Windwatcher", x = 47.2, y = 22, qlevel = 4, pre = { 92465 } }, -- SkyborneA_ZephrasIsle.route:25
+        { complete = 92463, title = "The Cirrusfly Queen", text = "Kill Cirrusfly Queen.", x = 48.4, y = 28.5, targets = { "Cirrusfly Queen" } }, -- SkyborneA_ZephrasIsle.route:26
+        { turnin = 92463, title = "The Cirrusfly Queen", npc = "Elatrell Featherlight", x = 43.4, y = 24.8 }, -- SkyborneA_ZephrasIsle.route:27
+        { turnin = 92461, title = "Harmony in Balance", npc = "Rorian the Dayseeker", x = 42, y = 23.5 }, -- SkyborneA_ZephrasIsle.route:28
+        { accept = 92471, title = "Aetheen of the Gales", npc = "Rorian the Dayseeker", x = 42, y = 23.5, qlevel = 4 }, -- SkyborneA_ZephrasIsle.route:29
+        { turnin = 92469, title = "Return to Rorian", npc = "Rorian the Dayseeker", x = 42, y = 23.5 }, -- SkyborneA_ZephrasIsle.route:30
+        { accept = 92481, title = "A Student of the Arcane", npc = "Rorian the Dayseeker", x = 42, y = 23.5, class = "MAGE", qlevel = 2, pre = { 92461 } }, -- SkyborneA_ZephrasIsle.route:33
+        { accept = 92482, title = "The Way of the Hunter", npc = "Rorian the Dayseeker", x = 42, y = 23.5, class = "HUNTER", qlevel = 2, pre = { 92461 } }, -- SkyborneA_ZephrasIsle.route:33
+        { accept = 92483, title = "At Home in the Shadows", npc = "Rorian the Dayseeker", x = 42, y = 23.5, class = "ROGUE", qlevel = 2, pre = { 92461 } }, -- SkyborneA_ZephrasIsle.route:33
+        { accept = 92485, title = "A Student of Nature", npc = "Rorian the Dayseeker", x = 42, y = 23.5, class = "DRUID", qlevel = 2, pre = { 92461 } }, -- SkyborneA_ZephrasIsle.route:33
+        { accept = 92532, title = "The Warrior's Path", npc = "Rorian the Dayseeker", x = 42, y = 23.5, class = "WARRIOR", qlevel = 2, pre = { 92461 } }, -- SkyborneA_ZephrasIsle.route:33
+        { turnin = 92481, title = "A Student of the Arcane", npc = "Dorii Brightwhisper", x = 41.5, y = 23.7, class = "MAGE" }, -- SkyborneA_ZephrasIsle.route:34
+        { turnin = 92482, title = "The Way of the Hunter", npc = "Tai'ree Farsight", x = 42.5, y = 23.8, class = "HUNTER" }, -- SkyborneA_ZephrasIsle.route:34
+        { turnin = 92483, title = "At Home in the Shadows", npc = "Akeri Duskblade", x = 43.7, y = 24.4, class = "ROGUE" }, -- SkyborneA_ZephrasIsle.route:34
+        { turnin = 92485, title = "A Student of Nature", npc = "Xyton Silverwind", x = 41.9, y = 23.4, class = "DRUID" }, -- SkyborneA_ZephrasIsle.route:34
+        { turnin = 92532, title = "The Warrior's Path", npc = "Blademaster Ren", x = 43.6, y = 24.1, class = "WARRIOR" }, -- SkyborneA_ZephrasIsle.route:34
         { turnin = 92471, title = "Aetheen of the Gales", npc = "Aetheen of the Gales", x = 42.8, y = 23.7 }, -- SkyborneA_ZephrasIsle.route:35
         { accept = 92470, title = "Foul Matriarch", npc = "Aetheen of the Gales", x = 42.8, y = 23.7, qlevel = 5, pre = { 92471 } }, -- SkyborneA_ZephrasIsle.route:36
         { accept = 92473, title = "Aggressive Encroachment", npc = "Valreaa Valewind", x = 42.4, y = 25.2, qlevel = 4, pre = { 92471 } }, -- SkyborneA_ZephrasIsle.route:37
-        { complete = 92473, title = "Aggressive Encroachment", text = "Collect Scrawny Ursera Claw (Scrawny Ursera).", x = 40.5, y = 27.6, targets = { "Scrawny Ursera" }, area = { 40.2, 27.4, 39.7, 27.6, 41.3, 28, 39.1, 27.3, 42.5, 27.9, 42.5, 26.5, 40.4, 30, 39.2, 30.1, 41.2, 24.4, 42.7, 24.9 } }, -- SkyborneA_ZephrasIsle.route:38
-        { turnin = 92473, title = "Aggressive Encroachment", npc = "Valreaa Valewind", x = 42.4, y = 25.2 }, -- SkyborneA_ZephrasIsle.route:39
-        { complete = 92470, title = "Foul Matriarch", text = "Kill Ursera Scavenger. Collect Head of Urs'anah (Urs'anah).", x = 38, y = 26.4, targets = { "Ursera Scavenger", "Urs'anah" }, area = { 38, 26.1, 37.4, 25.5, 38.7, 27.6, 37.5, 24.9, 37.8, 24.4, 40.4, 26.3, 40.1, 27.9 } }, -- SkyborneA_ZephrasIsle.route:40
-        { turnin = 92470, title = "Foul Matriarch", npc = "Aetheen of the Gales", x = 42.8, y = 23.7 }, -- SkyborneA_ZephrasIsle.route:41
-        { accept = 92472, title = "The Next Step", npc = "Aetheen of the Gales", x = 42.8, y = 23.7, qlevel = 5, pre = { 92470 } }, -- SkyborneA_ZephrasIsle.route:42
-        { accept = 96638, title = "The Adventurer", npc = "Aetheen of the Gales", x = 42.8, y = 23.7, qlevel = 6, pre = { 92470 } }, -- SkyborneA_ZephrasIsle.route:43
-        { accept = 93461, title = "Welcome to Shen'dar Village", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 6 }, -- SkyborneA_ZephrasIsle.route:44
-        { turnin = 92472, title = "The Next Step", npc = "Constable Aonda", x = 45.7, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:45
-        { complete = 93461, title = "Welcome to Shen'dar Village", text = "Kill Rathiril Sunlance. Kill Coriella Calmbreeze.", x = 45, y = 46.4, targets = { "Rathiril Sunlance", "Coriella Calmbreeze" }, area = { 45, 46.4, 43, 43.2 } }, -- SkyborneA_ZephrasIsle.route:46
-        { turnin = 93461, title = "Welcome to Shen'dar Village", npc = "Constable Aonda", x = 45.7, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:47
-        { sethearth = "Shen'dar Village", npc = "Coriella Calmbreeze", x = 43, y = 43.2, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- SkyborneA_ZephrasIsle.route:48
-        { train = "ZephrasCenter" }, -- SkyborneA_ZephrasIsle.route:49
-        { accept = 92517, title = "The Criminal Element", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 7, pre = { 92514, 93461 } }, -- SkyborneA_ZephrasIsle.route:50
-        { accept = 92515, title = "The Problem With Prideclaws", npc = "Indari Sunseam", x = 44.7, y = 44.5, qlevel = 6, pre = { 92514, 93461 } }, -- SkyborneA_ZephrasIsle.route:51
-        { accept = 92516, title = "Hippogryph Harassment", npc = "Teeri Wellwind", x = 44.5, y = 45, qlevel = 7, pre = { 92514, 93461 } }, -- SkyborneA_ZephrasIsle.route:52
-        { accept = 93319, title = "Pilfered Windstones", npc = "Teeri Wellwind", x = 44.5, y = 45, qlevel = 7, pre = { 92514, 93461 } }, -- SkyborneA_ZephrasIsle.route:53
-        { turnin = 96638, title = "The Adventurer", npc = "Raan Wildwind", x = 41.7, y = 44.8 }, -- SkyborneA_ZephrasIsle.route:54
-        { complete = 92515, title = "The Problem With Prideclaws", text = "Collect Prideclaw Pelt (Prideclaw).", x = 42.4, y = 50.1, tip = "On the way you pass objectives of \"Hippogryph Harassment\" (Hippogryph Youth) - do them as you go.", targets = { "Prideclaw" }, area = { 42.7, 50.2, 42, 50.2, 42.8, 49.6, 41.8, 49.4, 39.9, 50.9, 42.1, 47.4, 41.6, 52.7, 45.1, 49.7, 42.5, 53, 43.5, 47.4 } }, -- SkyborneA_ZephrasIsle.route:55
-        { turnin = 92515, title = "The Problem With Prideclaws", npc = "Indari Sunseam", x = 44.7, y = 44.5, tip = "On the way you pass objectives of \"Hippogryph Harassment\" (Hippogryph Youth) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:56
-        { complete = { 92517, 93319 }, titles = { "The Criminal Element", "Pilfered Windstones" }, text = "Kill Highlands Bandit. Kill \"Badwind\" Bennic. Collect Pilfered Windstone (Highlands Bandit, \"Badwind\" Bennic).", x = 48.6, y = 37.6, targets = { "Highlands Bandit", "\"Badwind\" Bennic" }, area = { 48.9, 37.8, 48.6, 37.1, 47.3, 35.8, 50, 35.9, 50.2, 39.7, 49.9, 40.1, 49.6, 34.4, 47, 40.6, 50.6, 34.3 } }, -- SkyborneA_ZephrasIsle.route:57
-        { turnin = 92517, title = "The Criminal Element", npc = "Constable Aonda", x = 45.7, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:58
-        { accept = 93036, title = "Infiltrating the Cult", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 8, pre = { 92517 } }, -- SkyborneA_ZephrasIsle.route:59
-        { turnin = 93036, title = "Infiltrating the Cult", npc = "Sania Silverstream", x = 44.9, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:60
-        { accept = 92529, title = "Falaath Village", npc = "Sania Silverstream", x = 44.9, y = 45.5, qlevel = 8, pre = { 93036 } }, -- SkyborneA_ZephrasIsle.route:61
-        { turnin = 92529, title = "Falaath Village", npc = "Missionary Jasaan", x = 46.9, y = 56.2 }, -- SkyborneA_ZephrasIsle.route:62
-        { accept = 92528, title = "Among the Faithful", npc = "Missionary Jasaan", x = 46.9, y = 56.2, qlevel = 8, pre = { 92529 } }, -- SkyborneA_ZephrasIsle.route:63
-        { complete = 92528, title = "Among the Faithful", text = "Kill Wardrobe.", x = 48.8, y = 53.9, targets = { "Wardrobe" } }, -- SkyborneA_ZephrasIsle.route:64
-        { turnin = 92528, title = "Among the Faithful", npc = "Constable Aonda", x = 45.7, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:65
-        { accept = 92550, title = "Havoc in the Highlands", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 8, pre = { 92528 } }, -- SkyborneA_ZephrasIsle.route:66
-        { complete = 92550, title = "Havoc in the Highlands", text = "Kill Al'Aketh Stormcaller. Kill Living Lightning. Collect Commander Cyclas's Head (Commander Cyclas).", x = 49, y = 53.9, targets = { "Al'Aketh Stormcaller", "Living Lightning" }, area = { 49, 53.8, 50.4, 57 } }, -- SkyborneA_ZephrasIsle.route:67
-        { turnin = 92550, title = "Havoc in the Highlands", npc = "Constable Aonda", x = 45.7, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:68
-        { accept = 93159, title = "The Strange Hermit", npc = "Strange Hermit", x = 54, y = 38.9, qlevel = 13 }, -- SkyborneA_ZephrasIsle.route:69
-        { complete = 93159, title = "The Strange Hermit", text = "Kill Strange Hermit.", x = 54, y = 38.9, targets = { "Strange Hermit" } }, -- SkyborneA_ZephrasIsle.route:70
-        { turnin = 93159, title = "The Strange Hermit", npc = "Strange Hermit", x = 54, y = 38.9 }, -- SkyborneA_ZephrasIsle.route:71
-        { accept = 93172, title = "Free the Hollows", npc = "Strange Hermit", x = 54, y = 38.9, qlevel = 13, pre = { 93159 } }, -- SkyborneA_ZephrasIsle.route:72
-        { accept = 94493, title = "A Sacrifice in Vain", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 11 }, -- SkyborneA_ZephrasIsle.route:73
-        { turnin = 94493, title = "A Sacrifice in Vain", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:74
-        { accept = 94486, title = "Feathers for Binding", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 11, pre = { 94484, 94493 } }, -- SkyborneA_ZephrasIsle.route:75
-        { accept = 94485, title = "Tears of the Lady", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 12, pre = { 94484, 94493 } }, -- SkyborneA_ZephrasIsle.route:76
-        { complete = 94485, title = "Tears of the Lady", text = "Collect Lady's Tear Moss.", x = 60.7, y = 38.5, area = { 60.8, 38.7, 60.9, 37.4, 59.9, 39.3, 60, 40.3, 59.9, 40.5, 62.7, 39.5 } }, -- SkyborneA_ZephrasIsle.route:77
-        { accept = 98512, title = "Al'Aketh Assassins", npc = "Fendaal Windstone", x = 56.8, y = 61.1, tip = "On the way you pass objectives of \"Feathers for Binding\" (Pristine Shriekling Feather) - do them as you go.", qlevel = 11 }, -- SkyborneA_ZephrasIsle.route:78
-        { complete = 98512, title = "Al'Aketh Assassins", text = "Kill Al'Aketh Assassin.", x = 56.2, y = 60.7, targets = { "Al'Aketh Assassin" }, area = { 56.4, 60.8, 55.9, 59.9, 57.5, 60.9, 54.7, 60, 54.9, 59.3, 54.9, 62.9, 58.6, 62.6 } }, -- SkyborneA_ZephrasIsle.route:79
-        { turnin = 98512, title = "Al'Aketh Assassins", npc = "Fendaal Windstone", x = 56.8, y = 61.1 }, -- SkyborneA_ZephrasIsle.route:80
-        { accept = 93317, title = "Crab Season", npc = "Nyalah Brightfire", x = 60.6, y = 72.7, qlevel = 9 }, -- SkyborneA_ZephrasIsle.route:81
-        { accept = 92679, title = "Blood Tithe", npc = "Alvarion Windfield", x = 62.1, y = 73.3, qlevel = 9 }, -- SkyborneA_ZephrasIsle.route:82
-        { complete = 93317, title = "Crab Season", text = "Collect Windsong Crawler Meat (Windsong Crawler).", x = 64.5, y = 61, area = { 64.5, 61, 65.4, 61.2, 64.5, 59.9, 65.4, 59.6, 64.1, 62.7, 65.4, 62.6, 62.4, 60.7, 61.8, 62.7, 68, 61.7, 68, 62.7 } }, -- SkyborneA_ZephrasIsle.route:83
-        { turnin = 93317, title = "Crab Season", npc = "Nyalah Brightfire", x = 60.6, y = 72.7 }, -- SkyborneA_ZephrasIsle.route:84
-        { complete = 92679, title = "Blood Tithe", text = "Kill Aamelia Windfield. Kill Alvarion Windfield.", x = 46.7, y = 82, targets = { "Aamelia Windfield", "Alvarion Windfield" } }, -- SkyborneA_ZephrasIsle.route:85
-        { turnin = 92679, title = "Blood Tithe", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:86
-        { accept = 92682, title = "Make Yourself Useful", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, pre = { 92679 } }, -- SkyborneA_ZephrasIsle.route:87
-        { accept = 92683, title = "Flutterfly Dust", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, pre = { 92679 } }, -- SkyborneA_ZephrasIsle.route:88
-        { accept = 92684, title = "Ornery Ornery Galestriders", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, pre = { 92679 } }, -- SkyborneA_ZephrasIsle.route:89
-        { complete = 92682, title = "Make Yourself Useful", text = "Kill Hungry Bandit. Collect Ripe Stormapple.", x = 48.2, y = 81.9, targets = { "Hungry Bandit" }, area = { 48.3, 81.8, 48.1, 82.6, 47.3, 81.2, 47.4, 82.8, 50.1, 82.7, 46.8, 79.9, 49.4, 79.7, 48.5, 85.8, 50.3, 85.2, 48.2, 77.2 } }, -- SkyborneA_ZephrasIsle.route:90
-        { complete = { 92683, 92684 }, titles = { "Flutterfly Dust", "Ornery Ornery Galestriders" }, text = "Collect Flutterfly Dust. Collect Lowlands Galestrider Tenderloin (Ornery Galestrider).", x = 50.3, y = 79.8, items = { 253666 }, targets = { "Ornery Galestrider" }, area = { 50.3, 79.7, 50, 80.5, 50.9, 80.4, 49.3, 79.9, 52.7, 79.4, 49.5, 77.5, 50.4, 82.5, 53.1, 80.5, 49.7, 82.7, 51.5, 77.1 } }, -- SkyborneA_ZephrasIsle.route:91
-        { accept = 92698, title = "What Is My Purpose?", npc = "Malfunctioning Cyclone Construct", x = 48.9, y = 78.2, qlevel = 9, pre = { 92679 } }, -- SkyborneA_ZephrasIsle.route:92
-        { turnin = 92683, title = "Flutterfly Dust", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:93
-        { turnin = 92682, title = "Make Yourself Useful", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:94
-        { turnin = 92684, title = "Ornery Ornery Galestriders", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:95
-        { turnin = 92698, title = "What Is My Purpose?", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:96
-        { accept = 92685, title = "The Hills Have Eyes", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, preall = { 92682, 92683, 92684 } }, -- SkyborneA_ZephrasIsle.route:97
-        { complete = 92685, title = "The Hills Have Eyes", text = "Collect Blood-Stained Bandit Mask (Bandit Highwayman).", x = 50.3, y = 76.3, targets = { "Bandit Highwayman" }, area = { 50.1, 76.4, 49.1, 75.4, 49.9, 77.8, 50.9, 77.8, 50.4, 74.6, 48.7, 74.9, 52.6, 75.4, 52.7, 77.5, 52.5, 74.4, 47.4, 75.6 } }, -- SkyborneA_ZephrasIsle.route:98
-        { turnin = 92685, title = "The Hills Have Eyes", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:99
-        { accept = 92693, title = "Standing Our Ground", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, pre = { 92685 } }, -- SkyborneA_ZephrasIsle.route:100
-        { complete = 92693, title = "Standing Our Ground", text = "Kill Aamelia Windfield. Kill Ferauu the Bludgeon.", x = 48.1, y = 77.3, targets = { "Aamelia Windfield", "Ferauu the Bludgeon" }, area = { 48.1, 77.1, 48.5, 77.7, 47.3, 77.9, 47.3, 76, 46.7, 82 } }, -- SkyborneA_ZephrasIsle.route:101
-        { turnin = 92693, title = "Standing Our Ground", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:102
-        { accept = 92703, title = "Deliver the News", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, pre = { 92693 } }, -- SkyborneA_ZephrasIsle.route:103
-        { accept = 94897, title = "The Fate of a Loved One", npc = "Ealaane Nimbuswalker", x = 66, y = 74.3, qlevel = 11 }, -- SkyborneA_ZephrasIsle.route:104
-        { accept = 94896, title = "Aid For The Refugees", npc = "Ealaane Nimbuswalker", x = 66, y = 74.3, qlevel = 11 }, -- SkyborneA_ZephrasIsle.route:105
-        { turnin = 92703, title = "Deliver the News", npc = "Alvarion Windfield", x = 62.1, y = 73.3 }, -- SkyborneA_ZephrasIsle.route:106
-        { turnin = 94485, title = "Tears of the Lady", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, tip = "On the way you pass objectives of \"Feathers for Binding\" (Pristine Shriekling Feather) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:107
-        { accept = 94487, title = "Unwanted and Unworthy", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 11, pre = { 94484, 94493 } }, -- SkyborneA_ZephrasIsle.route:108
-        { complete = 94487, title = "Unwanted and Unworthy", text = "Collect Bloody Heirloom (Al'Aketh Stormchaser, Al'Aketh Footsoldier).", x = 63.7, y = 37.2, area = { 64, 37.1, 63.4, 37.5, 62.4, 37.5, 65.1, 37.4, 65.4, 38.1, 61.7, 37.5, 63.8, 34.9, 63.8, 40.4, 65.5, 40.5, 60.2, 34.3 } }, -- SkyborneA_ZephrasIsle.route:109
-        { turnin = 94487, title = "Unwanted and Unworthy", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:110
-        { complete = 94486, title = "Feathers for Binding", text = "Collect Pristine Shriekling Feather (Shadowgale Shriekling).", x = 57.8, y = 39.7, area = { 57.9, 39.8, 57.4, 39.3, 57.4, 40.4, 58.1, 40.7, 60, 39.6, 58, 37.3, 57.4, 37, 55, 39.4, 60.8, 40.2, 57.3, 42.8 } }, -- SkyborneA_ZephrasIsle.route:111
-        { turnin = 94486, title = "Feathers for Binding", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:112
-        { accept = 94488, title = "The Ties That Bind", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 11, preall = { 94485, 94486, 94487 } }, -- SkyborneA_ZephrasIsle.route:113
-        { accept = 94489, title = "The Wounds of Betrayal", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 12, preall = { 94485, 94486, 94487 } }, -- SkyborneA_ZephrasIsle.route:114
-        { accept = 94490, title = "Ripped Missive", text = "Loot the Ripped Missive (Commander Haalien) and use it to start the quest", x = 65.5, y = 36.3, tip = "On the way you pass objectives of \"The Wounds of Betrayal\" (Jorel Windsinger) - do them as you go.", qlevel = 12, preall = { 94485, 94486, 94487 }, items = { 265476 } }, -- SkyborneA_ZephrasIsle.route:115
-        { complete = { 94488, 94489 }, titles = { "The Ties That Bind", "The Wounds of Betrayal" }, text = "Collect Commander Haalien's Severed Head (Commander Haalien). Kill Jorel Windsinger.", x = 65.5, y = 36.3, targets = { "Jorel Windsinger", "Naaleos Leafwhisper", "Telenos Leafwhisper" }, area = { 65.5, 36.3, 65, 35, 64.7, 35, 65.9, 33.5, 64.4, 31.9 } }, -- SkyborneA_ZephrasIsle.route:116
-        { turnin = 94488, title = "The Ties That Bind", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:117
-        { turnin = 94489, title = "The Wounds of Betrayal", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:118
-        { turnin = 94490, title = "Ripped Missive", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:119
-        { complete = 94896, title = "Aid For The Refugees", text = "Collect Abandoned Belongings.", x = 58.2, y = 32.7, tip = "On the way you pass objectives of \"Free the Hollows\" (Wind Hollow) - do them as you go.", area = { 58.4, 32.7, 57.6, 32.1, 57, 33.4, 56.9, 29.4, 57.9, 26.9 } }, -- SkyborneA_ZephrasIsle.route:120
-        { complete = 94897, title = "The Fate of a Loved One", text = "Collect Resaan's Heirloom (Resaan Nimbuswalker).", x = 57, y = 29.4 }, -- SkyborneA_ZephrasIsle.route:121
-        { complete = 93172, title = "Free the Hollows", text = "Kill Wind Hollow.", x = 58.3, y = 32.3, targets = { "Wind Hollow" }, area = { 58.4, 32.4, 58.7, 33.1, 57, 32.1, 57, 32.7, 58.8, 29.5, 57.2, 29.5, 56.8, 35, 58.3, 35.4, 60.4, 34.8, 58.4, 26.2 } }, -- SkyborneA_ZephrasIsle.route:122
-        { turnin = 93172, title = "Free the Hollows", npc = "Strange Hermit", x = 54, y = 38.9 }, -- SkyborneA_ZephrasIsle.route:123
-        { complete = 92516, title = "Hippogryph Harassment", text = "Kill Hippogryph Youth. Kill Hippogryph Protector. Kill Hippogryph Matriarch.", x = 36.5, y = 53.7, targets = { "Hippogryph Youth", "Hippogryph Protector", "Hippogryph Matriarch" }, area = { 36.4, 53.7, 36.7, 55.1, 38, 53.9, 37.1, 52.3, 34.9, 53.5, 38, 52.4, 37.7, 55.4, 34.7, 55.4, 34.7, 52, 40, 54.4 } }, -- SkyborneA_ZephrasIsle.route:124
-        { turnin = 92516, title = "Hippogryph Harassment", npc = "Teeri Wellwind", x = 44.5, y = 45 }, -- SkyborneA_ZephrasIsle.route:125
-        { turnin = 93319, title = "Pilfered Windstones", npc = "Teeri Wellwind", x = 44.5, y = 45 }, -- SkyborneA_ZephrasIsle.route:126
-        { turnin = 94896, title = "Aid For The Refugees", npc = "Ealaane Nimbuswalker", x = 66, y = 74.3 }, -- SkyborneA_ZephrasIsle.route:127
-        { turnin = 94897, title = "The Fate of a Loved One", npc = "Ealaane Nimbuswalker", x = 66, y = 74.3 }, -- SkyborneA_ZephrasIsle.route:128
-        { train = "ZephrasSouth" }, -- SkyborneA_ZephrasIsle.route:131
-        { go = true, text = "Take the zeppelin at the Valanaar dock to Dalaran.", x = 65.8, y = 83.4 }, -- SkyborneA_ZephrasIsle.route:132
-        { accept = 94947, title = "Welcome to Azeroth", npc = "Denaaris Stargale", map = 1416, x = 12.3, y = 56.3, tip = "Denaaris Stargale waits where the zeppelin docks in Dalaran.", qlevel = 13 }, -- SkyborneA_ZephrasIsle.route:133
-        { note = "Take the Skyborne portal next to Denaaris Stargale to Stormwind." }, -- SkyborneA_ZephrasIsle.route:134
-        { turnin = 94947, title = "Welcome to Azeroth", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, tip = "Highlord Bolvar Fordragon is in Stormwind Keep." }, -- SkyborneA_ZephrasIsle.route:135
-        { train = "Stormwind" }, -- SkyborneA_ZephrasIsle.route:136
-        { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- SkyborneA_ZephrasIsle.route:137
-        { note = "Run to Westfall, through Elwynn Forest." }, -- SkyborneA_ZephrasIsle.route:140
-        { getfp = "Sentinel Hill", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- SkyborneA_ZephrasIsle.route:141
+        { train = "ZephrasNorth" }, -- SkyborneA_ZephrasIsle.route:38
+        { complete = 92473, title = "Aggressive Encroachment", text = "Collect Scrawny Ursera Claw (Scrawny Ursera).", x = 40.5, y = 27.6, targets = { "Scrawny Ursera" }, area = { 40.2, 27.4, 39.7, 27.6, 41.3, 28, 39.1, 27.3, 42.5, 27.9, 42.5, 26.5, 40.4, 30, 39.2, 30.1, 41.2, 24.4, 42.7, 24.9 } }, -- SkyborneA_ZephrasIsle.route:39
+        { accept = 92544, title = "Al'Aketh Thugs", npc = "Hanaa Nightwind", x = 38.3, y = 30.2, qlevel = 5 }, -- SkyborneA_ZephrasIsle.route:41
+        { complete = 92544, title = "Al'Aketh Thugs", text = "Kill Al'Aketh Brute. Kill Al'Aketh Neophyte. Kill Malduko Cloudcrush.", x = 37.2, y = 32.7, targets = { "Al'Aketh Brute", "Al'Aketh Neophyte", "Malduko Cloudcrush" }, area = { 37.1, 32.7, 37.5, 32.5, 36.9, 32.1, 37.9, 32.1, 37.9, 35.1, 36.1, 35.1, 37, 29.7, 38.9, 30 } }, -- SkyborneA_ZephrasIsle.route:42
+        { turnin = 92544, title = "Al'Aketh Thugs", npc = "Hanaa Nightwind", x = 38.3, y = 30.2 }, -- SkyborneA_ZephrasIsle.route:43
+        { complete = 92470, title = "Foul Matriarch", text = "Kill Ursera Scavenger. Collect Head of Urs'anah (Urs'anah).", x = 38, y = 26.4, targets = { "Ursera Scavenger", "Urs'anah" }, area = { 38, 26.1, 37.4, 25.5, 38.7, 27.6, 37.5, 24.9, 37.8, 24.4, 40.4, 26.3, 40.1, 27.9 } }, -- SkyborneA_ZephrasIsle.route:44
+        { turnin = 92473, title = "Aggressive Encroachment", npc = "Valreaa Valewind", x = 42.4, y = 25.2 }, -- SkyborneA_ZephrasIsle.route:45
+        { turnin = 92470, title = "Foul Matriarch", npc = "Aetheen of the Gales", x = 42.8, y = 23.7 }, -- SkyborneA_ZephrasIsle.route:46
+        { accept = 92472, title = "The Next Step", npc = "Aetheen of the Gales", x = 42.8, y = 23.7, qlevel = 5, pre = { 92470 } }, -- SkyborneA_ZephrasIsle.route:47
+        { accept = 96638, title = "The Adventurer", npc = "Aetheen of the Gales", x = 42.8, y = 23.7, qlevel = 6, pre = { 92470 } }, -- SkyborneA_ZephrasIsle.route:48
+        { accept = 93461, title = "Welcome to Shen'dar Village", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 6 }, -- SkyborneA_ZephrasIsle.route:49
+        { turnin = 92472, title = "The Next Step", npc = "Constable Aonda", x = 45.7, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:50
+        { complete = 93461, title = "Welcome to Shen'dar Village", text = "Kill Rathiril Sunlance. Kill Coriella Calmbreeze.", x = 45, y = 46.4, targets = { "Rathiril Sunlance", "Coriella Calmbreeze" }, area = { 45, 46.4, 43, 43.2 } }, -- SkyborneA_ZephrasIsle.route:51
+        { accept = 92596, title = "The High Order", npc = "Rathiril Sunlance", x = 45, y = 46.4, qlevel = 6 }, -- SkyborneA_ZephrasIsle.route:52
+        { turnin = 93461, title = "Welcome to Shen'dar Village", npc = "Constable Aonda", x = 45.7, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:53
+        { accept = 92517, title = "The Criminal Element", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 7, pre = { 92514, 93461 } }, -- SkyborneA_ZephrasIsle.route:54
+        { train = "ZephrasCenter" }, -- SkyborneA_ZephrasIsle.route:55
+        { accept = 92515, title = "The Problem With Prideclaws", npc = "Indari Sunseam", x = 44.7, y = 44.5, qlevel = 6, pre = { 92514, 93461 } }, -- SkyborneA_ZephrasIsle.route:56
+        { accept = 92516, title = "Hippogryph Harassment", npc = "Teeri Wellwind", x = 44.5, y = 45, qlevel = 7, pre = { 92514, 93461 } }, -- SkyborneA_ZephrasIsle.route:57
+        { accept = 93319, title = "Pilfered Windstones", npc = "Teeri Wellwind", x = 44.5, y = 45, qlevel = 7, pre = { 92514, 93461 } }, -- SkyborneA_ZephrasIsle.route:58
+        { accept = 92553, title = "Restocking the Larders", npc = "Zerril Softbreeze", x = 43.9, y = 43.8, qlevel = 6, pre = { 92514, 93461 } }, -- SkyborneA_ZephrasIsle.route:59
+        { sethearth = "Shen'dar Village", npc = "Coriella Calmbreeze", x = 43, y = 43.2, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- SkyborneA_ZephrasIsle.route:60
+        { turnin = 96638, title = "The Adventurer", npc = "Raan Wildwind", x = 41.7, y = 44.8 }, -- SkyborneA_ZephrasIsle.route:61
+        { accept = 96101, title = "The Great Outdoors", npc = "Raan Wildwind", x = 41.7, y = 44.8, qlevel = 6 }, -- SkyborneA_ZephrasIsle.route:62
+        { complete = 96101, title = "The Great Outdoors", text = "Use Basic Campfire. Use Basic Campfire.", x = 41.7, y = 44.8 }, -- SkyborneA_ZephrasIsle.route:63
+        { turnin = 96101, title = "The Great Outdoors", npc = "Raan Wildwind", x = 41.7, y = 44.8 }, -- SkyborneA_ZephrasIsle.route:64
+        { complete = 92515, title = "The Problem With Prideclaws", text = "Collect Prideclaw Pelt (Prideclaw).", x = 42.4, y = 50.1, tip = "On the way you pass objectives of \"Hippogryph Harassment\", \"Restocking the Larders\" (Hippogryph Youth, Strider Meat, Small Egg) - do them as you go.", targets = { "Prideclaw" }, area = { 42.7, 50.2, 42, 50.2, 42.8, 49.6, 41.8, 49.4, 39.9, 50.9, 42.1, 47.4, 41.6, 52.7, 45.1, 49.7, 42.5, 53, 43.5, 47.4 } }, -- SkyborneA_ZephrasIsle.route:65
+        { turnin = 92515, title = "The Problem With Prideclaws", npc = "Indari Sunseam", x = 44.7, y = 44.5, tip = "On the way you pass objectives of \"Hippogryph Harassment\", \"Restocking the Larders\" (Hippogryph Youth, Strider Meat, Small Egg) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:66
+        { accept = 93951, title = "A Little Beauty", npc = "Taleen Shimmerthread", x = 44.9, y = 44.3, qlevel = 7, pre = { 92514, 93461 } }, -- SkyborneA_ZephrasIsle.route:67
+        { complete = { 92517, 93319 }, titles = { "The Criminal Element", "Pilfered Windstones" }, text = "Kill Highlands Bandit. Kill \"Badwind\" Bennic. Collect Pilfered Windstone (Highlands Bandit, \"Badwind\" Bennic).", x = 48.6, y = 37.6, tip = "On the way you pass objectives of \"Restocking the Larders\" (Strider Meat, Small Egg) - do them as you go.", targets = { "Highlands Bandit", "\"Badwind\" Bennic" }, area = { 48.9, 37.8, 48.6, 37.1, 47.3, 35.8, 50, 35.9, 50.2, 39.7, 49.9, 40.1, 49.6, 34.4, 47, 40.6, 50.6, 34.3 } }, -- SkyborneA_ZephrasIsle.route:68
+        { turnin = 92517, title = "The Criminal Element", npc = "Constable Aonda", x = 45.7, y = 45.5, tip = "On the way you pass objectives of \"Restocking the Larders\" (Strider Meat, Small Egg) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:69
+        { accept = 93036, title = "Infiltrating the Cult", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 8, pre = { 92517 } }, -- SkyborneA_ZephrasIsle.route:70
+        { turnin = 93319, title = "Pilfered Windstones", npc = "Teeri Wellwind", x = 44.5, y = 45 }, -- SkyborneA_ZephrasIsle.route:71
+        { turnin = 93036, title = "Infiltrating the Cult", npc = "Sania Silverstream", x = 44.9, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:72
+        { accept = 92529, title = "Falaath Village", npc = "Sania Silverstream", x = 44.9, y = 45.5, qlevel = 8, pre = { 93036 } }, -- SkyborneA_ZephrasIsle.route:73
+        { complete = 92596, title = "The High Order", text = "Kill Rathiril Sunlance.", x = 45, y = 46.4, targets = { "Rathiril Sunlance" } }, -- SkyborneA_ZephrasIsle.route:74
+        { turnin = 92596, title = "The High Order", npc = "Rathiril Sunlance", x = 45, y = 46.4 }, -- SkyborneA_ZephrasIsle.route:75
+        { accept = 94413, title = "A Magical Affront", npc = "Rathiril Sunlance", x = 45, y = 46.4, qlevel = 6, pre = { 92596 } }, -- SkyborneA_ZephrasIsle.route:76
+        { turnin = 92529, title = "Falaath Village", npc = "Missionary Jasaan", x = 46.9, y = 56.2, tip = "On the way you pass objectives of \"Restocking the Larders\" (Strider Meat, Small Egg) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:77
+        { accept = 92528, title = "Among the Faithful", npc = "Missionary Jasaan", x = 46.9, y = 56.2, qlevel = 8, pre = { 92529 } }, -- SkyborneA_ZephrasIsle.route:78
+        { complete = 92528, title = "Among the Faithful", text = "Kill Wardrobe.", x = 48.8, y = 53.9, targets = { "Wardrobe" } }, -- SkyborneA_ZephrasIsle.route:79
+        { turnin = 92528, title = "Among the Faithful", npc = "Constable Aonda", x = 45.7, y = 45.5, tip = "On the way you pass objectives of \"Restocking the Larders\" (Strider Meat, Small Egg) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:80
+        { accept = 92551, title = "Stolen Supplies", npc = "Danarii Bellowveil", x = 45.2, y = 45.2, qlevel = 8, pre = { 92528 } }, -- SkyborneA_ZephrasIsle.route:81
+        { accept = 93926, title = "The Western Watch", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 8, pre = { 92528 } }, -- SkyborneA_ZephrasIsle.route:82
+        { accept = 92550, title = "Havoc in the Highlands", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 8, pre = { 92528 } }, -- SkyborneA_ZephrasIsle.route:83
+        { complete = 92550, title = "Havoc in the Highlands", text = "Kill Al'Aketh Stormcaller. Kill Living Lightning. Collect Commander Cyclas's Head (Commander Cyclas).", x = 49, y = 53.9, tip = "On the way you pass objectives of \"Stolen Supplies\", \"Restocking the Larders\" (Stolen Shen'dar Supplies, Strider Meat, Small Egg) - do them as you go.", targets = { "Al'Aketh Stormcaller", "Living Lightning" }, area = { 49, 53.8, 50.4, 57 } }, -- SkyborneA_ZephrasIsle.route:84
+        { accept = 98512, title = "Al'Aketh Assassins", npc = "Fendaal Windstone", x = 56.8, y = 61.1, tip = "On the way you pass objectives of \"Stolen Supplies\", \"Restocking the Larders\" (Stolen Shen'dar Supplies, Strider Meat, Small Egg) - do them as you go.", qlevel = 11 }, -- SkyborneA_ZephrasIsle.route:85
+        { complete = 98512, title = "Al'Aketh Assassins", text = "Kill Al'Aketh Assassin.", x = 56.2, y = 60.7, targets = { "Al'Aketh Assassin" }, area = { 56.4, 60.8, 55.9, 59.9, 57.5, 60.9, 54.7, 60, 54.9, 59.3, 54.9, 62.9, 58.6, 62.6 } }, -- SkyborneA_ZephrasIsle.route:86
+        { turnin = 98512, title = "Al'Aketh Assassins", npc = "Fendaal Windstone", x = 56.8, y = 61.1 }, -- SkyborneA_ZephrasIsle.route:87
+        { accept = 92679, title = "Blood Tithe", npc = "Alvarion Windfield", x = 62.1, y = 73.3, tip = "On the way you pass objectives of \"Restocking the Larders\" (Strider Meat, Small Egg) - do them as you go.", qlevel = 9 }, -- SkyborneA_ZephrasIsle.route:88
+        { accept = 93317, title = "Crab Season", npc = "Nyalah Brightfire", x = 60.6, y = 72.7, qlevel = 9 }, -- SkyborneA_ZephrasIsle.route:89
+        { complete = 92679, title = "Blood Tithe", text = "Kill Aamelia Windfield. Kill Alvarion Windfield.", x = 46.7, y = 82, tip = "On the way you pass objectives of \"Restocking the Larders\", \"Crab Season\" (Small Egg, Windsong Crawler Meat) - do them as you go.", targets = { "Aamelia Windfield", "Alvarion Windfield" } }, -- SkyborneA_ZephrasIsle.route:90
+        { turnin = 92679, title = "Blood Tithe", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:91
+        { accept = 92682, title = "Make Yourself Useful", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, pre = { 92679 } }, -- SkyborneA_ZephrasIsle.route:92
+        { accept = 92683, title = "Flutterfly Dust", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, pre = { 92679 } }, -- SkyborneA_ZephrasIsle.route:93
+        { accept = 92684, title = "Ornery Ornery Galestriders", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, pre = { 92679 } }, -- SkyborneA_ZephrasIsle.route:94
+        { accept = 92698, title = "What Is My Purpose?", npc = "Malfunctioning Cyclone Construct", x = 48.9, y = 78.2, qlevel = 9, pre = { 92679 } }, -- SkyborneA_ZephrasIsle.route:95
+        { complete = { 92683, 92684 }, titles = { "Flutterfly Dust", "Ornery Ornery Galestriders" }, text = "Collect Flutterfly Dust. Collect Lowlands Galestrider Tenderloin (Ornery Galestrider).", x = 50.3, y = 79.8, items = { 253666 }, targets = { "Ornery Galestrider" }, area = { 50.3, 79.7, 50, 80.5, 50.9, 80.4, 49.3, 79.9, 52.7, 79.4, 49.5, 77.5, 50.4, 82.5, 53.1, 80.5, 49.7, 82.7, 51.5, 77.1 } }, -- SkyborneA_ZephrasIsle.route:96
+        { complete = 92682, title = "Make Yourself Useful", text = "Kill Hungry Bandit. Collect Ripe Stormapple.", x = 48.2, y = 81.9, targets = { "Hungry Bandit" }, area = { 48.3, 81.8, 48.1, 82.6, 47.3, 81.2, 47.4, 82.8, 50.1, 82.7, 46.8, 79.9, 49.4, 79.7, 48.5, 85.8, 50.3, 85.2, 48.2, 77.2 } }, -- SkyborneA_ZephrasIsle.route:97
+        { turnin = 92683, title = "Flutterfly Dust", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:98
+        { turnin = 92682, title = "Make Yourself Useful", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:99
+        { turnin = 92684, title = "Ornery Ornery Galestriders", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:100
+        { turnin = 92698, title = "What Is My Purpose?", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:101
+        { accept = 92685, title = "The Hills Have Eyes", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, preall = { 92682, 92683, 92684 } }, -- SkyborneA_ZephrasIsle.route:102
+        { complete = 92685, title = "The Hills Have Eyes", text = "Collect Blood-Stained Bandit Mask (Bandit Highwayman).", x = 50.3, y = 76.3, tip = "On the way you pass objectives of \"Restocking the Larders\" (Small Egg) - do them as you go.", targets = { "Bandit Highwayman" }, area = { 50.1, 76.4, 49.1, 75.4, 49.9, 77.8, 50.9, 77.8, 50.4, 74.6, 48.7, 74.9, 52.6, 75.4, 52.7, 77.5, 52.5, 74.4, 47.4, 75.6 } }, -- SkyborneA_ZephrasIsle.route:103
+        { turnin = 92685, title = "The Hills Have Eyes", npc = "Aamelia Windfield", x = 46.7, y = 82, tip = "On the way you pass objectives of \"Restocking the Larders\" (Small Egg) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:104
+        { accept = 92693, title = "Standing Our Ground", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, pre = { 92685 } }, -- SkyborneA_ZephrasIsle.route:105
+        { complete = 92693, title = "Standing Our Ground", text = "Kill Aamelia Windfield. Kill Ferauu the Bludgeon.", x = 48.1, y = 77.3, targets = { "Aamelia Windfield", "Ferauu the Bludgeon" }, area = { 48.1, 77.1, 48.5, 77.7, 47.3, 77.9, 47.3, 76, 46.7, 82 } }, -- SkyborneA_ZephrasIsle.route:106
+        { turnin = 92693, title = "Standing Our Ground", npc = "Aamelia Windfield", x = 46.7, y = 82 }, -- SkyborneA_ZephrasIsle.route:107
+        { accept = 92703, title = "Deliver the News", npc = "Aamelia Windfield", x = 46.7, y = 82, qlevel = 9, pre = { 92693 } }, -- SkyborneA_ZephrasIsle.route:108
+        { accept = 93791, title = "Speak with Belann", npc = "Belann Windwood", x = 62.9, y = 77.4, class = "MAGE", tip = "On the way you pass objectives of \"Restocking the Larders\", \"Crab Season\" (Small Egg, Windsong Crawler Meat) - do them as you go.", qlevel = 10 }, -- SkyborneA_ZephrasIsle.route:109
+        { turnin = 93791, title = "Speak with Belann", npc = "Belann Windwood", x = 62.9, y = 77.4, class = "MAGE" }, -- SkyborneA_ZephrasIsle.route:110
+        { accept = 93797, title = "Boughs in the Wind", npc = "Belann Windwood", x = 62.9, y = 77.4, qlevel = 10, pre = { 93791 } }, -- SkyborneA_ZephrasIsle.route:111
+        { accept = 94897, title = "The Fate of a Loved One", npc = "Ealaane Nimbuswalker", x = 66, y = 74.3, qlevel = 11 }, -- SkyborneA_ZephrasIsle.route:112
+        { accept = 94896, title = "Aid For The Refugees", npc = "Ealaane Nimbuswalker", x = 66, y = 74.3, qlevel = 11 }, -- SkyborneA_ZephrasIsle.route:113
+        { complete = 92551, title = "Stolen Supplies", text = "Collect Stolen Shen'dar Supplies (Al'Aketh Stormcaller, Al'Aketh Healer, Supply Cache).", x = 65.9, y = 67.7, area = { 66, 68, 65.9, 67.2, 64.9, 68.3, 67.7, 68, 68.4, 67.2, 65.6, 70.6, 65.6, 64.5, 64.1, 70.4, 64.1, 64.1, 62.4, 64.6 } }, -- SkyborneA_ZephrasIsle.route:114
+        { complete = 93317, title = "Crab Season", text = "Collect Windsong Crawler Meat (Windsong Crawler).", x = 64.5, y = 61, area = { 64.5, 61, 65.4, 61.2, 64.5, 59.9, 65.4, 59.6, 64.1, 62.7, 65.4, 62.6, 62.4, 60.7, 61.8, 62.7, 68, 61.7, 68, 62.7 } }, -- SkyborneA_ZephrasIsle.route:115
+        { turnin = 92703, title = "Deliver the News", npc = "Alvarion Windfield", x = 62.1, y = 73.3 }, -- SkyborneA_ZephrasIsle.route:116
+        { turnin = 93317, title = "Crab Season", npc = "Nyalah Brightfire", x = 60.6, y = 72.7 }, -- SkyborneA_ZephrasIsle.route:117
+        { accept = 93159, title = "The Strange Hermit", npc = "Strange Hermit", x = 54, y = 38.9, tip = "On the way you pass objectives of \"Restocking the Larders\" (Strider Meat, Small Egg) - do them as you go.", qlevel = 13 }, -- SkyborneA_ZephrasIsle.route:118
+        { complete = 93159, title = "The Strange Hermit", text = "Kill Strange Hermit.", x = 54, y = 38.9, targets = { "Strange Hermit" } }, -- SkyborneA_ZephrasIsle.route:119
+        { turnin = 93159, title = "The Strange Hermit", npc = "Strange Hermit", x = 54, y = 38.9 }, -- SkyborneA_ZephrasIsle.route:120
+        { accept = 93160, title = "The Forest's Bounty", npc = "Strange Hermit", x = 54, y = 38.9, qlevel = 13, pre = { 93159 } }, -- SkyborneA_ZephrasIsle.route:121
+        { accept = 93172, title = "Free the Hollows", npc = "Strange Hermit", x = 54, y = 38.9, qlevel = 13, pre = { 93159 } }, -- SkyborneA_ZephrasIsle.route:122
+        { complete = 93160, title = "The Forest's Bounty", text = "Collect Zephyrseed (Zephyrseed Cone).", x = 58.6, y = 39, tip = "On the way you pass objectives of \"Restocking the Larders\" (Small Egg) - do them as you go.", area = { 58.8, 38.7, 57.9, 40, 57.2, 39.2, 60.1, 37.7, 57, 37.4, 60.3, 37.3, 55.8, 40.5 } }, -- SkyborneA_ZephrasIsle.route:123
+        { accept = 94493, title = "A Sacrifice in Vain", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 11 }, -- SkyborneA_ZephrasIsle.route:124
+        { turnin = 94493, title = "A Sacrifice in Vain", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:125
+        { accept = 94487, title = "Unwanted and Unworthy", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 11, pre = { 94484, 94493 } }, -- SkyborneA_ZephrasIsle.route:126
+        { accept = 94486, title = "Feathers for Binding", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 11, pre = { 94484, 94493 } }, -- SkyborneA_ZephrasIsle.route:127
+        { accept = 94485, title = "Tears of the Lady", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 12, pre = { 94484, 94493 } }, -- SkyborneA_ZephrasIsle.route:128
+        { complete = 94486, title = "Feathers for Binding", text = "Collect Pristine Shriekling Feather (Shadowgale Shriekling).", x = 57.8, y = 39.7, tip = "On the way you pass objectives of \"Restocking the Larders\", \"Tears of the Lady\", \"Unwanted and Unworthy\" (Small Egg, Lady's Tear Moss, Bloody Heirloom) - do them as you go.", area = { 57.9, 39.8, 57.4, 39.3, 57.4, 40.4, 58.1, 40.7, 60, 39.6, 58, 37.3, 57.4, 37, 55, 39.4, 60.8, 40.2, 57.3, 42.8 } }, -- SkyborneA_ZephrasIsle.route:129
+        { complete = 94485, title = "Tears of the Lady", text = "Collect Lady's Tear Moss.", x = 60.7, y = 38.5, area = { 60.8, 38.7, 60.9, 37.4, 59.9, 39.3, 60, 40.3, 59.9, 40.5, 62.7, 39.5 } }, -- SkyborneA_ZephrasIsle.route:130
+        { complete = 94487, title = "Unwanted and Unworthy", text = "Collect Bloody Heirloom (Al'Aketh Stormchaser, Al'Aketh Footsoldier).", x = 63.7, y = 37.2, area = { 64, 37.1, 63.4, 37.5, 62.4, 37.5, 65.1, 37.4, 65.4, 38.1, 61.7, 37.5, 63.8, 34.9, 63.8, 40.4, 65.5, 40.5, 60.2, 34.3 } }, -- SkyborneA_ZephrasIsle.route:131
+        { turnin = 94485, title = "Tears of the Lady", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:132
+        { turnin = 94487, title = "Unwanted and Unworthy", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:133
+        { turnin = 94486, title = "Feathers for Binding", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:134
+        { accept = 94488, title = "The Ties That Bind", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 11, preall = { 94485, 94486, 94487 } }, -- SkyborneA_ZephrasIsle.route:135
+        { accept = 94489, title = "The Wounds of Betrayal", npc = "Elegael Thornpaw", x = 61.7, y = 39.2, qlevel = 12, preall = { 94485, 94486, 94487 } }, -- SkyborneA_ZephrasIsle.route:136
+        { accept = 94490, title = "Ripped Missive", text = "Loot the Ripped Missive (Commander Haalien) and use it to start the quest", x = 65.5, y = 36.3, tip = "On the way you pass objectives of \"Restocking the Larders\", \"The Wounds of Betrayal\" (Small Egg, Jorel Windsinger) - do them as you go.", qlevel = 12, preall = { 94485, 94486, 94487 }, items = { 265476 } }, -- SkyborneA_ZephrasIsle.route:137
+        { complete = { 94488, 94489 }, titles = { "The Ties That Bind", "The Wounds of Betrayal" }, text = "Collect Commander Haalien's Severed Head (Commander Haalien). Kill Jorel Windsinger.", x = 65.5, y = 36.3, targets = { "Jorel Windsinger", "Naaleos Leafwhisper", "Telenos Leafwhisper" }, area = { 65.5, 36.3, 65, 35, 64.7, 35, 65.9, 33.5, 64.4, 31.9 } }, -- SkyborneA_ZephrasIsle.route:138
+        { accept = 93165, title = "Mercy Falls on Deaf Ears", npc = "Vayn Moongaze", x = 63.8, y = 35.9, qlevel = 13, pre = { 94484, 94493 } }, -- SkyborneA_ZephrasIsle.route:139
+        { turnin = 94489, title = "The Wounds of Betrayal", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:140
+        { turnin = 94490, title = "Ripped Missive", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:141
+        { turnin = 94488, title = "The Ties That Bind", npc = "Elegael Thornpaw", x = 61.7, y = 39.2 }, -- SkyborneA_ZephrasIsle.route:142
+        { complete = 93165, title = "Mercy Falls on Deaf Ears", text = "Collect Al'Aketh Cultist's Ear (Al'Aketh Stormchaser, Al'Aketh Footsoldier).", x = 62.6, y = 50.4, tip = "On the way you pass objectives of \"Restocking the Larders\" (Small Egg) - do them as you go.", area = { 62.5, 50.4, 62.9, 50.3, 62.7, 49.9, 62.2, 49.8, 62.8, 52.8, 62.5, 52.8, 65.2, 50.4, 59.9, 50.3, 65.5, 49.7, 62.2, 47.5 } }, -- SkyborneA_ZephrasIsle.route:143
+        { turnin = 93165, title = "Mercy Falls on Deaf Ears", npc = "Vayn Moongaze", x = 63.8, y = 35.9, tip = "On the way you pass objectives of \"Restocking the Larders\" (Small Egg) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:144
+        { complete = 94896, title = "Aid For The Refugees", text = "Collect Abandoned Belongings.", x = 58.2, y = 32.7, tip = "On the way you pass objectives of \"Restocking the Larders\", \"Free the Hollows\" (Small Egg, Wind Hollow) - do them as you go.", area = { 58.4, 32.7, 57.6, 32.1, 57, 33.4, 56.9, 29.4, 57.9, 26.9 } }, -- SkyborneA_ZephrasIsle.route:145
+        { complete = 93172, title = "Free the Hollows", text = "Kill Wind Hollow.", x = 58.3, y = 32.3, targets = { "Wind Hollow" }, area = { 58.4, 32.4, 58.7, 33.1, 57, 32.1, 57, 32.7, 58.8, 29.5, 57.2, 29.5, 56.8, 35, 58.3, 35.4, 60.4, 34.8, 58.4, 26.2 } }, -- SkyborneA_ZephrasIsle.route:146
+        { complete = 94897, title = "The Fate of a Loved One", text = "Collect Resaan's Heirloom (Resaan Nimbuswalker).", x = 57, y = 29.4 }, -- SkyborneA_ZephrasIsle.route:147
+        { turnin = 93172, title = "Free the Hollows", npc = "Strange Hermit", x = 54, y = 38.9, tip = "On the way you pass objectives of \"Restocking the Larders\" (Small Egg) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:148
+        { turnin = 93160, title = "The Forest's Bounty", npc = "Strange Hermit", x = 54, y = 38.9 }, -- SkyborneA_ZephrasIsle.route:149
+        { complete = 94413, title = "A Magical Affront", text = "Kill Windshaper Novice Seer.", x = 39.1, y = 47.3, tip = "On the way you pass objectives of \"Hippogryph Harassment\", \"Restocking the Larders\" (Hippogryph Protector, Hippogryph Youth, Strider Meat, Small Egg) - do them as you go.", targets = { "Windshaper Novice Seer" }, area = { 39.1, 47.2, 39.3, 47.8, 40, 46.6, 40.5, 47.9, 37.3, 47.6, 37, 47, 39.6, 44.9, 38.8, 50.3, 37.2, 50.5 } }, -- SkyborneA_ZephrasIsle.route:150
+        { complete = 93951, title = "A Little Beauty", text = "Collect Hippogryph Down.", x = 36.5, y = 52.9, tip = "On the way you pass objectives of \"Hippogryph Harassment\", \"Restocking the Larders\" (Hippogryph Matriarch, Hippogryph Protector, Hippogryph Youth, Strider Meat, Small Egg) - do them as you go.", area = { 36.8, 53.3, 36.8, 52.5, 37.8, 51, 35.8, 55.3, 34, 55.3, 33.2, 54.4, 36.6, 59.1 } }, -- SkyborneA_ZephrasIsle.route:151
+        { complete = 92516, title = "Hippogryph Harassment", text = "Kill Hippogryph Youth. Kill Hippogryph Protector. Kill Hippogryph Matriarch.", x = 36.5, y = 53.7, targets = { "Hippogryph Youth", "Hippogryph Protector", "Hippogryph Matriarch" }, area = { 36.4, 53.7, 36.7, 55.1, 38, 53.9, 37.1, 52.3, 34.9, 53.5, 38, 52.4, 37.7, 55.4, 34.7, 55.4, 34.7, 52, 40, 54.4 } }, -- SkyborneA_ZephrasIsle.route:152
+        { complete = 92553, title = "Restocking the Larders", text = "Collect Small Egg (Shadowgale Ursera, Highlands Ursera). Collect Strider Meat (Galestrider).", x = 37.9, y = 55.1, targets = { "Cloudrunner", "Shadowgale Ursera", "Hippogryph Youth" }, area = { 37.6, 55, 38.2, 55.2, 37.2, 55.2, 37.5, 54.4, 40, 54.7, 40.2, 55.4, 37.7, 57.6, 37.5, 57.6, 38.1, 52.5, 37.1, 52.3 } }, -- SkyborneA_ZephrasIsle.route:153
+        { complete = 93926, title = "The Western Watch", text = "Kill Peacekeeper Vaaniel.", x = 42.3, y = 62, targets = { "Peacekeeper Vaaniel" } }, -- SkyborneA_ZephrasIsle.route:154
+        { turnin = 93926, title = "The Western Watch", npc = "Peacekeeper Vaaniel", x = 42.3, y = 62 }, -- SkyborneA_ZephrasIsle.route:155
+        { accept = 93927, title = "A Last Request", npc = "Peacekeeper Vaaniel", x = 42.3, y = 62, qlevel = 8, pre = { 93926 } }, -- SkyborneA_ZephrasIsle.route:156
+        { complete = 93927, title = "A Last Request", text = "Kill Skypriest Aanders. Collect Bloody Note. Collect Raani's Lucky Feather (Raani Windgazer). Collect Shadowsong Family Signet (Arvensus Shadowsong).", x = 41.4, y = 63.5, targets = { "Skypriest Aanders" }, area = { 41.6, 63, 42.4, 62.1 } }, -- SkyborneA_ZephrasIsle.route:157
+        { turnin = 94413, title = "A Magical Affront", npc = "Rathiril Sunlance", x = 45, y = 46.4 }, -- SkyborneA_ZephrasIsle.route:158
+        { turnin = 92516, title = "Hippogryph Harassment", npc = "Teeri Wellwind", x = 44.5, y = 45 }, -- SkyborneA_ZephrasIsle.route:159
+        { turnin = 92553, title = "Restocking the Larders", npc = "Zerril Softbreeze", x = 43.9, y = 43.8 }, -- SkyborneA_ZephrasIsle.route:160
+        { turnin = 93951, title = "A Little Beauty", npc = "Taleen Shimmerthread", x = 44.9, y = 44.3 }, -- SkyborneA_ZephrasIsle.route:161
+        { turnin = 92551, title = "Stolen Supplies", npc = "Danarii Bellowveil", x = 45.2, y = 45.2 }, -- SkyborneA_ZephrasIsle.route:162
+        { turnin = 92550, title = "Havoc in the Highlands", npc = "Constable Aonda", x = 45.7, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:163
+        { turnin = 93927, title = "A Last Request", npc = "Constable Aonda", x = 45.7, y = 45.5 }, -- SkyborneA_ZephrasIsle.route:164
+        { accept = 93948, title = "Deliver the Signet", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 9, preall = { 92550, 93927 } }, -- SkyborneA_ZephrasIsle.route:165
+        { accept = 92701, title = "To Valanaar", npc = "Constable Aonda", x = 45.7, y = 45.5, qlevel = 9, preall = { 92550, 93927 } }, -- SkyborneA_ZephrasIsle.route:166
+        { turnin = 92701, title = "To Valanaar", npc = "Valennia Stormfist", x = 66.1, y = 76.6 }, -- SkyborneA_ZephrasIsle.route:167
+        { accept = 92699, title = "The Supreme Magister", npc = "Valennia Stormfist", x = 66.1, y = 76.6, qlevel = 9, pre = { 92701 } }, -- SkyborneA_ZephrasIsle.route:168
+        { turnin = 92699, title = "The Supreme Magister", npc = "Elaadrin Evengale", x = 66.6, y = 79.9 }, -- SkyborneA_ZephrasIsle.route:169
+        { accept = 92727, title = "The Missing Scholar", npc = "Dondallion Whisperwind", x = 66.3, y = 79.8, qlevel = 10, pre = { 92699 } }, -- SkyborneA_ZephrasIsle.route:170
+        { turnin = 92727, title = "The Missing Scholar", npc = "Bloodstained Satchel", x = 53.3, y = 72.1 }, -- SkyborneA_ZephrasIsle.route:171
+        { accept = 92849, title = "The Missing Scholar", npc = "Bloodstained Satchel", x = 53.3, y = 72.1, qlevel = 10, pre = { 92727 } }, -- SkyborneA_ZephrasIsle.route:172
+        { complete = 92849, title = "The Missing Scholar", text = "Kill Fillion Flamebreeze. Use Dusty Bedroll.", x = 52.1, y = 69.4, targets = { "Fillion Flamebreeze" }, area = { 52.1, 69.4, 50.6, 65.4 } }, -- SkyborneA_ZephrasIsle.route:173
+        { turnin = 92849, title = "The Missing Scholar", npc = "Fillion Flamebreeze", x = 52.1, y = 69.4 }, -- SkyborneA_ZephrasIsle.route:174
+        { accept = 92850, title = "The Missing Scholar", npc = "Fillion Flamebreeze", x = 52.1, y = 69.4, qlevel = 10, pre = { 92849 } }, -- SkyborneA_ZephrasIsle.route:175
+        { complete = 92850, title = "The Missing Scholar", text = "Collect Shriekling Matriarch's Head (Shriekling Matriarch).", x = 52.3, y = 66.1, targets = { "Shriekling Matriarch" }, area = { 52.4, 66.4, 52.8, 66, 51.7, 67.6 } }, -- SkyborneA_ZephrasIsle.route:176
+        { turnin = 92850, title = "The Missing Scholar", npc = "Fillion Flamebreeze", x = 66.2, y = 79.9 }, -- SkyborneA_ZephrasIsle.route:177
+        { accept = 99260, title = "Fillion's Mission", npc = "Fillion Flamebreeze", x = 66.2, y = 79.9, qlevel = 10, pre = { 92850 } }, -- SkyborneA_ZephrasIsle.route:178
+        { turnin = 99260, title = "Fillion's Mission", npc = "Elaadrin Evengale", x = 66.6, y = 79.9 }, -- SkyborneA_ZephrasIsle.route:179
+        { accept = 92840, title = "Catching Wind", npc = "Elaadrin Evengale", x = 66.6, y = 79.9, qlevel = 11, pre = { 99260 } }, -- SkyborneA_ZephrasIsle.route:180
+        { complete = 93797, title = "Boughs in the Wind", text = "Collect Wind-Infused Bough.", x = 48.6, y = 67.8, tip = "On the way you pass objectives of \"Catching Wind\" (Windstone Formation) - do them as you go.", area = { 48.7, 67.7, 48.7, 67.4 } }, -- SkyborneA_ZephrasIsle.route:181
+        { complete = 92840, title = "Catching Wind", text = "Use Windstone Formation.", x = 47.6, y = 68.8, tip = "Take the Index Esoteria to the Overlook Standing Stones in Shen'dar Highlands and use it on the Windstone Formations in the area to gather data.", items = { 254584 }, area = { 47.5, 68.6, 47.4, 68.3, 47.7, 70 } }, -- SkyborneA_ZephrasIsle.route:182
+        { turnin = 92840, title = "Catching Wind", npc = "Elaadrin Evengale", x = 66.6, y = 79.9 }, -- SkyborneA_ZephrasIsle.route:183
+        { accept = 92834, title = "Avenged Tenfold", npc = "Elaadrin Evengale", x = 66.6, y = 79.9, qlevel = 11, pre = { 92840 } }, -- SkyborneA_ZephrasIsle.route:184
+        { accept = 92860, title = "In Service of Zephras", npc = "Elaadrin Evengale", x = 66.6, y = 79.9, qlevel = 12, pre = { 92840 } }, -- SkyborneA_ZephrasIsle.route:185
+        { turnin = 92860, title = "In Service of Zephras", npc = "Valennia Stormfist", x = 66.1, y = 76.6 }, -- SkyborneA_ZephrasIsle.route:186
+        { accept = 93320, title = "Tower Defense", npc = "Valennia Stormfist", x = 66.1, y = 76.6, qlevel = 11, pre = { 92860, 92871 } }, -- SkyborneA_ZephrasIsle.route:187
+        { turnin = 93320, title = "Tower Defense", npc = "Yorana Windyreed", x = 69.7, y = 67.1, tip = "On the way you pass objectives of \"Avenged Tenfold\" (Al'Aketh Windstone Charm) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:188
+        { accept = 92645, title = "Breaking the Breaker", npc = "Yorana Windyreed", x = 69.7, y = 67.1, qlevel = 11, pre = { 93320 } }, -- SkyborneA_ZephrasIsle.route:189
+        { accept = 92642, title = "Disrupting Logistics", npc = "Yorana Windyreed", x = 69.7, y = 67.1, qlevel = 11, pre = { 93320 } }, -- SkyborneA_ZephrasIsle.route:190
+        { complete = 92645, title = "Breaking the Breaker", text = "Kill Commander Belguilos.", x = 65.6, y = 65.6, tip = "On the way you pass objectives of \"Disrupting Logistics\", \"Avenged Tenfold\" (Al'Aketh Healer, Al'Aketh Brawler, Al'Aketh Windstone Charm) - do them as you go.", targets = { "Commander Belguilos" } }, -- SkyborneA_ZephrasIsle.route:191
+        { complete = 92834, title = "Avenged Tenfold", text = "Collect Al'Aketh Windstone Charm (Al'Aketh Stormchaser, Al'Aketh Footsoldier).", x = 64.4, y = 64.9, area = { 64.7, 65, 64.3, 64.5, 65.1, 65.2, 65.3, 64.9, 62.5, 65.4, 62.2, 63.9, 63.9, 62.5, 65, 62.3, 64.3, 67.8, 65.2, 67.7 } }, -- SkyborneA_ZephrasIsle.route:192
+        { complete = 92642, title = "Disrupting Logistics", text = "Kill Al'Aketh Healer. Kill Al'Aketh Brawler.", x = 65.8, y = 66.9, targets = { "Al'Aketh Healer", "Al'Aketh Brawler" }, area = { 65.9, 67.2, 64.9, 66.6, 65.1, 67.6, 64.8, 67.9, 67.6, 67.6, 66.2, 64.7, 68.3, 67.2, 63.5, 64.8, 65.6, 70.2, 64.1, 70.4 } }, -- SkyborneA_ZephrasIsle.route:193
+        { turnin = 92642, title = "Disrupting Logistics", npc = "Yorana Windyreed", x = 69.7, y = 67.1 }, -- SkyborneA_ZephrasIsle.route:194
+        { turnin = 92645, title = "Breaking the Breaker", npc = "Yorana Windyreed", x = 69.7, y = 67.1 }, -- SkyborneA_ZephrasIsle.route:195
+        { accept = 92880, title = "Return to Valanaar", npc = "Yorana Windyreed", x = 69.7, y = 67.1, qlevel = 11, preall = { 92642, 92645 } }, -- SkyborneA_ZephrasIsle.route:196
+        { turnin = 92880, title = "Return to Valanaar", npc = "Valennia Stormfist", x = 66.1, y = 76.6 }, -- SkyborneA_ZephrasIsle.route:197
+        { accept = 92881, title = "The High Elder's Request", npc = "Valennia Stormfist", x = 66.1, y = 76.6, qlevel = 11, pre = { 92880 } }, -- SkyborneA_ZephrasIsle.route:198
+        { turnin = 92881, title = "The High Elder's Request", npc = "Talaanis Shadowsong", x = 66.2, y = 76.5 }, -- SkyborneA_ZephrasIsle.route:199
+        { accept = 92643, title = "The Turncoat", npc = "Talaanis Shadowsong", x = 66.2, y = 76.5, qlevel = 11, pre = { 92881 } }, -- SkyborneA_ZephrasIsle.route:200
+        { turnin = 93948, title = "Deliver the Signet", npc = "Talaanis Shadowsong", x = 66.2, y = 76.5 }, -- SkyborneA_ZephrasIsle.route:201
+        { turnin = 94897, title = "The Fate of a Loved One", npc = "Ealaane Nimbuswalker", x = 66, y = 74.3 }, -- SkyborneA_ZephrasIsle.route:202
+        { turnin = 94896, title = "Aid For The Refugees", npc = "Ealaane Nimbuswalker", x = 66, y = 74.3 }, -- SkyborneA_ZephrasIsle.route:203
+        { accept = 93949, title = "Bugged", npc = "Valennia Stormfist", x = 66.1, y = 76.6, qlevel = 8, pre = { 93948 } }, -- SkyborneA_ZephrasIsle.route:204
+        { turnin = 93797, title = "Boughs in the Wind", npc = "Belann Windwood", x = 62.9, y = 77.4 }, -- SkyborneA_ZephrasIsle.route:205
+        { complete = 93949, title = "Bugged", text = "Kill Skyhopper.", x = 62.8, y = 75.9, targets = { "Skyhopper" }, area = { 62.7, 76.1, 62.3, 75.3, 62.7, 74.6, 62, 74.9, 63, 77.5, 65, 75.6, 60, 75.1, 65.7, 74.8, 62.5, 72.3, 59.3, 74.5 } }, -- SkyborneA_ZephrasIsle.route:206
+        { complete = 92643, title = "The Turncoat", text = "Kill DNT KILL CREDIT. Kill Dead Cultist.", x = 56.2, y = 59.8, targets = { "DNT KILL CREDIT", "Dead Cultist" }, area = { 56.2, 60.6, 56.2, 59 } }, -- SkyborneA_ZephrasIsle.route:207
+        { turnin = 92643, title = "The Turncoat", npc = "Dead Cultist", x = 56.2, y = 59 }, -- SkyborneA_ZephrasIsle.route:208
+        { accept = 92644, title = "Unfortunate News", npc = "Dead Cultist", x = 56.2, y = 59, qlevel = 11, pre = { 92643 } }, -- SkyborneA_ZephrasIsle.route:209
+        { turnin = 93949, title = "Bugged", npc = "Valennia Stormfist", x = 66.1, y = 76.6 }, -- SkyborneA_ZephrasIsle.route:210
+        { turnin = 92644, title = "Unfortunate News", npc = "Talaanis Shadowsong", x = 66.2, y = 76.5 }, -- SkyborneA_ZephrasIsle.route:211
+        { accept = 94568, title = "The Cult's True Plans", npc = "Talaanis Shadowsong", x = 66.2, y = 76.5, qlevel = 11, pre = { 92644 } }, -- SkyborneA_ZephrasIsle.route:212
+        { complete = 94568, title = "The Cult's True Plans", text = "Kill Talaanis Shadowsong.", x = 66.2, y = 76.5, targets = { "Talaanis Shadowsong" } }, -- SkyborneA_ZephrasIsle.route:213
+        { turnin = 94568, title = "The Cult's True Plans", npc = "Talaanis Shadowsong", x = 66.2, y = 76.5 }, -- SkyborneA_ZephrasIsle.route:214
+        { turnin = 92834, title = "Avenged Tenfold", npc = "Elaadrin Evengale", x = 66.6, y = 79.9 }, -- SkyborneA_ZephrasIsle.route:215
+        { train = "ZephrasSouth" }, -- SkyborneA_ZephrasIsle.route:218
+        { go = true, text = "Take the zeppelin at the Valanaar dock to Dalaran.", x = 65.8, y = 83.4 }, -- SkyborneA_ZephrasIsle.route:219
+        { accept = 94947, title = "Welcome to Azeroth", npc = "Denaaris Stargale", map = 1416, x = 12.3, y = 56.3, tip = "Denaaris Stargale waits where the zeppelin docks in Dalaran.", qlevel = 13 }, -- SkyborneA_ZephrasIsle.route:220
+        { note = "Take the Skyborne portal next to Denaaris Stargale to Stormwind." }, -- SkyborneA_ZephrasIsle.route:221
+        { turnin = 94947, title = "Welcome to Azeroth", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, tip = "Highlord Bolvar Fordragon is in Stormwind Keep." }, -- SkyborneA_ZephrasIsle.route:222
+        { train = "Stormwind" }, -- SkyborneA_ZephrasIsle.route:223
+        { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- SkyborneA_ZephrasIsle.route:224
+        { note = "Run to Westfall, through Elwynn Forest." }, -- SkyborneA_ZephrasIsle.route:227
+        { getfp = "Sentinel Hill", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- SkyborneA_ZephrasIsle.route:228
     },
 })

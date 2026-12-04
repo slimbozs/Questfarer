@@ -17,33 +17,36 @@ QF:RegisterGuide({
         { sethearth = "Gadgetzan", npc = "Innkeeper Fizzgrimble", x = 52.5, y = 27.9, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Tanaris2.route:12
         { accept = 2605, title = "The Thirsty Goblin", npc = "Marin Noggenfogger", x = 51.8, y = 28.7, qlevel = 49 }, -- Alliance_Tanaris2.route:14
         { accept = 5863, title = "The Dunemaul Compound", npc = "Andi Lynn", x = 52.8, y = 27.4, qlevel = 49 }, -- Alliance_Tanaris2.route:15
-        { accept = 82, title = "Noxious Lair Investigation", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 47, pre = { 992 } }, -- Alliance_Tanaris2.route:16
-        { accept = 97530, title = "Dunemaul Dues", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9, qlevel = 47 }, -- Alliance_Tanaris2.route:17
-        { turnin = 3520, title = "Screecher Spirits", npc = "Yeh'kinya", x = 67, y = 22.4 }, -- Alliance_Tanaris2.route:18
-        { complete = { 5863, 97530 }, titles = { "The Dunemaul Compound", "Dunemaul Dues" }, text = "Kill Dunemaul Brute. Kill Dunemaul Enforcer. Kill Gor'marok the Ravager. Collect Brilliantly Polished Bangle (Dunemaul Ogre, Dunemaul Enforcer).", x = 40.4, y = 54, targets = { "Dunemaul Brute", "Dunemaul Enforcer", "Gor'marok the Ravager" }, area = { 40.6, 54, 39.6, 53.8, 41.2, 55.2, 40.5, 52.4, 39.1, 55.3, 42.5, 54.4, 39.2, 51.9, 42.5, 55.9, 41.5, 57.8, 39.9, 58 } }, -- Alliance_Tanaris2.route:19
-        { complete = 82, title = "Noxious Lair Investigation", text = "Collect Centipaar Insect Parts (Centipaar Wasp, Centipaar Stinger).", x = 33, y = 45.4, targets = { "Centipaar Stinger", "Centipaar Wasp", "Centipaar Swarmer" }, area = { 33.3, 45.6, 32.4, 45.3, 33, 44.7, 32.5, 44.5, 35.1, 45.8, 35.1, 44.4, 34.2, 47.5, 31.9, 47.9, 35, 47.9, 33.7, 42 } }, -- Alliance_Tanaris2.route:20
-        { complete = 2605, title = "The Thirsty Goblin", text = "Collect Laden Dew Gland (Thistleshrub Dew Collector).", x = 29.5, y = 66.4, targets = { "Thistleshrub Dew Collector" }, area = { 29.4, 66.3, 29, 67.5, 30.7, 67.2, 30.4, 64.6, 28.1, 64.6 } }, -- Alliance_Tanaris2.route:21
-        { turnin = 2605, title = "The Thirsty Goblin", npc = "Marin Noggenfogger", x = 51.8, y = 28.7 }, -- Alliance_Tanaris2.route:22
-        { accept = 2606, title = "In Good Taste", npc = "Marin Noggenfogger", x = 51.8, y = 28.7, qlevel = 49, pre = { 2605 } }, -- Alliance_Tanaris2.route:23
-        { turnin = 5863, title = "The Dunemaul Compound", npc = "Andi Lynn", x = 52.8, y = 27.4 }, -- Alliance_Tanaris2.route:24
-        { turnin = 2606, title = "In Good Taste", npc = "Sprinkle", x = 51.1, y = 26.9 }, -- Alliance_Tanaris2.route:25
-        { turnin = 82, title = "Noxious Lair Investigation", npc = "Alchemist Pestlezugg", x = 50.9, y = 27 }, -- Alliance_Tanaris2.route:26
-        { accept = 2641, title = "Sprinkle's Secret Ingredient", npc = "Sprinkle", x = 51.1, y = 26.9, qlevel = 49, pre = { 2606 } }, -- Alliance_Tanaris2.route:27
-        { accept = 10, title = "The Scrimshank Redemption", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 48, pre = { 82 } }, -- Alliance_Tanaris2.route:28
-        { turnin = 97530, title = "Dunemaul Dues", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9 }, -- Alliance_Tanaris2.route:29
-        { complete = 10, title = "The Scrimshank Redemption", text = "Collect Scrimshank's Surveying Gear.", x = 56, y = 71.2 }, -- Alliance_Tanaris2.route:30
-        { turnin = 10, title = "The Scrimshank Redemption", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5 }, -- Alliance_Tanaris2.route:31
-        { accept = 110, title = "Insect Part Analysis", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 48, pre = { 10 } }, -- Alliance_Tanaris2.route:32
-        { turnin = 110, title = "Insect Part Analysis", npc = "Alchemist Pestlezugg", x = 50.9, y = 27 }, -- Alliance_Tanaris2.route:33
-        { accept = 113, title = "Insect Part Analysis", npc = "Alchemist Pestlezugg", x = 50.9, y = 27, qlevel = 48, pre = { 110 } }, -- Alliance_Tanaris2.route:34
-        { turnin = 113, title = "Insect Part Analysis", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5 }, -- Alliance_Tanaris2.route:35
-        { level = 48, text = "Kill Scorpid Tail Lasher and Blisterpaw Hyena here until level 48 (the next quests need it).", x = 50.2, y = 36.4, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_Tanaris2.route:36
-        { accept = 3362, title = "Thistleshrub Valley", npc = "Tran'rek", x = 51.6, y = 26.8, qlevel = 50 }, -- Alliance_Tanaris2.route:37
-        { complete = 3362, title = "Thistleshrub Valley", text = "Kill Gnarled Thistleshrub. Kill Thistleshrub Rootshaper.", x = 29.3, y = 65.1, targets = { "Gnarled Thistleshrub", "Thistleshrub Rootshaper" }, area = { 29.4, 64.6, 28.4, 65.4, 31, 65.3, 27.4, 65.6, 29.5, 67.6, 29.3, 62.4, 28.1, 70 } }, -- Alliance_Tanaris2.route:38
-        { turnin = 3362, title = "Thistleshrub Valley", npc = "Tran'rek", x = 51.6, y = 26.8 }, -- Alliance_Tanaris2.route:39
-        { fly = "Theramore", npc = "Bera Stonehammer", x = 51, y = 29.3 }, -- Alliance_Tanaris2.route:42
-        { note = "Take the boat from Theramore to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Tanaris2.route:43
-        { fly = "Southshore", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Tanaris2.route:44
-        { note = "Run to The Hinterlands." }, -- Alliance_Tanaris2.route:45
+        { accept = 2741, title = "The Super Egg-O-Matic", npc = "Egg-O-Matic", x = 52.4, y = 27, qlevel = 60 }, -- Alliance_Tanaris2.route:16
+        { complete = 2741, title = "The Super Egg-O-Matic", text = "Collect Hippogryph Egg.", map = 1444, x = 57.1, y = 76.3, area = { 56.6, 75.9, 58, 76.3, 57, 78.2, 53.7, 74.4 } }, -- Alliance_Tanaris2.route:17
+        { turnin = 2741, title = "The Super Egg-O-Matic", npc = "Egg-O-Matic", x = 52.4, y = 27 }, -- Alliance_Tanaris2.route:18
+        { accept = 82, title = "Noxious Lair Investigation", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 47, pre = { 992 } }, -- Alliance_Tanaris2.route:19
+        { accept = 97530, title = "Dunemaul Dues", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9, qlevel = 47 }, -- Alliance_Tanaris2.route:20
+        { turnin = 3520, title = "Screecher Spirits", npc = "Yeh'kinya", x = 67, y = 22.4 }, -- Alliance_Tanaris2.route:21
+        { complete = { 5863, 97530 }, titles = { "The Dunemaul Compound", "Dunemaul Dues" }, text = "Kill Dunemaul Brute. Kill Dunemaul Enforcer. Kill Gor'marok the Ravager. Collect Brilliantly Polished Bangle (Dunemaul Ogre, Dunemaul Enforcer).", x = 40.4, y = 54, targets = { "Dunemaul Brute", "Dunemaul Enforcer", "Gor'marok the Ravager" }, area = { 40.6, 54, 39.6, 53.8, 41.2, 55.2, 40.5, 52.4, 39.1, 55.3, 42.5, 54.4, 39.2, 51.9, 42.5, 55.9, 41.5, 57.8, 39.9, 58 } }, -- Alliance_Tanaris2.route:22
+        { complete = 82, title = "Noxious Lair Investigation", text = "Collect Centipaar Insect Parts (Centipaar Wasp, Centipaar Stinger).", x = 33, y = 45.4, targets = { "Centipaar Stinger", "Centipaar Wasp", "Centipaar Swarmer" }, area = { 33.3, 45.6, 32.4, 45.3, 33, 44.7, 32.5, 44.5, 35.1, 45.8, 35.1, 44.4, 34.2, 47.5, 31.9, 47.9, 35, 47.9, 33.7, 42 } }, -- Alliance_Tanaris2.route:23
+        { complete = 2605, title = "The Thirsty Goblin", text = "Collect Laden Dew Gland (Thistleshrub Dew Collector).", x = 29.5, y = 66.4, targets = { "Thistleshrub Dew Collector" }, area = { 29.4, 66.3, 29, 67.5, 30.7, 67.2, 30.4, 64.6, 28.1, 64.6 } }, -- Alliance_Tanaris2.route:24
+        { turnin = 2605, title = "The Thirsty Goblin", npc = "Marin Noggenfogger", x = 51.8, y = 28.7 }, -- Alliance_Tanaris2.route:25
+        { accept = 2606, title = "In Good Taste", npc = "Marin Noggenfogger", x = 51.8, y = 28.7, qlevel = 49, pre = { 2605 } }, -- Alliance_Tanaris2.route:26
+        { turnin = 5863, title = "The Dunemaul Compound", npc = "Andi Lynn", x = 52.8, y = 27.4 }, -- Alliance_Tanaris2.route:27
+        { turnin = 2606, title = "In Good Taste", npc = "Sprinkle", x = 51.1, y = 26.9 }, -- Alliance_Tanaris2.route:28
+        { turnin = 82, title = "Noxious Lair Investigation", npc = "Alchemist Pestlezugg", x = 50.9, y = 27 }, -- Alliance_Tanaris2.route:29
+        { accept = 2641, title = "Sprinkle's Secret Ingredient", npc = "Sprinkle", x = 51.1, y = 26.9, qlevel = 49, pre = { 2606 } }, -- Alliance_Tanaris2.route:30
+        { accept = 10, title = "The Scrimshank Redemption", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 48, pre = { 82 } }, -- Alliance_Tanaris2.route:31
+        { turnin = 97530, title = "Dunemaul Dues", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9 }, -- Alliance_Tanaris2.route:32
+        { complete = 10, title = "The Scrimshank Redemption", text = "Collect Scrimshank's Surveying Gear.", x = 56, y = 71.2 }, -- Alliance_Tanaris2.route:33
+        { turnin = 10, title = "The Scrimshank Redemption", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5 }, -- Alliance_Tanaris2.route:34
+        { accept = 110, title = "Insect Part Analysis", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 48, pre = { 10 } }, -- Alliance_Tanaris2.route:35
+        { turnin = 110, title = "Insect Part Analysis", npc = "Alchemist Pestlezugg", x = 50.9, y = 27 }, -- Alliance_Tanaris2.route:36
+        { accept = 113, title = "Insect Part Analysis", npc = "Alchemist Pestlezugg", x = 50.9, y = 27, qlevel = 48, pre = { 110 } }, -- Alliance_Tanaris2.route:37
+        { turnin = 113, title = "Insect Part Analysis", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5 }, -- Alliance_Tanaris2.route:38
+        { level = 48, text = "Kill Scorpid Tail Lasher and Blisterpaw Hyena here until level 48 (the next quests need it).", x = 50.2, y = 36.4, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_Tanaris2.route:39
+        { accept = 3362, title = "Thistleshrub Valley", npc = "Tran'rek", x = 51.6, y = 26.8, qlevel = 50 }, -- Alliance_Tanaris2.route:40
+        { complete = 3362, title = "Thistleshrub Valley", text = "Kill Gnarled Thistleshrub. Kill Thistleshrub Rootshaper.", x = 29.3, y = 65.1, targets = { "Gnarled Thistleshrub", "Thistleshrub Rootshaper" }, area = { 29.4, 64.6, 28.4, 65.4, 31, 65.3, 27.4, 65.6, 29.5, 67.6, 29.3, 62.4, 28.1, 70 } }, -- Alliance_Tanaris2.route:41
+        { turnin = 3362, title = "Thistleshrub Valley", npc = "Tran'rek", x = 51.6, y = 26.8 }, -- Alliance_Tanaris2.route:42
+        { fly = "Theramore", npc = "Bera Stonehammer", x = 51, y = 29.3 }, -- Alliance_Tanaris2.route:45
+        { note = "Take the boat from Theramore to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Tanaris2.route:46
+        { fly = "Southshore", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Tanaris2.route:47
+        { note = "Run to The Hinterlands." }, -- Alliance_Tanaris2.route:48
     },
 })

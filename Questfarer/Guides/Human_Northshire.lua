@@ -15,64 +15,80 @@ QF:RegisterGuide({
     map = 1429,
     next = "Human 6-11 Elwynn Forest",
     steps = {
-        { accept = 783, title = "A Threat Within", npc = "Deputy Willem", x = 48.2, y = 42.9, qlevel = 1 }, -- Human_Northshire.route:13
-        { turnin = 783, title = "A Threat Within", npc = "Marshal McBride", x = 48.9, y = 41.6, tip = "Marshal McBride is inside the abbey." }, -- Human_Northshire.route:14
-        { accept = 7, title = "Kobold Camp Cleanup", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 2, pre = { 783 } }, -- Human_Northshire.route:15
-        { accept = 5261, title = "Eagan Peltskinner", npc = "Deputy Willem", x = 48.2, y = 42.9, qlevel = 2, pre = { 783 } }, -- Human_Northshire.route:16
-        { turnin = 5261, title = "Eagan Peltskinner", npc = "Eagan Peltskinner", x = 48.9, y = 40.2, tip = "Eagan is behind the abbey." }, -- Human_Northshire.route:17
-        { accept = 33, title = "Wolves Across the Border", npc = "Eagan Peltskinner", x = 48.9, y = 40.2, qlevel = 2 }, -- Human_Northshire.route:18
-        { complete = 33, title = "Wolves Across the Border", text = "Kill wolves around the valley for Tough Wolf Meat.", x = 46.8, y = 39.1, area = { 46.7, 39.4, 48, 39.6, 45.9, 40.3, 47.5, 40.5, 48.4, 37.4, 46.2, 36.7, 45.3, 42.6, 45.7, 35, 48.1, 34.9, 51.2, 40.5 } }, -- Human_Northshire.route:20
-        { complete = 7, title = "Kobold Camp Cleanup", text = "Kill Kobold Vermin north of the abbey.", x = 49.2, y = 36.3, targets = { "Kobold Vermin" }, area = { 49.2, 36.5, 50, 35.5, 50.5, 37.6, 47.2, 36, 47.7, 34.9 } }, -- Human_Northshire.route:21
-        { accept = 91741, title = "Nibbled-On Book", text = "Loot the Nibbled-On Book (Kobold Vermin, Kobold Laborer) and use it to start the quest", x = 49.4, y = 35.9, qlevel = 2, items = { 247834 } }, -- Human_Northshire.route:22
-        { turnin = 91741, title = "Nibbled-On Book", npc = "Brother Paxton", x = 49.6, y = 40.4 }, -- Human_Northshire.route:23
-        { turnin = 33, title = "Wolves Across the Border", npc = "Eagan Peltskinner", x = 48.9, y = 40.2 }, -- Human_Northshire.route:24
-        { turnin = 7, title = "Kobold Camp Cleanup", npc = "Marshal McBride", x = 48.9, y = 41.6 }, -- Human_Northshire.route:25
-        { accept = 18, title = "Brotherhood of Thieves", npc = "Deputy Willem", x = 48.2, y = 42.9, qlevel = 4, pre = { 783 } }, -- Human_Northshire.route:26
-        { accept = 3100, title = "Simple Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "WARRIOR", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:29
-        { accept = 3101, title = "Consecrated Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "PALADIN", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:29
-        { accept = 3102, title = "Encrypted Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "ROGUE", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:29
-        { accept = 3103, title = "Hallowed Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "PRIEST", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:29
-        { accept = 3104, title = "Glyphic Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "MAGE", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:29
-        { accept = 3105, title = "Tainted Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "WARLOCK", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:29
-        { accept = 92479, title = "A Scribbled Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "HUNTER", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:29
-        { turnin = 3100, title = "Simple Letter", npc = "Llane Beshere", x = 50.2, y = 42.3, class = "WARRIOR" }, -- Human_Northshire.route:30
-        { turnin = 3101, title = "Consecrated Letter", npc = "Brother Sammuel", x = 50.4, y = 42.1, class = "PALADIN" }, -- Human_Northshire.route:30
-        { turnin = 3102, title = "Encrypted Letter", npc = "Jorik Kerridan", x = 50.3, y = 39.9, class = "ROGUE" }, -- Human_Northshire.route:30
-        { turnin = 3103, title = "Hallowed Letter", npc = "Priestess Anetta", x = 49.8, y = 39.5, class = "PRIEST" }, -- Human_Northshire.route:30
-        { turnin = 3104, title = "Glyphic Letter", npc = "Khelden Bremen", x = 49.7, y = 39.4, class = "MAGE" }, -- Human_Northshire.route:30
-        { turnin = 3105, title = "Tainted Letter", npc = "Drusilla La Salle", x = 49.9, y = 42.6, class = "WARLOCK" }, -- Human_Northshire.route:30
-        { turnin = 92479, title = "A Scribbled Letter", npc = "Tordrin Sternblade", x = 51.2, y = 40.8, class = "HUNTER" }, -- Human_Northshire.route:30
-        { accept = 1598, title = "The Stolen Tome", npc = "Drusilla La Salle", x = 49.9, y = 42.6, class = "WARLOCK", qlevel = 4 }, -- Human_Northshire.route:31
-        { train = "Northshire" }, -- Human_Northshire.route:32
-        { accept = 15, title = "Investigate Echo Ridge", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 3, pre = { 7 } }, -- Human_Northshire.route:34
-        { accept = 92124, title = "Book Inventory", npc = "Brother Paxton", x = 49.6, y = 40.4, qlevel = 2, pre = { 91741 } }, -- Human_Northshire.route:35
-        { turnin = 92124, title = "Book Inventory", npc = "Daniel", x = 49.5, y = 40.7 }, -- Human_Northshire.route:36
-        { accept = 91743, title = "Rascally Rodents", npc = "Brother Paxton", x = 49.6, y = 40.4, qlevel = 2, pre = { 92124 } }, -- Human_Northshire.route:37
-        { complete = { 91743, 15 }, titles = { "Rascally Rodents", "Investigate Echo Ridge" }, text = "Echo Ridge, north of the abbey: kill Kobold Workers and the rodents.", x = 49.2, y = 35.6, targets = { "Kobold Worker", "Kobold Vermin", "Kobold Laborer" }, area = { 49.3, 35.8, 50, 35.5, 49.3, 34.7, 50.1, 35, 47.5, 35.8, 50.5, 37.6, 47.4, 34, 47.4, 32.3, 47.7, 32, 48.4, 29.9 } }, -- Human_Northshire.route:39
+        { accept = 783, title = "A Threat Within", npc = "Deputy Willem", x = 48.2, y = 42.9, qlevel = 1 }, -- Human_Northshire.route:12
+        { turnin = 783, title = "A Threat Within", npc = "Marshal McBride", x = 48.9, y = 41.6, tip = "Marshal McBride is inside the abbey." }, -- Human_Northshire.route:13
+        { accept = 1598, title = "The Stolen Tome", npc = "Drusilla La Salle", x = 49.9, y = 42.6, class = "WARLOCK", qlevel = 4 }, -- Human_Northshire.route:14
+        { accept = 5261, title = "Eagan Peltskinner", npc = "Deputy Willem", x = 48.2, y = 42.9, qlevel = 2, pre = { 783 } }, -- Human_Northshire.route:15
+        { accept = 7, title = "Kobold Camp Cleanup", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 2, pre = { 783 } }, -- Human_Northshire.route:16
+        { accept = 33, title = "Wolves Across the Border", npc = "Eagan Peltskinner", x = 48.9, y = 40.2, qlevel = 2 }, -- Human_Northshire.route:17
+        { turnin = 5261, title = "Eagan Peltskinner", npc = "Eagan Peltskinner", x = 48.9, y = 40.2, tip = "Eagan is behind the abbey." }, -- Human_Northshire.route:18
+        { complete = 7, title = "Kobold Camp Cleanup", text = "Kill Kobold Vermin north of the abbey.", x = 49.2, y = 36.3, targets = { "Kobold Vermin" }, area = { 49.2, 36.5, 50, 35.5, 50.5, 37.6, 47.2, 36, 47.7, 34.9 } }, -- Human_Northshire.route:19
+        { accept = 91741, title = "Nibbled-On Book", text = "Loot the Nibbled-On Book (Kobold Vermin, Kobold Laborer) and use it to start the quest", x = 49.4, y = 35.9, qlevel = 2, items = { 247834 } }, -- Human_Northshire.route:20
+        { complete = 33, title = "Wolves Across the Border", text = "Kill wolves around the valley for Tough Wolf Meat.", x = 46.8, y = 39.1, area = { 46.7, 39.4, 48, 39.6, 45.9, 40.3, 47.5, 40.5, 48.4, 37.4, 46.2, 36.7, 45.3, 42.6, 45.7, 35, 48.1, 34.9, 51.2, 40.5 } }, -- Human_Northshire.route:22
+        { turnin = 33, title = "Wolves Across the Border", npc = "Eagan Peltskinner", x = 48.9, y = 40.2 }, -- Human_Northshire.route:23
+        { turnin = 7, title = "Kobold Camp Cleanup", npc = "Marshal McBride", x = 48.9, y = 41.6 }, -- Human_Northshire.route:24
+        { accept = 3100, title = "Simple Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "WARRIOR", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:27
+        { accept = 3101, title = "Consecrated Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "PALADIN", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:27
+        { accept = 3102, title = "Encrypted Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "ROGUE", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:27
+        { accept = 3103, title = "Hallowed Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "PRIEST", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:27
+        { accept = 3104, title = "Glyphic Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "MAGE", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:27
+        { accept = 3105, title = "Tainted Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "WARLOCK", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:27
+        { accept = 92479, title = "A Scribbled Letter", npc = "Marshal McBride", x = 48.9, y = 41.6, class = "HUNTER", qlevel = 1, pre = { 7 } }, -- Human_Northshire.route:27
+        { accept = 15, title = "Investigate Echo Ridge", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 3, pre = { 7 } }, -- Human_Northshire.route:29
+        { accept = 18, title = "Brotherhood of Thieves", npc = "Deputy Willem", x = 48.2, y = 42.9, qlevel = 4, pre = { 783 } }, -- Human_Northshire.route:30
+        { turnin = 91741, title = "Nibbled-On Book", npc = "Brother Paxton", x = 49.6, y = 40.4 }, -- Human_Northshire.route:31
+        { accept = 92124, title = "Book Inventory", npc = "Brother Paxton", x = 49.6, y = 40.4, qlevel = 2, pre = { 91741 } }, -- Human_Northshire.route:32
+        { train = "Northshire" }, -- Human_Northshire.route:33
+        { turnin = 92124, title = "Book Inventory", npc = "Daniel", x = 49.5, y = 40.7 }, -- Human_Northshire.route:34
+        { accept = 91743, title = "Rascally Rodents", npc = "Brother Paxton", x = 49.6, y = 40.4, qlevel = 2, pre = { 92124 } }, -- Human_Northshire.route:35
+        { complete = { 91743, 15 }, titles = { "Rascally Rodents", "Investigate Echo Ridge" }, text = "Echo Ridge, north of the abbey: kill Kobold Workers and the rodents.", x = 49.2, y = 35.6, targets = { "Kobold Worker", "Kobold Vermin", "Kobold Laborer" }, area = { 49.3, 35.8, 50, 35.5, 49.3, 34.7, 50.1, 35, 47.5, 35.8, 50.5, 37.6, 47.4, 34, 47.4, 32.3, 47.7, 32, 48.4, 29.9 } }, -- Human_Northshire.route:37
+        { turnin = 15, title = "Investigate Echo Ridge", npc = "Marshal McBride", x = 48.9, y = 41.6 }, -- Human_Northshire.route:38
+        { accept = 21, title = "Skirmish at Echo Ridge", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 5, pre = { 15 } }, -- Human_Northshire.route:39
         { turnin = 91743, title = "Rascally Rodents", npc = "Brother Paxton", x = 49.6, y = 40.4 }, -- Human_Northshire.route:40
-        { turnin = 15, title = "Investigate Echo Ridge", npc = "Marshal McBride", x = 48.9, y = 41.6 }, -- Human_Northshire.route:41
-        { accept = 21, title = "Skirmish at Echo Ridge", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 5, pre = { 15 } }, -- Human_Northshire.route:42
-        { accept = 91745, title = "Mining Consultant", npc = "Brother Paxton", x = 49.6, y = 40.4, qlevel = 3, pre = { 91743 } }, -- Human_Northshire.route:43
-        { turnin = 91745, title = "Mining Consultant", npc = "Kelsey Fargo", x = 47.2, y = 32.2, tip = "On the way you pass objectives of \"Skirmish at Echo Ridge\" (Kobold Laborer) - do them as you go." }, -- Human_Northshire.route:44
-        { accept = 91752, title = "The Big Picture", npc = "Kelsey Fargo", x = 47.2, y = 32.2, qlevel = 3, pre = { 91745 }, optional = { 91752 }, elite = true }, -- Human_Northshire.route:45
-        { complete = { 21, 91752 }, titles = { "Skirmish at Echo Ridge", "The Big Picture" }, text = "Inside Echo Ridge Mine: kill Kobold Laborers and Shinyfinder Narf (level 3 elite - soloable) for the sack.", x = 48.8, y = 28.6, optional = { 91752 }, elite = true, targets = { "Kobold Laborer", "Shinyfinder Narf" }, area = { 49, 28.4, 48.6, 27.3, 48.4, 30.3, 47.4, 30.1, 50.1, 27 } }, -- Human_Northshire.route:46
-        { turnin = 21, title = "Skirmish at Echo Ridge", npc = "Marshal McBride", x = 48.9, y = 41.6 }, -- Human_Northshire.route:47
-        { turnin = 91752, title = "The Big Picture", npc = "Marshal McBride", x = 48.9, y = 41.6, optional = { 91752 } }, -- Human_Northshire.route:48
-        { accept = 91758, title = "Follow That Kobold!", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 4, pre = { 91752 }, optional = { 91758 } }, -- Human_Northshire.route:49
-        { turnin = 91758, title = "Follow That Kobold!", npc = "Tordrin Sternblade", x = 51.2, y = 40.8, optional = { 91758 } }, -- Human_Northshire.route:50
-        { accept = 91772, title = "Shhh! We're Hunting Kobolds", npc = "Tordrin Sternblade", x = 51.2, y = 40.8, tip = "Keep it - you follow the kobold tracks on the way to Goldshire.", qlevel = 4, pre = { 91758 }, optional = { 91772 } }, -- Human_Northshire.route:51
+        { accept = 91745, title = "Mining Consultant", npc = "Brother Paxton", x = 49.6, y = 40.4, qlevel = 3, pre = { 91743 } }, -- Human_Northshire.route:41
+        { turnin = 91745, title = "Mining Consultant", npc = "Kelsey Fargo", x = 47.2, y = 32.2, tip = "On the way you pass objectives of \"Skirmish at Echo Ridge\" (Kobold Laborer) - do them as you go." }, -- Human_Northshire.route:42
+        { accept = 91752, title = "The Big Picture", npc = "Kelsey Fargo", x = 47.2, y = 32.2, qlevel = 3, pre = { 91745 }, optional = { 91752 }, elite = true }, -- Human_Northshire.route:43
+        { complete = { 21, 91752 }, titles = { "Skirmish at Echo Ridge", "The Big Picture" }, text = "Inside Echo Ridge Mine: kill Kobold Laborers and Shinyfinder Narf (level 3 elite - soloable) for the sack.", x = 48.8, y = 28.6, optional = { 91752 }, elite = true, targets = { "Kobold Laborer", "Shinyfinder Narf" }, area = { 49, 28.4, 48.6, 27.3, 48.4, 30.3, 47.4, 30.1, 50.1, 27 } }, -- Human_Northshire.route:44
+        { turnin = 21, title = "Skirmish at Echo Ridge", npc = "Marshal McBride", x = 48.9, y = 41.6 }, -- Human_Northshire.route:45
+        { accept = 96627, title = "The Adventurer", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 6, pre = { 21 } }, -- Human_Northshire.route:46
+        { accept = 54, title = "Report to Goldshire", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 5, pre = { 21 } }, -- Human_Northshire.route:49
+        { turnin = 91752, title = "The Big Picture", npc = "Marshal McBride", x = 48.9, y = 41.6, optional = { 91752 } }, -- Human_Northshire.route:50
+        { accept = 91758, title = "Follow That Kobold!", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 4, pre = { 91752 }, optional = { 91758 } }, -- Human_Northshire.route:51
         { train = "Northshire" }, -- Human_Northshire.route:52
         { complete = 18, title = "Brotherhood of Thieves", text = "Kill Defias Thugs in the vineyard for Red Burlap Bandanas.", x = 53.8, y = 48.1, targets = { "Defias Thug" }, area = { 53.6, 48.3, 54, 47, 55.2, 47.8, 52.5, 47.4, 55.3, 47, 52, 48.5, 54.5, 50.2, 52.2, 50.1, 54, 44.9, 55.5, 51.2 } }, -- Human_Northshire.route:55
         { complete = 1598, title = "The Stolen Tome", text = "Loot the Stolen Books in the vineyard.", x = 56.7, y = 44, class = "WARLOCK" }, -- Human_Northshire.route:56
         { turnin = 18, title = "Brotherhood of Thieves", npc = "Deputy Willem", x = 48.2, y = 42.9 }, -- Human_Northshire.route:57
-        { accept = 6, title = "Bounty on Garrick Padfoot", npc = "Deputy Willem", x = 48.2, y = 42.9, qlevel = 5, pre = { 18 } }, -- Human_Northshire.route:58
-        { complete = 6, title = "Bounty on Garrick Padfoot", text = "Kill Garrick Padfoot at the cabin in the vineyard.", x = 57.5, y = 48.2, targets = { "Garrick Padfoot" } }, -- Human_Northshire.route:59
-        { turnin = 6, title = "Bounty on Garrick Padfoot", npc = "Deputy Willem", x = 48.2, y = 42.9 }, -- Human_Northshire.route:60
-        { turnin = 1598, title = "The Stolen Tome", npc = "Drusilla La Salle", x = 49.9, y = 42.6, class = "WARLOCK" }, -- Human_Northshire.route:61
-        { accept = 54, title = "Report to Goldshire", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 5, pre = { 21 } }, -- Human_Northshire.route:64
-        { accept = 96627, title = "The Adventurer", npc = "Marshal McBride", x = 48.9, y = 41.6, qlevel = 6, pre = { 21 } }, -- Human_Northshire.route:65
-        { accept = 5623, title = "In Favor of the Light", npc = "Priestess Anetta", x = 49.8, y = 39.5, class = "PRIEST", qlevel = 4 }, -- Human_Northshire.route:66
-        { train = "Northshire" }, -- Human_Northshire.route:67
-        { accept = 2158, title = "Rest and Relaxation", npc = "Falkhaan Isenstrider", x = 45.6, y = 47.7, tip = "He stands by the road south of Northshire.", qlevel = 5 }, -- Human_Northshire.route:68
+        { accept = 3903, title = "Milly Osworth", npc = "Deputy Willem", x = 48.2, y = 42.9, qlevel = 4, pre = { 18 } }, -- Human_Northshire.route:58
+        { accept = 6, title = "Bounty on Garrick Padfoot", npc = "Deputy Willem", x = 48.2, y = 42.9, qlevel = 5, pre = { 18 } }, -- Human_Northshire.route:59
+        { accept = 5623, title = "In Favor of the Light", npc = "Priestess Anetta", x = 49.8, y = 39.5, class = "PRIEST", qlevel = 4 }, -- Human_Northshire.route:60
+        { accept = 3904, title = "Milly's Harvest", npc = "Milly Osworth", x = 50.7, y = 39.4, qlevel = 4, pre = { 18 } }, -- Human_Northshire.route:61
+        { turnin = 3903, title = "Milly Osworth", npc = "Milly Osworth", x = 50.7, y = 39.4 }, -- Human_Northshire.route:62
+        { turnin = 91758, title = "Follow That Kobold!", npc = "Tordrin Sternblade", x = 51.2, y = 40.8, optional = { 91758 } }, -- Human_Northshire.route:63
+        { accept = 91772, title = "Shhh! We're Hunting Kobolds", npc = "Tordrin Sternblade", x = 51.2, y = 40.8, tip = "Keep it - you follow the kobold tracks on the way to Goldshire.", qlevel = 4, pre = { 91758 }, optional = { 91772 } }, -- Human_Northshire.route:64
+        { complete = 3904, title = "Milly's Harvest", text = "Collect Milly's Harvest.", x = 54, y = 48.9, area = { 53.9, 48.8, 55.2, 49, 54.1, 50.3, 53.6, 47.5 } }, -- Human_Northshire.route:65
+        { complete = 6, title = "Bounty on Garrick Padfoot", text = "Kill Garrick Padfoot at the cabin in the vineyard.", x = 57.5, y = 48.2, targets = { "Garrick Padfoot" } }, -- Human_Northshire.route:66
+        { turnin = 3100, title = "Simple Letter", npc = "Llane Beshere", x = 50.2, y = 42.3, class = "WARRIOR" }, -- Human_Northshire.route:67
+        { turnin = 3101, title = "Consecrated Letter", npc = "Brother Sammuel", x = 50.4, y = 42.1, class = "PALADIN" }, -- Human_Northshire.route:67
+        { turnin = 3102, title = "Encrypted Letter", npc = "Jorik Kerridan", x = 50.3, y = 39.9, class = "ROGUE" }, -- Human_Northshire.route:67
+        { turnin = 3103, title = "Hallowed Letter", npc = "Priestess Anetta", x = 49.8, y = 39.5, class = "PRIEST" }, -- Human_Northshire.route:67
+        { turnin = 3104, title = "Glyphic Letter", npc = "Khelden Bremen", x = 49.7, y = 39.4, class = "MAGE" }, -- Human_Northshire.route:67
+        { turnin = 3105, title = "Tainted Letter", npc = "Drusilla La Salle", x = 49.9, y = 42.6, class = "WARLOCK" }, -- Human_Northshire.route:67
+        { turnin = 92479, title = "A Scribbled Letter", npc = "Tordrin Sternblade", x = 51.2, y = 40.8, class = "HUNTER" }, -- Human_Northshire.route:67
+        { turnin = 1598, title = "The Stolen Tome", npc = "Drusilla La Salle", x = 49.9, y = 42.6, class = "WARLOCK" }, -- Human_Northshire.route:68
+        { turnin = 3904, title = "Milly's Harvest", npc = "Milly Osworth", x = 50.7, y = 39.4 }, -- Human_Northshire.route:69
+        { accept = 3905, title = "Grape Manifest", npc = "Milly Osworth", x = 50.7, y = 39.4, qlevel = 4, pre = { 3904 } }, -- Human_Northshire.route:70
+        { turnin = 3905, title = "Grape Manifest", npc = "Brother Neals", x = 49.5, y = 41.6 }, -- Human_Northshire.route:71
+        { turnin = 6, title = "Bounty on Garrick Padfoot", npc = "Deputy Willem", x = 48.2, y = 42.9 }, -- Human_Northshire.route:72
+        { train = "Northshire" }, -- Human_Northshire.route:73
+        { accept = 2158, title = "Rest and Relaxation", npc = "Falkhaan Isenstrider", x = 45.6, y = 47.7, tip = "He stands by the road south of Northshire.", qlevel = 5 }, -- Human_Northshire.route:74
+        { accept = 99127, title = "A Net Disaster", npc = "Jason Mathers", x = 47.5, y = 62.2, qlevel = 7 }, -- Human_Northshire.route:75
+        { accept = 99143, title = "Bottles and Baubles", npc = "Lee Brown", x = 47.6, y = 62.3, qlevel = 7 }, -- Human_Northshire.route:76
+        { complete = 99127, title = "A Net Disaster", text = "Collect Half-Eaten Fish (Fishing Trap).", x = 48.5, y = 65.6, area = { 48.8, 66, 48.8, 64.7, 46.9, 65.9, 48.4, 67.6, 46.6, 64.7, 48.3, 60.9, 48.5, 59.5 } }, -- Human_Northshire.route:77
+        { complete = 99143, title = "Bottles and Baubles", text = "Collect Shiny Junk (Junk Pile).", x = 56.2, y = 66.9, area = { 56.6, 67.3, 56, 67.6, 57.5, 67.4, 57.5, 67.5, 54.8, 66 } }, -- Human_Northshire.route:78
+        { turnin = 99127, title = "A Net Disaster", npc = "Jason Mathers", x = 47.5, y = 62.2 }, -- Human_Northshire.route:79
+        { accept = 99128, title = "Slimy Menace", npc = "Jason Mathers", x = 47.5, y = 62.2, qlevel = 7, pre = { 99127 } }, -- Human_Northshire.route:80
+        { turnin = 99143, title = "Bottles and Baubles", npc = "Lee Brown", x = 47.6, y = 62.3 }, -- Human_Northshire.route:81
+        { complete = 99128, title = "Slimy Menace", text = "Kill Murloc. Kill Murloc Streamrunner.", x = 53.3, y = 67.1, targets = { "Murloc", "Murloc Streamrunner" }, area = { 53.7, 66.8, 53, 67.9, 52, 66.2, 52, 68.7, 55.2, 66.1, 55.9, 67.6, 53.1, 70, 52, 64.5, 49.8, 66.4, 53.3, 63.5 } }, -- Human_Northshire.route:82
+        { turnin = 99128, title = "Slimy Menace", npc = "Jason Mathers", x = 47.5, y = 62.2 }, -- Human_Northshire.route:83
     },
 })

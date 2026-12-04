@@ -10,15 +10,14 @@ levels 15 19
 map 1439
 next Night Elf 18-20 Westfall
 
-sethearth Auberdine @37.0,44.1 {npc=Innkeeper Shaussiy} || Talk to the innkeeper and choose "Make this inn your home".
 accept   1138
 
 accept   963
-accept   729
+sethearth Auberdine @37.0,44.1 {npc=Innkeeper Shaussiy} || Talk to the innkeeper and choose "Make this inn your home".
+accept   4740
 accept   2138
 complete 2138 @38.9,58.4
 complete 963 @41.8,60.7
-complete 1138 @35.4,72.8
 accept   944
 complete 944 @38.5,86.5
 turnin   944
@@ -27,32 +26,33 @@ turnin   949
 accept   950
 accept   98042
 complete 98042 @38.8,86.6
-turnin   729
 turnin   950
 accept   951
+complete 1138 @35.4,72.8
 turnin   1138
 turnin   963
 turnin   98042
 accept   4763
 accept   1003
 accept   966
+complete 951 @59.9,21.2
+accept   98028 @59.6,22.5
 complete 966 @56.3,26.7
 turnin   966
-accept   98028 @59.6,22.5
-complete 951 @59.9,21.2
 complete 4763 @52.5,33.4
 turnin   4763
-turnin   951
-turnin   98028
-complete 1003 @39.2,81.0
-turnin   1003
-accept   4740
+accept   729
 accept   1275
 turnin   2138
 accept   2139
 complete 2139 @51.5,38.3
-complete 4740 @36.4,76.5
+turnin   951
+turnin   98028
+complete 1003 @39.2,81.0
+turnin   1003
 complete 1275 @32.3,92.9
+turnin   729
+complete 4740 @36.4,76.5
 turnin   4740
 turnin   1275
 turnin   2139

@@ -11,19 +11,18 @@ map 1439
 next Alliance 20-22 Redridge Mountains
 
 getfp Auberdine @36.3,45.6 {npc=Caylais Moonfeather}
-sethearth Auberdine @37.0,44.1 {npc=Innkeeper Shaussiy} || Talk to the innkeeper and choose "Make this inn your home".
-
-accept   963
-accept   1138
 accept   3524
+accept   1138
+sethearth Auberdine @37.0,44.1 {npc=Innkeeper Shaussiy} || Talk to the innkeeper and choose "Make this inn your home".
 accept   983
 accept   98025
+accept   4740
 accept   947
 accept   4811
 accept   729
-accept   982
 accept   954
 accept   958
+accept   982
 accept   2118
 accept   984
 complete 954, 983 @38.4,34.7
@@ -36,9 +35,9 @@ complete 984 @50.9,34.7
 complete 947, 956 @52.5,36.4
 turnin   956
 accept   957
-turnin   984
 turnin   2118
 accept   2138
+turnin   984
 accept   985
 accept   4761
 turnin   947
@@ -50,15 +49,15 @@ accept   4762
 complete 982, 1001 @35.6,30.3
 turnin   1001
 accept   1002
-complete 4762, 2138 @48.0,29.8
 complete 1138, 1002 @50.5,22.5
 turnin   1002
 accept   1003
-accept   98028 @59.6,22.5
+complete 4762, 2138 @48.0,29.8
 turnin   982
 turnin   4762
 accept   4763
-turnin   2138
+
+accept   963
 turnin   1138
 complete 3524, 985 @39.5,54.3
 accept   953
@@ -66,23 +65,25 @@ complete 957, 953, 958, 963 @42.1,61.3
 turnin   953
 complete 4811, 98025 @44.8,57.6
 turnin   985
+accept   986
+turnin   2138
+accept   2139
 turnin   4811
 turnin   98025
 accept   4812
 complete 4812 @37.8,44.0
 turnin   3524
 accept   4681
-turnin   963
-turnin   958
-accept   2139
-accept   4740
 complete 4681 @31.8,46.3
 turnin   4681
-accept   4723
+turnin   963
+turnin   958
 turnin   957
 complete 2139, 4763 @52.0,35.8
+accept   98028 @59.6,22.5
 accept   4727
 accept   4725
+accept   4723
 turnin   4763
 turnin   2139
 turnin   4723
@@ -95,11 +96,12 @@ accept   4731
 accept   4732
 accept   4733
 turnin   729
+accept   731
 complete 1003, 4740 @39.5,79.4
-turnin   1003
 turnin   948
 turnin   98028
 accept   944
+turnin   1003
 complete 944 @38.5,86.5
 turnin   944
 accept   949
@@ -107,7 +109,11 @@ turnin   949
 accept   950
 accept   98042
 complete 98042 @38.8,86.6
+accept   945
+complete 945
+turnin   945
 turnin   950
+accept   98013
 accept   951
 turnin   4812
 accept   4813
@@ -120,23 +126,26 @@ turnin   4731
 turnin   4732
 turnin   4733
 accept   87760
-accept   986
 turnin   98042
 accept   2098
 complete 951, 2098 @57.1,17.9
-turnin   2098
 complete 986 @60.6,12.3
+turnin   2098
+accept   2078
+complete 2078
+turnin   2078
 complete 87760 @49.5,13.1
 turnin   986
 accept   993
 turnin   87760
 turnin   951
 turnin   993
+accept   995
+complete 995
 level 20 @44.5,84.8 | Kill Blackwood Ursa and Blackwood Shaman here until level 20 (the next quests need it).
-accept   98013
-accept   731
 complete 731 @35.7,84.0
 turnin   731
+turnin   995
 complete 98013 @59.4,21.6
 turnin   98013
 

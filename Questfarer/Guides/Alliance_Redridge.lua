@@ -14,53 +14,63 @@ QF:RegisterGuide({
     map = 1433,
     next = "Alliance 22-24 Wetlands",
     steps = {
-        { getfp = "Lakeshire", npc = "Ariena Stormfeather", x = 25.5, y = 59.4 }, -- Alliance_Redridge.route:12
-        { sethearth = "Lakeshire", npc = "Innkeeper Brianna", x = 21.9, y = 44.8, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Redridge.route:13
-        { accept = 244, title = "Encroaching Gnolls", npc = "Guard Parker", x = 10.4, y = 71.3, qlevel = 16 }, -- Alliance_Redridge.route:15
-        { accept = 3741, title = "Hilary's Necklace", npc = "Shawn", x = 24.2, y = 53.6, qlevel = 15 }, -- Alliance_Redridge.route:16
-        { complete = 3741, title = "Hilary's Necklace", text = "Collect Hilary's Necklace (Glinting Mud).", x = 21, y = 54, area = { 20.8, 54.1, 19, 54.6, 21.3, 51.3, 22.9, 56, 24.4, 53.7, 16.8, 53.2, 25.7, 54.3, 14.1, 51.7, 28.5, 55.2, 29, 53.4 } }, -- Alliance_Redridge.route:17
-        { turnin = 3741, title = "Hilary's Necklace", npc = "Hilary", x = 24.1, y = 53.6 }, -- Alliance_Redridge.route:18
-        { accept = 125, title = "The Lost Tools", npc = "Foreman Oslow", x = 27.1, y = 48.6, qlevel = 16 }, -- Alliance_Redridge.route:19
-        { accept = 20, title = "Blackrock Menace", npc = "Marshal Marris", x = 28.4, y = 49, qlevel = 21 }, -- Alliance_Redridge.route:20
-        { accept = 98387, title = "Blackrock Blockade", npc = "Marshal Marris", x = 28.4, y = 49, qlevel = 21 }, -- Alliance_Redridge.route:21
-        { accept = 127, title = "Selling Fish", npc = "Dockmaster Baren", x = 22.6, y = 47.4, qlevel = 21 }, -- Alliance_Redridge.route:22
-        { accept = 150, title = "Murloc Poachers", npc = "Dockmaster Baren", x = 22.6, y = 47.4, qlevel = 20 }, -- Alliance_Redridge.route:23
-        { accept = 129, title = "A Free Lunch", npc = "Darcy", x = 21.5, y = 44.3, qlevel = 15 }, -- Alliance_Redridge.route:24
-        { accept = 92, title = "Redridge Goulash", npc = "Chef Breanna", x = 17.6, y = 43.8, qlevel = 18 }, -- Alliance_Redridge.route:25
-        { turnin = 244, title = "Encroaching Gnolls", npc = "Deputy Feldon", x = 25.6, y = 60 }, -- Alliance_Redridge.route:26
-        { accept = 246, title = "Assessing the Threat", npc = "Deputy Feldon", x = 25.6, y = 60, qlevel = 17, pre = { 244 } }, -- Alliance_Redridge.route:27
-        { accept = 98407, title = "Show of Force", npc = "Deputy Feldon", x = 25.6, y = 60, qlevel = 17, pre = { 244 } }, -- Alliance_Redridge.route:28
-        { complete = 92, title = "Redridge Goulash", text = "Collect Great Goretusk Snout (Bellygrub, Great Goretusk). Collect Tough Condor Meat (Dire Condor). Collect Crisp Spider Meat (Tarantula, Greater Tarantula).", x = 26.5, y = 72, targets = { "Bellygrub", "Dire Condor", "Greater Tarantula" }, area = { 26.3, 72.2, 28.8, 71.3, 23.9, 73.3, 26.1, 67.9, 30.4, 70.2, 29.9, 75.1, 22.6, 75.4, 21.5, 75.8, 25.2, 78.3, 28.2, 65.8 } }, -- Alliance_Redridge.route:29
-        { complete = 246, title = "Assessing the Threat", text = "Kill Redridge Mongrel. Kill Redridge Poacher.", x = 26.9, y = 82.9, targets = { "Redridge Mongrel", "Redridge Poacher" }, area = { 27, 82.9, 27, 82.5, 24.8, 84.1, 29.4, 82.9, 27.3, 79.5, 30.2, 83.8, 23.2, 79.4, 35, 73 } }, -- Alliance_Redridge.route:30
-        { turnin = 246, title = "Assessing the Threat", npc = "Deputy Feldon", x = 25.6, y = 60 }, -- Alliance_Redridge.route:31
-        { complete = { 125, 127, 150 }, titles = { "The Lost Tools", "Selling Fish", "Murloc Poachers" }, text = "Collect Oslow's Toolbox (Sunken Chest). Collect Spotted Sunfish (Murloc Flesheater, Murloc Nightcrawler). Collect Murloc Fin (Murloc Flesheater, Murloc Nightcrawler).", x = 36.4, y = 54.7, spots = { { 36.4, 54.7 }, { 35.9, 48.6 }, { 35.9, 48.6 } }, targets = { "Murloc Flesheater", "Murloc Minor Tidecaller", "Murloc Tidecaller" }, area = { 36.4, 54.7, 35.7, 55.6, 34.6, 53.2, 38.8, 54.2, 33.6, 56.3, 36.7, 51.1, 38.1, 51.5, 34, 51.6, 36.8, 49.4, 40.3, 51 } }, -- Alliance_Redridge.route:32
-        { turnin = 125, title = "The Lost Tools", npc = "Foreman Oslow", x = 27.1, y = 48.6, tip = "On the way you pass objectives of \"Blackrock Menace\" (Battleworn Axe) - do them as you go." }, -- Alliance_Redridge.route:33
-        { accept = 89, title = "The Everstill Bridge", npc = "Foreman Oslow", x = 27.1, y = 48.6, qlevel = 20, pre = { 125 } }, -- Alliance_Redridge.route:34
-        { turnin = 127, title = "Selling Fish", npc = "Dockmaster Baren", x = 22.6, y = 47.4 }, -- Alliance_Redridge.route:35
-        { turnin = 150, title = "Murloc Poachers", npc = "Dockmaster Baren", x = 22.6, y = 47.4 }, -- Alliance_Redridge.route:36
-        { turnin = 92, title = "Redridge Goulash", npc = "Chef Breanna", x = 17.6, y = 43.8 }, -- Alliance_Redridge.route:37
-        { complete = 89, title = "The Everstill Bridge", text = "Collect Iron Pike (Redridge Brute, Redridge Mystic). Collect Iron Rivet (Redridge Brute, Redridge Mystic).", x = 17.2, y = 36.7, targets = { "Redridge Basher", "Redridge Mystic", "Redridge Brute" }, area = { 16.4, 36.2, 17.5, 38.3, 18.9, 37.3, 18.9, 34.9, 15.8, 40, 15.1, 33.2, 21.7, 35.7, 19.7, 31.7, 15.4, 29.9, 18.8, 29.8 } }, -- Alliance_Redridge.route:38
-        { turnin = 89, title = "The Everstill Bridge", npc = "Foreman Oslow", x = 27.1, y = 48.6 }, -- Alliance_Redridge.route:39
-        { accept = 98386, title = "Alther's Mill", npc = "Foreman Oslow", x = 27.1, y = 48.6, qlevel = 21, pre = { 89 } }, -- Alliance_Redridge.route:40
-        { complete = 98407, title = "Show of Force", text = "Collect Spiked Collar (Redridge Thrasher).", x = 10.7, y = 63.4, targets = { "Redridge Thrasher" }, area = { 11.4, 63.5, 9.9, 61.8, 10, 61.3, 11.8, 65.7, 10, 67.2, 8.5, 67.8 } }, -- Alliance_Redridge.route:41
-        { turnin = 129, title = "A Free Lunch", npc = "Guard Parker", x = 10.4, y = 71.3 }, -- Alliance_Redridge.route:42
-        { accept = 130, title = "Visit the Herbalist", npc = "Guard Parker", x = 10.4, y = 71.3, qlevel = 15, pre = { 129 } }, -- Alliance_Redridge.route:43
-        { turnin = 98407, title = "Show of Force", npc = "Deputy Feldon", x = 25.6, y = 60 }, -- Alliance_Redridge.route:44
-        { turnin = 130, title = "Visit the Herbalist", npc = "Martie Jainrose", x = 16.8, y = 46.3 }, -- Alliance_Redridge.route:45
-        { accept = 131, title = "Delivering Daffodils", npc = "Martie Jainrose", x = 16.8, y = 46.3, qlevel = 15, pre = { 130 } }, -- Alliance_Redridge.route:46
-        { turnin = 131, title = "Delivering Daffodils", npc = "Darcy", x = 21.5, y = 44.3 }, -- Alliance_Redridge.route:47
-        { complete = 98386, title = "Alther's Mill", text = "Use Tarantula Egg.", x = 47.9, y = 39.3, tip = "On the way you pass objectives of \"Blackrock Menace\" (Battleworn Axe) - do them as you go.", targets = { "Greater Tarantula" }, area = { 47.9, 39.3, 47.4, 38.8, 47.4, 40.2, 48.7, 40.1, 48.5, 37.4, 50.1, 39.1, 46.6, 37.2, 50.1, 41, 50.4, 37, 47.2, 42.8 } }, -- Alliance_Redridge.route:48
-        { complete = 20, title = "Blackrock Menace", text = "Collect Battleworn Axe (Blackrock Champion, Blackrock Renegade).", x = 56.2, y = 43.6, targets = { "Blackrock Outrunner", "Blackrock Sentry", "Blackrock Grunt" }, area = { 56, 43.4, 54.3, 44.3, 57.3, 45.3, 54.5, 42.2, 57.6, 45.5, 57.4, 41.4, 57.6, 41.5, 58.4, 48.2, 60.3, 48.8, 61.3, 53.3 } }, -- Alliance_Redridge.route:49
-        { complete = 98387, title = "Blackrock Blockade", text = "Collect Stolen Weapon (Weapon Rack). Collect Blackrock Supplies (Meat Haunch, Water Barrel).", x = 72.9, y = 69, area = { 72.7, 69.3, 72.4, 69.4, 72.9, 67, 72.1, 67.1, 73.8, 71.2, 72.8, 73.2, 71.5, 73.4, 69.8, 77.4, 69.7, 77.9, 70.7, 78.7 } }, -- Alliance_Redridge.route:50
-        { turnin = 20, title = "Blackrock Menace", npc = "Marshal Marris", x = 28.4, y = 49 }, -- Alliance_Redridge.route:51
-        { turnin = 98387, title = "Blackrock Blockade", npc = "Marshal Marris", x = 28.4, y = 49 }, -- Alliance_Redridge.route:52
-        { turnin = 98386, title = "Alther's Mill", npc = "Foreman Oslow", x = 27.1, y = 48.6 }, -- Alliance_Redridge.route:53
-        { level = 22, text = "Kill Murloc Tidecaller and Murloc Scout here until level 22 (the next quests need it).", x = 32, y = 45.6, tip = "Rather not grind? A dungeon run with a group, like the Deadmines, gets you there too." }, -- Alliance_Redridge.route:54
-        { accept = 91, title = "Solomon's Law", npc = "Bailiff Conacher", x = 24.6, y = 44.3, qlevel = 23 }, -- Alliance_Redridge.route:55
-        { complete = 91, title = "Solomon's Law", text = "Collect Shadowhide Pendant (Shadowhide Darkweaver, Shadowhide Slayer).", x = 73.4, y = 36.9, targets = { "Shadowhide Warrior", "Shadowhide Darkweaver", "Shadowhide Slayer" }, area = { 73.8, 37, 75.1, 37.1, 74.8, 37.9, 71.5, 37.4, 71.6, 37.8, 72.6, 34.8, 71.2, 34.7, 73.9, 40.5, 75.2, 40.6, 69.8, 38.9 } }, -- Alliance_Redridge.route:56
-        { turnin = 91, title = "Solomon's Law", npc = "Bailiff Conacher", x = 24.6, y = 44.3 }, -- Alliance_Redridge.route:57
-        { fly = "Stormwind", npc = "Ariena Stormfeather", x = 25.5, y = 59.4 }, -- Alliance_Redridge.route:60
-        { train = "Stormwind" }, -- Alliance_Redridge.route:61
-        { note = "Run to Wetlands, through Ironforge (take the Deeprun Tram from Stormwind), Dun Morogh, Loch Modan." }, -- Alliance_Redridge.route:62
+        { accept = 244, title = "Encroaching Gnolls", npc = "Guard Parker", x = 10.4, y = 71.3, qlevel = 16 }, -- Alliance_Redridge.route:13
+        { accept = 92, title = "Redridge Goulash", npc = "Chef Breanna", x = 17.6, y = 43.8, qlevel = 18 }, -- Alliance_Redridge.route:14
+        { accept = 129, title = "A Free Lunch", npc = "Darcy", x = 21.5, y = 44.3, qlevel = 15 }, -- Alliance_Redridge.route:15
+        { sethearth = "Lakeshire", npc = "Innkeeper Brianna", x = 21.9, y = 44.8, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Redridge.route:16
+        { accept = 150, title = "Murloc Poachers", npc = "Dockmaster Baren", x = 22.6, y = 47.4, qlevel = 20 }, -- Alliance_Redridge.route:17
+        { accept = 127, title = "Selling Fish", npc = "Dockmaster Baren", x = 22.6, y = 47.4, qlevel = 21 }, -- Alliance_Redridge.route:18
+        { accept = 3741, title = "Hilary's Necklace", npc = "Shawn", x = 24.2, y = 53.6, qlevel = 15 }, -- Alliance_Redridge.route:19
+        { getfp = "Lakeshire", npc = "Ariena Stormfeather", x = 25.5, y = 59.4 }, -- Alliance_Redridge.route:20
+        { turnin = 244, title = "Encroaching Gnolls", npc = "Deputy Feldon", x = 25.6, y = 60 }, -- Alliance_Redridge.route:21
+        { accept = 246, title = "Assessing the Threat", npc = "Deputy Feldon", x = 25.6, y = 60, qlevel = 17, pre = { 244 } }, -- Alliance_Redridge.route:22
+        { accept = 98407, title = "Show of Force", npc = "Deputy Feldon", x = 25.6, y = 60, qlevel = 17, pre = { 244 } }, -- Alliance_Redridge.route:23
+        { complete = 92, title = "Redridge Goulash", text = "Collect Great Goretusk Snout (Bellygrub, Great Goretusk). Collect Tough Condor Meat (Dire Condor). Collect Crisp Spider Meat (Tarantula, Greater Tarantula).", x = 26.5, y = 72, targets = { "Bellygrub", "Dire Condor", "Greater Tarantula" }, area = { 26.3, 72.2, 28.8, 71.3, 23.9, 73.3, 26.1, 67.9, 30.4, 70.2, 29.9, 75.1, 22.6, 75.4, 21.5, 75.8, 25.2, 78.3, 28.2, 65.8 } }, -- Alliance_Redridge.route:24
+        { complete = 246, title = "Assessing the Threat", text = "Kill Redridge Mongrel. Kill Redridge Poacher.", x = 26.9, y = 82.9, targets = { "Redridge Mongrel", "Redridge Poacher" }, area = { 27, 82.9, 27, 82.5, 24.8, 84.1, 29.4, 82.9, 27.3, 79.5, 30.2, 83.8, 23.2, 79.4, 35, 73 } }, -- Alliance_Redridge.route:25
+        { turnin = 129, title = "A Free Lunch", npc = "Guard Parker", x = 10.4, y = 71.3, tip = "On the way you pass objectives of \"Show of Force\" (Spiked Collar) - do them as you go." }, -- Alliance_Redridge.route:26
+        { accept = 130, title = "Visit the Herbalist", npc = "Guard Parker", x = 10.4, y = 71.3, qlevel = 15, pre = { 129 } }, -- Alliance_Redridge.route:27
+        { complete = 98407, title = "Show of Force", text = "Collect Spiked Collar (Redridge Thrasher).", x = 10.7, y = 63.4, targets = { "Redridge Thrasher" }, area = { 11.4, 63.5, 9.9, 61.8, 10, 61.3, 11.8, 65.7, 10, 67.2, 8.5, 67.8 } }, -- Alliance_Redridge.route:28
+        { turnin = 246, title = "Assessing the Threat", npc = "Deputy Feldon", x = 25.6, y = 60 }, -- Alliance_Redridge.route:29
+        { turnin = 98407, title = "Show of Force", npc = "Deputy Feldon", x = 25.6, y = 60 }, -- Alliance_Redridge.route:30
+        { complete = 3741, title = "Hilary's Necklace", text = "Collect Hilary's Necklace (Glinting Mud).", x = 21, y = 54, area = { 20.8, 54.1, 19, 54.6, 21.3, 51.3, 22.9, 56, 24.4, 53.7, 16.8, 53.2, 25.7, 54.3, 14.1, 51.7, 28.5, 55.2, 29, 53.4 } }, -- Alliance_Redridge.route:31
+        { turnin = 3741, title = "Hilary's Necklace", npc = "Hilary", x = 24.1, y = 53.6 }, -- Alliance_Redridge.route:32
+        { accept = 125, title = "The Lost Tools", npc = "Foreman Oslow", x = 27.1, y = 48.6, qlevel = 16 }, -- Alliance_Redridge.route:33
+        { accept = 20, title = "Blackrock Menace", npc = "Marshal Marris", x = 28.4, y = 49, qlevel = 21 }, -- Alliance_Redridge.route:34
+        { accept = 98387, title = "Blackrock Blockade", npc = "Marshal Marris", x = 28.4, y = 49, qlevel = 21 }, -- Alliance_Redridge.route:35
+        { complete = { 125, 127, 150 }, titles = { "The Lost Tools", "Selling Fish", "Murloc Poachers" }, text = "Collect Oslow's Toolbox (Sunken Chest). Collect Spotted Sunfish (Murloc Flesheater, Murloc Nightcrawler). Collect Murloc Fin (Murloc Flesheater, Murloc Nightcrawler).", x = 36.4, y = 54.7, spots = { { 36.4, 54.7 }, { 35.9, 48.6 }, { 35.9, 48.6 } }, targets = { "Murloc Flesheater", "Murloc Minor Tidecaller", "Murloc Tidecaller" }, area = { 36.4, 54.7, 35.7, 55.6, 34.6, 53.2, 38.8, 54.2, 33.6, 56.3, 36.7, 51.1, 38.1, 51.5, 34, 51.6, 36.8, 49.4, 40.3, 51 } }, -- Alliance_Redridge.route:36
+        { turnin = 125, title = "The Lost Tools", npc = "Foreman Oslow", x = 27.1, y = 48.6, tip = "On the way you pass objectives of \"Blackrock Menace\" (Battleworn Axe) - do them as you go." }, -- Alliance_Redridge.route:37
+        { accept = 89, title = "The Everstill Bridge", npc = "Foreman Oslow", x = 27.1, y = 48.6, qlevel = 20, pre = { 125 } }, -- Alliance_Redridge.route:38
+        { accept = 118, title = "The Price of Shoes", npc = "Verner Osgood", x = 25.9, y = 47.3, qlevel = 18 }, -- Alliance_Redridge.route:39
+        { turnin = 118, title = "The Price of Shoes", npc = "Smith Argus", map = 1429, x = 41.7, y = 65.5 }, -- Alliance_Redridge.route:40
+        { accept = 119, title = "Return to Verner", npc = "Smith Argus", map = 1429, x = 41.7, y = 65.5, qlevel = 18, pre = { 118 } }, -- Alliance_Redridge.route:41
+        { turnin = 150, title = "Murloc Poachers", npc = "Dockmaster Baren", x = 22.6, y = 47.4 }, -- Alliance_Redridge.route:42
+        { turnin = 127, title = "Selling Fish", npc = "Dockmaster Baren", x = 22.6, y = 47.4 }, -- Alliance_Redridge.route:43
+        { turnin = 130, title = "Visit the Herbalist", npc = "Martie Jainrose", x = 16.8, y = 46.3 }, -- Alliance_Redridge.route:44
+        { accept = 131, title = "Delivering Daffodils", npc = "Martie Jainrose", x = 16.8, y = 46.3, qlevel = 15, pre = { 130 } }, -- Alliance_Redridge.route:45
+        { turnin = 92, title = "Redridge Goulash", npc = "Chef Breanna", x = 17.6, y = 43.8 }, -- Alliance_Redridge.route:46
+        { complete = 89, title = "The Everstill Bridge", text = "Collect Iron Pike (Redridge Brute, Redridge Mystic). Collect Iron Rivet (Redridge Brute, Redridge Mystic).", x = 17.2, y = 36.7, targets = { "Redridge Basher", "Redridge Mystic", "Redridge Brute" }, area = { 16.4, 36.2, 17.5, 38.3, 18.9, 37.3, 18.9, 34.9, 15.8, 40, 15.1, 33.2, 21.7, 35.7, 19.7, 31.7, 15.4, 29.9, 18.8, 29.8 } }, -- Alliance_Redridge.route:47
+        { turnin = 131, title = "Delivering Daffodils", npc = "Darcy", x = 21.5, y = 44.3 }, -- Alliance_Redridge.route:48
+        { accept = 91, title = "Solomon's Law", npc = "Bailiff Conacher", x = 24.6, y = 44.3, qlevel = 23 }, -- Alliance_Redridge.route:49
+        { turnin = 89, title = "The Everstill Bridge", npc = "Foreman Oslow", x = 27.1, y = 48.6 }, -- Alliance_Redridge.route:50
+        { turnin = 119, title = "Return to Verner", npc = "Verner Osgood", x = 25.9, y = 47.3 }, -- Alliance_Redridge.route:51
+        { accept = 124, title = "A Baying of Gnolls", npc = "Verner Osgood", x = 25.9, y = 47.3, qlevel = 20, pre = { 119 } }, -- Alliance_Redridge.route:52
+        { accept = 122, title = "Underbelly Scales", npc = "Verner Osgood", x = 25.9, y = 47.3, qlevel = 18, pre = { 119 } }, -- Alliance_Redridge.route:53
+        { accept = 98386, title = "Alther's Mill", npc = "Foreman Oslow", x = 27.1, y = 48.6, qlevel = 21, pre = { 89 } }, -- Alliance_Redridge.route:54
+        { complete = 98386, title = "Alther's Mill", text = "Use Tarantula Egg.", x = 47.9, y = 39.3, tip = "On the way you pass objectives of \"Blackrock Menace\" (Battleworn Axe) - do them as you go.", targets = { "Greater Tarantula" }, area = { 47.9, 39.3, 47.4, 38.8, 47.4, 40.2, 48.7, 40.1, 48.5, 37.4, 50.1, 39.1, 46.6, 37.2, 50.1, 41, 50.4, 37, 47.2, 42.8 } }, -- Alliance_Redridge.route:55
+        { complete = 20, title = "Blackrock Menace", text = "Collect Battleworn Axe (Blackrock Champion, Blackrock Renegade).", x = 56.2, y = 43.6, targets = { "Blackrock Outrunner", "Blackrock Sentry", "Blackrock Grunt" }, area = { 56, 43.4, 54.3, 44.3, 57.3, 45.3, 54.5, 42.2, 57.6, 45.5, 57.4, 41.4, 57.6, 41.5, 58.4, 48.2, 60.3, 48.8, 61.3, 53.3 } }, -- Alliance_Redridge.route:56
+        { complete = 98387, title = "Blackrock Blockade", text = "Collect Stolen Weapon (Weapon Rack). Collect Blackrock Supplies (Meat Haunch, Water Barrel).", x = 72.9, y = 69, tip = "On the way you pass objectives of \"Solomon's Law\" (Shadowhide Pendant) - do them as you go.", area = { 72.7, 69.3, 72.4, 69.4, 72.9, 67, 72.1, 67.1, 73.8, 71.2, 72.8, 73.2, 71.5, 73.4, 69.8, 77.4, 69.7, 77.9, 70.7, 78.7 } }, -- Alliance_Redridge.route:57
+        { turnin = 20, title = "Blackrock Menace", npc = "Marshal Marris", x = 28.4, y = 49 }, -- Alliance_Redridge.route:58
+        { turnin = 98387, title = "Blackrock Blockade", npc = "Marshal Marris", x = 28.4, y = 49 }, -- Alliance_Redridge.route:59
+        { turnin = 98386, title = "Alther's Mill", npc = "Foreman Oslow", x = 27.1, y = 48.6 }, -- Alliance_Redridge.route:60
+        { level = 22, text = "Kill Murloc Tidecaller and Murloc Scout here until level 22 (the next quests need it).", x = 32, y = 45.6, tip = "Rather not grind? A dungeon run with a group, like the Deadmines, gets you there too." }, -- Alliance_Redridge.route:61
+        { complete = 122, title = "Underbelly Scales", text = "Collect Underbelly Whelp Scale (Black Dragon Whelp).", x = 37.6, y = 31.8, tip = "On the way you pass objectives of \"A Baying of Gnolls\" (Redridge Brute, Redridge Mystic) - do them as you go.", targets = { "Black Dragon Whelp", "Snarlflare" }, area = { 37.4, 31, 37.3, 33, 37.6, 33.4, 37.6, 29.6, 41.2, 35.4, 42.6, 33.5, 42.9, 35.1, 38.6, 40.9 } }, -- Alliance_Redridge.route:62
+        { complete = 91, title = "Solomon's Law", text = "Collect Shadowhide Pendant (Shadowhide Darkweaver, Shadowhide Slayer).", x = 73.4, y = 36.9, tip = "On the way you pass objectives of \"A Baying of Gnolls\" (Redridge Brute, Redridge Mystic) - do them as you go.", targets = { "Shadowhide Warrior", "Shadowhide Darkweaver", "Shadowhide Slayer" }, area = { 73.8, 37, 75.1, 37.1, 74.8, 37.9, 71.5, 37.4, 71.6, 37.8, 72.6, 34.8, 71.2, 34.7, 73.9, 40.5, 75.2, 40.6, 69.8, 38.9 } }, -- Alliance_Redridge.route:63
+        { turnin = 91, title = "Solomon's Law", npc = "Bailiff Conacher", x = 24.6, y = 44.3 }, -- Alliance_Redridge.route:64
+        { complete = 124, title = "A Baying of Gnolls", text = "Kill Redridge Brute. Kill Redridge Mystic.", x = 17.4, y = 36.5, targets = { "Redridge Brute", "Redridge Mystic" }, area = { 16.4, 36.2, 18.9, 37.3, 17.5, 38.3, 18.9, 34.9, 15.8, 40, 15.1, 33.2, 21.7, 35.7, 19.7, 31.7, 18.8, 29.8, 24.4, 37.9 } }, -- Alliance_Redridge.route:65
+        { turnin = 122, title = "Underbelly Scales", npc = "Verner Osgood", x = 25.9, y = 47.3 }, -- Alliance_Redridge.route:66
+        { turnin = 124, title = "A Baying of Gnolls", npc = "Verner Osgood", x = 25.9, y = 47.3 }, -- Alliance_Redridge.route:67
+        { fly = "Stormwind", npc = "Ariena Stormfeather", x = 25.5, y = 59.4 }, -- Alliance_Redridge.route:70
+        { train = "Stormwind" }, -- Alliance_Redridge.route:71
+        { note = "Run to Wetlands, through Ironforge (take the Deeprun Tram from Stormwind), Dun Morogh, Loch Modan." }, -- Alliance_Redridge.route:72
     },
 })

@@ -24,6 +24,20 @@ turnin   3824
 accept   3825
 complete 3825 @81.0,46.8
 turnin   3825
+accept   4183
+turnin   4183
+accept   4184
+turnin   4184
+accept   4185
+complete 4185
+turnin   4185
+accept   4186
+turnin   4186
+accept   4223
 
 # The last level: grinding is faster than travelling to new quests
 level 60 @70.3,31.6 | Kill Flamekin Torcher and Flamekin Rager here until level 60 (the end of the route).
+turnin   4223
+accept   4224
+complete 4224
+turnin   4224

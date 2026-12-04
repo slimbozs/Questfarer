@@ -17,20 +17,25 @@ QF:RegisterGuide({
         { getfp = "Nethergarde Keep", npc = "Alexandra Constantine", x = 65.5, y = 24.3 }, -- Alliance_BlastedLands.route:12
         { turnin = 2990, title = "Thadius Grimshade", npc = "Thadius Grimshade", x = 66.9, y = 19.5 }, -- Alliance_BlastedLands.route:14
         { accept = 87295, title = "Deflective Surface", npc = "Bernie Heisten", x = 63.5, y = 17, qlevel = 52 }, -- Alliance_BlastedLands.route:15
-        { accept = 2601, title = "The Basilisk's Bite", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3, qlevel = 50 }, -- Alliance_BlastedLands.route:16
-        { accept = 2603, title = "Vulture's Vigor", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3, qlevel = 50 }, -- Alliance_BlastedLands.route:17
-        { accept = 2581, title = "Snickerfang Jowls", npc = "Bloodmage Drazial", x = 50.5, y = 14.2, qlevel = 50 }, -- Alliance_BlastedLands.route:18
-        { accept = 2583, title = "A Boar's Vitality", npc = "Bloodmage Drazial", x = 50.5, y = 14.2, qlevel = 50 }, -- Alliance_BlastedLands.route:19
-        { accept = 2585, title = "The Decisive Striker", npc = "Bloodmage Drazial", x = 50.5, y = 14.2, qlevel = 50 }, -- Alliance_BlastedLands.route:20
-        { complete = { 2581, 2583, 2585, 2601, 2603 }, titles = { "Snickerfang Jowls", "A Boar's Vitality", "The Decisive Striker", "The Basilisk's Bite", "Vulture's Vigor" }, text = "Collect Snickerfang Jowl (Starving Snickerfang, Snickerfang Hyena). Collect Blasted Boar Lung (Ashmane Boar, Helboar). Collect Scorpok Pincer (Scorpok Stinger). Collect Blasted Boar Lung (Ashmane Boar, Helboar). Collect Scorpok Pincer (Scorpok Stinger). Collect Basilisk Brain (Redstone Basilisk, Redstone Crystalhide). Collect Scorpok Pincer (Scorpok Stinger). Collect Vulture Gizzard (Black Slayer, Bonepicker). Collect Blasted Boar Lung (Ashmane Boar, Helboar). Collect Basilisk Brain (Redstone Basilisk, Redstone Crystalhide). Collect Vulture Gizzard (Black Slayer, Bonepicker). Collect Vulture Gizzard (Black Slayer, Bonepicker). Collect Snickerfang Jowl (Starving Snickerfang, Snickerfang Hyena).", x = 47.5, y = 22.7, spots = { { 48.5, 22 }, { 48.6, 21.8 }, { 48.6, 21.9 }, { 46.4, 19.4 }, { 47.8, 18.6 } }, targets = { "Ravage", "Starving Snickerfang", "Snickerfang Hyena" }, area = { 47.4, 22.6, 47.8, 22.4, 47.4, 22.2, 47.8, 23.4, 44.6, 22.6, 44.6, 22.4, 47.8, 19.7, 46.8, 19.6, 50.2, 20.7, 45.1, 25.1 } }, -- Alliance_BlastedLands.route:21
-        { turnin = 2601, title = "The Basilisk's Bite", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3 }, -- Alliance_BlastedLands.route:22
-        { turnin = 2603, title = "Vulture's Vigor", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3 }, -- Alliance_BlastedLands.route:23
-        { turnin = 2581, title = "Snickerfang Jowls", npc = "Bloodmage Drazial", x = 50.5, y = 14.2 }, -- Alliance_BlastedLands.route:24
-        { turnin = 2583, title = "A Boar's Vitality", npc = "Bloodmage Drazial", x = 50.5, y = 14.2 }, -- Alliance_BlastedLands.route:25
-        { turnin = 2585, title = "The Decisive Striker", npc = "Bloodmage Drazial", x = 50.5, y = 14.2 }, -- Alliance_BlastedLands.route:26
-        { complete = 87295, title = "Deflective Surface", text = "Collect Redstone Basilisk Scale (Redstone Basilisk, Redstone Crystalhide).", x = 61.3, y = 28.1, targets = { "Redstone Crystalhide", "Redstone Basilisk" }, area = { 60.9, 27.8, 61.8, 26.2, 61.1, 30.4, 55, 29.1, 60.1, 35.1, 59.5, 37.8, 60.2, 38.3, 58.6, 41 } }, -- Alliance_BlastedLands.route:27
-        { turnin = 87295, title = "Deflective Surface", npc = "Bernie Heisten", x = 63.5, y = 17 }, -- Alliance_BlastedLands.route:28
-        { hearth = "Gadgetzan" }, -- Alliance_BlastedLands.route:31
-        { fly = "Talrendis Point", npc = "Bera Stonehammer", map = 1446, x = 51, y = 29.3 }, -- Alliance_BlastedLands.route:32
+        { accept = 2783, title = "Petty Squabbles", npc = "Ambassador Ardalan", x = 67.6, y = 19.3, qlevel = 57 }, -- Alliance_BlastedLands.route:16
+        { turnin = 2783, title = "Petty Squabbles", npc = "Fallen Hero of the Horde", map = 1435, x = 34.3, y = 66.1 }, -- Alliance_BlastedLands.route:17
+        { accept = 2801, title = "A Tale of Sorrow", npc = "Fallen Hero of the Horde", map = 1435, x = 34.3, y = 66.1, qlevel = 57, pre = { 2623, 2783 } }, -- Alliance_BlastedLands.route:18
+        { complete = 2801, title = "A Tale of Sorrow", text = "Kill Fallen Hero of the Horde.", map = 1435, x = 34.3, y = 66.1, targets = { "Fallen Hero of the Horde" } }, -- Alliance_BlastedLands.route:19
+        { turnin = 2801, title = "A Tale of Sorrow", npc = "Fallen Hero of the Horde", map = 1435, x = 34.3, y = 66.1 }, -- Alliance_BlastedLands.route:20
+        { accept = 2601, title = "The Basilisk's Bite", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3, qlevel = 50 }, -- Alliance_BlastedLands.route:21
+        { accept = 2603, title = "Vulture's Vigor", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3, qlevel = 50 }, -- Alliance_BlastedLands.route:22
+        { accept = 2581, title = "Snickerfang Jowls", npc = "Bloodmage Drazial", x = 50.5, y = 14.2, qlevel = 50 }, -- Alliance_BlastedLands.route:23
+        { accept = 2583, title = "A Boar's Vitality", npc = "Bloodmage Drazial", x = 50.5, y = 14.2, qlevel = 50 }, -- Alliance_BlastedLands.route:24
+        { accept = 2585, title = "The Decisive Striker", npc = "Bloodmage Drazial", x = 50.5, y = 14.2, qlevel = 50 }, -- Alliance_BlastedLands.route:25
+        { complete = { 2581, 2583, 2585, 2601, 2603 }, titles = { "Snickerfang Jowls", "A Boar's Vitality", "The Decisive Striker", "The Basilisk's Bite", "Vulture's Vigor" }, text = "Collect Snickerfang Jowl (Starving Snickerfang, Snickerfang Hyena). Collect Blasted Boar Lung (Ashmane Boar, Helboar). Collect Scorpok Pincer (Scorpok Stinger). Collect Blasted Boar Lung (Ashmane Boar, Helboar). Collect Scorpok Pincer (Scorpok Stinger). Collect Basilisk Brain (Redstone Basilisk, Redstone Crystalhide). Collect Scorpok Pincer (Scorpok Stinger). Collect Vulture Gizzard (Black Slayer, Bonepicker). Collect Blasted Boar Lung (Ashmane Boar, Helboar). Collect Basilisk Brain (Redstone Basilisk, Redstone Crystalhide). Collect Vulture Gizzard (Black Slayer, Bonepicker). Collect Vulture Gizzard (Black Slayer, Bonepicker). Collect Snickerfang Jowl (Starving Snickerfang, Snickerfang Hyena).", x = 47.5, y = 22.7, spots = { { 48.5, 22 }, { 48.6, 21.8 }, { 48.6, 21.9 }, { 46.4, 19.4 }, { 47.8, 18.6 } }, targets = { "Ravage", "Starving Snickerfang", "Snickerfang Hyena" }, area = { 47.4, 22.6, 47.8, 22.4, 47.4, 22.2, 47.8, 23.4, 44.6, 22.6, 44.6, 22.4, 47.8, 19.7, 46.8, 19.6, 50.2, 20.7, 45.1, 25.1 } }, -- Alliance_BlastedLands.route:26
+        { turnin = 2601, title = "The Basilisk's Bite", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3 }, -- Alliance_BlastedLands.route:27
+        { turnin = 2603, title = "Vulture's Vigor", npc = "Bloodmage Lynnore", x = 50.6, y = 14.3 }, -- Alliance_BlastedLands.route:28
+        { turnin = 2581, title = "Snickerfang Jowls", npc = "Bloodmage Drazial", x = 50.5, y = 14.2 }, -- Alliance_BlastedLands.route:29
+        { turnin = 2583, title = "A Boar's Vitality", npc = "Bloodmage Drazial", x = 50.5, y = 14.2 }, -- Alliance_BlastedLands.route:30
+        { turnin = 2585, title = "The Decisive Striker", npc = "Bloodmage Drazial", x = 50.5, y = 14.2 }, -- Alliance_BlastedLands.route:31
+        { complete = 87295, title = "Deflective Surface", text = "Collect Redstone Basilisk Scale (Redstone Basilisk, Redstone Crystalhide).", x = 61.3, y = 28.1, targets = { "Redstone Crystalhide", "Redstone Basilisk" }, area = { 60.9, 27.8, 61.8, 26.2, 61.1, 30.4, 55, 29.1, 60.1, 35.1, 59.5, 37.8, 60.2, 38.3, 58.6, 41 } }, -- Alliance_BlastedLands.route:32
+        { turnin = 87295, title = "Deflective Surface", npc = "Bernie Heisten", x = 63.5, y = 17 }, -- Alliance_BlastedLands.route:33
+        { hearth = "Gadgetzan" }, -- Alliance_BlastedLands.route:36
+        { fly = "Talrendis Point", npc = "Bera Stonehammer", map = 1446, x = 51, y = 29.3 }, -- Alliance_BlastedLands.route:37
     },
 })

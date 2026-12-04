@@ -16,35 +16,48 @@ QF:RegisterGuide({
     steps = {
         { level = 59, text = "Kill Soulless Ghoul and Searing Ghoul here until level 59 (the next quests need it).", x = 42.6, y = 74.9, tip = "Rather not grind? A dungeon run with a group, like Blackrock Depths, gets you there too." }, -- Alliance_WesternPlaguelands2.route:12
         { accept = 5216, title = "Target: Felstone Field", npc = "High Priestess MacDonnell", x = 43, y = 84.5, qlevel = 53, pre = { 5215 } }, -- Alliance_WesternPlaguelands2.route:13
-        { accept = 4984, title = "The Wildlife Suffers Too", npc = "Mulgris Deepriver", x = 53.7, y = 64.7, qlevel = 54 }, -- Alliance_WesternPlaguelands2.route:14
-        { complete = 4984, title = "The Wildlife Suffers Too", text = "Kill Diseased Wolf.", x = 49.3, y = 60.2, targets = { "Diseased Wolf" }, area = { 49.4, 59.5, 48.6, 60.2, 51.5, 60.5, 46.4, 59.9, 50.3, 63.5, 45, 59.8, 44.1, 56.5, 51.1, 53.1, 42.5, 54.1, 51.2, 50.6 } }, -- Alliance_WesternPlaguelands2.route:15
-        { turnin = 4984, title = "The Wildlife Suffers Too", npc = "Mulgris Deepriver", x = 53.7, y = 64.7 }, -- Alliance_WesternPlaguelands2.route:16
-        { accept = 4985, title = "The Wildlife Suffers Too", npc = "Mulgris Deepriver", x = 53.7, y = 64.7, qlevel = 56, pre = { 4984 } }, -- Alliance_WesternPlaguelands2.route:17
-        { complete = 4985, title = "The Wildlife Suffers Too", text = "Kill Diseased Grizzly.", x = 56.4, y = 61.8, targets = { "Diseased Grizzly" }, area = { 56.7, 62.1, 54.9, 62.2, 58.2, 62.1, 56.6, 60, 55.8, 63.6, 59.1, 59.6, 52.5, 58.4, 55.6, 54, 58.9, 53.9, 52.2, 54.3 } }, -- Alliance_WesternPlaguelands2.route:18
-        { turnin = 4985, title = "The Wildlife Suffers Too", npc = "Mulgris Deepriver", x = 53.7, y = 64.7 }, -- Alliance_WesternPlaguelands2.route:19
-        { complete = 5216, title = "Target: Felstone Field", text = "Collect Felstone Field Cauldron Key (Cauldron Lord Bilemaw).", x = 36.9, y = 57.4, items = { 13186 }, targets = { "Cauldron Lord Bilemaw" } }, -- Alliance_WesternPlaguelands2.route:20
-        { turnin = 5216, title = "Target: Felstone Field", npc = "Scourge Cauldron", x = 37.2, y = 56.8 }, -- Alliance_WesternPlaguelands2.route:21
-        { accept = 5217, title = "Return to Chillwind Camp", npc = "Scourge Cauldron", x = 37.2, y = 56.8, qlevel = 53, pre = { 5216 } }, -- Alliance_WesternPlaguelands2.route:22
-        { turnin = 5217, title = "Return to Chillwind Camp", npc = "High Priestess MacDonnell", x = 43, y = 84.5 }, -- Alliance_WesternPlaguelands2.route:23
-        { accept = 5219, title = "Target: Dalson's Tears", npc = "High Priestess MacDonnell", x = 43, y = 84.5, qlevel = 55, pre = { 5217 } }, -- Alliance_WesternPlaguelands2.route:24
-        { complete = 5219, title = "Target: Dalson's Tears", text = "Collect Dalson's Tears Cauldron Key (Cauldron Lord Malvinious).", x = 46.1, y = 52.6, tip = "Go to Dalson's Tears in Western Plaguelands to locate and defeat the Cauldron Lord present there, and use its key to gain access to the cauldron.", items = { 13187 }, targets = { "Cauldron Lord Malvinious" } }, -- Alliance_WesternPlaguelands2.route:25
-        { turnin = 5219, title = "Target: Dalson's Tears", npc = "Scourge Cauldron", x = 46.2, y = 51.9 }, -- Alliance_WesternPlaguelands2.route:26
-        { accept = 5220, title = "Return to Chillwind Camp", npc = "Scourge Cauldron", x = 46.2, y = 51.9, qlevel = 55, pre = { 5219 } }, -- Alliance_WesternPlaguelands2.route:27
-        { turnin = 5220, title = "Return to Chillwind Camp", npc = "High Priestess MacDonnell", x = 43, y = 84.5 }, -- Alliance_WesternPlaguelands2.route:28
-        { accept = 5222, title = "Target: Writhing Haunt", npc = "High Priestess MacDonnell", x = 43, y = 84.5, qlevel = 55, pre = { 5220 } }, -- Alliance_WesternPlaguelands2.route:29
-        { complete = 5222, title = "Target: Writhing Haunt", text = "Collect Writhing Haunt Cauldron Key (Cauldron Lord Razarch).", x = 52.9, y = 66.1, tip = "Go to the Writhing Haunt in Western Plaguelands to locate and defeat the Cauldron Lord present there, and use its key to gain access to the cauldron.", items = { 13188 }, targets = { "Cauldron Lord Razarch" } }, -- Alliance_WesternPlaguelands2.route:30
-        { turnin = 5222, title = "Target: Writhing Haunt", npc = "Scourge Cauldron", x = 53, y = 65.6 }, -- Alliance_WesternPlaguelands2.route:31
-        { accept = 5223, title = "Return to Chillwind Camp", npc = "Scourge Cauldron", x = 53, y = 65.6, qlevel = 55, pre = { 5222 } }, -- Alliance_WesternPlaguelands2.route:32
-        { turnin = 5223, title = "Return to Chillwind Camp", npc = "High Priestess MacDonnell", x = 43, y = 84.5 }, -- Alliance_WesternPlaguelands2.route:33
-        { accept = 5225, title = "Target: Gahrron's Withering", npc = "High Priestess MacDonnell", x = 43, y = 84.5, qlevel = 58, pre = { 5223 } }, -- Alliance_WesternPlaguelands2.route:34
-        { complete = 5225, title = "Target: Gahrron's Withering", text = "Collect Gahrron's Withering Cauldron Key (Cauldron Lord Soulwrath).", x = 62.2, y = 59.1, tip = "Go to Gahrron's Withering in Western Plaguelands to locate and defeat the Cauldron Lord present there, and use its key to gain access to the cauldron.", items = { 13189 }, targets = { "Cauldron Lord Soulwrath" } }, -- Alliance_WesternPlaguelands2.route:35
-        { turnin = 5225, title = "Target: Gahrron's Withering", npc = "Scourge Cauldron", x = 62.5, y = 58.5 }, -- Alliance_WesternPlaguelands2.route:36
-        { accept = 5226, title = "Return to Chillwind Camp", npc = "Scourge Cauldron", x = 62.5, y = 58.5, qlevel = 58, pre = { 5225 } }, -- Alliance_WesternPlaguelands2.route:37
-        { turnin = 5152, title = "Auntie Marlene", npc = "Marlene Redpath", x = 49.2, y = 78.6 }, -- Alliance_WesternPlaguelands2.route:38
-        { turnin = 5226, title = "Return to Chillwind Camp", npc = "High Priestess MacDonnell", x = 43, y = 84.5 }, -- Alliance_WesternPlaguelands2.route:39
-        { accept = 5237, title = "Mission Accomplished!", npc = "Commander Ashlam Valorfist", x = 42.7, y = 84, qlevel = 58, pre = { 5226 } }, -- Alliance_WesternPlaguelands2.route:40
-        { turnin = 6028, title = "The Everlook Report", npc = "Argent Officer Pureheart", x = 43, y = 83.5 }, -- Alliance_WesternPlaguelands2.route:41
-        { turnin = 5237, title = "Mission Accomplished!", npc = "Commander Ashlam Valorfist", x = 42.7, y = 84 }, -- Alliance_WesternPlaguelands2.route:42
-        { fly = "Morgan's Vigil", npc = "Bibilfaz Featherwhistle", x = 42.9, y = 85.1 }, -- Alliance_WesternPlaguelands2.route:45
+        { accept = 5904, title = "A Plague Upon Thee", npc = "Nathaniel Dumah", x = 43.4, y = 84.8, qlevel = 55, pre = { 5903 } }, -- Alliance_WesternPlaguelands2.route:14
+        { accept = 4984, title = "The Wildlife Suffers Too", npc = "Mulgris Deepriver", x = 53.7, y = 64.7, qlevel = 54 }, -- Alliance_WesternPlaguelands2.route:15
+        { complete = 4984, title = "The Wildlife Suffers Too", text = "Kill Diseased Wolf.", x = 49.3, y = 60.2, targets = { "Diseased Wolf" }, area = { 49.4, 59.5, 48.6, 60.2, 51.5, 60.5, 46.4, 59.9, 50.3, 63.5, 45, 59.8, 44.1, 56.5, 51.1, 53.1, 42.5, 54.1, 51.2, 50.6 } }, -- Alliance_WesternPlaguelands2.route:16
+        { turnin = 4984, title = "The Wildlife Suffers Too", npc = "Mulgris Deepriver", x = 53.7, y = 64.7 }, -- Alliance_WesternPlaguelands2.route:17
+        { accept = 4985, title = "The Wildlife Suffers Too", npc = "Mulgris Deepriver", x = 53.7, y = 64.7, qlevel = 56, pre = { 4984 } }, -- Alliance_WesternPlaguelands2.route:18
+        { complete = 4985, title = "The Wildlife Suffers Too", text = "Kill Diseased Grizzly.", x = 56.4, y = 61.8, targets = { "Diseased Grizzly" }, area = { 56.7, 62.1, 54.9, 62.2, 58.2, 62.1, 56.6, 60, 55.8, 63.6, 59.1, 59.6, 52.5, 58.4, 55.6, 54, 58.9, 53.9, 52.2, 54.3 } }, -- Alliance_WesternPlaguelands2.route:19
+        { turnin = 4985, title = "The Wildlife Suffers Too", npc = "Mulgris Deepriver", x = 53.7, y = 64.7 }, -- Alliance_WesternPlaguelands2.route:20
+        { complete = 5216, title = "Target: Felstone Field", text = "Collect Felstone Field Cauldron Key (Cauldron Lord Bilemaw).", x = 36.9, y = 57.4, items = { 13186 }, targets = { "Cauldron Lord Bilemaw" } }, -- Alliance_WesternPlaguelands2.route:21
+        { turnin = 5216, title = "Target: Felstone Field", npc = "Scourge Cauldron", x = 37.2, y = 56.8 }, -- Alliance_WesternPlaguelands2.route:22
+        { accept = 5217, title = "Return to Chillwind Camp", npc = "Scourge Cauldron", x = 37.2, y = 56.8, qlevel = 53, pre = { 5216 } }, -- Alliance_WesternPlaguelands2.route:23
+        { turnin = 5217, title = "Return to Chillwind Camp", npc = "High Priestess MacDonnell", x = 43, y = 84.5 }, -- Alliance_WesternPlaguelands2.route:24
+        { accept = 5219, title = "Target: Dalson's Tears", npc = "High Priestess MacDonnell", x = 43, y = 84.5, qlevel = 55, pre = { 5217 } }, -- Alliance_WesternPlaguelands2.route:25
+        { complete = 5219, title = "Target: Dalson's Tears", text = "Collect Dalson's Tears Cauldron Key (Cauldron Lord Malvinious).", x = 46.1, y = 52.6, tip = "Go to Dalson's Tears in Western Plaguelands to locate and defeat the Cauldron Lord present there, and use its key to gain access to the cauldron.", items = { 13187 }, targets = { "Cauldron Lord Malvinious" } }, -- Alliance_WesternPlaguelands2.route:26
+        { turnin = 5219, title = "Target: Dalson's Tears", npc = "Scourge Cauldron", x = 46.2, y = 51.9 }, -- Alliance_WesternPlaguelands2.route:27
+        { accept = 5220, title = "Return to Chillwind Camp", npc = "Scourge Cauldron", x = 46.2, y = 51.9, qlevel = 55, pre = { 5219 } }, -- Alliance_WesternPlaguelands2.route:28
+        { accept = 5542, title = "Demon Dogs", npc = "Lord Tirion Fordring", x = 54, y = 24.4, qlevel = 56 }, -- Alliance_WesternPlaguelands2.route:29
+        { turnin = 5904, title = "A Plague Upon Thee", npc = "Termite Barrel", x = 48.3, y = 32 }, -- Alliance_WesternPlaguelands2.route:30
+        { accept = 6389, title = "A Plague Upon Thee", npc = "Termite Barrel", x = 48.3, y = 32, qlevel = 55, pre = { 5904 } }, -- Alliance_WesternPlaguelands2.route:31
+        { complete = 5542, title = "Demon Dogs", text = "Kill Plaguehound Runt. Kill Plaguehound. Kill Frenzied Plaguehound.", map = 1423, x = 57.8, y = 58.4, targets = { "Plaguehound Runt", "Plaguehound", "Frenzied Plaguehound" }, area = { 58.2, 58.8, 57.1, 59.4, 58.1, 57.2, 61.4, 56.5, 59.5, 53.9, 61.8, 61.6, 55.2, 62.8, 56.3, 51, 65.5, 58.7, 62.3, 51.3 } }, -- Alliance_WesternPlaguelands2.route:32
+        { turnin = 5542, title = "Demon Dogs", npc = "Tirion Fordring", map = 1423, x = 5.2, y = 35.6 }, -- Alliance_WesternPlaguelands2.route:33
+        { turnin = 5220, title = "Return to Chillwind Camp", npc = "High Priestess MacDonnell", x = 43, y = 84.5 }, -- Alliance_WesternPlaguelands2.route:34
+        { turnin = 6389, title = "A Plague Upon Thee", npc = "Nathaniel Dumah", x = 43.4, y = 84.8 }, -- Alliance_WesternPlaguelands2.route:35
+        { accept = 5222, title = "Target: Writhing Haunt", npc = "High Priestess MacDonnell", x = 43, y = 84.5, qlevel = 55, pre = { 5220 } }, -- Alliance_WesternPlaguelands2.route:36
+        { complete = 5222, title = "Target: Writhing Haunt", text = "Collect Writhing Haunt Cauldron Key (Cauldron Lord Razarch).", x = 52.9, y = 66.1, tip = "Go to the Writhing Haunt in Western Plaguelands to locate and defeat the Cauldron Lord present there, and use its key to gain access to the cauldron.", items = { 13188 }, targets = { "Cauldron Lord Razarch" } }, -- Alliance_WesternPlaguelands2.route:37
+        { turnin = 5222, title = "Target: Writhing Haunt", npc = "Scourge Cauldron", x = 53, y = 65.6 }, -- Alliance_WesternPlaguelands2.route:38
+        { accept = 5223, title = "Return to Chillwind Camp", npc = "Scourge Cauldron", x = 53, y = 65.6, qlevel = 55, pre = { 5222 } }, -- Alliance_WesternPlaguelands2.route:39
+        { turnin = 5223, title = "Return to Chillwind Camp", npc = "High Priestess MacDonnell", x = 43, y = 84.5 }, -- Alliance_WesternPlaguelands2.route:40
+        { accept = 5225, title = "Target: Gahrron's Withering", npc = "High Priestess MacDonnell", x = 43, y = 84.5, qlevel = 58, pre = { 5223 } }, -- Alliance_WesternPlaguelands2.route:41
+        { complete = 5225, title = "Target: Gahrron's Withering", text = "Collect Gahrron's Withering Cauldron Key (Cauldron Lord Soulwrath).", x = 62.2, y = 59.1, tip = "Go to Gahrron's Withering in Western Plaguelands to locate and defeat the Cauldron Lord present there, and use its key to gain access to the cauldron.", items = { 13189 }, targets = { "Cauldron Lord Soulwrath" } }, -- Alliance_WesternPlaguelands2.route:42
+        { turnin = 5225, title = "Target: Gahrron's Withering", npc = "Scourge Cauldron", x = 62.5, y = 58.5 }, -- Alliance_WesternPlaguelands2.route:43
+        { accept = 5226, title = "Return to Chillwind Camp", npc = "Scourge Cauldron", x = 62.5, y = 58.5, qlevel = 58, pre = { 5225 } }, -- Alliance_WesternPlaguelands2.route:44
+        { turnin = 5152, title = "Auntie Marlene", npc = "Marlene Redpath", x = 49.2, y = 78.6 }, -- Alliance_WesternPlaguelands2.route:45
+        { accept = 5153, title = "A Strange Historian", npc = "Marlene Redpath", x = 49.2, y = 78.6, qlevel = 56, pre = { 5152 } }, -- Alliance_WesternPlaguelands2.route:46
+        { complete = 5153, title = "A Strange Historian", text = "Collect Joseph's Wedding Ring (Joseph Redpath's Monument).", x = 49.7, y = 76.8 }, -- Alliance_WesternPlaguelands2.route:47
+        { turnin = 5226, title = "Return to Chillwind Camp", npc = "High Priestess MacDonnell", x = 43, y = 84.5 }, -- Alliance_WesternPlaguelands2.route:48
+        { accept = 5237, title = "Mission Accomplished!", npc = "Commander Ashlam Valorfist", x = 42.7, y = 84, qlevel = 58, pre = { 5226 } }, -- Alliance_WesternPlaguelands2.route:49
+        { turnin = 6028, title = "The Everlook Report", npc = "Argent Officer Pureheart", x = 43, y = 83.5 }, -- Alliance_WesternPlaguelands2.route:50
+        { turnin = 5153, title = "A Strange Historian", npc = "Chromie", x = 39.5, y = 66.8 }, -- Alliance_WesternPlaguelands2.route:51
+        { accept = 5154, title = "The Annals of Darrowshire", npc = "Chromie", x = 39.5, y = 66.8, qlevel = 56, pre = { 5153 } }, -- Alliance_WesternPlaguelands2.route:52
+        { complete = 5154, title = "The Annals of Darrowshire", text = "Collect Annals of Darrowshire (Musty Tome).", x = 43.5, y = 69.4, area = { 43.6, 69.3, 43.5, 70.1 } }, -- Alliance_WesternPlaguelands2.route:53
+        { turnin = 5154, title = "The Annals of Darrowshire", npc = "Chromie", x = 39.5, y = 66.8 }, -- Alliance_WesternPlaguelands2.route:54
+        { turnin = 5237, title = "Mission Accomplished!", npc = "Commander Ashlam Valorfist", x = 42.7, y = 84 }, -- Alliance_WesternPlaguelands2.route:55
+        { fly = "Morgan's Vigil", npc = "Bibilfaz Featherwhistle", x = 42.9, y = 85.1 }, -- Alliance_WesternPlaguelands2.route:58
     },
 })

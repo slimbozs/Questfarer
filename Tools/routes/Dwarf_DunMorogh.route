@@ -17,78 +17,92 @@ accept   98322
 complete 96608 @46.7,53.8
 turnin   96608
 accept   96629
-turnin 2160
 turnin 5626
 sethearth Kharanos @47.4,52.5 {npc=Innkeeper Belm} || Talk to the innkeeper and choose "Make this inn your home".
 train Kharanos
 complete 96629 @47.7,52.3
 turnin   96629
-accept   400
-accept   98321
-turnin   400
 accept   317
 accept   313
+turnin 2160
+accept   400
+accept   98321
 turnin   98322
 accept   98319
-complete 317 @43.0,61.5 | Kill Crag Boars for Chunks of Boar Meat and Young Black Bears for Thick Bear Fur. || They roam most of the valley, so pick them off on your way.
 complete 98319, 98321, 313 @43.0,49.6 | Find Mountaineer Cornelius in the Grizzled Den, collect 8 Flintfire's Shipments and 8 Wendigo Manes. || The Grizzled Den is a cave: pull one wendigo at a time and clear the way back out.
 turnin   98319
 accept   98323
+complete 317 @43.0,61.5 | Kill Crag Boars for Chunks of Boar Meat and Young Black Bears for Thick Bear Fur. || They roam most of the valley, so pick them off on your way.
 turnin   98323
-turnin   98321
-turnin   317
+accept   287
 turnin   313
+turnin   317
 accept   318
+accept   98326
 accept   315
 turnin   318
 accept   319
 accept   310
 complete 319 @29.1,41.4
-turnin   319
-accept   320
+complete 287 @23.8,51.3
+accept   312
+complete 98326
 complete 315 @41.4,44.5
-accept   287
+accept   412
 turnin   310
 accept   311
+turnin   287
+accept   291
+complete 312
+turnin   312
+turnin   98326
+turnin   311
+turnin   319
+accept   320
+turnin   315
+accept   413
+turnin   98321
+accept   415
 turnin 320
+turnin   400
+accept   96408
+accept   99160
+complete 99160
+turnin   99160
+accept   99161
+complete 99161
+turnin   99161
+accept   95212
 train Kharanos
-accept   432
 accept   433
+accept   432
 complete 432 @69.1,58.8
+accept   96391 @77.6,61.3
+complete 95212 @78.4,57.3
+turnin   413
 accept   419
 turnin   419
 accept   417
-turnin   311
-turnin   315
-accept   413
-complete 287 @23.8,51.3
-accept   412
-turnin   287
-accept   291
-accept   96408
-accept   95212
-accept   96392
-turnin   96408
-complete 96392 @64.9,58.5
-turnin   96392
+complete 417 @78.3,37.8
+turnin   417
+complete 433 @71.4,52.5
 accept   95213 @71.7,52.6
 complete 95213 @71.7,52.6
 turnin   95213
 accept   95214
 complete 95214 @72.5,53.7
-complete 433 @71.4,52.5
 turnin   95214
 turnin   433
 turnin   432
-accept   96391 @77.6,61.3
-complete 95212 @78.4,57.3
-turnin   413
-complete 417 @78.3,37.8
-turnin   417
-turnin   95212
+accept   96392
+turnin   96408
+complete 96392 @64.9,58.5
+turnin   96392
 turnin   96391
+turnin   95212
 turnin   291
 complete 412 @25.3,42.4
+turnin   415
 turnin   412
 
 train Kharanos

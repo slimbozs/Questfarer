@@ -24,6 +24,10 @@ accept   5084
 turnin   5084
 accept   5085
 turnin   5085
+accept   5086
+complete 5086
+turnin   5086
+accept   5087
 accept   4861
 turnin   4808
 accept   4809
@@ -60,6 +64,12 @@ turnin   4864
 turnin   6604
 turnin   6603
 turnin   8464
+complete 5087
+turnin   5087
+accept   5123
+turnin   5123
+accept   5128
+turnin   5128
 
 # On to Silithus (the best zone from here)
 hearth Everlook

@@ -25,10 +25,12 @@ turnin   2845
 complete 7733 @53.9,32.1
 complete 92858 @74.8,26.9
 turnin   7733
+accept   3445
 turnin   92858
 
 # On to Felwood (the best zone from here)
 hearth Gadgetzan
 turnin   2641 {via=crosszone}
+turnin   3445
 fly Astranaar @51.0,29.3,1446 {npc=Bera Stonehammer}
 note Run to Felwood.

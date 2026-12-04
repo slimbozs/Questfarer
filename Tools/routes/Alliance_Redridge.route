@@ -9,42 +9,49 @@ levels 19 23
 map 1433
 next Alliance 22-24 Wetlands
 
-getfp Lakeshire @25.5,59.4 {npc=Ariena Stormfeather}
-sethearth Lakeshire @21.9,44.8 {npc=Innkeeper Brianna} || Talk to the innkeeper and choose "Make this inn your home".
 
 accept   244
-accept   3741
-complete 3741 @21.0,54.0
-turnin   3741
-accept   125
-accept   20
-accept   98387
-accept   127
-accept   150
-accept   129
 accept   92
+accept   129
+sethearth Lakeshire @21.9,44.8 {npc=Innkeeper Brianna} || Talk to the innkeeper and choose "Make this inn your home".
+accept   150
+accept   127
+accept   3741
+getfp Lakeshire @25.5,59.4 {npc=Ariena Stormfeather}
 turnin   244
 accept   246
 accept   98407
 complete 92 @26.5,72.0
 complete 246 @26.9,82.9
+turnin   129
+accept   130
+complete 98407 @10.7,63.4
 turnin   246
+turnin   98407
+complete 3741 @21.0,54.0
+turnin   3741
+accept   125
+accept   20
+accept   98387
 complete 125, 127, 150 @36.4,54.7
 turnin   125
 accept   89
-turnin   127
+accept   118
+turnin   118
+accept   119
 turnin   150
-turnin   92
-complete 89 @17.2,36.7
-turnin   89
-accept   98386
-complete 98407 @10.7,63.4
-turnin   129
-accept   130
-turnin   98407
+turnin   127
 turnin   130
 accept   131
+turnin   92
+complete 89 @17.2,36.7
 turnin   131
+accept   91
+turnin   89
+turnin   119
+accept   124
+accept   122
+accept   98386
 complete 98386 @47.9,39.3
 complete 20 @56.2,43.6
 complete 98387 @72.9,69.0
@@ -52,9 +59,12 @@ turnin   20
 turnin   98387
 turnin   98386
 level 22 @32.0,45.6 | Kill Murloc Tidecaller and Murloc Scout here until level 22 (the next quests need it).
-accept   91
+complete 122
 complete 91 @73.4,36.9
 turnin   91
+complete 124
+turnin   122
+turnin   124
 
 # On to Wetlands (the best zone from here)
 fly Stormwind @25.5,59.4 {npc=Ariena Stormfeather}

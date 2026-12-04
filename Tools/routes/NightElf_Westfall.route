@@ -15,21 +15,20 @@ accept   151
 accept   22
 accept   9
 accept   92909
-getfp Sentinel Hill @56.5,52.6 {npc=Thor}
-sethearth Sentinel Hill @52.9,53.7 {npc=Innkeeper Heather} || Talk to the innkeeper and choose "Make this inn your home".
 accept   12
 accept   102
 accept   153
 accept   92744
-accept   136 @27.0,72.2
+sethearth Sentinel Hill @52.9,53.7 {npc=Innkeeper Heather} || Talk to the innkeeper and choose "Make this inn your home".
 accept   103
 accept   104
 accept   152
 complete 152 @34.5,84.9
+accept   136 @27.0,72.2
 complete 153, 92744 @31.9,55.6
-complete 92909, 102 @34.7,50.0
 turnin   136
 accept   138
+complete 92909, 102 @34.7,50.0
 turnin   138
 accept   139
 complete 12, 22 @47.5,42.6
@@ -45,12 +44,13 @@ accept   13
 turnin   153
 turnin   92744
 complete 13 @43.8,68.9
+complete 104 @29.3,76.0
 turnin   152
 turnin   103
-complete 104 @29.3,76.0
 turnin   104
 turnin   13
 accept   14
+getfp Sentinel Hill @56.5,52.6 {npc=Thor}
 complete 14 @51.2,77.7
 turnin   14
 turnin   139

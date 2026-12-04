@@ -28,12 +28,20 @@ QF:RegisterGuide({
         { accept = 3462, title = "Squire Maltrake", npc = "Kalaran Windblade", x = 39.1, y = 39, qlevel = 50, pre = { 3454 }, optional = { 3462 } }, -- Alliance_SearingGorge2.route:23
         { turnin = 3462, title = "Squire Maltrake", npc = "Squire Maltrake", x = 39.2, y = 39, optional = { 3462 } }, -- Alliance_SearingGorge2.route:24
         { accept = 3463, title = "Set Them Ablaze!", npc = "Squire Maltrake", x = 39.2, y = 39, qlevel = 52, pre = { 3462 }, optional = { 3463 } }, -- Alliance_SearingGorge2.route:25
-        { complete = 3463, title = "Set Them Ablaze!", text = "Use Western Tower Ablaze. Use Southern Tower Ablaze. Use Eastern Tower Ablaze. Use Northern Tower Ablaze.", x = 35.7, y = 60.7, optional = { 3463 }, items = { 10515 }, area = { 35.7, 60.7, 33.3, 54.5, 44, 60.9 } }, -- Alliance_SearingGorge2.route:26
-        { complete = 4244, title = "Chasing A-Me 01", text = "Collect Mithril Casing (Clunk).", x = 34.7, y = 51.9, targets = { "Clunk" } }, -- Alliance_SearingGorge2.route:27
-        { turnin = 3463, title = "Set Them Ablaze!", npc = "Squire Maltrake", x = 39.2, y = 39, optional = { 3463 } }, -- Alliance_SearingGorge2.route:28
-        { accept = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, qlevel = 50, pre = { 3463 }, optional = { 3481 } }, -- Alliance_SearingGorge2.route:29
-        { turnin = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, optional = { 3481 } }, -- Alliance_SearingGorge2.route:30
-        { hearth = "Talrendis Point" }, -- Alliance_SearingGorge2.route:33
-        { fly = "Talonbranch Glade", npc = "Jarrodenus", map = 1447, x = 11.9, y = 77.6 }, -- Alliance_SearingGorge2.route:34
+        { accept = 3367, title = "Suntara Stones", npc = "Dorius Stonetender", x = 63.9, y = 61, qlevel = 48 }, -- Alliance_SearingGorge2.route:26
+        { complete = 3367, title = "Suntara Stones", text = "Dorius Escort.", x = 74.5, y = 19.4 }, -- Alliance_SearingGorge2.route:27
+        { turnin = 3367, title = "Suntara Stones", npc = "Singed Letter", x = 74.5, y = 19.3 }, -- Alliance_SearingGorge2.route:28
+        { complete = 3463, title = "Set Them Ablaze!", text = "Use Western Tower Ablaze. Use Southern Tower Ablaze. Use Eastern Tower Ablaze. Use Northern Tower Ablaze.", x = 35.7, y = 60.7, optional = { 3463 }, items = { 10515 }, area = { 35.7, 60.7, 33.3, 54.5, 44, 60.9 } }, -- Alliance_SearingGorge2.route:29
+        { complete = 4244, title = "Chasing A-Me 01", text = "Collect Mithril Casing (Clunk).", x = 34.7, y = 51.9, targets = { "Clunk" } }, -- Alliance_SearingGorge2.route:30
+        { turnin = 3463, title = "Set Them Ablaze!", npc = "Squire Maltrake", x = 39.2, y = 39, optional = { 3463 } }, -- Alliance_SearingGorge2.route:31
+        { accept = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, qlevel = 50, pre = { 3463 }, optional = { 3481 } }, -- Alliance_SearingGorge2.route:32
+        { turnin = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, optional = { 3481 } }, -- Alliance_SearingGorge2.route:33
+        { accept = 3368, title = "Suntara Stones", npc = "Singed Letter", x = 74.5, y = 19.3, qlevel = 48, pre = { 3367 } }, -- Alliance_SearingGorge2.route:34
+        { turnin = 3368, title = "Suntara Stones", npc = "Curator Thorius", map = 1455, x = 71.5, y = 15.7, patrol = { 71.5, 15.7, 71.5, 15.1, 71.5, 14.4, 71.4, 13.7, 71.4, 13.1, 71.4, 12.4, 71.4, 11.7, 70.8, 11.3, 70.2, 10.9, 69.6, 10.5, 69, 10.1, 68.5, 9, 68, 7.9, 68, 7.2, 68, 6.6, 67.5, 6.2, 67, 5.8, 66.5, 5.4, 66.1, 4.9, 65.6, 4.4, 65, 4.1, 64.3, 3.8, 63.5, 4, 63.7, 5.1, 64.3, 6.1, 64.8, 6.6, 65.2, 7.1, 65.7, 7.5, 66.3, 7.7, 66.9, 7.9, 69.2, 9.1, 69.8, 9.5, 70.1, 10.1, 72, 14.6, 72.3, 15.3, 72.5, 16, 72.7, 16.7, 73, 17.4, 73.2, 18, 73.4, 18.7, 73.6, 19.5, 73.7, 20.2, 73.9, 20.9, 74.1, 21.6, 74.2, 22.3, 74.5, 22.9, 74.7, 23.5, 74.9, 24.1, 75.2, 24.7, 75.4, 25.3, 76.2, 26.1, 77, 26.9, 77.1, 26.2, 77.3, 25.5, 77.4, 24.7, 77.4, 23.6, 77.1, 23, 76.8, 22.4, 76.2, 21.8, 76, 21.2, 75.8, 20.6, 75.6, 20, 75.4, 19.4, 75.2, 18.8, 74.8, 18.3, 74.4, 17.8, 73.8, 17.6 } }, -- Alliance_SearingGorge2.route:35
+        { accept = 3702, title = "The Smoldering Ruins of Thaurissan", npc = "Royal Historian Archesonus", map = 1455, x = 38.4, y = 55.3, qlevel = 54 }, -- Alliance_SearingGorge2.route:36
+        { complete = 3702, title = "The Smoldering Ruins of Thaurissan", text = "Kill Royal Historian Archesonus.", map = 1455, x = 38.4, y = 55.3, targets = { "Royal Historian Archesonus" } }, -- Alliance_SearingGorge2.route:37
+        { turnin = 3702, title = "The Smoldering Ruins of Thaurissan", npc = "Royal Historian Archesonus", map = 1455, x = 38.4, y = 55.3 }, -- Alliance_SearingGorge2.route:38
+        { hearth = "Talrendis Point" }, -- Alliance_SearingGorge2.route:41
+        { fly = "Talonbranch Glade", npc = "Jarrodenus", map = 1447, x = 11.9, y = 77.6 }, -- Alliance_SearingGorge2.route:42
     },
 })

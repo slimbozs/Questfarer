@@ -11,27 +11,25 @@ levels 16 20
 map 1439
 next Alliance 20-22 Redridge Mountains
 
-sethearth Auberdine @37.0,44.1 {npc=Innkeeper Shaussiy} || Talk to the innkeeper and choose "Make this inn your home".
 
 accept   1138
+sethearth Auberdine @37.0,44.1 {npc=Innkeeper Shaussiy} || Talk to the innkeeper and choose "Make this inn your home".
+accept   4740
 accept   729
 accept   4763
 accept   1003
 complete 1138 @52.1,21.0
 accept   966
+accept   98028 @59.6,22.5
 complete 966 @56.3,26.7
 turnin   966
-accept   98028 @59.6,22.5
 complete 4763 @52.5,33.4
-turnin   4763
 accept   1275
 accept   2139
-accept   4740
-complete 2139 @51.5,38.3
+accept   986
 accept   944
 turnin   98028
 complete 1003 @39.2,81.0
-turnin   1003
 complete 944 @38.5,86.5
 turnin   944
 accept   949
@@ -39,28 +37,30 @@ turnin   949
 accept   950
 accept   98042
 complete 98042 @38.8,86.6
+complete 1275 @32.3,92.9
 turnin   729
 complete 4740 @36.4,76.5
 turnin   950
 accept   951
-complete 1275 @32.3,92.9
-turnin   4740
-turnin   1275
-turnin   2139
-accept   986
 accept   87760
 turnin   1138
+turnin   4740
+turnin   1275
+turnin   4763
 turnin   98042
+complete 2139 @51.5,38.3
+complete 951 @59.9,21.2
+complete 986 @60.6,12.3
 accept   2098
 complete 2098 @56.1,14.0
 turnin   2098
-complete 986 @60.6,12.3
-complete 951 @59.9,21.2
 complete 87760 @49.5,13.1
 turnin   986
 accept   993
+turnin   2139
 turnin   87760
 turnin   951
+turnin   1003
 turnin   993
 
 # Catch up with the shared route's quest levels

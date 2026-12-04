@@ -1,5 +1,20 @@
 # Changelog
 
+## Unreleased
+
+- Smoother Alliance 1-20 for every race: more quests are picked up the first time you pass their giver, more of the
+  starting zones' quests are done along the way, and the quests near each other are done on one trip out from a
+  town instead of running back and forth to hand them in one at a time. About 10 to 40 minutes less running up to
+  level 20, and the route to 60 is about 1.5 to 3 hours shorter, depending on race.
+- About 30 more Alliance quests where they fit on the way, mostly from level 40 to 60: The True Masters, the
+  Darrowshire quests in the Plaguelands, the Winterfall quests in Winterspring and Felwood, the Thandol Span quests,
+  and a few in Redridge and Darkshore. Less grinding at the end, and about 8 to 9 hours less to 60.
+- 15 more Alliance quests: Syndicate Assassins and Costly Menace in Hillsbrad, Pridewings of Stonetalon from
+  Astranaar, the Prey and Predator chain in Mount Hyjal, and a few short ones in Riverglades, Ironforge, the Blasted
+  Lands and Terrordale. About 2 hours less to 60.
+- Skyborne (Alliance): the island's story quests around Valanaar, Al'Aketh and the Stormcaller camp are now done
+  on Zephras Isle before you take the zeppelin, instead of being left behind.
+
 ## 1.2.0
 
 - The Alliance route from level 10 to 60 is rebuilt around fewer, longer zone visits: 50 guides instead of 95, with

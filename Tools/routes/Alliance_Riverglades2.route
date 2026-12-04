@@ -14,6 +14,9 @@ accept   95330
 accept   94613
 turnin   95315 {via=crosszone}
 turnin   96081 {via=crosszone}
+accept   96082
+complete 96082
+turnin   96082
 accept   94614
 turnin   94613
 accept   94928

@@ -23,11 +23,19 @@ turnin   3454
 accept   3462
 turnin   3462
 accept   3463
+accept   3367
+complete 3367
+turnin   3367
 complete 3463 @35.7,60.7
 complete 4244 {via=crosszone}
 turnin   3463
 accept   3481
 turnin   3481
+accept   3368
+turnin   3368
+accept   3702
+complete 3702
+turnin   3702
 
 # On to Felwood (the best zone from here)
 hearth Talrendis Point

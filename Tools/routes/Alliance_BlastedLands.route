@@ -13,6 +13,11 @@ getfp Nethergarde Keep @65.5,24.3 {npc=Alexandra Constantine}
 
 turnin   2990
 accept   87295
+accept   2783
+turnin   2783
+accept   2801
+complete 2801
+turnin   2801
 accept   2601
 accept   2603
 accept   2581

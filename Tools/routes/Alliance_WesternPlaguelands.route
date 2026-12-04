@@ -12,6 +12,7 @@ next Alliance 56-57 Silithus
 getfp Chillwind Camp @42.9,85.1 {npc=Bibilfaz Featherwhistle}
 
 accept   5092
+accept   5903
 complete 5092 @49.8,77.8
 turnin   5092
 accept   5097
@@ -35,8 +36,15 @@ turnin   5533
 accept   5537
 complete 5537 @54.3,80.2
 turnin   5537
+accept   5142
+turnin   5142
+accept   6164
+complete 5903
+complete 6164
+turnin   6164
 accept   6004
 complete 6004 @51.0,42.2
+turnin   5903
 turnin   6004
 accept   6023
 complete 6023 @57.8,36.1

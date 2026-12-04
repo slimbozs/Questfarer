@@ -36,11 +36,28 @@ level 58 @50.5,68.9 | Kill Subjugated Assistant and Ashen Acolyte here until lev
 accept   93584
 accept   93197 {via=crosszone}
 accept   92533
+accept   92612
+turnin   92612
+accept   96209
+turnin   96209
+accept   95006
+turnin   95006
+accept   93773
 complete 92533, 93584 @77.5,45.0
 turnin   92533
 turnin   93584
+turnin   93773
+accept   96930
+turnin   96930
+accept   96931
 accept   92591
 complete 92591 @27.7,57.7
+turnin   96931
+accept   96978
+turnin   96978
+accept   93617
+complete 93617
+turnin   93617
 turnin   92591
 
 # On to Winterspring (the best zone from here)

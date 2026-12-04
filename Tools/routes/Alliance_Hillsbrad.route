@@ -33,12 +33,18 @@ complete 98071 @71.0,79.0 | Bring the Case of Fallrook Varietal to Dun Garok and
 turnin   562
 accept   563 || Major Samuelson is in Stormwind Keep: the guide has you hand it in the next time you pass through Stormwind.
 turnin   98071
+accept   564
 accept   510
 accept   511
 complete 555 @68.2,18.1
 turnin   511
+complete 564
 turnin   555
+turnin   564
 turnin   510
+accept   505
+complete 505
+turnin   505
 
 # On to Stranglethorn Vale (the best zone from here)
 fly Menethil Harbor @49.3,52.3 {npc=Darla Harris}

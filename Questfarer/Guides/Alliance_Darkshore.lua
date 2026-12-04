@@ -15,136 +15,145 @@ QF:RegisterGuide({
     next = "Alliance 20-22 Redridge Mountains",
     steps = {
         { getfp = "Auberdine", npc = "Caylais Moonfeather", x = 36.3, y = 45.6 }, -- Alliance_Darkshore.route:13
-        { sethearth = "Auberdine", npc = "Innkeeper Shaussiy", x = 37, y = 44.1, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Darkshore.route:14
-        { accept = 963, title = "For Love Eternal", npc = "Cerellean Whiteclaw", x = 35.7, y = 43.7, qlevel = 16 }, -- Alliance_Darkshore.route:16
-        { accept = 1138, title = "Fruit of the Sea", npc = "Gubber Blump", x = 36.1, y = 44.9, qlevel = 17 }, -- Alliance_Darkshore.route:17
-        { accept = 3524, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, qlevel = 13 }, -- Alliance_Darkshore.route:18
-        { accept = 983, title = "Buzzbox 827", npc = "Wizbang Cranktoggle", x = 37, y = 44.1, qlevel = 10 }, -- Alliance_Darkshore.route:19
-        { accept = 98025, title = "WANTED: Jai'vhanel", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, qlevel = 13 }, -- Alliance_Darkshore.route:20
-        { accept = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6, qlevel = 17 }, -- Alliance_Darkshore.route:21
-        { accept = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14 }, -- Alliance_Darkshore.route:22
-        { accept = 729, title = "The Absent Minded Prospector", npc = "Archaeologist Hollee", x = 37.4, y = 41.8, qlevel = 20 }, -- Alliance_Darkshore.route:23
-        { accept = 982, title = "Deep Ocean, Vast Sea", npc = "Gorbold Steelhand", x = 38.1, y = 41.2, qlevel = 17 }, -- Alliance_Darkshore.route:24
-        { accept = 954, title = "Bashal'Aran", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 12 }, -- Alliance_Darkshore.route:25
-        { accept = 958, title = "Tools of the Highborne", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 12 }, -- Alliance_Darkshore.route:26
-        { accept = 2118, title = "Plagued Lands", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 14 }, -- Alliance_Darkshore.route:27
-        { accept = 984, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 14 }, -- Alliance_Darkshore.route:28
-        { complete = { 954, 983 }, titles = { "Bashal'Aran", "Buzzbox 827" }, text = "Find the source of the strange blue aura in the ruins of Bashal'Aran.. Collect Crawler Leg (Pygmy Tide Crawler, Tide Crawler).", x = 38.4, y = 34.7, spots = { { 44.3, 36.4 }, { 36.7, 38.8 } }, area = { 37.8, 33.9, 37.7, 35.8, 37, 34.3, 37, 35.5, 38.1, 32.4, 36.5, 37.5, 40.6, 31.8, 37.4, 40.3, 44.3, 36.4, 42.1, 29.4 } }, -- Alliance_Darkshore.route:29
-        { turnin = 954, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- Alliance_Darkshore.route:30
-        { accept = 955, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 12, pre = { 954 } }, -- Alliance_Darkshore.route:31
-        { complete = { 955, 2118 }, titles = { "Bashal'Aran", "Plagued Lands" }, text = "Collect Grell Earring (Vile Sprite, Wild Grell). Kill Rabid Thistle Bear.", x = 46.6, y = 36.5, spots = { { 46, 38 }, { 49.1, 33.3 } }, items = { 7586 }, targets = { "Wild Grell", "Vile Sprite", "Rabid Thistle Bear" }, area = { 46.7, 36.9, 47.5, 36.1, 47.1, 37.6, 44.8, 36.2, 46.8, 34.4, 44.8, 37.7, 47.9, 34.6, 45.8, 40.2, 44.7, 33, 47.1, 32.4 } }, -- Alliance_Darkshore.route:32
-        { turnin = 955, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- Alliance_Darkshore.route:33
-        { accept = 956, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 13, pre = { 955 } }, -- Alliance_Darkshore.route:34
-        { complete = 984, title = "How Big a Threat?", text = "Find a corrupt furbolg camp.", x = 50.9, y = 34.7 }, -- Alliance_Darkshore.route:35
-        { complete = { 947, 956 }, titles = { "Cave Mushrooms", "Bashal'Aran" }, text = "Collect Scaber Stalk. Collect Death Cap. Collect Ancient Moonstone Seal (Deth'ryll Satyr).", x = 52.5, y = 36.4, spots = { { 55.7, 35.1 }, { 46.7, 37.8 } }, targets = { "Deth'ryll Satyr" }, area = { 55, 36.8, 55, 35.6, 55.1, 34.7, 48, 37.1, 47.5, 36.7, 47.3, 37.7 } }, -- Alliance_Darkshore.route:36
-        { turnin = 956, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- Alliance_Darkshore.route:37
-        { accept = 957, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 13, pre = { 956 } }, -- Alliance_Darkshore.route:38
-        { turnin = 984, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5 }, -- Alliance_Darkshore.route:39
-        { turnin = 2118, title = "Plagued Lands", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- Alliance_Darkshore.route:40
-        { accept = 2138, title = "Cleansing of the Infected", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 16, pre = { 2118 } }, -- Alliance_Darkshore.route:41
-        { accept = 985, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 14, pre = { 984 } }, -- Alliance_Darkshore.route:42
-        { accept = 4761, title = "Thundris Windweaver", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 15, pre = { 984 } }, -- Alliance_Darkshore.route:43
-        { turnin = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6 }, -- Alliance_Darkshore.route:44
-        { accept = 948, title = "Onu", npc = "Barithras Moonshade", x = 37.3, y = 43.6, qlevel = 17, pre = { 947 } }, -- Alliance_Darkshore.route:45
-        { turnin = 983, title = "Buzzbox 827", npc = "Buzzbox 827", x = 36.6, y = 46.3 }, -- Alliance_Darkshore.route:46
-        { accept = 1001, title = "Buzzbox 411", npc = "Buzzbox 827", x = 36.6, y = 46.3, qlevel = 12, pre = { 983 } }, -- Alliance_Darkshore.route:47
-        { turnin = 4761, title = "Thundris Windweaver", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Alliance_Darkshore.route:48
-        { accept = 4762, title = "The Cliffspring River", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 15, pre = { 4761 } }, -- Alliance_Darkshore.route:49
-        { complete = { 982, 1001 }, titles = { "Deep Ocean, Vast Sea", "Buzzbox 411" }, text = "Collect Silver Dawning's Lockbox. Collect Mist Veil's Lockbox. Collect Thresher Eye (Darkshore Thresher, Elder Darkshore Thresher).", x = 35.6, y = 30.3, spots = { { 38.9, 28.1 }, { 33.9, 36.9 } }, targets = { "Darkshore Thresher", "Elder Darkshore Thresher" }, area = { 36, 30.9, 35.4, 29.5, 34.9, 31.1, 34.4, 29.6, 38.2, 28.8, 33.5, 32.6, 39.6, 27.5, 34.5, 35.4, 35.9, 24.2, 36, 36.5 } }, -- Alliance_Darkshore.route:50
-        { turnin = 1001, title = "Buzzbox 411", npc = "Buzzbox 411", x = 42, y = 28.6 }, -- Alliance_Darkshore.route:51
-        { accept = 1002, title = "Buzzbox 323", npc = "Buzzbox 411", x = 42, y = 28.6, qlevel = 14, pre = { 1001 } }, -- Alliance_Darkshore.route:52
-        { complete = { 4762, 2138 }, titles = { "The Cliffspring River", "Cleansing of the Infected" }, text = "Collect Cliffspring River Sample (Cliffspring River Waterfall). Kill Rabid Thistle Bear.", x = 48, y = 29.8, tip = "On the way you pass objectives of \"Buzzbox 323\" (Moonstalker Fang) - do them as you go.", spots = { { 50.8, 25.6 }, { 49.1, 33.3 } }, items = { 12350 }, targets = { "Rabid Thistle Bear" }, area = { 48.4, 31, 49.2, 29.3, 47.5, 28.5, 47.1, 31.2, 50.1, 31, 48.6, 27.1, 50.4, 27.8, 47.6, 33, 44.7, 29.4, 46.7, 33.5 } }, -- Alliance_Darkshore.route:53
-        { complete = { 1138, 1002 }, titles = { "Fruit of the Sea", "Buzzbox 323" }, text = "Collect Fine Crab Chunks (Encrusted Tide Crawler, Reef Crawler). Collect Moonstalker Fang (Moonstalker, Moonstalker Runt).", x = 50.5, y = 22.5, spots = { { 51.6, 21.1 }, { 44.5, 25.1 } }, targets = { "Moonstalker Runt", "Moonstalker", "Moonstalker Sire" }, area = { 50.6, 22.4, 50.7, 22.5, 48.7, 24.3, 48.2, 20.9, 51.7, 25.6, 48.9, 25.5, 52.8, 19.5, 54.7, 21.9, 46.5, 21, 52.2, 18.6 } }, -- Alliance_Darkshore.route:54
-        { turnin = 1002, title = "Buzzbox 323", npc = "Buzzbox 323", x = 51.3, y = 24.6 }, -- Alliance_Darkshore.route:55
-        { accept = 1003, title = "Buzzbox 525", npc = "Buzzbox 323", x = 51.3, y = 24.6, qlevel = 16, pre = { 1002 } }, -- Alliance_Darkshore.route:56
-        { accept = 98028, title = "Baron Marinous", text = "Loot the Clouded Water Globe (Baron Marinous) and use it to start the quest", x = 59.6, y = 22.5, qlevel = 21, items = { 279275 } }, -- Alliance_Darkshore.route:57
-        { turnin = 982, title = "Deep Ocean, Vast Sea", npc = "Gorbold Steelhand", x = 38.1, y = 41.2 }, -- Alliance_Darkshore.route:58
-        { turnin = 4762, title = "The Cliffspring River", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Alliance_Darkshore.route:59
-        { accept = 4763, title = "The Blackwood Corrupted", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 18, pre = { 4762 } }, -- Alliance_Darkshore.route:60
-        { turnin = 2138, title = "Cleansing of the Infected", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- Alliance_Darkshore.route:61
-        { turnin = 1138, title = "Fruit of the Sea", npc = "Gubber Blump", x = 36.1, y = 44.9 }, -- Alliance_Darkshore.route:62
-        { complete = { 3524, 985 }, titles = { "Washed Ashore", "How Big a Threat?" }, text = "Collect Sea Creature Bones (Beached Sea Creature). Kill Blackwood Pathfinder. Kill Blackwood Windtalker.", x = 39.5, y = 54.3, spots = { { 36.4, 50.9 }, { 39.6, 54.4 } }, targets = { "Blackwood Pathfinder", "Blackwood Windtalker" }, area = { 39.7, 54.4, 40.2, 54.4, 39.9, 55.5, 40.1, 56, 39.3, 52.2, 36.4, 50.9 } }, -- Alliance_Darkshore.route:63
-        { accept = 953, title = "The Fall of Ameth'Aran", npc = "Sentinel Tysha Moonblade", x = 40.3, y = 59.7, qlevel = 12 }, -- Alliance_Darkshore.route:64
-        { complete = { 957, 953, 958, 963 }, titles = { "Bashal'Aran", "The Fall of Ameth'Aran", "Tools of the Highborne", "For Love Eternal" }, text = "Use Destroy the seal at the ancient flame. Use Read the Lay of Ameth'Aran. Use Read the Fall of Ameth'Aran. Collect Highborne Relic (Cursed Highborne, Writhing Highborne). Collect Anaya's Pendant (Anaya Dawnrunner).", x = 42.1, y = 61.3, items = { 5338 }, targets = { "Writhing Highborne", "Wailing Highborne", "Cursed Highborne" }, area = { 42.2, 61.2, 42.5, 61.8, 41.9, 62.5, 42.8, 62.8, 41.6, 59.6, 42.7, 59.6, 42.5, 57.4, 41.9, 57.3 } }, -- Alliance_Darkshore.route:65
-        { turnin = 953, title = "The Fall of Ameth'Aran", npc = "Sentinel Tysha Moonblade", x = 40.3, y = 59.7 }, -- Alliance_Darkshore.route:66
-        { complete = { 4811, 98025 }, titles = { "The Red Crystal", "WANTED: Jai'vhanel" }, text = "Use Mysterious Red Crystal. Locate the large, red crystal on Darkshore's eastern mountain range. Collect Feather of Jai'vhanel (Jai'vhanel).", x = 44.8, y = 57.6, spots = { { 47.3, 48.7 }, { 44.6, 58.4 } }, targets = { "Jai'vhanel" }, area = { 45.2, 57.3, 45, 58.1, 43.9, 57.5, 44, 58.2, 44.4, 60.1, 47.2, 48.7 } }, -- Alliance_Darkshore.route:67
-        { turnin = 985, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5 }, -- Alliance_Darkshore.route:68
-        { turnin = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Alliance_Darkshore.route:69
-        { turnin = 98025, title = "WANTED: Jai'vhanel", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Alliance_Darkshore.route:70
-        { accept = 4812, title = "As Water Cascades", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14, pre = { 4811 } }, -- Alliance_Darkshore.route:71
-        { complete = 4812, title = "As Water Cascades", text = "Collect Moonwell Water Tube (Auberdine Moonwell).", x = 37.8, y = 44, items = { 14338 } }, -- Alliance_Darkshore.route:72
-        { turnin = 3524, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:73
-        { accept = 4681, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, qlevel = 14, pre = { 3524 } }, -- Alliance_Darkshore.route:74
-        { turnin = 963, title = "For Love Eternal", npc = "Cerellean Whiteclaw", x = 35.7, y = 43.7 }, -- Alliance_Darkshore.route:75
-        { turnin = 958, title = "Tools of the Highborne", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Alliance_Darkshore.route:76
-        { accept = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 18, pre = { 2138 } }, -- Alliance_Darkshore.route:77
-        { accept = 4740, title = "WANTED: Murkdeep!", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, qlevel = 18 }, -- Alliance_Darkshore.route:78
-        { complete = 4681, title = "Washed Ashore", text = "Collect Sea Turtle Remains (Skeletal Sea Turtle).", x = 31.8, y = 46.3 }, -- Alliance_Darkshore.route:79
-        { turnin = 4681, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:80
-        { accept = 4723, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 41.9, y = 31.5, qlevel = 13, pre = { 4681 } }, -- Alliance_Darkshore.route:81
-        { turnin = 957, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- Alliance_Darkshore.route:82
-        { complete = { 2139, 4763 }, titles = { "Tharnariun's Hope", "The Blackwood Corrupted" }, text = "Kill Den Mother. Collect Talisman of Corruption (Xabraxxis' Demon Bag).", x = 52, y = 35.8, items = { 12346, 12341, 12342, 12343, 12347 }, targets = { "Den Mother" }, area = { 52.5, 33.4, 51.5, 38.3 } }, -- Alliance_Darkshore.route:83
+        { accept = 3524, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, qlevel = 13 }, -- Alliance_Darkshore.route:14
+        { accept = 1138, title = "Fruit of the Sea", npc = "Gubber Blump", x = 36.1, y = 44.9, qlevel = 17 }, -- Alliance_Darkshore.route:15
+        { sethearth = "Auberdine", npc = "Innkeeper Shaussiy", x = 37, y = 44.1, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Darkshore.route:16
+        { accept = 983, title = "Buzzbox 827", npc = "Wizbang Cranktoggle", x = 37, y = 44.1, qlevel = 10 }, -- Alliance_Darkshore.route:17
+        { accept = 98025, title = "WANTED: Jai'vhanel", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, qlevel = 13 }, -- Alliance_Darkshore.route:18
+        { accept = 4740, title = "WANTED: Murkdeep!", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, qlevel = 18 }, -- Alliance_Darkshore.route:19
+        { accept = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6, qlevel = 17 }, -- Alliance_Darkshore.route:20
+        { accept = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14 }, -- Alliance_Darkshore.route:21
+        { accept = 729, title = "The Absent Minded Prospector", npc = "Archaeologist Hollee", x = 37.4, y = 41.8, qlevel = 20 }, -- Alliance_Darkshore.route:22
+        { accept = 954, title = "Bashal'Aran", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 12 }, -- Alliance_Darkshore.route:23
+        { accept = 958, title = "Tools of the Highborne", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 12 }, -- Alliance_Darkshore.route:24
+        { accept = 982, title = "Deep Ocean, Vast Sea", npc = "Gorbold Steelhand", x = 38.1, y = 41.2, qlevel = 17 }, -- Alliance_Darkshore.route:25
+        { accept = 2118, title = "Plagued Lands", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 14 }, -- Alliance_Darkshore.route:26
+        { accept = 984, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 14 }, -- Alliance_Darkshore.route:27
+        { complete = { 954, 983 }, titles = { "Bashal'Aran", "Buzzbox 827" }, text = "Find the source of the strange blue aura in the ruins of Bashal'Aran.. Collect Crawler Leg (Pygmy Tide Crawler, Tide Crawler).", x = 38.4, y = 34.7, spots = { { 44.3, 36.4 }, { 36.7, 38.8 } }, area = { 37.8, 33.9, 37.7, 35.8, 37, 34.3, 37, 35.5, 38.1, 32.4, 36.5, 37.5, 40.6, 31.8, 37.4, 40.3, 44.3, 36.4, 42.1, 29.4 } }, -- Alliance_Darkshore.route:28
+        { turnin = 954, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- Alliance_Darkshore.route:29
+        { accept = 955, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 12, pre = { 954 } }, -- Alliance_Darkshore.route:30
+        { complete = { 955, 2118 }, titles = { "Bashal'Aran", "Plagued Lands" }, text = "Collect Grell Earring (Vile Sprite, Wild Grell). Kill Rabid Thistle Bear.", x = 46.6, y = 36.5, spots = { { 46, 38 }, { 49.1, 33.3 } }, items = { 7586 }, targets = { "Wild Grell", "Vile Sprite", "Rabid Thistle Bear" }, area = { 46.7, 36.9, 47.5, 36.1, 47.1, 37.6, 44.8, 36.2, 46.8, 34.4, 44.8, 37.7, 47.9, 34.6, 45.8, 40.2, 44.7, 33, 47.1, 32.4 } }, -- Alliance_Darkshore.route:31
+        { turnin = 955, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- Alliance_Darkshore.route:32
+        { accept = 956, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 13, pre = { 955 } }, -- Alliance_Darkshore.route:33
+        { complete = 984, title = "How Big a Threat?", text = "Find a corrupt furbolg camp.", x = 50.9, y = 34.7 }, -- Alliance_Darkshore.route:34
+        { complete = { 947, 956 }, titles = { "Cave Mushrooms", "Bashal'Aran" }, text = "Collect Scaber Stalk. Collect Death Cap. Collect Ancient Moonstone Seal (Deth'ryll Satyr).", x = 52.5, y = 36.4, spots = { { 55.7, 35.1 }, { 46.7, 37.8 } }, targets = { "Deth'ryll Satyr" }, area = { 55, 36.8, 55, 35.6, 55.1, 34.7, 48, 37.1, 47.5, 36.7, 47.3, 37.7 } }, -- Alliance_Darkshore.route:35
+        { turnin = 956, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- Alliance_Darkshore.route:36
+        { accept = 957, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3, qlevel = 13, pre = { 956 } }, -- Alliance_Darkshore.route:37
+        { turnin = 2118, title = "Plagued Lands", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- Alliance_Darkshore.route:38
+        { accept = 2138, title = "Cleansing of the Infected", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 16, pre = { 2118 } }, -- Alliance_Darkshore.route:39
+        { turnin = 984, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5 }, -- Alliance_Darkshore.route:40
+        { accept = 985, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 14, pre = { 984 } }, -- Alliance_Darkshore.route:41
+        { accept = 4761, title = "Thundris Windweaver", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 15, pre = { 984 } }, -- Alliance_Darkshore.route:42
+        { turnin = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6 }, -- Alliance_Darkshore.route:43
+        { accept = 948, title = "Onu", npc = "Barithras Moonshade", x = 37.3, y = 43.6, qlevel = 17, pre = { 947 } }, -- Alliance_Darkshore.route:44
+        { turnin = 983, title = "Buzzbox 827", npc = "Buzzbox 827", x = 36.6, y = 46.3 }, -- Alliance_Darkshore.route:45
+        { accept = 1001, title = "Buzzbox 411", npc = "Buzzbox 827", x = 36.6, y = 46.3, qlevel = 12, pre = { 983 } }, -- Alliance_Darkshore.route:46
+        { turnin = 4761, title = "Thundris Windweaver", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Alliance_Darkshore.route:47
+        { accept = 4762, title = "The Cliffspring River", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 15, pre = { 4761 } }, -- Alliance_Darkshore.route:48
+        { complete = { 982, 1001 }, titles = { "Deep Ocean, Vast Sea", "Buzzbox 411" }, text = "Collect Silver Dawning's Lockbox. Collect Mist Veil's Lockbox. Collect Thresher Eye (Darkshore Thresher, Elder Darkshore Thresher).", x = 35.6, y = 30.3, spots = { { 38.9, 28.1 }, { 33.9, 36.9 } }, targets = { "Darkshore Thresher", "Elder Darkshore Thresher" }, area = { 36, 30.9, 35.4, 29.5, 34.9, 31.1, 34.4, 29.6, 38.2, 28.8, 33.5, 32.6, 39.6, 27.5, 34.5, 35.4, 35.9, 24.2, 36, 36.5 } }, -- Alliance_Darkshore.route:49
+        { turnin = 1001, title = "Buzzbox 411", npc = "Buzzbox 411", x = 42, y = 28.6 }, -- Alliance_Darkshore.route:50
+        { accept = 1002, title = "Buzzbox 323", npc = "Buzzbox 411", x = 42, y = 28.6, qlevel = 14, pre = { 1001 } }, -- Alliance_Darkshore.route:51
+        { complete = { 1138, 1002 }, titles = { "Fruit of the Sea", "Buzzbox 323" }, text = "Collect Fine Crab Chunks (Encrusted Tide Crawler, Reef Crawler). Collect Moonstalker Fang (Moonstalker, Moonstalker Runt).", x = 50.5, y = 22.5, tip = "On the way you pass objectives of \"Cleansing of the Infected\" (Rabid Thistle Bear) - do them as you go.", spots = { { 51.6, 21.1 }, { 44.5, 25.1 } }, targets = { "Moonstalker Runt", "Moonstalker", "Moonstalker Sire" }, area = { 50.6, 22.4, 50.7, 22.5, 48.7, 24.3, 48.2, 20.9, 51.7, 25.6, 48.9, 25.5, 52.8, 19.5, 54.7, 21.9, 46.5, 21, 52.2, 18.6 } }, -- Alliance_Darkshore.route:52
+        { turnin = 1002, title = "Buzzbox 323", npc = "Buzzbox 323", x = 51.3, y = 24.6 }, -- Alliance_Darkshore.route:53
+        { accept = 1003, title = "Buzzbox 525", npc = "Buzzbox 323", x = 51.3, y = 24.6, qlevel = 16, pre = { 1002 } }, -- Alliance_Darkshore.route:54
+        { complete = { 4762, 2138 }, titles = { "The Cliffspring River", "Cleansing of the Infected" }, text = "Collect Cliffspring River Sample (Cliffspring River Waterfall). Kill Rabid Thistle Bear.", x = 48, y = 29.8, spots = { { 50.8, 25.6 }, { 49.1, 33.3 } }, items = { 12350 }, targets = { "Rabid Thistle Bear" }, area = { 48.4, 31, 49.2, 29.3, 47.5, 28.5, 47.1, 31.2, 50.1, 31, 48.6, 27.1, 50.4, 27.8, 47.6, 33, 44.7, 29.4, 46.7, 33.5 } }, -- Alliance_Darkshore.route:55
+        { turnin = 982, title = "Deep Ocean, Vast Sea", npc = "Gorbold Steelhand", x = 38.1, y = 41.2 }, -- Alliance_Darkshore.route:56
+        { turnin = 4762, title = "The Cliffspring River", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Alliance_Darkshore.route:57
+        { accept = 4763, title = "The Blackwood Corrupted", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 18, pre = { 4762 } }, -- Alliance_Darkshore.route:58
+        { accept = 963, title = "For Love Eternal", npc = "Cerellean Whiteclaw", x = 35.7, y = 43.7, qlevel = 16 }, -- Alliance_Darkshore.route:60
+        { turnin = 1138, title = "Fruit of the Sea", npc = "Gubber Blump", x = 36.1, y = 44.9 }, -- Alliance_Darkshore.route:61
+        { complete = { 3524, 985 }, titles = { "Washed Ashore", "How Big a Threat?" }, text = "Collect Sea Creature Bones (Beached Sea Creature). Kill Blackwood Pathfinder. Kill Blackwood Windtalker.", x = 39.5, y = 54.3, spots = { { 36.4, 50.9 }, { 39.6, 54.4 } }, targets = { "Blackwood Pathfinder", "Blackwood Windtalker" }, area = { 39.7, 54.4, 40.2, 54.4, 39.9, 55.5, 40.1, 56, 39.3, 52.2, 36.4, 50.9 } }, -- Alliance_Darkshore.route:62
+        { accept = 953, title = "The Fall of Ameth'Aran", npc = "Sentinel Tysha Moonblade", x = 40.3, y = 59.7, qlevel = 12 }, -- Alliance_Darkshore.route:63
+        { complete = { 957, 953, 958, 963 }, titles = { "Bashal'Aran", "The Fall of Ameth'Aran", "Tools of the Highborne", "For Love Eternal" }, text = "Use Destroy the seal at the ancient flame. Use Read the Lay of Ameth'Aran. Use Read the Fall of Ameth'Aran. Collect Highborne Relic (Cursed Highborne, Writhing Highborne). Collect Anaya's Pendant (Anaya Dawnrunner).", x = 42.1, y = 61.3, items = { 5338 }, targets = { "Writhing Highborne", "Wailing Highborne", "Cursed Highborne" }, area = { 42.2, 61.2, 42.5, 61.8, 41.9, 62.5, 42.8, 62.8, 41.6, 59.6, 42.7, 59.6, 42.5, 57.4, 41.9, 57.3 } }, -- Alliance_Darkshore.route:64
+        { turnin = 953, title = "The Fall of Ameth'Aran", npc = "Sentinel Tysha Moonblade", x = 40.3, y = 59.7 }, -- Alliance_Darkshore.route:65
+        { complete = { 4811, 98025 }, titles = { "The Red Crystal", "WANTED: Jai'vhanel" }, text = "Use Mysterious Red Crystal. Locate the large, red crystal on Darkshore's eastern mountain range. Collect Feather of Jai'vhanel (Jai'vhanel).", x = 44.8, y = 57.6, spots = { { 47.3, 48.7 }, { 44.6, 58.4 } }, targets = { "Jai'vhanel" }, area = { 45.2, 57.3, 45, 58.1, 43.9, 57.5, 44, 58.2, 44.4, 60.1, 47.2, 48.7 } }, -- Alliance_Darkshore.route:66
+        { turnin = 985, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5 }, -- Alliance_Darkshore.route:67
+        { accept = 986, title = "A Lost Master", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 20, pre = { 985 } }, -- Alliance_Darkshore.route:68
+        { turnin = 2138, title = "Cleansing of the Infected", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- Alliance_Darkshore.route:69
+        { accept = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 18, pre = { 2138 } }, -- Alliance_Darkshore.route:70
+        { turnin = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Alliance_Darkshore.route:71
+        { turnin = 98025, title = "WANTED: Jai'vhanel", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Alliance_Darkshore.route:72
+        { accept = 4812, title = "As Water Cascades", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14, pre = { 4811 } }, -- Alliance_Darkshore.route:73
+        { complete = 4812, title = "As Water Cascades", text = "Collect Moonwell Water Tube (Auberdine Moonwell).", x = 37.8, y = 44, items = { 14338 } }, -- Alliance_Darkshore.route:74
+        { turnin = 3524, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:75
+        { accept = 4681, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, qlevel = 14, pre = { 3524 } }, -- Alliance_Darkshore.route:76
+        { complete = 4681, title = "Washed Ashore", text = "Collect Sea Turtle Remains (Skeletal Sea Turtle).", x = 31.8, y = 46.3 }, -- Alliance_Darkshore.route:77
+        { turnin = 4681, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:78
+        { turnin = 963, title = "For Love Eternal", npc = "Cerellean Whiteclaw", x = 35.7, y = 43.7 }, -- Alliance_Darkshore.route:79
+        { turnin = 958, title = "Tools of the Highborne", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Alliance_Darkshore.route:80
+        { turnin = 957, title = "Bashal'Aran", npc = "Asterion", x = 44.2, y = 36.3 }, -- Alliance_Darkshore.route:81
+        { complete = { 2139, 4763 }, titles = { "Tharnariun's Hope", "The Blackwood Corrupted" }, text = "Kill Den Mother. Collect Talisman of Corruption (Xabraxxis' Demon Bag).", x = 52, y = 35.8, items = { 12346, 12341, 12342, 12343, 12347 }, targets = { "Den Mother" }, area = { 52.5, 33.4, 51.5, 38.3 } }, -- Alliance_Darkshore.route:82
+        { accept = 98028, title = "Baron Marinous", text = "Loot the Clouded Water Globe (Baron Marinous) and use it to start the quest", x = 59.6, y = 22.5, qlevel = 21, items = { 279275 } }, -- Alliance_Darkshore.route:83
         { accept = 4727, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 53.1, y = 18.1, qlevel = 15, pre = { 4681 } }, -- Alliance_Darkshore.route:84
         { accept = 4725, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 44.2, y = 20.6, qlevel = 15, pre = { 4681 } }, -- Alliance_Darkshore.route:85
-        { turnin = 4763, title = "The Blackwood Corrupted", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Alliance_Darkshore.route:86
-        { turnin = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- Alliance_Darkshore.route:87
-        { turnin = 4723, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:88
-        { turnin = 4725, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:89
-        { turnin = 4727, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:90
-        { accept = 4722, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 37.1, y = 62.2, qlevel = 13, pre = { 4681 } }, -- Alliance_Darkshore.route:91
-        { accept = 4728, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 36, y = 70.9, qlevel = 14, pre = { 4681 } }, -- Alliance_Darkshore.route:92
-        { accept = 4730, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 32.7, y = 80.8, qlevel = 16, pre = { 4681 } }, -- Alliance_Darkshore.route:93
-        { accept = 4731, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 31.7, y = 83.7, qlevel = 19, pre = { 4681 } }, -- Alliance_Darkshore.route:94
-        { accept = 4732, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 31.2, y = 85.6, qlevel = 19, pre = { 4681 } }, -- Alliance_Darkshore.route:95
-        { accept = 4733, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 31.3, y = 87.4, qlevel = 19, pre = { 4681 } }, -- Alliance_Darkshore.route:96
-        { turnin = 729, title = "The Absent Minded Prospector", npc = "Prospector Remtravel", x = 35.7, y = 83.7 }, -- Alliance_Darkshore.route:97
-        { complete = { 1003, 4740 }, titles = { "Buzzbox 525", "WANTED: Murkdeep!" }, text = "Collect Grizzled Scalp (Grizzled Thistle Bear, Den Mother). Kill Murkdeep.", x = 39.5, y = 79.4, spots = { { 39.2, 81 }, { 36.4, 76.5 } }, targets = { "Grizzled Thistle Bear", "Den Mother", "Murkdeep" }, area = { 40.1, 79.8, 39.8, 80.8, 37.8, 78.6, 40.4, 81.1, 39.1, 76.3, 40.3, 75.9, 36.4, 76.5, 43, 82.5, 45, 81.4, 38.2, 71.1 } }, -- Alliance_Darkshore.route:98
-        { turnin = 1003, title = "Buzzbox 525", npc = "Buzzbox 525", x = 41.4, y = 80.6 }, -- Alliance_Darkshore.route:99
-        { turnin = 948, title = "Onu", npc = "Onu", x = 43.5, y = 76.3 }, -- Alliance_Darkshore.route:100
-        { turnin = 98028, title = "Baron Marinous", npc = "Onu", x = 43.5, y = 76.3 }, -- Alliance_Darkshore.route:101
-        { accept = 944, title = "The Master's Glaive", npc = "Onu", x = 43.5, y = 76.3, qlevel = 17, pre = { 948 } }, -- Alliance_Darkshore.route:102
-        { complete = 944, title = "The Master's Glaive", text = "Enter the Master's Glaive.", x = 38.5, y = 86.5, tip = "Gather information, then use the Phial of Scrying to create a Scrying Bowl.", items = { 5251 } }, -- Alliance_Darkshore.route:103
-        { turnin = 944, title = "The Master's Glaive", npc = "Scrying Bowl", x = 38.6, y = 86.2 }, -- Alliance_Darkshore.route:104
-        { accept = 949, title = "The Twilight Camp", npc = "Scrying Bowl", x = 38.6, y = 86.2, qlevel = 17, pre = { 944 } }, -- Alliance_Darkshore.route:105
-        { turnin = 949, title = "The Twilight Camp", npc = "Twilight Tome", x = 38.5, y = 86 }, -- Alliance_Darkshore.route:106
-        { accept = 950, title = "Return to Onu", npc = "Twilight Tome", x = 38.5, y = 86, qlevel = 17, pre = { 949 } }, -- Alliance_Darkshore.route:107
-        { accept = 98042, title = "It's All Fun and Games Until...", npc = "Twilight Tome", x = 38.5, y = 86, qlevel = 17, pre = { 949 } }, -- Alliance_Darkshore.route:108
-        { complete = 98042, title = "It's All Fun and Games Until...", text = "Collect Peerless Eye (Twilight Disciple, Twilight Thug).", x = 38.8, y = 86.6, targets = { "Twilight Thug", "Twilight Disciple" }, area = { 39.1, 86.6, 38.9, 87.8 } }, -- Alliance_Darkshore.route:109
-        { turnin = 950, title = "Return to Onu", npc = "Onu", x = 43.5, y = 76.3 }, -- Alliance_Darkshore.route:110
-        { accept = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3, qlevel = 20, pre = { 950 } }, -- Alliance_Darkshore.route:111
-        { turnin = 4812, title = "As Water Cascades", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7 }, -- Alliance_Darkshore.route:112
-        { accept = 4813, title = "The Fragments Within", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7, qlevel = 14, pre = { 4812 } }, -- Alliance_Darkshore.route:113
-        { turnin = 4740, title = "WANTED: Murkdeep!", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Alliance_Darkshore.route:114
-        { turnin = 4813, title = "The Fragments Within", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Alliance_Darkshore.route:115
-        { turnin = 4722, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:116
-        { turnin = 4728, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:117
-        { turnin = 4730, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:118
-        { turnin = 4731, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:119
-        { turnin = 4732, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:120
-        { turnin = 4733, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:121
-        { accept = 87760, title = "Holy Diver", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, qlevel = 20, preall = { 4722, 4723, 4725, 4727, 4728, 4730, 4731, 4732, 4733 } }, -- Alliance_Darkshore.route:122
-        { accept = 986, title = "A Lost Master", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 20, pre = { 985 } }, -- Alliance_Darkshore.route:123
-        { turnin = 98042, title = "It's All Fun and Games Until...", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Alliance_Darkshore.route:124
-        { accept = 2098, title = "Gyromast's Retrieval", npc = "Gelkak Gyromast", x = 56.7, y = 13.5, qlevel = 20 }, -- Alliance_Darkshore.route:125
-        { complete = { 951, 2098 }, titles = { "Mathystra Relics", "Gyromast's Retrieval" }, text = "Collect Mathystra Relic. Collect Top of Gelkak's Key (Giant Foreststrider). Collect Middle of Gelkak's Key (Greymist Raider, Greymist Coastrunner). Collect Bottom of Gelkak's Key (Encrusted Tide Crawler, Raging Reef Crawler).", x = 57.1, y = 17.9, spots = { { 59.7, 19.5 }, { 56.1, 14 } }, targets = { "Greymist Coastrunner", "Greymist Seer", "Greymist Tidehunter" }, area = { 56.4, 17, 57.7, 19.4, 59, 17.1, 55.5, 19.2, 54.8, 18.3, 58.2, 20.1, 56, 14.9, 60.6, 18.9, 58.4, 14.2, 56.7, 22.5 } }, -- Alliance_Darkshore.route:126
-        { turnin = 2098, title = "Gyromast's Retrieval", npc = "Gelkak Gyromast", x = 56.7, y = 13.5 }, -- Alliance_Darkshore.route:127
-        { complete = 986, title = "A Lost Master", text = "Collect Fine Moonstalker Pelt (Moonstalker Matriarch, Moonstalker Sire).", x = 60.6, y = 12.3, targets = { "Moonstalker Sire", "Moonstalker Matriarch" }, area = { 61, 11.9, 59.9, 11.8, 60.9, 13.4, 62.9, 7.3 } }, -- Alliance_Darkshore.route:128
-        { complete = 87760, title = "Holy Diver", text = "Collect Rod of Deep Dominion (Stormscale Beastmistress).", x = 49.5, y = 13.1, targets = { "Stormscale Beastmistress" }, area = { 49.4, 12.9, 50.1, 13.5, 50, 12.1, 49.5, 12, 50.1, 15.1, 49, 15.2, 49.8, 9.9, 50.3, 9.9 } }, -- Alliance_Darkshore.route:129
-        { turnin = 986, title = "A Lost Master", npc = "Terenthis", x = 39.4, y = 43.5 }, -- Alliance_Darkshore.route:130
-        { accept = 993, title = "A Lost Master", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 20, pre = { 986 } }, -- Alliance_Darkshore.route:131
-        { turnin = 87760, title = "Holy Diver", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:132
-        { turnin = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3 }, -- Alliance_Darkshore.route:133
-        { turnin = 993, title = "A Lost Master", npc = "Volcor", x = 45, y = 85.3 }, -- Alliance_Darkshore.route:134
-        { level = 20, text = "Kill Blackwood Ursa and Blackwood Shaman here until level 20 (the next quests need it).", x = 44.5, y = 84.8, tip = "Rather not grind? A dungeon run with a group, like the Deadmines, gets you there too." }, -- Alliance_Darkshore.route:135
-        { accept = 98013, title = "Swelling Forces", npc = "Arbal", x = 43.6, y = 76.4, qlevel = 20, pre = { 950 } }, -- Alliance_Darkshore.route:136
-        { accept = 731, title = "The Absent Minded Prospector", npc = "Prospector Remtravel", x = 35.7, y = 83.7, qlevel = 20, pre = { 729 } }, -- Alliance_Darkshore.route:137
-        { complete = 731, title = "The Absent Minded Prospector", text = "Escort Prospector Remtravel.", x = 35.7, y = 84 }, -- Alliance_Darkshore.route:138
-        { turnin = 731, title = "The Absent Minded Prospector", npc = "Archaeologist Hollee", x = 37.4, y = 41.8 }, -- Alliance_Darkshore.route:139
-        { complete = 98013, title = "Swelling Forces", text = "Kill Stormscale Myrmidon. Kill Stormscale Sorceress. Kill Stormscale Warrior.", x = 59.4, y = 21.6, targets = { "Stormscale Myrmidon", "Stormscale Sorceress", "Stormscale Warrior" }, area = { 59.4, 21.7, 59.9, 22.5, 60.3, 22.3, 60.1, 22.9, 59.9, 19.9, 57.3, 21.8, 60.5, 19.6, 57.4, 22.8, 57.5, 19.4, 58.6, 25 } }, -- Alliance_Darkshore.route:140
-        { turnin = 98013, title = "Swelling Forces", npc = "Arbal", x = 43.6, y = 76.4 }, -- Alliance_Darkshore.route:141
-        { hearth = "Auberdine" }, -- Alliance_Darkshore.route:144
-        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Alliance_Darkshore.route:145
-        { train = "Stormwind" }, -- Alliance_Darkshore.route:146
-        { note = "Run to Redridge Mountains, through Elwynn Forest." }, -- Alliance_Darkshore.route:147
+        { accept = 4723, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 41.9, y = 31.5, qlevel = 13, pre = { 4681 } }, -- Alliance_Darkshore.route:86
+        { turnin = 4763, title = "The Blackwood Corrupted", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Alliance_Darkshore.route:87
+        { turnin = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- Alliance_Darkshore.route:88
+        { turnin = 4723, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:89
+        { turnin = 4725, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:90
+        { turnin = 4727, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:91
+        { accept = 4722, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 37.1, y = 62.2, qlevel = 13, pre = { 4681 } }, -- Alliance_Darkshore.route:92
+        { accept = 4728, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 36, y = 70.9, qlevel = 14, pre = { 4681 } }, -- Alliance_Darkshore.route:93
+        { accept = 4730, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 32.7, y = 80.8, qlevel = 16, pre = { 4681 } }, -- Alliance_Darkshore.route:94
+        { accept = 4731, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 31.7, y = 83.7, qlevel = 19, pre = { 4681 } }, -- Alliance_Darkshore.route:95
+        { accept = 4732, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 31.2, y = 85.6, qlevel = 19, pre = { 4681 } }, -- Alliance_Darkshore.route:96
+        { accept = 4733, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 31.3, y = 87.4, qlevel = 19, pre = { 4681 } }, -- Alliance_Darkshore.route:97
+        { turnin = 729, title = "The Absent Minded Prospector", npc = "Prospector Remtravel", x = 35.7, y = 83.7 }, -- Alliance_Darkshore.route:98
+        { accept = 731, title = "The Absent Minded Prospector", npc = "Prospector Remtravel", x = 35.7, y = 83.7, qlevel = 20, pre = { 729 } }, -- Alliance_Darkshore.route:99
+        { complete = { 1003, 4740 }, titles = { "Buzzbox 525", "WANTED: Murkdeep!" }, text = "Collect Grizzled Scalp (Grizzled Thistle Bear, Den Mother). Kill Murkdeep.", x = 39.5, y = 79.4, spots = { { 39.2, 81 }, { 36.4, 76.5 } }, targets = { "Grizzled Thistle Bear", "Den Mother", "Murkdeep" }, area = { 40.1, 79.8, 39.8, 80.8, 37.8, 78.6, 40.4, 81.1, 39.1, 76.3, 40.3, 75.9, 36.4, 76.5, 43, 82.5, 45, 81.4, 38.2, 71.1 } }, -- Alliance_Darkshore.route:100
+        { turnin = 948, title = "Onu", npc = "Onu", x = 43.5, y = 76.3 }, -- Alliance_Darkshore.route:101
+        { turnin = 98028, title = "Baron Marinous", npc = "Onu", x = 43.5, y = 76.3 }, -- Alliance_Darkshore.route:102
+        { accept = 944, title = "The Master's Glaive", npc = "Onu", x = 43.5, y = 76.3, qlevel = 17, pre = { 948 } }, -- Alliance_Darkshore.route:103
+        { turnin = 1003, title = "Buzzbox 525", npc = "Buzzbox 525", x = 41.4, y = 80.6 }, -- Alliance_Darkshore.route:104
+        { complete = 944, title = "The Master's Glaive", text = "Enter the Master's Glaive.", x = 38.5, y = 86.5, tip = "Gather information, then use the Phial of Scrying to create a Scrying Bowl.", items = { 5251 } }, -- Alliance_Darkshore.route:105
+        { turnin = 944, title = "The Master's Glaive", npc = "Scrying Bowl", x = 38.6, y = 86.2 }, -- Alliance_Darkshore.route:106
+        { accept = 949, title = "The Twilight Camp", npc = "Scrying Bowl", x = 38.6, y = 86.2, qlevel = 17, pre = { 944 } }, -- Alliance_Darkshore.route:107
+        { turnin = 949, title = "The Twilight Camp", npc = "Twilight Tome", x = 38.5, y = 86 }, -- Alliance_Darkshore.route:108
+        { accept = 950, title = "Return to Onu", npc = "Twilight Tome", x = 38.5, y = 86, qlevel = 17, pre = { 949 } }, -- Alliance_Darkshore.route:109
+        { accept = 98042, title = "It's All Fun and Games Until...", npc = "Twilight Tome", x = 38.5, y = 86, qlevel = 17, pre = { 949 } }, -- Alliance_Darkshore.route:110
+        { complete = 98042, title = "It's All Fun and Games Until...", text = "Collect Peerless Eye (Twilight Disciple, Twilight Thug).", x = 38.8, y = 86.6, targets = { "Twilight Thug", "Twilight Disciple" }, area = { 39.1, 86.6, 38.9, 87.8 } }, -- Alliance_Darkshore.route:111
+        { accept = 945, title = "Therylune's Escape", npc = "Therylune", x = 38.6, y = 87.3, qlevel = 18 }, -- Alliance_Darkshore.route:112
+        { complete = 945, title = "Therylune's Escape", text = "Escort Therylune away from the Master's Glaive.", x = 40.5, y = 87.1 }, -- Alliance_Darkshore.route:113
+        { turnin = 945, title = "Therylune's Escape", npc = "Therysil", map = 1440, x = 22.6, y = 51.9 }, -- Alliance_Darkshore.route:114
+        { turnin = 950, title = "Return to Onu", npc = "Onu", x = 43.5, y = 76.3 }, -- Alliance_Darkshore.route:115
+        { accept = 98013, title = "Swelling Forces", npc = "Arbal", x = 43.6, y = 76.4, qlevel = 20, pre = { 950 } }, -- Alliance_Darkshore.route:116
+        { accept = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3, qlevel = 20, pre = { 950 } }, -- Alliance_Darkshore.route:117
+        { turnin = 4812, title = "As Water Cascades", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7 }, -- Alliance_Darkshore.route:118
+        { accept = 4813, title = "The Fragments Within", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7, qlevel = 14, pre = { 4812 } }, -- Alliance_Darkshore.route:119
+        { turnin = 4740, title = "WANTED: Murkdeep!", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Alliance_Darkshore.route:120
+        { turnin = 4813, title = "The Fragments Within", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Alliance_Darkshore.route:121
+        { turnin = 4722, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:122
+        { turnin = 4728, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:123
+        { turnin = 4730, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:124
+        { turnin = 4731, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:125
+        { turnin = 4732, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:126
+        { turnin = 4733, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:127
+        { accept = 87760, title = "Holy Diver", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, qlevel = 20, preall = { 4722, 4723, 4725, 4727, 4728, 4730, 4731, 4732, 4733 } }, -- Alliance_Darkshore.route:128
+        { turnin = 98042, title = "It's All Fun and Games Until...", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Alliance_Darkshore.route:129
+        { accept = 2098, title = "Gyromast's Retrieval", npc = "Gelkak Gyromast", x = 56.7, y = 13.5, qlevel = 20 }, -- Alliance_Darkshore.route:130
+        { complete = { 951, 2098 }, titles = { "Mathystra Relics", "Gyromast's Retrieval" }, text = "Collect Mathystra Relic. Collect Top of Gelkak's Key (Giant Foreststrider). Collect Middle of Gelkak's Key (Greymist Raider, Greymist Coastrunner). Collect Bottom of Gelkak's Key (Encrusted Tide Crawler, Raging Reef Crawler).", x = 57.1, y = 17.9, spots = { { 59.7, 19.5 }, { 56.1, 14 } }, targets = { "Greymist Coastrunner", "Greymist Seer", "Greymist Tidehunter" }, area = { 56.4, 17, 57.7, 19.4, 59, 17.1, 55.5, 19.2, 54.8, 18.3, 58.2, 20.1, 56, 14.9, 60.6, 18.9, 58.4, 14.2, 56.7, 22.5 } }, -- Alliance_Darkshore.route:131
+        { complete = 986, title = "A Lost Master", text = "Collect Fine Moonstalker Pelt (Moonstalker Matriarch, Moonstalker Sire).", x = 60.6, y = 12.3, tip = "On the way you pass objectives of \"Swelling Forces\" (Stormscale Myrmidon, Stormscale Sorceress) - do them as you go.", targets = { "Moonstalker Sire", "Moonstalker Matriarch" }, area = { 61, 11.9, 59.9, 11.8, 60.9, 13.4, 62.9, 7.3 } }, -- Alliance_Darkshore.route:132
+        { turnin = 2098, title = "Gyromast's Retrieval", npc = "Gelkak Gyromast", x = 56.7, y = 13.5 }, -- Alliance_Darkshore.route:133
+        { accept = 2078, title = "Gyromast's Revenge", npc = "Gelkak Gyromast", x = 56.7, y = 13.5, qlevel = 20, pre = { 2098 } }, -- Alliance_Darkshore.route:134
+        { complete = 2078, title = "Gyromast's Revenge", text = "Kill The Threshwackonator 4100.", x = 55.8, y = 18.3, items = { 7442 }, targets = { "The Threshwackonator 4100" } }, -- Alliance_Darkshore.route:135
+        { turnin = 2078, title = "Gyromast's Revenge", npc = "Gelkak Gyromast", x = 56.7, y = 13.5 }, -- Alliance_Darkshore.route:136
+        { complete = 87760, title = "Holy Diver", text = "Collect Rod of Deep Dominion (Stormscale Beastmistress).", x = 49.5, y = 13.1, targets = { "Stormscale Beastmistress" }, area = { 49.4, 12.9, 50.1, 13.5, 50, 12.1, 49.5, 12, 50.1, 15.1, 49, 15.2, 49.8, 9.9, 50.3, 9.9 } }, -- Alliance_Darkshore.route:137
+        { turnin = 986, title = "A Lost Master", npc = "Terenthis", x = 39.4, y = 43.5 }, -- Alliance_Darkshore.route:138
+        { accept = 993, title = "A Lost Master", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 20, pre = { 986 } }, -- Alliance_Darkshore.route:139
+        { turnin = 87760, title = "Holy Diver", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:140
+        { turnin = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3 }, -- Alliance_Darkshore.route:141
+        { turnin = 993, title = "A Lost Master", npc = "Volcor", x = 45, y = 85.3 }, -- Alliance_Darkshore.route:142
+        { accept = 995, title = "Escape Through Stealth", npc = "Volcor", x = 45, y = 85.3, qlevel = 20, pre = { 993 } }, -- Alliance_Darkshore.route:143
+        { complete = 995, title = "Escape Through Stealth", text = "Help Volcor escape the cave.", x = 44.6, y = 85 }, -- Alliance_Darkshore.route:144
+        { level = 20, text = "Kill Blackwood Ursa and Blackwood Shaman here until level 20 (the next quests need it).", x = 44.5, y = 84.8, tip = "Rather not grind? A dungeon run with a group, like the Deadmines, gets you there too." }, -- Alliance_Darkshore.route:145
+        { complete = 731, title = "The Absent Minded Prospector", text = "Escort Prospector Remtravel.", x = 35.7, y = 84 }, -- Alliance_Darkshore.route:146
+        { turnin = 731, title = "The Absent Minded Prospector", npc = "Archaeologist Hollee", x = 37.4, y = 41.8 }, -- Alliance_Darkshore.route:147
+        { turnin = 995, title = "Escape Through Stealth", npc = "Terenthis", x = 39.4, y = 43.5 }, -- Alliance_Darkshore.route:148
+        { complete = 98013, title = "Swelling Forces", text = "Kill Stormscale Myrmidon. Kill Stormscale Sorceress. Kill Stormscale Warrior.", x = 59.4, y = 21.6, targets = { "Stormscale Myrmidon", "Stormscale Sorceress", "Stormscale Warrior" }, area = { 59.4, 21.7, 59.9, 22.5, 60.3, 22.3, 60.1, 22.9, 59.9, 19.9, 57.3, 21.8, 60.5, 19.6, 57.4, 22.8, 57.5, 19.4, 58.6, 25 } }, -- Alliance_Darkshore.route:149
+        { turnin = 98013, title = "Swelling Forces", npc = "Arbal", x = 43.6, y = 76.4 }, -- Alliance_Darkshore.route:150
+        { hearth = "Auberdine" }, -- Alliance_Darkshore.route:153
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Alliance_Darkshore.route:154
+        { train = "Stormwind" }, -- Alliance_Darkshore.route:155
+        { note = "Run to Redridge Mountains, through Elwynn Forest." }, -- Alliance_Darkshore.route:156
     },
 })

@@ -10,13 +10,16 @@ levels 5 12
 map 1438
 next Night Elf 11-14 Darkshore
 
-accept   488
 accept   96606
+accept   488
 complete 96606 @57.7,56.7
 turnin   96606
 accept   96634
-accept   997
+accept   2459
+accept   932
+accept   87288
 accept   475
+accept   997
 accept   99046
 turnin 2159 || Innkeeper Keldamyr is in the Dolanaar inn.
 turnin 5622
@@ -26,23 +29,22 @@ complete 96634 @57.1,61.3
 turnin   96634
 accept   919
 turnin   997
-complete 919 @61.4,68.8
-turnin   919
 accept   918
 complete 918 @57.6,65.7
 turnin   918
 accept   922
+complete 919 @61.4,68.8
 complete 488 @62.5,61.3
 turnin   488
 accept   489
-accept   87288
-accept   932
 accept   487
 complete 489, 87288 @51.0,58.3
 turnin   87288
 turnin   489
 turnin   475
 accept   476
+complete 2459
+accept   928
 complete 932 @51.8,50.4
 complete 487 @46.5,53.3
 accept   99053
@@ -56,24 +58,32 @@ complete 490 @44.5,59.2
 turnin   490
 accept   99047
 turnin   99046
-accept   931
+accept   937
 accept   927 @43.3,28.3 {rare=1}
 turnin   487
 turnin   99047
 accept   99050
 turnin   932
+turnin   2459
 turnin   476
+accept   483
 turnin   99053
+turnin   928
+accept   929
+complete 929
+turnin   929
+accept   933
 complete 99050 @55.4,68.6
-turnin   927
-turnin   931
-accept   2399
-turnin   2399
-turnin   99050
-accept   99073
 complete 2561 @45.5,58.6 || Ban'ethil Barrow Den gets crowded: pull one at a time and clear the way back out.
 turnin   2561
-accept   930
+complete 483
+complete 933
+turnin   933
+accept   7383
+turnin   483
+accept   486
+turnin   99050
+accept   99073
 accept   9262
 complete 9262 @37.4,55.7
 turnin   9262
@@ -81,19 +91,34 @@ turnin 922 || Darnassus is west along the road.
 train Darnassus
 accept   923
 complete 923 @42.8,40.5
-accept   937
-complete 937 @35.2,36.6
 turnin   99073
+complete 937 @35.2,36.6
 turnin   937
+accept   98392
+accept   931
+complete 98392
+turnin   98392
+complete 7383
 turnin   923
 accept   2498
-turnin   930
-turnin   2498
+train Dolanaar
+complete 486
+accept   930
 
 # On to the boat
 level 11 @50.9,62.0 | Kill Gnarlpine Warrior and Gnarlpine Defender here until level 11 (the first Darkshore quests need it).
-train Dolanaar
+turnin   486
+turnin   7383
+turnin   919
+turnin   927
+turnin   930
+turnin   2498
+turnin   931
+accept   2399
+turnin   2399
+accept   6341
 getfp Rut'theran Village @58.4,94.0 {npc=Vesprystus} || Take the portal in Darnassus (or the path down) to Rut'theran Village.
+turnin   6341
 
 # On to Darkshore (the best zone from here)
 note Take the boat from Rut'theran Village to Auberdine. @36.3,45.6,1439

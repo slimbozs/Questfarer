@@ -30,10 +30,12 @@ QF:RegisterGuide({
         { complete = 7733, title = "Improved Quality", text = "Collect Rage Scar Yeti Hide (Rage Scar Yeti, Elder Rage Scar).", x = 53.9, y = 32.1, targets = { "Rage Scar Yeti", "Elder Rage Scar", "Ferocious Rage Scar" }, area = { 54, 32.5, 53.3, 31.9, 55, 32.3, 55, 32.5, 51.8, 30.8, 52.4, 29.7 } }, -- Alliance_Feralas2.route:25
         { complete = 92858, title = "WANTED: Ohk'zi", text = "Collect Staff of Ohk'zi (Ohk'zi).", x = 74.8, y = 26.9, optional = { 92858 }, elite = true, targets = { "Ohk'zi" }, area = { 74.6, 26.5, 74.8, 27.6 } }, -- Alliance_Feralas2.route:26
         { turnin = 7733, title = "Improved Quality", npc = "Pratt McGrubben", x = 30.6, y = 42.7 }, -- Alliance_Feralas2.route:27
-        { turnin = 92858, title = "WANTED: Ohk'zi", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, optional = { 92858 } }, -- Alliance_Feralas2.route:28
-        { hearth = "Gadgetzan" }, -- Alliance_Feralas2.route:31
-        { turnin = 2641, title = "Sprinkle's Secret Ingredient", npc = "Sprinkle", map = 1446, x = 51.1, y = 26.9 }, -- Alliance_Feralas2.route:32
-        { fly = "Astranaar", npc = "Bera Stonehammer", map = 1446, x = 51, y = 29.3 }, -- Alliance_Feralas2.route:33
-        { note = "Run to Felwood." }, -- Alliance_Feralas2.route:34
+        { accept = 3445, title = "The Sunken Temple", npc = "Angelas Moonbreeze", x = 31.8, y = 45.6, qlevel = 51 }, -- Alliance_Feralas2.route:28
+        { turnin = 92858, title = "WANTED: Ohk'zi", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, optional = { 92858 } }, -- Alliance_Feralas2.route:29
+        { hearth = "Gadgetzan" }, -- Alliance_Feralas2.route:32
+        { turnin = 2641, title = "Sprinkle's Secret Ingredient", npc = "Sprinkle", map = 1446, x = 51.1, y = 26.9 }, -- Alliance_Feralas2.route:33
+        { turnin = 3445, title = "The Sunken Temple", npc = "Marvon Rivetseeker", map = 1446, x = 52.7, y = 45.9 }, -- Alliance_Feralas2.route:34
+        { fly = "Astranaar", npc = "Bera Stonehammer", map = 1446, x = 51, y = 29.3 }, -- Alliance_Feralas2.route:35
+        { note = "Run to Felwood." }, -- Alliance_Feralas2.route:36
     },
 })

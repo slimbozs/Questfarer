@@ -13,6 +13,9 @@ sethearth Gadgetzan @52.5,27.9 {npc=Innkeeper Fizzgrimble} || Talk to the innkee
 
 accept   2605
 accept   5863
+accept   2741
+complete 2741
+turnin   2741
 accept   82
 accept   97530
 turnin   3520

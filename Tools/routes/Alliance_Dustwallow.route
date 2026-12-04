@@ -11,6 +11,9 @@ next Alliance 36-37 Desolace
 
 getfp Theramore @67.5,51.3 {npc=Baldruc}
 sethearth Theramore @66.6,45.2 {npc=Innkeeper Janene} || Talk to the innkeeper and choose "Make this inn your home".
+accept   1135
+complete 1135
+turnin   1135
 turnin   1264
 accept   1265
 

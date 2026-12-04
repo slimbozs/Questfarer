@@ -29,6 +29,20 @@ QF:RegisterGuide({
         { accept = 3825, title = "Ogre Head On A Stick = Party", npc = "Oralius", x = 84.6, y = 68.7, qlevel = 53, pre = { 3824 } }, -- Alliance_BurningSteppes2.route:24
         { complete = 3825, title = "Ogre Head On A Stick = Party", text = "Use Gor'tesh Head Planted.", x = 81, y = 46.8, items = { 11079 } }, -- Alliance_BurningSteppes2.route:25
         { turnin = 3825, title = "Ogre Head On A Stick = Party", npc = "Oralius", x = 84.6, y = 68.7 }, -- Alliance_BurningSteppes2.route:26
-        { level = 60, text = "Kill Flamekin Torcher and Flamekin Rager here until level 60 (the end of the route).", x = 70.3, y = 31.6 }, -- Alliance_BurningSteppes2.route:29
+        { accept = 4183, title = "The True Masters", npc = "Helendis Riverhorn", x = 85.8, y = 69, qlevel = 54, pre = { 4182 }, optional = { 4183 } }, -- Alliance_BurningSteppes2.route:27
+        { turnin = 4183, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, optional = { 4183 } }, -- Alliance_BurningSteppes2.route:28
+        { accept = 4184, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, qlevel = 54, pre = { 4183 }, optional = { 4184 } }, -- Alliance_BurningSteppes2.route:29
+        { turnin = 4184, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, optional = { 4184 } }, -- Alliance_BurningSteppes2.route:30
+        { accept = 4185, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, qlevel = 54, pre = { 4184 }, optional = { 4185 } }, -- Alliance_BurningSteppes2.route:31
+        { complete = 4185, title = "The True Masters", text = "Kill Lady Katrana Prestor.", map = 1453, x = 80.1, y = 38.2, optional = { 4185 }, targets = { "Lady Katrana Prestor" } }, -- Alliance_BurningSteppes2.route:32
+        { turnin = 4185, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, optional = { 4185 } }, -- Alliance_BurningSteppes2.route:33
+        { accept = 4186, title = "The True Masters", npc = "Highlord Bolvar Fordragon", map = 1453, x = 80.2, y = 38.4, qlevel = 54, pre = { 4185 }, optional = { 4186 } }, -- Alliance_BurningSteppes2.route:34
+        { turnin = 4186, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, optional = { 4186 } }, -- Alliance_BurningSteppes2.route:35
+        { accept = 4223, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, qlevel = 54, pre = { 4186 }, optional = { 4223 } }, -- Alliance_BurningSteppes2.route:36
+        { level = 60, text = "Kill Flamekin Torcher and Flamekin Rager here until level 60 (the end of the route).", x = 70.3, y = 31.6 }, -- Alliance_BurningSteppes2.route:39
+        { turnin = 4223, title = "The True Masters", npc = "Marshal Maxwell", x = 84.7, y = 69, optional = { 4223 } }, -- Alliance_BurningSteppes2.route:40
+        { accept = 4224, title = "The True Masters", npc = "Marshal Maxwell", x = 84.7, y = 69, qlevel = 54, pre = { 4223 }, optional = { 4224 } }, -- Alliance_BurningSteppes2.route:41
+        { complete = 4224, title = "The True Masters", text = "Kill Ragged John.", x = 65, y = 23.8, optional = { 4224 }, targets = { "Ragged John" } }, -- Alliance_BurningSteppes2.route:42
+        { turnin = 4224, title = "The True Masters", npc = "Marshal Maxwell", x = 84.7, y = 69, optional = { 4224 } }, -- Alliance_BurningSteppes2.route:43
     },
 })

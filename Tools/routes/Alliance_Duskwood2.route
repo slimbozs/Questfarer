@@ -40,6 +40,7 @@ accept   225
 accept   323
 complete 58, 323 @20.0,34.4
 turnin   323
+accept   269
 turnin   225
 turnin   96138
 turnin   58
@@ -53,6 +54,10 @@ turnin   227
 fly Stormwind @77.5,44.3 {npc=Felicia Maline}
 turnin   1245
 accept   1246
+accept   335
+accept   690
+accept   1301
+complete 335
 turnin   1246
 accept   1447 | Click Accept yourself: Dashel Stonefist's fight only starts that way.
 complete 1447 @74.3,59.2,1453 | Beat Dashel Stonefist and his thugs.
@@ -66,12 +71,32 @@ accept   70
 complete 70 @44.3,65.8,1429 || The chest is upstairs in the Lion's Pride Inn.
 note Run back to Stormwind.
 turnin   70
+turnin   335
+accept   336
 accept   72
 turnin   72
+turnin   269
+accept   270
 accept   74
 train Stormwind
 hearth Menethil Harbor
 turnin   1248
+turnin   270
+turnin   1301
+accept   321
+turnin   321
+accept   324
+complete 324
+turnin   324
+accept   322
+accept   633
+complete 633
+turnin   633
+accept   634
+turnin   634
+turnin   690
+turnin   322
+turnin   336
 note Take the boat from Menethil Harbor and stay aboard past Southshore until Auberdine. @36.3,45.6,1439
 turnin   1275 {via=crosszone}
 fly Astranaar @36.3,45.6,1439 {npc=Caylais Moonfeather}

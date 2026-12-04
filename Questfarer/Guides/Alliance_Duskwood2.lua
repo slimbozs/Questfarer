@@ -45,38 +45,63 @@ QF:RegisterGuide({
         { accept = 323, title = "Proving Your Worth", npc = "Sven Yorgen", x = 7.8, y = 34.1, tip = "On the way you pass objectives of \"The Night Watch\" (Plague Spreader) - do them as you go.", qlevel = 28, pre = { 268 } }, -- Alliance_Duskwood2.route:40
         { complete = { 58, 323 }, titles = { "The Night Watch", "Proving Your Worth" }, text = "Kill Plague Spreader. Kill Skeletal Raider. Kill Skeletal Healer. Kill Skeletal Warder.", x = 20, y = 34.4, spots = { { 24.6, 34.8 }, { 16.2, 37.1 } }, targets = { "Plague Spreader", "Skeletal Raider", "Skeletal Healer" }, area = { 18.3, 35.7, 17.9, 34.2, 17.4, 34.2, 17.4, 35.5, 23.4, 35, 23.7, 34.1, 16.3, 32.1, 16.8, 37.6, 14.9, 34.2, 18.1, 39.4 } }, -- Alliance_Duskwood2.route:41
         { turnin = 323, title = "Proving Your Worth", npc = "Sven Yorgen", x = 7.8, y = 34.1 }, -- Alliance_Duskwood2.route:42
-        { turnin = 225, title = "The Weathered Grave", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood2.route:43
-        { turnin = 96138, title = "Merrick's Bow", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, optional = { 96138 } }, -- Alliance_Duskwood2.route:44
-        { turnin = 58, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood2.route:45
-        { turnin = 181, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood2.route:46
-        { turnin = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:47
-        { accept = 1245, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1244 }, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:48
-        { accept = 227, title = "Morgan Ladimore", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 35, pre = { 225 } }, -- Alliance_Duskwood2.route:49
-        { turnin = 227, title = "Morgan Ladimore", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood2.route:50
-        { fly = "Stormwind", npc = "Felicia Maline", x = 77.5, y = 44.3 }, -- Alliance_Duskwood2.route:53
-        { turnin = 1245, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Duskwood2.route:54
-        { accept = 1246, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 31, pre = { 1245 } }, -- Alliance_Duskwood2.route:55
-        { turnin = 1246, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2 }, -- Alliance_Duskwood2.route:56
-        { accept = 1447, title = "The Missing Diplomat", npc = "Dashel Stonefist", text = "Click Accept yourself: Dashel Stonefist's fight only starts that way.", map = 1453, x = 74.3, y = 59.2, qlevel = 31, pre = { 1246 } }, -- Alliance_Duskwood2.route:57
-        { complete = 1447, title = "The Missing Diplomat", text = "Beat Dashel Stonefist and his thugs.", map = 1453, x = 74.3, y = 59.2, targets = { "Dashel Stonefist" } }, -- Alliance_Duskwood2.route:58
-        { turnin = 1447, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2 }, -- Alliance_Duskwood2.route:59
-        { accept = 1247, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2, qlevel = 31, pre = { 1447 } }, -- Alliance_Duskwood2.route:60
-        { turnin = 1247, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Duskwood2.route:61
-        { accept = 1248, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 33, pre = { 1247 } }, -- Alliance_Duskwood2.route:62
-        { note = "Run to Goldshire in Elwynn Forest." }, -- Alliance_Duskwood2.route:63
-        { turnin = 69, title = "The Legend of Stalvan", npc = "Innkeeper Farley", map = 1429, x = 43.8, y = 65.8 }, -- Alliance_Duskwood2.route:64
-        { accept = 70, title = "The Legend of Stalvan", npc = "Innkeeper Farley", map = 1429, x = 43.8, y = 65.8, qlevel = 28, pre = { 69 } }, -- Alliance_Duskwood2.route:65
-        { complete = 70, title = "The Legend of Stalvan", text = "Collect An Undelivered Letter (Storage Chest).", map = 1429, x = 44.3, y = 65.8, tip = "The chest is upstairs in the Lion's Pride Inn." }, -- Alliance_Duskwood2.route:66
-        { note = "Run back to Stormwind." }, -- Alliance_Duskwood2.route:67
-        { turnin = 70, title = "The Legend of Stalvan", npc = "Caretaker Folsom", map = 1453, x = 42.5, y = 72.4 }, -- Alliance_Duskwood2.route:68
-        { accept = 72, title = "The Legend of Stalvan", npc = "Caretaker Folsom", map = 1453, x = 42.5, y = 72.4, qlevel = 28, pre = { 70 } }, -- Alliance_Duskwood2.route:69
-        { turnin = 72, title = "The Legend of Stalvan", npc = "Sealed Crate", map = 1453, x = 42.5, y = 72 }, -- Alliance_Duskwood2.route:70
-        { accept = 74, title = "The Legend of Stalvan", npc = "Sealed Crate", map = 1453, x = 42.5, y = 72, qlevel = 28, pre = { 72 } }, -- Alliance_Duskwood2.route:71
-        { train = "Stormwind" }, -- Alliance_Duskwood2.route:72
-        { hearth = "Menethil Harbor" }, -- Alliance_Duskwood2.route:73
-        { turnin = 1248, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8 }, -- Alliance_Duskwood2.route:74
-        { note = "Take the boat from Menethil Harbor and stay aboard past Southshore until Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:75
-        { turnin = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", map = 1439, x = 38.3, y = 43 }, -- Alliance_Duskwood2.route:76
-        { fly = "Astranaar", npc = "Caylais Moonfeather", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:77
+        { accept = 269, title = "Seeking Wisdom", npc = "Sven Yorgen", x = 7.8, y = 34.1, qlevel = 29, pre = { 323 } }, -- Alliance_Duskwood2.route:43
+        { turnin = 225, title = "The Weathered Grave", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood2.route:44
+        { turnin = 96138, title = "Merrick's Bow", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, optional = { 96138 } }, -- Alliance_Duskwood2.route:45
+        { turnin = 58, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood2.route:46
+        { turnin = 181, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood2.route:47
+        { turnin = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:48
+        { accept = 1245, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1244 }, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:49
+        { accept = 227, title = "Morgan Ladimore", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 35, pre = { 225 } }, -- Alliance_Duskwood2.route:50
+        { turnin = 227, title = "Morgan Ladimore", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood2.route:51
+        { fly = "Stormwind", npc = "Felicia Maline", x = 77.5, y = 44.3 }, -- Alliance_Duskwood2.route:54
+        { turnin = 1245, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Duskwood2.route:55
+        { accept = 1246, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 31, pre = { 1245 } }, -- Alliance_Duskwood2.route:56
+        { accept = 335, title = "A Noble Brew", npc = "Zardeth of the Black Claw", map = 1453, x = 40.1, y = 85.3, qlevel = 30 }, -- Alliance_Duskwood2.route:57
+        { accept = 690, title = "Malin's Request", npc = "Archmage Malin", map = 1453, x = 50.5, y = 87.5, qlevel = 32 }, -- Alliance_Duskwood2.route:58
+        { accept = 1301, title = "James Hyal", npc = "Connor Rivers", map = 1453, x = 51.1, y = 95.5, qlevel = 35 }, -- Alliance_Duskwood2.route:59
+        { complete = 335, title = "A Noble Brew", text = "Collect Tear of Tilloa. Collect Musquash Root.", x = 78.3, y = 36 }, -- Alliance_Duskwood2.route:60
+        { turnin = 1246, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2 }, -- Alliance_Duskwood2.route:61
+        { accept = 1447, title = "The Missing Diplomat", npc = "Dashel Stonefist", text = "Click Accept yourself: Dashel Stonefist's fight only starts that way.", map = 1453, x = 74.3, y = 59.2, qlevel = 31, pre = { 1246 } }, -- Alliance_Duskwood2.route:62
+        { complete = 1447, title = "The Missing Diplomat", text = "Beat Dashel Stonefist and his thugs.", map = 1453, x = 74.3, y = 59.2, targets = { "Dashel Stonefist" } }, -- Alliance_Duskwood2.route:63
+        { turnin = 1447, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2 }, -- Alliance_Duskwood2.route:64
+        { accept = 1247, title = "The Missing Diplomat", npc = "Dashel Stonefist", map = 1453, x = 74.3, y = 59.2, qlevel = 31, pre = { 1447 } }, -- Alliance_Duskwood2.route:65
+        { turnin = 1247, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Duskwood2.route:66
+        { accept = 1248, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 33, pre = { 1247 } }, -- Alliance_Duskwood2.route:67
+        { note = "Run to Goldshire in Elwynn Forest." }, -- Alliance_Duskwood2.route:68
+        { turnin = 69, title = "The Legend of Stalvan", npc = "Innkeeper Farley", map = 1429, x = 43.8, y = 65.8 }, -- Alliance_Duskwood2.route:69
+        { accept = 70, title = "The Legend of Stalvan", npc = "Innkeeper Farley", map = 1429, x = 43.8, y = 65.8, qlevel = 28, pre = { 69 } }, -- Alliance_Duskwood2.route:70
+        { complete = 70, title = "The Legend of Stalvan", text = "Collect An Undelivered Letter (Storage Chest).", map = 1429, x = 44.3, y = 65.8, tip = "The chest is upstairs in the Lion's Pride Inn." }, -- Alliance_Duskwood2.route:71
+        { note = "Run back to Stormwind." }, -- Alliance_Duskwood2.route:72
+        { turnin = 70, title = "The Legend of Stalvan", npc = "Caretaker Folsom", map = 1453, x = 42.5, y = 72.4 }, -- Alliance_Duskwood2.route:73
+        { turnin = 335, title = "A Noble Brew", npc = "Zardeth of the Black Claw", map = 1453, x = 40.1, y = 85.3 }, -- Alliance_Duskwood2.route:74
+        { accept = 336, title = "A Noble Brew", npc = "Zardeth of the Black Claw", map = 1453, x = 40.1, y = 85.3, qlevel = 30, pre = { 335 } }, -- Alliance_Duskwood2.route:75
+        { accept = 72, title = "The Legend of Stalvan", npc = "Caretaker Folsom", map = 1453, x = 42.5, y = 72.4, qlevel = 28, pre = { 70 } }, -- Alliance_Duskwood2.route:76
+        { turnin = 72, title = "The Legend of Stalvan", npc = "Sealed Crate", map = 1453, x = 42.5, y = 72 }, -- Alliance_Duskwood2.route:77
+        { turnin = 269, title = "Seeking Wisdom", npc = "Bishop Farthing", map = 1453, x = 49.9, y = 46 }, -- Alliance_Duskwood2.route:78
+        { accept = 270, title = "The Doomed Fleet", npc = "Bishop Farthing", map = 1453, x = 49.9, y = 46, qlevel = 29, pre = { 269 } }, -- Alliance_Duskwood2.route:79
+        { accept = 74, title = "The Legend of Stalvan", npc = "Sealed Crate", map = 1453, x = 42.5, y = 72, qlevel = 28, pre = { 72 } }, -- Alliance_Duskwood2.route:80
+        { train = "Stormwind" }, -- Alliance_Duskwood2.route:81
+        { hearth = "Menethil Harbor" }, -- Alliance_Duskwood2.route:82
+        { turnin = 1248, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8 }, -- Alliance_Duskwood2.route:83
+        { turnin = 270, title = "The Doomed Fleet", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6 }, -- Alliance_Duskwood2.route:84
+        { turnin = 1301, title = "James Hyal", npc = "Vincent Hyal", map = 1437, x = 10.8, y = 60.4 }, -- Alliance_Duskwood2.route:85
+        { accept = 321, title = "Lightforge Iron", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, qlevel = 29, pre = { 270 } }, -- Alliance_Duskwood2.route:86
+        { turnin = 321, title = "Lightforge Iron", npc = "Waterlogged Chest", map = 1437, x = 12.1, y = 64.2 }, -- Alliance_Duskwood2.route:87
+        { accept = 324, title = "The Lost Ingots", npc = "Waterlogged Chest", map = 1437, x = 12.1, y = 64.2, qlevel = 29, pre = { 321 } }, -- Alliance_Duskwood2.route:88
+        { complete = 324, title = "The Lost Ingots", text = "Collect Lightforge Ingot (Bluegill Raider).", map = 1437, x = 11.8, y = 65.4, targets = { "Bluegill Raider" }, area = { 11.8, 65.5, 12.7, 65.3, 11.8, 64.4, 12.6, 64.3, 9.5, 66.7, 9.5, 67.9, 10.2, 70.4, 9.4, 70.1, 9.6, 72.5 } }, -- Alliance_Duskwood2.route:89
+        { turnin = 324, title = "The Lost Ingots", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6 }, -- Alliance_Duskwood2.route:90
+        { accept = 322, title = "Blessed Arm", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, qlevel = 29, pre = { 324 } }, -- Alliance_Duskwood2.route:91
+        { accept = 633, title = "The Thandol Span", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2, qlevel = 31, pre = { 632 } }, -- Alliance_Duskwood2.route:92
+        { complete = 633, title = "The Thandol Span", text = "Use Cache of Explosives Destroyed.", map = 1417, x = 48.8, y = 88 }, -- Alliance_Duskwood2.route:93
+        { turnin = 633, title = "The Thandol Span", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2 }, -- Alliance_Duskwood2.route:94
+        { accept = 634, title = "Plea To The Alliance", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2, qlevel = 31, pre = { 633 } }, -- Alliance_Duskwood2.route:95
+        { turnin = 634, title = "Plea To The Alliance", npc = "Captain Nials", map = 1417, x = 45.8, y = 47.6 }, -- Alliance_Duskwood2.route:96
+        { turnin = 690, title = "Malin's Request", npc = "Skuerto", map = 1417, x = 46.6, y = 47 }, -- Alliance_Duskwood2.route:97
+        { turnin = 322, title = "Blessed Arm", npc = "Grimand Elmore", map = 1453, x = 59.7, y = 33.8 }, -- Alliance_Duskwood2.route:98
+        { turnin = 336, title = "A Noble Brew", npc = "Lord Baurles K. Wishock", map = 1453, x = 77.9, y = 49 }, -- Alliance_Duskwood2.route:99
+        { note = "Take the boat from Menethil Harbor and stay aboard past Southshore until Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:100
+        { turnin = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", map = 1439, x = 38.3, y = 43 }, -- Alliance_Duskwood2.route:101
+        { fly = "Astranaar", npc = "Caylais Moonfeather", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:102
     },
 })
