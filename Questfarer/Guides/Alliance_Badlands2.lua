@@ -14,33 +14,34 @@ QF:RegisterGuide({
     map = 1418,
     next = "Alliance 41-42 Arathi Highlands",
     steps = {
-        { turnin = 705, title = "Pearl Diving", npc = "Rigglefuzz", x = 42.4, y = 52.9 }, -- Alliance_Badlands2.route:12
-        { accept = 703, title = "Barbecued Buzzard Wings", npc = "Rigglefuzz", x = 42.4, y = 52.9, qlevel = 40 }, -- Alliance_Badlands2.route:13
-        { accept = 2418, title = "Power Stones", npc = "Rigglefuzz", x = 42.4, y = 52.9, qlevel = 36 }, -- Alliance_Badlands2.route:14
+        { turnin = 1106, title = "Martek the Exiled", npc = "Martek the Exiled", x = 42.2, y = 52.7 }, -- Alliance_Badlands2.route:12
+        { accept = 1108, title = "Indurium", npc = "Martek the Exiled", x = 42.2, y = 52.7, qlevel = 39, pre = { 1106 } }, -- Alliance_Badlands2.route:13
+        { accept = 703, title = "Barbecued Buzzard Wings", npc = "Rigglefuzz", x = 42.4, y = 52.9, qlevel = 40 }, -- Alliance_Badlands2.route:14
         { complete = 1108, title = "Indurium", text = "Collect 10 Indurium Flakes (Stonevault Shaman, Stonevault Bonesnapper).", x = 50.5, y = 67.2, targets = { "Stonevault Bonesnapper", "Stonevault Shaman", "Stonevault Seer" }, area = { 50.2, 67.1, 50.9, 67.7, 49.7, 66.5, 49.9, 68.4, 50.9, 64.4, 49.7, 64.3, 47.3, 69.9, 51.2, 71.7, 49.7, 71.7 } }, -- Alliance_Badlands2.route:15
-        { accept = 732, title = "Tremors of the Earth", npc = "Garek", x = 61.9, y = 54.3, tip = "On the way you pass objectives of \"Barbecued Buzzard Wings\" (Buzzard Wing) - do them as you go.", qlevel = 43, pre = { 718 } }, -- Alliance_Badlands2.route:16
-        { accept = 733, title = "Scrounging", npc = "Sigrun Ironhew", x = 53.8, y = 43.3, qlevel = 40, pre = { 718 } }, -- Alliance_Badlands2.route:17
-        { complete = 2418, title = "Power Stones", text = "Collect 8 Dentrium Power Stones (Shadowforge Surveyor, Shadowforge Ruffian). Collect 8 An'Alleum Power Stones (Shadowforge Surveyor, Shadowforge Ruffian).", x = 46.6, y = 11.2, targets = { "Shadowforge Digger", "Shadowforge Surveyor", "Shadowforge Ruffian" }, area = { 46.6, 11, 46.4, 12.6, 48, 10.8, 47.4, 9.8, 47.6, 12.6, 44.8, 11.2, 47.8, 9.6, 44.6, 9.6, 50.2, 11.8, 50, 9.8 } }, -- Alliance_Badlands2.route:18
-        { accept = 97617, title = "Safety Checks", npc = "Dorgaron", x = 54.6, y = 12.9, qlevel = 40 }, -- Alliance_Badlands2.route:19
-        { complete = 97617, title = "Safety Checks", text = "Collect 8 Unstudied Artifacts (Shadowforge Tunneler, Shadowforge Darkweaver). Collect Explorers' League Mining Helmet. Collect Pristine Mattock.", x = 53.2, y = 32.8, targets = { "Stonevault Bonesnapper", "Shadowforge Tunneler", "Shadowforge Darkweaver" }, area = { 53.3, 32.7, 53.8, 32.3, 52.3, 32.7, 51.9, 31.8 } }, -- Alliance_Badlands2.route:20
-        { turnin = 97617, title = "Safety Checks", npc = "Dorgaron", x = 54.6, y = 12.9 }, -- Alliance_Badlands2.route:21
-        { complete = 733, title = "Scrounging", text = "Collect Scrap Metal (Dustbelcher Ogre, Dustbelcher Brute).", x = 66.1, y = 23.4, targets = { "Dustbelcher Mauler", "Dustbelcher Ogre Mage", "Dustbelcher Wyrmhunter" }, area = { 65.7, 23.5, 66.3, 22.1, 64.4, 23.8, 64.7, 25.6, 68.1, 25.1 } }, -- Alliance_Badlands2.route:22
-        { turnin = 733, title = "Scrounging", npc = "Sigrun Ironhew", x = 53.8, y = 43.3 }, -- Alliance_Badlands2.route:23
-        { accept = 711, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9, qlevel = 39, pre = { 710 } }, -- Alliance_Badlands2.route:24
-        { complete = 711, title = "Study of the Elements: Rock", text = "Collect 3 Large Stone Slabs (Rock Elemental).", x = 14.5, y = 34.5, targets = { "Rock Elemental" }, area = { 14.8, 33.9, 15, 35.3, 13.9, 36.3, 15.5, 32.2, 12, 34.3 } }, -- Alliance_Badlands2.route:25
-        { complete = 703, title = "Barbecued Buzzard Wings", text = "Collect 4 Buzzard Wings (Starving Buzzard, Buzzard).", x = 16.2, y = 60.1, targets = { "Giant Buzzard", "Buzzard", "Starving Buzzard" }, area = { 17.2, 60, 16, 58.7, 12.2, 67.9, 25.8, 61.9, 17.5, 49.1, 12.3, 71 } }, -- Alliance_Badlands2.route:26
-        { turnin = 711, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9 }, -- Alliance_Badlands2.route:27
-        { turnin = 2418, title = "Power Stones", npc = "Rigglefuzz", x = 42.4, y = 52.9 }, -- Alliance_Badlands2.route:28
-        { turnin = 703, title = "Barbecued Buzzard Wings", npc = "Rigglefuzz", x = 42.4, y = 52.9 }, -- Alliance_Badlands2.route:29
-        { turnin = 1108, title = "Indurium", npc = "Martek the Exiled", x = 42.2, y = 52.7 }, -- Alliance_Badlands2.route:30
-        { level = 41, text = "Kill Ridge Huntress and Ridge Stalker here until level 41 (the next quests need it).", x = 41.4, y = 51, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Badlands2.route:31
-        { complete = 732, title = "Tremors of the Earth", text = "Collect Sign of the Earth (Boss Tho'grun).", x = 12.6, y = 75.5, targets = { "Boss Tho'grun" } }, -- Alliance_Badlands2.route:32
-        { accept = 722, title = "Amulet of Secrets", npc = "Hammertoe Grez", x = 37.9, y = 10.6, qlevel = 40, pre = { 721 }, optional = { 722 }, elite = true }, -- Alliance_Badlands2.route:33
-        { complete = 722, title = "Amulet of Secrets", text = "Collect Hammertoe's Amulet (Magregan Deepshadow).", x = 39, y = 19.7, optional = { 722 }, elite = true, targets = { "Magregan Deepshadow" } }, -- Alliance_Badlands2.route:34
-        { turnin = 722, title = "Amulet of Secrets", npc = "Hammertoe Grez", x = 37.9, y = 10.6, optional = { 722 } }, -- Alliance_Badlands2.route:35
-        { accept = 723, title = "Prospect of Faith", npc = "Hammertoe Grez", x = 37.9, y = 10.6, qlevel = 40, pre = { 722 }, optional = { 723 } }, -- Alliance_Badlands2.route:36
-        { turnin = 723, title = "Prospect of Faith", npc = "Prospector Ryedol", x = 53.4, y = 43.4, optional = { 723 } }, -- Alliance_Badlands2.route:37
-        { turnin = 732, title = "Tremors of the Earth", npc = "Garek", x = 61.9, y = 54.3 }, -- Alliance_Badlands2.route:38
-        { note = "Run to Arathi Highlands, through Loch Modan, Wetlands." }, -- Alliance_Badlands2.route:41
+        { accept = 719, title = "A Dwarf and His Tools", npc = "Prospector Ryedol", x = 53.4, y = 43.4, qlevel = 35 }, -- Alliance_Badlands2.route:16
+        { accept = 718, title = "Mirages", npc = "Sigrun Ironhew", x = 53.8, y = 43.3, qlevel = 38 }, -- Alliance_Badlands2.route:17
+        { accept = 97617, title = "Safety Checks", npc = "Dorgaron", x = 54.6, y = 12.9, tip = "On the way you pass objectives of \"A Dwarf and His Tools\" (Ryedol's Lucky Pick) - do them as you go.", qlevel = 40 }, -- Alliance_Badlands2.route:18
+        { complete = { 719, 97617 }, titles = { "A Dwarf and His Tools", "Safety Checks" }, text = "Collect Ryedol's Lucky Pick (Shadowforge Tunneler, Shadowforge Darkweaver). Collect 8 Unstudied Artifacts (Shadowforge Tunneler, Shadowforge Darkweaver). Collect Explorers' League Mining Helmet. Collect Pristine Mattock.", x = 53.2, y = 32.8, targets = { "Shadowforge Warrior", "Shadowforge Chanter", "Shadowforge Tunneler" }, area = { 53.3, 32.7, 53.8, 32.3, 52.3, 32.7, 51.9, 31.8, 45.7, 33.8, 45.3, 30.6, 44.5, 31.6, 44.4, 33.5, 44.2, 29.5, 42.3, 30.1 } }, -- Alliance_Badlands2.route:19
+        { turnin = 97617, title = "Safety Checks", npc = "Dorgaron", x = 54.6, y = 12.9 }, -- Alliance_Badlands2.route:20
+        { complete = 718, title = "Mirages", text = "Collect Supply Crate (Excavation Supply Crate).", x = 66.6, y = 22 }, -- Alliance_Badlands2.route:21
+        { turnin = 719, title = "A Dwarf and His Tools", npc = "Prospector Ryedol", x = 53.4, y = 43.4 }, -- Alliance_Badlands2.route:22
+        { turnin = 718, title = "Mirages", npc = "Sigrun Ironhew", x = 53.8, y = 43.3 }, -- Alliance_Badlands2.route:23
+        { accept = 733, title = "Scrounging", npc = "Sigrun Ironhew", x = 53.8, y = 43.3, qlevel = 40, pre = { 718 } }, -- Alliance_Badlands2.route:24
+        { accept = 732, title = "Tremors of the Earth", npc = "Garek", x = 61.9, y = 54.3, qlevel = 43, pre = { 718 } }, -- Alliance_Badlands2.route:25
+        { complete = 733, title = "Scrounging", text = "Collect Scrap Metal (Dustbelcher Ogre, Dustbelcher Brute).", x = 66.1, y = 23.4, targets = { "Dustbelcher Mauler", "Dustbelcher Ogre Mage", "Dustbelcher Wyrmhunter" }, area = { 65.7, 23.5, 66.3, 22.1, 64.4, 23.8, 64.7, 25.6, 68.1, 25.1 } }, -- Alliance_Badlands2.route:26
+        { turnin = 733, title = "Scrounging", npc = "Sigrun Ironhew", x = 53.8, y = 43.3 }, -- Alliance_Badlands2.route:27
+        { accept = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9, qlevel = 37 }, -- Alliance_Badlands2.route:28
+        { complete = 710, title = "Study of the Elements: Rock", text = "Collect 10 Small Stone Shards (Lesser Rock Elemental).", x = 21.4, y = 45.7, targets = { "Lesser Rock Elemental" }, area = { 21.2, 45.9, 21.3, 44.1, 23.5, 45.5, 21.6, 47.9, 19.1, 45.8, 23.1, 47.8, 18.8, 43, 19.3, 41.2, 16.8, 42.7, 14.7, 41.8 } }, -- Alliance_Badlands2.route:29
+        { turnin = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9 }, -- Alliance_Badlands2.route:30
+        { accept = 711, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9, qlevel = 39, pre = { 710 } }, -- Alliance_Badlands2.route:31
+        { complete = 711, title = "Study of the Elements: Rock", text = "Collect 3 Large Stone Slabs (Rock Elemental).", x = 14.5, y = 34.5, targets = { "Rock Elemental" }, area = { 14.8, 33.9, 15, 35.3, 13.9, 36.3, 15.5, 32.2, 12, 34.3 } }, -- Alliance_Badlands2.route:32
+        { complete = 703, title = "Barbecued Buzzard Wings", text = "Collect 4 Buzzard Wings (Starving Buzzard, Buzzard).", x = 16.2, y = 60.1, targets = { "Giant Buzzard", "Buzzard", "Starving Buzzard" }, area = { 17.2, 60, 16, 58.7, 12.2, 67.9, 25.8, 61.9, 17.5, 49.1, 12.3, 71 } }, -- Alliance_Badlands2.route:33
+        { turnin = 711, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9 }, -- Alliance_Badlands2.route:34
+        { turnin = 703, title = "Barbecued Buzzard Wings", npc = "Rigglefuzz", x = 42.4, y = 52.9 }, -- Alliance_Badlands2.route:35
+        { turnin = 1108, title = "Indurium", npc = "Martek the Exiled", x = 42.2, y = 52.7 }, -- Alliance_Badlands2.route:36
+        { level = 41, text = "Kill Ridge Huntress and Ridge Stalker here until level 41 (the next quests need it).", x = 41.4, y = 51, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Badlands2.route:37
+        { complete = 732, title = "Tremors of the Earth", text = "Collect Sign of the Earth (Boss Tho'grun).", x = 12.6, y = 75.5, targets = { "Boss Tho'grun" } }, -- Alliance_Badlands2.route:38
+        { turnin = 732, title = "Tremors of the Earth", npc = "Garek", x = 61.9, y = 54.3 }, -- Alliance_Badlands2.route:39
+        { note = "Run to Arathi Highlands, through Loch Modan, Wetlands." }, -- Alliance_Badlands2.route:42
     },
 })

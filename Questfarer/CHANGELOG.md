@@ -7,6 +7,16 @@
   no longer uses, like outleveled ones, and abandons the ones you tick. Quests on your route, dungeon quests and
   class quests are always kept; finished quests and profession quests are listed but not ticked.
 - Badlands: Solution to Doom is left out. Its tablet lies in a cave full of elites well above your level.
+- Badlands: the Uldaman quests A Sign of Hope (to Hammertoe Grez), Amulet of Secrets, Prospect of Faith and Power
+  Stones are left out of the solo route, since they need you among elites. They are in the dungeon journal under
+  Uldaman.
+- Alliance 34-35 Badlands is gone: its quests were too hard at that level. A Dwarf and His Tools, Mirages, Study of
+  the Elements: Rock and Martek's Indurium are now done in Badlands part 2 at 40, and A Sign of Hope is in the
+  dungeon journal only. Pearl Diving is left out.
+- From Stranglethorn part 2 you fly to Menethil Harbor and take the boat straight to Theramore, which saves the long
+  run from Ratchet. The Ratchet goblin quests (Goblin Sponsorship, Wharfmaster Dizzywig) are left out with it.
+- Dustwallow Marsh starts in Theramore off the boat and adds "Swamp Eye" Jarl's Soothing Spices and Jarl Needs Eyes.
+  If you were in the old Badlands guide, you pick up in Dustwallow.
 - Quests taken in a guide you're already past no longer count as planned, so the guide skips their turn-ins and
   follow-ups later on (like Martek the Exiled and Indurium in Badlands) when you don't have them.
 

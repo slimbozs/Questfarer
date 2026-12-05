@@ -15,7 +15,6 @@ accept   192
 accept   188
 accept   196
 complete 188 @31.8,16.4
-complete 705 {via=crosszone}
 complete 601 @20.9,23.3
 complete 192, 205 @44.3,39.5
 complete 96081 @44.3,39.5 {via=crosszone} || Mageweave Cloth drops from humanoids as you quest, or buy it at the Auction House.
@@ -35,12 +34,9 @@ turnin   331
 turnin   205
 turnin   192
 turnin   188
-turnin   1180 {via=crosszone}
-accept   1181 {via=crosszone}
 sethearth Booty Bay @27.0,77.3 {npc=Innkeeper Skindle} || Talk to the innkeeper and choose "Make this inn your home".
 turnin   97048
 turnin   601
-turnin   1181 {via=crosszone}
 level 39 @28.1,70.3 | Kill Bloodsail Mage and Bloodsail Raider here until level 39 (the next quests need it).
 accept   595
 turnin   595

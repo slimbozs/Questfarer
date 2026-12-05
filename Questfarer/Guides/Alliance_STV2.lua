@@ -12,7 +12,7 @@ QF:RegisterGuide({
     minLevel = 32,
     maxLevel = 35,
     map = 1434,
-    next = "Alliance 34-35 Badlands",
+    next = "Alliance 35-36 Dustwallow Marsh",
     steps = {
         { accept = 605, title = "Singing Blue Shards", npc = "Crank Fizzlebub", x = 27.1, y = 77.2, qlevel = 35 }, -- Alliance_STV2.route:12
         { accept = 213, title = "Hostile Takeover", npc = "Kebok", x = 27, y = 77.1, qlevel = 36 }, -- Alliance_STV2.route:13
@@ -40,7 +40,7 @@ QF:RegisterGuide({
         { level = 34, text = "Kill Bloodscalp Shaman and Bloodscalp Axe Thrower here until level 34 (the next quests need it).", x = 29.8, y = 21.6, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_STV2.route:35
         { turnin = 213, title = "Hostile Takeover", npc = "Kebok", x = 27, y = 77.1 }, -- Alliance_STV2.route:36
         { turnin = 577, title = "Some Assembly Required", npc = "Drizzlik", x = 28.3, y = 77.6 }, -- Alliance_STV2.route:37
-        { fly = "Lakeshire", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV2.route:40
-        { note = "Run to Badlands, through Riverglades." }, -- Alliance_STV2.route:41
+        { fly = "Menethil Harbor", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV2.route:40
+        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_STV2.route:41
     },
 })

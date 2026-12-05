@@ -21,17 +21,15 @@ QF:RegisterGuide({
         { accept = 1104, title = "Salt Flat Venom", npc = "Fizzle Brassbolts", x = 78.1, y = 77.1, qlevel = 30 }, -- Alliance_ThousandNeedles.route:16
         { accept = 1110, title = "Rocket Car Parts", npc = "Kravel Koalbeard", x = 77.8, y = 77.3, qlevel = 31 }, -- Alliance_ThousandNeedles.route:17
         { accept = 5762, title = "Hemet Nesingwary", npc = "Kravel Koalbeard", x = 77.8, y = 77.3, qlevel = 31 }, -- Alliance_ThousandNeedles.route:18
-        { accept = 1111, title = "Wharfmaster Dizzywig", npc = "Kravel Koalbeard", x = 77.8, y = 77.3, qlevel = 36 }, -- Alliance_ThousandNeedles.route:19
-        { complete = { 1105, 1110 }, titles = { "Hardened Shells", "Rocket Car Parts" }, text = "Collect 9 Hardened Tortoise Shells (Sparkleshell Tortoise, Sparkleshell Snapper). Collect 30 Rocket Car Parts (Rocket Car Rubble).", x = 73.2, y = 59.5, tip = "On the way you pass objectives of \"Salt Flat Venom\" (Salty Scorpid Venom) - do them as you go.", spots = { { 82.2, 54.6 }, { 70.6, 58.9 } }, area = { 73.1, 59.6, 74, 61.1, 70.6, 59.1, 71.4, 57.1, 70.2, 60.1, 76.2, 58.6, 72.4, 62.7, 69.9, 59, 74.7, 56.4, 75.4, 56.5 } }, -- Alliance_ThousandNeedles.route:20
-        { complete = { 1104, 1176 }, titles = { "Salt Flat Venom", "Load Lightening" }, text = "Collect 6 Salty Scorpid Venoms (Scorpid Terror, Scorpid Reaver). Collect 10 Hollow Vulture Bones (Salt Flats Scavenger, Salt Flats Vulture).", x = 83.3, y = 66.8, spots = { { 71.3, 73.8 }, { 87.9, 65.4 } }, targets = { "Scorpid Reaver", "Scorpid Terror", "Vile Sting" }, area = { 82.9, 66.4, 82.7, 69.1, 86.6, 68.6, 83.7, 63, 79.9, 68.7, 83, 70.7, 87.4, 64.9, 88, 65.3, 78.4, 66.9, 88.2, 69 } }, -- Alliance_ThousandNeedles.route:21
-        { turnin = 1175, title = "A Bump in the Road", npc = "Trackmaster Zherin", x = 81.6, y = 78 }, -- Alliance_ThousandNeedles.route:22
-        { turnin = 1176, title = "Load Lightening", npc = "Pozzik", x = 80.2, y = 75.9 }, -- Alliance_ThousandNeedles.route:23
-        { accept = 1178, title = "Goblin Sponsorship", npc = "Pozzik", x = 80.2, y = 75.9, qlevel = 37, pre = { 1176 } }, -- Alliance_ThousandNeedles.route:24
-        { turnin = 1104, title = "Salt Flat Venom", npc = "Fizzle Brassbolts", x = 78.1, y = 77.1 }, -- Alliance_ThousandNeedles.route:25
-        { turnin = 1110, title = "Rocket Car Parts", npc = "Kravel Koalbeard", x = 77.8, y = 77.3 }, -- Alliance_ThousandNeedles.route:26
-        { turnin = 1105, title = "Hardened Shells", npc = "Wizzle Brassbolts", x = 78.1, y = 77.1 }, -- Alliance_ThousandNeedles.route:27
-        { accept = 1106, title = "Martek the Exiled", npc = "Fizzle Brassbolts", x = 78.1, y = 77.1, qlevel = 35, preall = { 1104, 1105 } }, -- Alliance_ThousandNeedles.route:28
-        { level = 33, text = "Kill Scorpid Reaver and Saltstone Crystalhide here until level 33 (the next quests need it).", x = 77.3, y = 71.4, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_ThousandNeedles.route:29
-        { hearth = "Booty Bay" }, -- Alliance_ThousandNeedles.route:32
+        { complete = { 1105, 1110 }, titles = { "Hardened Shells", "Rocket Car Parts" }, text = "Collect 9 Hardened Tortoise Shells (Sparkleshell Tortoise, Sparkleshell Snapper). Collect 30 Rocket Car Parts (Rocket Car Rubble).", x = 73.2, y = 59.5, tip = "On the way you pass objectives of \"Salt Flat Venom\" (Salty Scorpid Venom) - do them as you go.", spots = { { 82.2, 54.6 }, { 70.6, 58.9 } }, area = { 73.1, 59.6, 74, 61.1, 70.6, 59.1, 71.4, 57.1, 70.2, 60.1, 76.2, 58.6, 72.4, 62.7, 69.9, 59, 74.7, 56.4, 75.4, 56.5 } }, -- Alliance_ThousandNeedles.route:19
+        { complete = { 1104, 1176 }, titles = { "Salt Flat Venom", "Load Lightening" }, text = "Collect 6 Salty Scorpid Venoms (Scorpid Terror, Scorpid Reaver). Collect 10 Hollow Vulture Bones (Salt Flats Scavenger, Salt Flats Vulture).", x = 83.3, y = 66.8, spots = { { 71.3, 73.8 }, { 87.9, 65.4 } }, targets = { "Scorpid Reaver", "Scorpid Terror", "Vile Sting" }, area = { 82.9, 66.4, 82.7, 69.1, 86.6, 68.6, 83.7, 63, 79.9, 68.7, 83, 70.7, 87.4, 64.9, 88, 65.3, 78.4, 66.9, 88.2, 69 } }, -- Alliance_ThousandNeedles.route:20
+        { turnin = 1175, title = "A Bump in the Road", npc = "Trackmaster Zherin", x = 81.6, y = 78 }, -- Alliance_ThousandNeedles.route:21
+        { turnin = 1176, title = "Load Lightening", npc = "Pozzik", x = 80.2, y = 75.9 }, -- Alliance_ThousandNeedles.route:22
+        { turnin = 1104, title = "Salt Flat Venom", npc = "Fizzle Brassbolts", x = 78.1, y = 77.1 }, -- Alliance_ThousandNeedles.route:23
+        { turnin = 1110, title = "Rocket Car Parts", npc = "Kravel Koalbeard", x = 77.8, y = 77.3 }, -- Alliance_ThousandNeedles.route:24
+        { turnin = 1105, title = "Hardened Shells", npc = "Wizzle Brassbolts", x = 78.1, y = 77.1 }, -- Alliance_ThousandNeedles.route:25
+        { accept = 1106, title = "Martek the Exiled", npc = "Fizzle Brassbolts", x = 78.1, y = 77.1, qlevel = 35, preall = { 1104, 1105 } }, -- Alliance_ThousandNeedles.route:26
+        { level = 33, text = "Kill Scorpid Reaver and Saltstone Crystalhide here until level 33 (the next quests need it).", x = 77.3, y = 71.4, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_ThousandNeedles.route:27
+        { hearth = "Booty Bay" }, -- Alliance_ThousandNeedles.route:30
     },
 })

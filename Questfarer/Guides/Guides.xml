@@ -114,7 +114,6 @@
     <Script file="Alliance_STV.lua"/>
     <Script file="Alliance_ThousandNeedles.lua"/>
     <Script file="Alliance_STV2.lua"/>
-    <Script file="Alliance_Badlands.lua"/>
     <Script file="Alliance_Dustwallow.lua"/>
     <Script file="Alliance_Desolace.lua"/>
     <Script file="Alliance_Riverglades.lua"/>

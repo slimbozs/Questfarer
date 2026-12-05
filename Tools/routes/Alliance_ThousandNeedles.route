@@ -16,12 +16,10 @@ accept   1105
 accept   1104
 accept   1110
 accept   5762 {via=crosszone}
-accept   1111 {via=crosszone}
 complete 1105, 1110 @73.2,59.5
 complete 1104, 1176 @83.3,66.8
 turnin   1175
 turnin   1176
-accept   1178 {via=crosszone}
 turnin   1104
 turnin   1110
 turnin   1105

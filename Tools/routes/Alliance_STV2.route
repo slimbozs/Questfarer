@@ -7,7 +7,7 @@ file Alliance_STV2
 faction Alliance
 levels 32 35
 map 1434
-next Alliance 34-35 Badlands
+next Alliance 35-36 Dustwallow Marsh
 
 accept   605
 accept   213
@@ -36,6 +36,6 @@ level 34 @29.8,21.6 | Kill Bloodscalp Shaman and Bloodscalp Axe Thrower here unt
 turnin   213
 turnin   577
 
-# On to Badlands (the best zone from here)
-fly Lakeshire @27.5,77.8 {npc=Gyll}
-note Run to Badlands, through Riverglades.
+# On to Dustwallow Marsh
+fly Menethil Harbor @27.5,77.8 {npc=Gyll}
+note Take the boat from Menethil Harbor to Theramore. @67.5,51.3,1445
