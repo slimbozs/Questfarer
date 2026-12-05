@@ -354,6 +354,8 @@ def is_elite(data, q):
 
 # Mount Hyjal required levels missing from the DB, as reported by foreverchanges.pro (not confirmed)
 REQUIRED_LEVEL_OVERRIDES = {92100: 54, 92147: 55, 93197: 56, 94479: 54, 95320: 54, 96145: 55, 96321: 54, 96796: 54}
+# the DB gives the level range of the whole template, the summoned one is the low end
+NPC_LEVELS = {3475: 16}
 
 
 class Data:
@@ -364,6 +366,8 @@ class Data:
         # 5249 and 5250 exclude each other, either one opens The Ruins of Kel'Theril
         self.quests["5244"].update(preQuestGroup=None, preQuestSingle=[5249, 5250])
         self.npcs = load_json("npcs.json")
+        for nid, level in NPC_LEVELS.items():
+            self.npcs[str(nid)].update(minLevel=level, maxLevel=level)
         self.objects = load_json("objects.json")
         self.items = load_json("items.json")
         self.area = load_area_map()
@@ -946,8 +950,10 @@ class Compiler:
         out = {v: qid, "title": st["opts"].get("title") or q.get("name")}
         out.update(self.giver(q, "startedBy" if v == "accept" else "finishedBy", st, guide, prev))
         w = st["where"]
+        again = st["opts"].get("again")  # a second chance later in the guide for a step you may skip
         if v == "accept":
-            self.check_accept(q, qid, classes, w)
+            if not again:
+                self.check_accept(q, qid, classes, w)
             self.accepted.append((qid, classes))
             # for the addon at runtime: quest level (gray check) and prerequisites (skip unreachable quests)
             if (q.get("questLevel") or 0) > 0:
@@ -981,10 +987,10 @@ class Compiler:
             if qid not in self.completed and self.nothing_between(q):
                 self.warn(w, "%d %s goes back to its giver with nothing routed in between, but its text asks for "
                           "more: add a complete step?" % (qid, q.get("name")))
-            if self.has(self.turned, qid, classes):
+            if self.has(self.turned, qid, classes) and not again:
                 self.err(w, "quest %d turned in twice" % qid)
             self.turned.append((qid, classes))
-            if not classes:
+            if not classes and not again:
                 self.xp_total += self.quest_xp(qid)
         if st["text"]:
             out["text"] = st["text"]

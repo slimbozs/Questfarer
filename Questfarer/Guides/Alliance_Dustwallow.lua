@@ -14,60 +14,63 @@ QF:RegisterGuide({
     map = 1445,
     next = "Alliance 36-37 Desolace",
     steps = {
-        { sethearth = "Theramore", npc = "Innkeeper Janene", x = 66.6, y = 45.2, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Dustwallow.route:12
-        { getfp = "Theramore", npc = "Baldruc", x = 67.5, y = 51.3 }, -- Alliance_Dustwallow.route:13
-        { accept = 1135, title = "Highperch Venom", npc = "Fiora Longears", x = 66.5, y = 45.1, qlevel = 30 }, -- Alliance_Dustwallow.route:14
-        { accept = 1282, title = "They Call Him Smiling Jim", npc = "Guard Byron", x = 66.2, y = 46.1, qlevel = 35 }, -- Alliance_Dustwallow.route:15
-        { turnin = 1264, title = "The Missing Diplomat", npc = "Commander Samaul", x = 68, y = 48.7 }, -- Alliance_Dustwallow.route:16
-        { accept = 1265, title = "The Missing Diplomat", npc = "Commander Samaul", x = 68, y = 48.7, qlevel = 35, pre = { 1264 } }, -- Alliance_Dustwallow.route:17
-        { turnin = 1282, title = "They Call Him Smiling Jim", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:18
-        { complete = 1265, title = "The Missing Diplomat", text = "Search Sentry Point for any sign of Private Hendel.", x = 59.9, y = 40.9 }, -- Alliance_Dustwallow.route:19
-        { accept = 1177, title = "Hungry!", npc = "Mudcrush Durtfeet", x = 35.1, y = 38.3, tip = "Careful: The straight way here passes mobs well above your level near 53,40: Murk Thresher (43). Go around them.", qlevel = 36 }, -- Alliance_Dustwallow.route:20
-        { accept = 1284, title = "Suspicious Hoofprints", npc = "Hoofprints", x = 29.7, y = 47.6, qlevel = 35, pre = { 1282, 1302 } }, -- Alliance_Dustwallow.route:21
-        { accept = 1252, title = "Lieutenant Paval Reethe", npc = "Theramore Guard Badge", x = 29.8, y = 48.2, qlevel = 40, pre = { 1302, 1282 } }, -- Alliance_Dustwallow.route:22
-        { accept = 1253, title = "The Black Shield", npc = "Black Shield", x = 29.6, y = 48.6, qlevel = 35, pre = { 1302, 1282 } }, -- Alliance_Dustwallow.route:23
-        { complete = 1135, title = "Highperch Venom", text = "Collect 10 Highperch Venom Sacs (Highperch Wyvern, Highperch Consort).", map = 1441, x = 11.5, y = 35.7, targets = { "Highperch Wyvern", "Highperch Consort", "Highperch Patriarch" }, area = { 11.9, 35.8, 11.2, 34.5, 11.8, 37.8, 9.3, 35.6, 9.2, 34.4, 13.3, 37.8, 11.8, 31.9, 10.4, 40.3, 15.4, 40.6, 17.9, 41.5 } }, -- Alliance_Dustwallow.route:24
-        { turnin = 1252, title = "Lieutenant Paval Reethe", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:25
-        { turnin = 1253, title = "The Black Shield", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:26
-        { turnin = 1284, title = "Suspicious Hoofprints", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:27
-        { accept = 1259, title = "Lieutenant Paval Reethe", npc = "Captain Garran Vimes", x = 68.2, y = 48.6, qlevel = 40, pre = { 1252 } }, -- Alliance_Dustwallow.route:28
-        { turnin = 1259, title = "Lieutenant Paval Reethe", npc = "Adjutant Tesoran", x = 68, y = 48.1 }, -- Alliance_Dustwallow.route:29
-        { accept = 1285, title = "Daelin's Men", npc = "Adjutant Tesoran", x = 68, y = 48.1, qlevel = 38, pre = { 1259 } }, -- Alliance_Dustwallow.route:30
-        { turnin = 1285, title = "Daelin's Men", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:31
-        { accept = 1286, title = "The Deserters", npc = "Captain Garran Vimes", x = 68.2, y = 48.6, qlevel = 38, pre = { 1285 } }, -- Alliance_Dustwallow.route:32
-        { accept = 1319, title = "The Black Shield", npc = "Captain Garran Vimes", x = 68.2, y = 48.6, qlevel = 35, pre = { 1253 } }, -- Alliance_Dustwallow.route:33
-        { turnin = 1265, title = "The Missing Diplomat", npc = "Archmage Tervosh", x = 66.4, y = 49.3 }, -- Alliance_Dustwallow.route:34
-        { accept = 1266, title = "The Missing Diplomat", npc = "Archmage Tervosh", x = 66.4, y = 49.3, qlevel = 36, pre = { 1265 } }, -- Alliance_Dustwallow.route:35
-        { accept = 1219, title = "The Orc Report", npc = "Loose Dirt", x = 55.4, y = 25.9, qlevel = 35 }, -- Alliance_Dustwallow.route:36
-        { accept = 1218, title = "Soothing Spices", npc = "\"Swamp Eye\" Jarl", x = 55.4, y = 26.3, qlevel = 35 }, -- Alliance_Dustwallow.route:37
-        { complete = 1177, title = "Hungry!", text = "Collect 12 Mirefin Heads (Mirefin Oracle, Mirefin Coastrunner).", x = 56.7, y = 15.7, targets = { "Mirefin Warrior", "Mirefin Murloc", "Mirefin Coastrunner" }, area = { 57.3, 15.5, 57.5, 15.7, 57.4, 14.9, 57.6, 14.9, 55, 16.3, 54.7, 14.9, 57.8, 19.2, 57.8, 11.6, 57.6, 20, 57.1, 11.3 } }, -- Alliance_Dustwallow.route:38
-        { turnin = 1266, title = "The Missing Diplomat", npc = "Private Hendel", x = 45.2, y = 24.6 }, -- Alliance_Dustwallow.route:39
-        { accept = 1324, title = "The Missing Diplomat", npc = "Private Hendel", x = 45.2, y = 24.6, qlevel = 38, pre = { 1266 } }, -- Alliance_Dustwallow.route:40
-        { complete = 1324, title = "The Missing Diplomat", text = "Talk to Private Hendel, then beat him in the fight that follows.", x = 45.2, y = 24.6, targets = { "Private Hendel" } }, -- Alliance_Dustwallow.route:41
-        { turnin = 1286, title = "The Deserters", npc = "Balos Jacken", x = 36.1, y = 54.3, tip = "Careful: Mobs well above your level stand close to this spot: Mottled Drywallow Crocolisk (39). Come in from the quiet side and pull one at a time." }, -- Alliance_Dustwallow.route:42
-        { accept = 1287, title = "The Deserters", npc = "Balos Jacken", x = 36.1, y = 54.3, tip = "Careful: Mobs well above your level stand close to this spot: Mottled Drywallow Crocolisk (39). Come in from the quiet side and pull one at a time.", qlevel = 38, pre = { 1286 } }, -- Alliance_Dustwallow.route:43
-        { turnin = 1177, title = "Hungry!", npc = "Mudcrush Durtfeet", x = 35.1, y = 38.3, tip = "Careful: The straight way here passes mobs well above your level near 36,49: Mottled Drywallow Crocolisk (39). Go around them." }, -- Alliance_Dustwallow.route:44
-        { turnin = 1319, title = "The Black Shield", npc = "Caz Twosprocket", x = 64.8, y = 50.4 }, -- Alliance_Dustwallow.route:45
-        { accept = 1320, title = "The Black Shield", npc = "Caz Twosprocket", x = 64.8, y = 50.4, qlevel = 35, pre = { 1319 } }, -- Alliance_Dustwallow.route:46
-        { turnin = 1324, title = "The Missing Diplomat", npc = "Archmage Tervosh", x = 66.4, y = 49.3 }, -- Alliance_Dustwallow.route:47
-        { accept = 1267, title = "The Missing Diplomat", npc = "Lady Jaina Proudmoore", text = "Talk to Archmage Tervosh or Lady Jaina Proudmoore for the last part.", x = 66.3, y = 49, qlevel = 38, pre = { 1324 } }, -- Alliance_Dustwallow.route:48
-        { turnin = 1267, title = "The Missing Diplomat", npc = "Lady Jaina Proudmoore", x = 66.3, y = 49 }, -- Alliance_Dustwallow.route:49
-        { turnin = 1320, title = "The Black Shield", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:50
-        { turnin = 1287, title = "The Deserters", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:51
-        { turnin = 1135, title = "Highperch Venom", npc = "Fiora Longears", x = 66.5, y = 45.1 }, -- Alliance_Dustwallow.route:52
-        { turnin = 1219, title = "The Orc Report", npc = "Theramore Lieutenant", x = 65, y = 47 }, -- Alliance_Dustwallow.route:53
-        { accept = 1220, title = "Captain Vimes", npc = "Theramore Lieutenant", x = 65, y = 47, qlevel = 35, pre = { 1219 } }, -- Alliance_Dustwallow.route:54
-        { turnin = 1220, title = "Captain Vimes", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:55
-        { buy = { 3713 }, title = "Soothing Spices", npc = "Helenia Olden", quest = 1218, counts = { 3 }, text = "For Soothing Spices.", x = 66.4, y = 51.5 }, -- Alliance_Dustwallow.route:56
-        { accept = 1204, title = "Mudrock Soup and Bugs", npc = "Morgan Stern", x = 66.3, y = 45.5, qlevel = 38 }, -- Alliance_Dustwallow.route:57
-        { turnin = 1218, title = "Soothing Spices", npc = "\"Swamp Eye\" Jarl", x = 55.4, y = 26.3, tip = "On the way you pass objectives of \"Mudrock Soup and Bugs\" (Forked Mudrock Tongue) - do them as you go." }, -- Alliance_Dustwallow.route:58
-        { accept = 1206, title = "Jarl Needs Eyes", npc = "\"Swamp Eye\" Jarl", x = 55.4, y = 26.3, qlevel = 35, pre = { 1218 } }, -- Alliance_Dustwallow.route:59
-        { complete = 1206, title = "Jarl Needs Eyes", text = "Collect 40 Unpopped Darkmist Eyes (Darkmist Spider, Darkmist Lurker).", x = 31.5, y = 22, targets = { "Darkmist Silkspinner", "Darkmist Spider", "Darkmist Lurker" }, area = { 31.5, 21.9, 31.5, 22.6, 32.6, 22.4, 32.6, 22.6, 35, 21.5, 35, 22.5, 34.4, 25.6 } }, -- Alliance_Dustwallow.route:60
-        { turnin = 1206, title = "Jarl Needs Eyes", npc = "\"Swamp Eye\" Jarl", x = 55.4, y = 26.3 }, -- Alliance_Dustwallow.route:61
+        { getfp = "Theramore", npc = "Baldruc", x = 67.5, y = 51.3 }, -- Alliance_Dustwallow.route:12
+        { sethearth = "Theramore", npc = "Innkeeper Janene", x = 66.6, y = 45.2, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Dustwallow.route:13
+        { accept = 1282, title = "They Call Him Smiling Jim", npc = "Guard Byron", x = 66.2, y = 46.1, qlevel = 35 }, -- Alliance_Dustwallow.route:14
+        { turnin = 1264, title = "The Missing Diplomat", npc = "Commander Samaul", x = 68, y = 48.7 }, -- Alliance_Dustwallow.route:15
+        { accept = 1265, title = "The Missing Diplomat", npc = "Commander Samaul", x = 68, y = 48.7, qlevel = 35, pre = { 1264 } }, -- Alliance_Dustwallow.route:16
+        { turnin = 1282, title = "They Call Him Smiling Jim", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:17
+        { complete = 1265, title = "The Missing Diplomat", text = "Search Sentry Point for any sign of Private Hendel.", x = 59.9, y = 40.9 }, -- Alliance_Dustwallow.route:18
+        { turnin = 1265, title = "The Missing Diplomat", npc = "Archmage Tervosh", x = 59.9, y = 40.9, tip = "Archmage Tervosh is not always at the tower. If he is missing, he is in his tower in Theramore (66.4,49.3)." }, -- Alliance_Dustwallow.route:19
+        { accept = 1266, title = "The Missing Diplomat", npc = "Archmage Tervosh", x = 59.9, y = 40.9, qlevel = 36, pre = { 1265 } }, -- Alliance_Dustwallow.route:20
+        { accept = 1219, title = "The Orc Report", npc = "Loose Dirt", x = 55.4, y = 25.9, qlevel = 35 }, -- Alliance_Dustwallow.route:21
+        { accept = 1218, title = "Soothing Spices", npc = "\"Swamp Eye\" Jarl", x = 55.4, y = 26.3, qlevel = 35 }, -- Alliance_Dustwallow.route:22
+        { turnin = 1266, title = "The Missing Diplomat", npc = "Private Hendel", x = 45.2, y = 24.6, tip = "Careful: when you hand this in, Private Hendel and two deserters (level 37) attack you. Not ready? Skip this and the next step, the guide brings you back here at the end." }, -- Alliance_Dustwallow.route:23
+        { accept = 1324, title = "The Missing Diplomat", npc = "Private Hendel", x = 45.2, y = 24.6, qlevel = 38, pre = { 1266 }, optional = { 1324 } }, -- Alliance_Dustwallow.route:24
+        { complete = 1324, title = "The Missing Diplomat", text = "Beat Private Hendel and his two deserters until Hendel gives up.", x = 45.2, y = 24.6, optional = { 1324 }, targets = { "Private Hendel" } }, -- Alliance_Dustwallow.route:25
+        { accept = 1177, title = "Hungry!", npc = "Mudcrush Durtfeet", x = 35.1, y = 38.3, qlevel = 36 }, -- Alliance_Dustwallow.route:26
+        { accept = 1284, title = "Suspicious Hoofprints", npc = "Hoofprints", x = 29.7, y = 47.6, qlevel = 35, pre = { 1282, 1302 } }, -- Alliance_Dustwallow.route:27
+        { accept = 1252, title = "Lieutenant Paval Reethe", npc = "Theramore Guard Badge", x = 29.8, y = 48.2, qlevel = 40, pre = { 1302, 1282 } }, -- Alliance_Dustwallow.route:28
+        { accept = 1253, title = "The Black Shield", npc = "Black Shield", x = 29.6, y = 48.6, qlevel = 35, pre = { 1302, 1282 } }, -- Alliance_Dustwallow.route:29
+        { turnin = 1252, title = "Lieutenant Paval Reethe", npc = "Captain Garran Vimes", x = 68.2, y = 48.6, tip = "Careful: The straight way here passes mobs well above your level near 35,49: Mottled Drywallow Crocolisk (39). Go around them." }, -- Alliance_Dustwallow.route:32
+        { turnin = 1253, title = "The Black Shield", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:33
+        { turnin = 1284, title = "Suspicious Hoofprints", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:34
+        { accept = 1259, title = "Lieutenant Paval Reethe", npc = "Captain Garran Vimes", x = 68.2, y = 48.6, qlevel = 40, pre = { 1252 } }, -- Alliance_Dustwallow.route:35
+        { turnin = 1259, title = "Lieutenant Paval Reethe", npc = "Adjutant Tesoran", x = 68, y = 48.1 }, -- Alliance_Dustwallow.route:36
+        { accept = 1285, title = "Daelin's Men", npc = "Adjutant Tesoran", x = 68, y = 48.1, qlevel = 38, pre = { 1259 } }, -- Alliance_Dustwallow.route:37
+        { turnin = 1285, title = "Daelin's Men", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:38
+        { accept = 1286, title = "The Deserters", npc = "Captain Garran Vimes", x = 68.2, y = 48.6, qlevel = 38, pre = { 1285 } }, -- Alliance_Dustwallow.route:39
+        { accept = 1319, title = "The Black Shield", npc = "Captain Garran Vimes", x = 68.2, y = 48.6, qlevel = 35, pre = { 1253 } }, -- Alliance_Dustwallow.route:40
+        { turnin = 1319, title = "The Black Shield", npc = "Caz Twosprocket", x = 64.8, y = 50.4 }, -- Alliance_Dustwallow.route:41
+        { accept = 1320, title = "The Black Shield", npc = "Caz Twosprocket", x = 64.8, y = 50.4, qlevel = 35, pre = { 1319 } }, -- Alliance_Dustwallow.route:42
+        { turnin = 1320, title = "The Black Shield", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:43
+        { turnin = 1324, title = "The Missing Diplomat", npc = "Archmage Tervosh", x = 66.4, y = 49.3, optional = { 1324 } }, -- Alliance_Dustwallow.route:44
+        { accept = 1267, title = "The Missing Diplomat", npc = "Lady Jaina Proudmoore", text = "Talk to Archmage Tervosh or Lady Jaina Proudmoore for the last part.", x = 66.3, y = 49, qlevel = 38, pre = { 1324 }, optional = { 1267 } }, -- Alliance_Dustwallow.route:45
+        { turnin = 1267, title = "The Missing Diplomat", npc = "Lady Jaina Proudmoore", x = 66.3, y = 49, optional = { 1267 } }, -- Alliance_Dustwallow.route:46
+        { turnin = 1219, title = "The Orc Report", npc = "Theramore Lieutenant", x = 68, y = 48 }, -- Alliance_Dustwallow.route:47
+        { accept = 1220, title = "Captain Vimes", npc = "Theramore Lieutenant", x = 68, y = 48, qlevel = 35, pre = { 1219 } }, -- Alliance_Dustwallow.route:48
+        { turnin = 1220, title = "Captain Vimes", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:49
+        { buy = { 3713 }, title = "Soothing Spices", npc = "Helenia Olden", quest = 1218, counts = { 3 }, text = "For Soothing Spices.", x = 66.4, y = 51.5 }, -- Alliance_Dustwallow.route:50
+        { accept = 1204, title = "Mudrock Soup and Bugs", npc = "Morgan Stern", x = 66.3, y = 45.5, qlevel = 38 }, -- Alliance_Dustwallow.route:51
+        { turnin = 1218, title = "Soothing Spices", npc = "\"Swamp Eye\" Jarl", x = 55.4, y = 26.3, tip = "On the way you pass objectives of \"Mudrock Soup and Bugs\" (Forked Mudrock Tongue) - do them as you go." }, -- Alliance_Dustwallow.route:54
+        { accept = 1206, title = "Jarl Needs Eyes", npc = "\"Swamp Eye\" Jarl", x = 55.4, y = 26.3, qlevel = 35, pre = { 1218 } }, -- Alliance_Dustwallow.route:55
+        { complete = 1177, title = "Hungry!", text = "Collect 12 Mirefin Heads (Mirefin Oracle, Mirefin Coastrunner).", x = 56.7, y = 15.7, tip = "On the way you pass objectives of \"Mudrock Soup and Bugs\" (Forked Mudrock Tongue) - do them as you go.", targets = { "Mirefin Warrior", "Mirefin Murloc", "Mirefin Coastrunner" }, area = { 57.3, 15.5, 57.5, 15.7, 57.4, 14.9, 57.6, 14.9, 55, 16.3, 54.7, 14.9, 57.8, 19.2, 57.8, 11.6, 57.6, 20, 57.1, 11.3 } }, -- Alliance_Dustwallow.route:56
+        { complete = 1206, title = "Jarl Needs Eyes", text = "Collect 40 Unpopped Darkmist Eyes (Darkmist Spider, Darkmist Lurker).", x = 31.5, y = 22, tip = "On the way you pass objectives of \"Mudrock Soup and Bugs\" (Forked Mudrock Tongue) - do them as you go.", targets = { "Darkmist Silkspinner", "Darkmist Spider", "Darkmist Lurker" }, area = { 31.5, 21.9, 31.5, 22.6, 32.6, 22.4, 32.6, 22.6, 35, 21.5, 35, 22.5, 34.4, 25.6 } }, -- Alliance_Dustwallow.route:57
+        { turnin = 1177, title = "Hungry!", npc = "Mudcrush Durtfeet", x = 35.1, y = 38.3 }, -- Alliance_Dustwallow.route:58
+        { turnin = 1286, title = "The Deserters", npc = "Balos Jacken", x = 36.1, y = 54.3 }, -- Alliance_Dustwallow.route:59
+        { accept = 1287, title = "The Deserters", npc = "Balos Jacken", x = 36.1, y = 54.3, qlevel = 38, pre = { 1286 } }, -- Alliance_Dustwallow.route:60
+        { turnin = 1206, title = "Jarl Needs Eyes", npc = "\"Swamp Eye\" Jarl", x = 55.4, y = 26.3, tip = "On the way you pass objectives of \"Mudrock Soup and Bugs\" (Forked Mudrock Tongue) - do them as you go." }, -- Alliance_Dustwallow.route:61
         { level = 36, text = "Kill Mirefin Puddlejumper and Mirefin Murloc here until level 36 (the next quests need it).", x = 60, y = 21.6, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too. On the way you pass objectives of \"Mudrock Soup and Bugs\" (Forked Mudrock Tongue) - do them as you go." }, -- Alliance_Dustwallow.route:62
         { complete = 1204, title = "Mudrock Soup and Bugs", text = "Collect 8 Forked Mudrock Tongues (Mudrock Tortoise, Mudrock Spikeshell).", x = 62.2, y = 29.5, area = { 62.6, 29.8, 61.6, 29.4, 61.7, 30.1, 64, 30.2, 61.4, 27.4, 65.2, 30.4, 62.4, 33.4, 62.6, 25.6, 62.6, 33.4, 65, 26.6 } }, -- Alliance_Dustwallow.route:63
-        { turnin = 1204, title = "Mudrock Soup and Bugs", npc = "Morgan Stern", x = 66.3, y = 45.5 }, -- Alliance_Dustwallow.route:64
-        { fly = "Astranaar", npc = "Baldruc", x = 67.5, y = 51.3 }, -- Alliance_Dustwallow.route:67
-        { note = "Run to Desolace, through Stonetalon Mountains." }, -- Alliance_Dustwallow.route:68
+        { turnin = 1266, title = "The Missing Diplomat", npc = "Private Hendel", x = 45.2, y = 24.6, tip = "If you skipped Private Hendel earlier: he and two deserters (level 37) attack you when you hand this in." }, -- Alliance_Dustwallow.route:64
+        { accept = 1324, title = "The Missing Diplomat", npc = "Private Hendel", x = 45.2, y = 24.6, qlevel = 38, pre = { 1266 }, optional = { 1324 } }, -- Alliance_Dustwallow.route:65
+        { complete = 1324, title = "The Missing Diplomat", text = "Beat Private Hendel and his two deserters until Hendel gives up.", x = 45.2, y = 24.6, optional = { 1324 }, targets = { "Private Hendel" } }, -- Alliance_Dustwallow.route:66
+        { turnin = 1204, title = "Mudrock Soup and Bugs", npc = "Morgan Stern", x = 66.3, y = 45.5 }, -- Alliance_Dustwallow.route:67
+        { turnin = 1287, title = "The Deserters", npc = "Captain Garran Vimes", x = 68.2, y = 48.6 }, -- Alliance_Dustwallow.route:68
+        { turnin = 1324, title = "The Missing Diplomat", npc = "Archmage Tervosh", x = 66.4, y = 49.3, optional = { 1324 } }, -- Alliance_Dustwallow.route:69
+        { accept = 1267, title = "The Missing Diplomat", npc = "Lady Jaina Proudmoore", text = "Talk to Archmage Tervosh or Lady Jaina Proudmoore for the last part.", x = 66.3, y = 49, qlevel = 38, pre = { 1324 }, optional = { 1267 } }, -- Alliance_Dustwallow.route:70
+        { turnin = 1267, title = "The Missing Diplomat", npc = "Lady Jaina Proudmoore", x = 66.3, y = 49, optional = { 1267 } }, -- Alliance_Dustwallow.route:71
+        { fly = "Astranaar", npc = "Baldruc", x = 67.5, y = 51.3 }, -- Alliance_Dustwallow.route:74
+        { note = "Run to Desolace, through Stonetalon Mountains." }, -- Alliance_Dustwallow.route:75
     },
 })

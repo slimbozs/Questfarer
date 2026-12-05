@@ -17,12 +17,13 @@
     <Script file="NightElf_Westfall.lua"/>
     <Script file="SkyborneA_ZephrasIsle.lua"/>
     <Script file="SkyborneH_ZephrasIsle.lua"/>
+    <Script file="SkyborneH_Durotar.lua"/>
     <Script file="Tauren_CampNarache.lua"/>
     <Script file="Tauren_Mulgore.lua"/>
-    <Script file="Tauren_Barrens.lua"/>
+    <Script file="Tauren_Durotar.lua"/>
     <Script file="Undead_Deathknell.lua"/>
     <Script file="Undead_Tirisfal.lua"/>
-    <Script file="Undead_Barrens.lua"/>
+    <Script file="Undead_Silverpine.lua"/>
     <Script file="Horde_Tirisfal.lua"/>
     <Script file="Horde_Barrens.lua"/>
     <Script file="Horde_Hillsbrad.lua"/>

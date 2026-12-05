@@ -52,8 +52,8 @@ accept   124
 accept   122
 turnin   89
 accept   98386
-complete 122
-complete 124
+complete 122 @29.7,67.0
+complete 124 @19.3,36.2
 complete 98386 @47.9,39.3
 complete 20 @56.2,43.6
 level 22 @32.0,45.6 | Kill Murloc Tidecaller and Murloc Scout here until level 22 (the next quests need it).

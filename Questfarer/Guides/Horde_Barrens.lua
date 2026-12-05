@@ -14,151 +14,165 @@ QF:RegisterGuide({
     map = 1413,
     next = "Horde 21-23 Hillsbrad Foothills",
     steps = {
-        { accept = 887, title = "Southsea Freebooters", npc = "Gazlowe", x = 62.7, y = 36.2, qlevel = 14 }, -- Horde_Barrens.route:13
-        { getfp = "Ratchet", npc = "Bragok", x = 63.1, y = 37.2 }, -- Horde_Barrens.route:14
-        { accept = 97253, title = "Parts and Pieces", npc = "Wrenix the Wretched", x = 63.1, y = 36.3, qlevel = 15 }, -- Horde_Barrens.route:15
-        { accept = 894, title = "Samophlange", npc = "Sputtervalve", x = 63, y = 37.2, qlevel = 14 }, -- Horde_Barrens.route:16
-        { getfp = "Crossroads", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:17
-        { sethearth = "Crossroads", npc = "Innkeeper Boorand Plainswind", x = 52, y = 29.9, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Horde_Barrens.route:18
-        { accept = 870, title = "The Forgotten Pools", npc = "Tonga Runetotem", x = 52.3, y = 31.9, qlevel = 13 }, -- Horde_Barrens.route:19
-        { accept = 4921, title = "Lost in Battle", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20 }, -- Horde_Barrens.route:20
-        { accept = 844, title = "Plainstrider Menace", npc = "Sergra Darkthorn", x = 52.2, y = 31, qlevel = 12 }, -- Horde_Barrens.route:21
-        { accept = 869, title = "Raptor Thieves", npc = "Gazrog", x = 51.9, y = 30.3, qlevel = 13 }, -- Horde_Barrens.route:22
-        { accept = 867, title = "Harpy Raiders", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9, qlevel = 15 }, -- Horde_Barrens.route:23
-        { accept = 871, title = "Disrupt the Attacks", npc = "Thork", x = 51.5, y = 30.9, qlevel = 12 }, -- Horde_Barrens.route:24
-        { accept = 5041, title = "Supplies for the Crossroads", npc = "Thork", x = 51.5, y = 30.9, qlevel = 14 }, -- Horde_Barrens.route:25
-        { accept = 848, title = "Fungal Spores", npc = "Apothecary Helbrim", x = 51.4, y = 30.1, qlevel = 15 }, -- Horde_Barrens.route:26
-        { accept = 1492, title = "Wharfmaster Dizzywig", npc = "Apothecary Helbrim", x = 51.4, y = 30.1, qlevel = 11 }, -- Horde_Barrens.route:27
-        { accept = 6365, title = "Meats to Orgrimmar", npc = "Zargh", x = 52.6, y = 29.8, race = { "Orc", "Troll" }, qlevel = 10 }, -- Horde_Barrens.route:28
-        { turnin = 6365, title = "Meats to Orgrimmar", npc = "Devrak", x = 51.5, y = 30.3, race = { "Orc", "Troll" } }, -- Horde_Barrens.route:29
-        { complete = { 5041, 844 }, titles = { "Supplies for the Crossroads", "Plainstrider Menace" }, text = "Collect Crossroads' Supply Crates. Collect Plainstrider Beak (Greater Plainstrider, Ornery Plainstrider).", x = 52.4, y = 23, spots = { { 59, 25.8 }, { 50, 21.4 } }, targets = { "Ornery Plainstrider" }, area = { 52.9, 22.7, 51.7, 23.1, 51.9, 22.4, 53.3, 22.2, 52.7, 25.6, 49.3, 22.8, 55.4, 24.3, 49.6, 21.1, 51.8, 19.7, 55.5, 25.1 } }, -- Horde_Barrens.route:30
-        { turnin = 844, title = "Plainstrider Menace", npc = "Sergra Darkthorn", x = 52.2, y = 31 }, -- Horde_Barrens.route:31
-        { accept = 845, title = "The Zhevra", npc = "Sergra Darkthorn", x = 52.2, y = 31, qlevel = 13, pre = { 844 } }, -- Horde_Barrens.route:32
-        { accept = 855, title = "Centaur Bracers", npc = "Regthar Deathgate", x = 45.3, y = 28.4, tip = "On the way you pass objectives of \"The Zhevra\" (Zhevra Hooves) - do them as you go.", qlevel = 14 }, -- Horde_Barrens.route:33
-        { accept = 850, title = "Kolkar Leaders", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 16 }, -- Horde_Barrens.route:34
-        { complete = { 871, 855 }, titles = { "Disrupt the Attacks", "Centaur Bracers" }, text = "Kill Razormane Water Seeker. Kill Razormane Thornweaver. Kill Razormane Hunter. Collect Centaur Bracers (Kolkar Wrangler, Kolkar Stormer).", x = 47.7, y = 24.5, tip = "On the way you pass objectives of \"The Zhevra\" (Zhevra Hooves) - do them as you go.", spots = { { 55, 26 }, { 44.3, 23.7 } }, targets = { "Razormane Water Seeker", "Razormane Thornweaver", "Razormane Hunter" }, area = { 47.7, 24.5, 47.2, 23.4, 45.9, 25.4, 44.9, 24.3, 45.5, 22.1, 44.8, 22, 43.6, 26.2, 44.6, 27.8, 42.5, 24.1, 45, 20 } }, -- Horde_Barrens.route:35
-        { turnin = 855, title = "Centaur Bracers", npc = "Regthar Deathgate", x = 45.3, y = 28.4, tip = "On the way you pass objectives of \"The Zhevra\" (Zhevra Hooves) - do them as you go." }, -- Horde_Barrens.route:36
-        { turnin = 871, title = "Disrupt the Attacks", npc = "Thork", x = 51.5, y = 30.9, tip = "On the way you pass objectives of \"The Zhevra\" (Zhevra Hooves) - do them as you go." }, -- Horde_Barrens.route:37
-        { turnin = 5041, title = "Supplies for the Crossroads", npc = "Thork", x = 51.5, y = 30.9 }, -- Horde_Barrens.route:38
-        { accept = 872, title = "The Disruption Ends", npc = "Thork", x = 51.5, y = 30.9, qlevel = 15, pre = { 871 } }, -- Horde_Barrens.route:39
-        { complete = { 872, 845, 869 }, titles = { "The Disruption Ends", "The Zhevra", "Raptor Thieves" }, text = "Kill Razormane Geomancer. Kill Razormane Defender. Collect Kreenig Snarlsnout's Tusk (Kreenig Snarlsnout). Collect Zhevra Hooves (Zhevra Runner, Zhevra Charger). Collect Raptor Head (Sunscale Lashtail, Sunscale Screecher).", x = 57.8, y = 22.7, spots = { { 58.3, 25.2 }, { 58, 21.1 }, { 58, 14.2 } }, targets = { "Razormane Geomancer", "Razormane Defender", "Kreenig Snarlsnout" }, area = { 56.7, 23.1, 57, 21.7, 58, 21.2, 58.7, 24.1, 60, 22.5, 57.3, 25.1, 57.6, 25.1, 58, 19.8, 56.9, 19.9, 60.8, 23.2 } }, -- Horde_Barrens.route:40
-        { turnin = 869, title = "Raptor Thieves", npc = "Gazrog", x = 51.9, y = 30.3 }, -- Horde_Barrens.route:41
-        { accept = 3281, title = "Stolen Silver", npc = "Gazrog", x = 51.9, y = 30.3, qlevel = 18, pre = { 869 } }, -- Horde_Barrens.route:42
-        { turnin = 872, title = "The Disruption Ends", npc = "Thork", x = 51.5, y = 30.9 }, -- Horde_Barrens.route:43
-        { turnin = 845, title = "The Zhevra", npc = "Sergra Darkthorn", x = 52.2, y = 31 }, -- Horde_Barrens.route:44
-        { accept = 903, title = "Prowlers of the Barrens", npc = "Sergra Darkthorn", x = 52.2, y = 31, qlevel = 15, pre = { 845 } }, -- Horde_Barrens.route:45
-        { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:46
-        { accept = 895, title = "WANTED: Baron Longshore", npc = "WANTED", x = 62.6, y = 37.5, qlevel = 16 }, -- Horde_Barrens.route:47
-        { turnin = 1492, title = "Wharfmaster Dizzywig", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5 }, -- Horde_Barrens.route:48
-        { complete = { 887, 903 }, titles = { "Southsea Freebooters", "Prowlers of the Barrens" }, text = "Kill Southsea Brigand. Kill Southsea Cannoneer. Collect Prowler Claws (Savannah Prowler).", x = 62.6, y = 43.4, spots = { { 63.8, 46.7 }, { 43.2, 33.5 } }, targets = { "Southsea Brigand", "Southsea Cannoneer", "Savannah Prowler" }, area = { 62.9, 44, 63.9, 45.3, 59.5, 40.9, 64.2, 47.8, 57.7, 39.3, 62.6, 50.2, 59, 36.5, 59.7, 34.4, 63.2, 29.5 } }, -- Horde_Barrens.route:49
-        { complete = { 895, 97253 }, titles = { "WANTED: Baron Longshore", "Parts and Pieces" }, text = "Collect Baron Longshore's Head (Baron Longshore). Collect Handful of Complicated Parts (Pile of Complicated Parts).", x = 62.3, y = 47, targets = { "Baron Longshore" }, area = { 62.2, 47.4, 61.6, 48, 64.2, 47.1, 63.3, 49, 61.4, 44.3 } }, -- Horde_Barrens.route:50
+        { accept = 844, title = "Plainstrider Menace", npc = "Sergra Darkthorn", x = 52.2, y = 31, qlevel = 12 }, -- Horde_Barrens.route:13
+        { accept = 869, title = "Raptor Thieves", npc = "Gazrog", x = 51.9, y = 30.3, qlevel = 13 }, -- Horde_Barrens.route:14
+        { accept = 867, title = "Harpy Raiders", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9, qlevel = 15 }, -- Horde_Barrens.route:15
+        { accept = 871, title = "Disrupt the Attacks", npc = "Thork", x = 51.5, y = 30.9, qlevel = 12 }, -- Horde_Barrens.route:16
+        { accept = 5041, title = "Supplies for the Crossroads", npc = "Thork", x = 51.5, y = 30.9, qlevel = 14 }, -- Horde_Barrens.route:17
+        { getfp = "Crossroads", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:18
+        { accept = 848, title = "Fungal Spores", npc = "Apothecary Helbrim", x = 51.4, y = 30.1, qlevel = 15 }, -- Horde_Barrens.route:19
+        { accept = 1492, title = "Wharfmaster Dizzywig", npc = "Apothecary Helbrim", x = 51.4, y = 30.1, qlevel = 11 }, -- Horde_Barrens.route:20
+        { complete = { 5041, 844 }, titles = { "Supplies for the Crossroads", "Plainstrider Menace" }, text = "Collect Crossroads' Supply Crates. Collect Plainstrider Beak (Greater Plainstrider, Ornery Plainstrider).", x = 52.4, y = 23, spots = { { 59, 25.8 }, { 50, 21.4 } }, targets = { "Ornery Plainstrider" }, area = { 52.9, 22.7, 51.7, 23.1, 51.9, 22.4, 53.3, 22.2, 52.7, 25.6, 49.3, 22.8, 55.4, 24.3, 49.6, 21.1, 51.8, 19.7, 55.5, 25.1 } }, -- Horde_Barrens.route:21
+        { accept = 855, title = "Centaur Bracers", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 14 }, -- Horde_Barrens.route:22
+        { accept = 850, title = "Kolkar Leaders", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 16 }, -- Horde_Barrens.route:23
+        { complete = { 871, 855 }, titles = { "Disrupt the Attacks", "Centaur Bracers" }, text = "Kill Razormane Water Seeker. Kill Razormane Thornweaver. Kill Razormane Hunter. Collect Centaur Bracers (Kolkar Wrangler, Kolkar Stormer).", x = 47.7, y = 24.5, spots = { { 55, 26 }, { 44.3, 23.7 } }, targets = { "Razormane Water Seeker", "Razormane Thornweaver", "Razormane Hunter" }, area = { 47.7, 24.5, 47.2, 23.4, 45.9, 25.4, 44.9, 24.3, 45.5, 22.1, 44.8, 22, 43.6, 26.2, 44.6, 27.8, 42.5, 24.1, 45, 20 } }, -- Horde_Barrens.route:24
+        { turnin = 855, title = "Centaur Bracers", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Horde_Barrens.route:25
+        { turnin = 871, title = "Disrupt the Attacks", npc = "Thork", x = 51.5, y = 30.9 }, -- Horde_Barrens.route:26
+        { turnin = 5041, title = "Supplies for the Crossroads", npc = "Thork", x = 51.5, y = 30.9 }, -- Horde_Barrens.route:27
+        { accept = 872, title = "The Disruption Ends", npc = "Thork", x = 51.5, y = 30.9, qlevel = 15, pre = { 871 } }, -- Horde_Barrens.route:28
+        { turnin = 844, title = "Plainstrider Menace", npc = "Sergra Darkthorn", x = 52.2, y = 31 }, -- Horde_Barrens.route:29
+        { accept = 845, title = "The Zhevra", npc = "Sergra Darkthorn", x = 52.2, y = 31, qlevel = 13, pre = { 844 } }, -- Horde_Barrens.route:30
+        { complete = { 872, 845, 869 }, titles = { "The Disruption Ends", "The Zhevra", "Raptor Thieves" }, text = "Kill Razormane Geomancer. Kill Razormane Defender. Collect Kreenig Snarlsnout's Tusk (Kreenig Snarlsnout). Collect Zhevra Hooves (Zhevra Runner, Zhevra Charger). Collect Raptor Head (Sunscale Lashtail, Sunscale Screecher).", x = 57.8, y = 22.7, spots = { { 58.3, 25.2 }, { 58, 21.1 }, { 58, 14.2 } }, targets = { "Razormane Geomancer", "Razormane Defender", "Kreenig Snarlsnout" }, area = { 56.7, 23.1, 57, 21.7, 58, 21.2, 58.7, 24.1, 60, 22.5, 57.3, 25.1, 57.6, 25.1, 58, 19.8, 56.9, 19.9, 60.8, 23.2 } }, -- Horde_Barrens.route:31
+        { accept = 6365, title = "Meats to Orgrimmar", npc = "Zargh", x = 52.6, y = 29.8, race = { "Orc", "Troll" }, qlevel = 10 }, -- Horde_Barrens.route:32
+        { sethearth = "Crossroads", npc = "Innkeeper Boorand Plainswind", x = 52, y = 29.9, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Horde_Barrens.route:33
+        { turnin = 869, title = "Raptor Thieves", npc = "Gazrog", x = 51.9, y = 30.3 }, -- Horde_Barrens.route:34
+        { accept = 3281, title = "Stolen Silver", npc = "Gazrog", x = 51.9, y = 30.3, qlevel = 18, pre = { 869 } }, -- Horde_Barrens.route:35
+        { turnin = 6365, title = "Meats to Orgrimmar", npc = "Devrak", x = 51.5, y = 30.3, race = { "Orc", "Troll" } }, -- Horde_Barrens.route:36
+        { accept = 6361, title = "A Bundle of Hides", npc = "Jahan Hawkwing", x = 51.2, y = 29.1, race = "Tauren", qlevel = 10 }, -- Horde_Barrens.route:37
+        { turnin = 6361, title = "A Bundle of Hides", npc = "Devrak", x = 51.5, y = 30.3, race = "Tauren" }, -- Horde_Barrens.route:38
+        { turnin = 872, title = "The Disruption Ends", npc = "Thork", x = 51.5, y = 30.9 }, -- Horde_Barrens.route:39
+        { turnin = 845, title = "The Zhevra", npc = "Sergra Darkthorn", x = 52.2, y = 31 }, -- Horde_Barrens.route:40
+        { accept = 903, title = "Prowlers of the Barrens", npc = "Sergra Darkthorn", x = 52.2, y = 31, qlevel = 15, pre = { 845 } }, -- Horde_Barrens.route:41
+        { accept = 4921, title = "Lost in Battle", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20 }, -- Horde_Barrens.route:42
+        { accept = 870, title = "The Forgotten Pools", npc = "Tonga Runetotem", x = 52.3, y = 31.9, qlevel = 13 }, -- Horde_Barrens.route:43
+        { accept = 887, title = "Southsea Freebooters", npc = "Gazlowe", x = 62.7, y = 36.2, qlevel = 14 }, -- Horde_Barrens.route:44
+        { accept = 97253, title = "Parts and Pieces", npc = "Wrenix the Wretched", x = 63.1, y = 36.3, qlevel = 15 }, -- Horde_Barrens.route:45
+        { getfp = "Ratchet", npc = "Bragok", x = 63.1, y = 37.2 }, -- Horde_Barrens.route:46
+        { accept = 894, title = "Samophlange", npc = "Sputtervalve", x = 63, y = 37.2, qlevel = 14 }, -- Horde_Barrens.route:47
+        { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:48
+        { complete = 848, title = "Fungal Spores", text = "Collect Fungal Spores (Laden Mushroom).", x = 47.9, y = 36.4, tip = "Elite nearby, well above you: Boahn (20). Keep an eye out.", area = { 47.4, 37.5, 46.4, 37.5, 47.6, 39.6, 48.2, 40.3, 46.9, 40.4, 55.3, 40.4, 53.4, 43.4, 55.2, 42.5, 44.6, 25.6, 43.9, 24.4 } }, -- Horde_Barrens.route:49
+        { complete = 4921, title = "Lost in Battle", text = "Kill Beaten Corpse.", x = 49.3, y = 50.3, targets = { "Beaten Corpse" } }, -- Horde_Barrens.route:50
         { complete = 3281, title = "Stolen Silver", text = "Collect Stolen Silver.", x = 58, y = 53.9 }, -- Horde_Barrens.route:51
-        { complete = 4921, title = "Lost in Battle", text = "Kill Beaten Corpse.", x = 49.3, y = 50.3, targets = { "Beaten Corpse" } }, -- Horde_Barrens.route:52
-        { accept = 883, title = "Lakota'mani", text = "Loot the Hoof of Lakota'mani (Lakota'mani) and use it to start the quest", x = 46.2, y = 51.1, qlevel = 22, items = { 5099 } }, -- Horde_Barrens.route:53
-        { turnin = 883, title = "Lakota'mani", npc = "Jorn Skyseer", x = 44.9, y = 59.1 }, -- Horde_Barrens.route:54
-        { accept = 884, title = "Owatanka", text = "Loot the Owatanka's Tailspike (Owatanka) and use it to start the quest", x = 44.8, y = 62.4, qlevel = 24, items = { 5102 } }, -- Horde_Barrens.route:55
-        { accept = 3513, title = "The Runed Scroll", text = "Find Aean Swiftriver (rare elite, level 26) and loot the Runed Scroll, then use it to start the quest", x = 46, y = 70, tip = "It's level 26, well above you at this point: click Next to skip it unless you have help, the rest of the quest is left out.", qlevel = 25, optional = { 3513 }, rare = true, items = { 10621 }, targets = { "Aean Swiftriver" } }, -- Horde_Barrens.route:56
-        { accept = 897, title = "The Harvester", text = "Find Silithid Harvester (rare, level 24) and loot the Harvester's Head, then use it to start the quest", x = 42, y = 70, tip = "It's level 24, well above you at this point: click Next to skip it unless you have help, the rest of the quest is left out.", qlevel = 24, optional = { 897 }, rare = true, items = { 5138 }, targets = { "Silithid Harvester" } }, -- Horde_Barrens.route:57
-        { accept = 885, title = "Washte Pawne", text = "Loot the Washte Pawne's Feather (Washte Pawne) and use it to start the quest", x = 45.1, y = 79.9, qlevel = 25, items = { 5103 } }, -- Horde_Barrens.route:58
-        { turnin = 885, title = "Washte Pawne", npc = "Jorn Skyseer", x = 44.9, y = 59.1 }, -- Horde_Barrens.route:59
-        { turnin = 884, title = "Owatanka", npc = "Jorn Skyseer", x = 44.9, y = 59.1 }, -- Horde_Barrens.route:60
-        { turnin = 897, title = "The Harvester", npc = "Jorn Skyseer", x = 44.9, y = 59.1, optional = { 897 } }, -- Horde_Barrens.route:61
-        { complete = 848, title = "Fungal Spores", text = "Collect Fungal Spores (Laden Mushroom).", x = 47.9, y = 36.4, tip = "Elite nearby, well above you: Boahn (20). Keep an eye out.", area = { 47.4, 37.5, 46.4, 37.5, 47.6, 39.6, 48.2, 40.3, 46.9, 40.4, 55.3, 40.4, 53.4, 43.4, 55.2, 42.5, 44.6, 25.6, 43.9, 24.4 } }, -- Horde_Barrens.route:62
-        { level = 17, text = "Kill what is around here until level 17 (the next quests need it).", x = 47.9, y = 36.4, tip = "Rather not grind? A dungeon run with a group, like Ragefire Chasm, gets you there too." }, -- Horde_Barrens.route:63
-        { accept = 6541, title = "Report to Kadrak", npc = "Thork", x = 51.5, y = 30.9, qlevel = 19 }, -- Horde_Barrens.route:64
-        { turnin = 848, title = "Fungal Spores", npc = "Apothecary Helbrim", x = 51.4, y = 30.1 }, -- Horde_Barrens.route:65
-        { accept = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6, qlevel = 22 }, -- Horde_Barrens.route:66
-        { turnin = 3281, title = "Stolen Silver", npc = "Gazrog", x = 51.9, y = 30.3 }, -- Horde_Barrens.route:67
-        { turnin = 903, title = "Prowlers of the Barrens", npc = "Sergra Darkthorn", x = 52.2, y = 31 }, -- Horde_Barrens.route:68
-        { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:69
-        { accept = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18 }, -- Horde_Barrens.route:70
-        { turnin = 887, title = "Southsea Freebooters", npc = "Gazlowe", x = 62.7, y = 36.2 }, -- Horde_Barrens.route:71
-        { turnin = 895, title = "WANTED: Baron Longshore", npc = "Gazlowe", x = 62.7, y = 36.2 }, -- Horde_Barrens.route:72
-        { accept = 890, title = "The Missing Shipment", npc = "Gazlowe", x = 62.7, y = 36.2, qlevel = 14, pre = { 887 } }, -- Horde_Barrens.route:73
-        { turnin = 97253, title = "Parts and Pieces", npc = "Wrenix the Wretched", x = 63.1, y = 36.3 }, -- Horde_Barrens.route:74
-        { turnin = 890, title = "The Missing Shipment", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5 }, -- Horde_Barrens.route:75
-        { accept = 896, title = "Miner's Fortune", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5, qlevel = 18 }, -- Horde_Barrens.route:76
-        { accept = 892, title = "The Missing Shipment", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5, qlevel = 14, pre = { 890 } }, -- Horde_Barrens.route:77
-        { turnin = 892, title = "The Missing Shipment", npc = "Gazlowe", x = 62.7, y = 36.2 }, -- Horde_Barrens.route:78
-        { accept = 888, title = "Stolen Booty", npc = "Gazlowe", x = 62.7, y = 36.2, qlevel = 16, pre = { 892 } }, -- Horde_Barrens.route:79
-        { complete = { 888, 865 }, titles = { "Stolen Booty", "Raptor Horns" }, text = "Collect Shipment of Boots (Drizzlik's Emporium). Collect Telescopic Lens (Fragile - Do Not Drop). Collect Intact Raptor Horn (Sunscale Scytheclaw, Ishamuhale).", x = 56.3, y = 51.3, spots = { { 63.1, 49.4 }, { 57.2, 52.8 } }, targets = { "Sunscale Scytheclaw", "Ishamuhale", "Takk the Leaper" }, area = { 55.8, 51.9, 57.1, 52.9, 56.6, 49, 58.3, 50, 54.3, 49.4, 57.9, 53.9, 53, 51.2, 56.7, 47.4, 60.3, 50.4, 51.8, 50.7 } }, -- Horde_Barrens.route:80
-        { turnin = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6 }, -- Horde_Barrens.route:81
-        { accept = 1491, title = "Smart Drinks", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18, pre = { 865 } }, -- Horde_Barrens.route:82
-        { turnin = 888, title = "Stolen Booty", npc = "Gazlowe", x = 62.7, y = 36.2 }, -- Horde_Barrens.route:83
-        { fly = "Crossroads", npc = "Bragok", x = 63.1, y = 37.2 }, -- Horde_Barrens.route:84
-        { complete = 1491, title = "Smart Drinks", text = "Collect Wailing Essence (Devouring Ectoplasm).", x = 47.8, y = 33.3, tip = "Elite nearby, well above you: Boahn (20). Keep an eye out.", targets = { "Devouring Ectoplasm" }, area = { 47.6, 33, 48.2, 32.2, 46, 33.9 } }, -- Horde_Barrens.route:85
-        { accept = 819, title = "Chen's Empty Keg", text = "Loot the Chen's Empty Keg and use it to start the quest", x = 43.8, y = 12.2, qlevel = 15, items = { 4926 } }, -- Horde_Barrens.route:86
-        { accept = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18 }, -- Horde_Barrens.route:87
-        { accept = 95507, title = "Vrang's Game", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18 }, -- Horde_Barrens.route:88
-        { complete = { 95494, 95507 }, titles = { "Bruised Pride and Lion Hides", "Vrang's Game" }, text = "Collect Savannah Lion Hide (Savannah Patriarch, Savannah Matriarch). Collect Trapped Game (Sprung Trap).", x = 45.2, y = 14.6, targets = { "Savannah Matriarch", "Savannah Patriarch" }, area = { 45.3, 14, 45.4, 15.3, 44.5, 14.1, 44.4, 15.8, 47, 12.4, 47.6, 12.6, 47.9, 11.1, 50.2, 12.7, 42.7, 21.2 } }, -- Horde_Barrens.route:89
-        { turnin = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2 }, -- Horde_Barrens.route:90
-        { turnin = 95507, title = "Vrang's Game", npc = "Vrang Wildgore", x = 43.8, y = 12.2 }, -- Horde_Barrens.route:91
-        { accept = 95495, title = "The Hermit Tanner", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18, preall = { 95494, 95507 } }, -- Horde_Barrens.route:92
-        { turnin = 95495, title = "The Hermit Tanner", npc = "Walton", x = 42, y = 11.4 }, -- Horde_Barrens.route:93
-        { accept = 95621, title = "Trouble in the Valley", npc = "Walton", x = 42, y = 11.4, qlevel = 18, pre = { 95495 } }, -- Horde_Barrens.route:94
-        { complete = { 867, 850, 95621 }, titles = { "Harpy Raiders", "Kolkar Leaders", "Trouble in the Valley" }, text = "Collect Witchwing Talon (Witchwing Harpy, Witchwing Roguefeather). Collect Barak's Head (Barak Kodobane). Collect Benedict's Orders (Corporal Adamore).", x = 39.6, y = 15.4, spots = { { 39.3, 14.9 }, { 42.8, 23.5 }, { 41.8, 15.8 } }, targets = { "Witchwing Slayer", "Witchwing Harpy", "Witchwing Windcaller" }, area = { 39.5, 15.2, 40.1, 15.3, 39.5, 14.7, 40.6, 14.8, 37.2, 15.7, 38.8, 17.6, 40.5, 17.7, 38.9, 12.4, 42.8, 23.5 } }, -- Horde_Barrens.route:95
-        { turnin = 95621, title = "Trouble in the Valley", npc = "Walton", x = 42, y = 11.4 }, -- Horde_Barrens.route:96
-        { accept = 95508, title = "Unwelcome Guests", npc = "Walton", x = 42, y = 11.4, qlevel = 18, pre = { 95621 } }, -- Horde_Barrens.route:97
-        { complete = 95508, title = "Unwelcome Guests", text = "Kill Terry Longdrink.", x = 41.9, y = 11.4, targets = { "Terry Longdrink" } }, -- Horde_Barrens.route:98
-        { turnin = 95508, title = "Unwelcome Guests", npc = "Walton", x = 42, y = 11.4 }, -- Horde_Barrens.route:99
-        { turnin = 3513, title = "The Runed Scroll", npc = "Kadrak", x = 48.1, y = 5.4, optional = { 3513 } }, -- Horde_Barrens.route:100
-        { turnin = 6541, title = "Report to Kadrak", npc = "Kadrak", x = 48.1, y = 5.4 }, -- Horde_Barrens.route:101
-        { turnin = 894, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Horde_Barrens.route:102
-        { accept = 900, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 14, pre = { 894 } }, -- Horde_Barrens.route:103
-        { accept = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5, qlevel = 18 }, -- Horde_Barrens.route:104
-        { complete = { 858, 900 }, titles = { "Ignition", "Samophlange" }, text = "Collect Ignition Key (Supervisor Lugwizzle). Use Shut off Main Control Valve. Use Shut off Fuel Control Valve. Use Shut off Regulator Valve.", x = 53.3, y = 10.7, tip = "Close off the Fuel Control Valve, the Regulator Valve and the Main Control Valve then use the control console again.", spots = { { 56.3, 8.6 }, { 52.3, 11.5 } }, targets = { "Supervisor Lugwizzle" }, area = { 52.4, 11.4, 56.3, 8.6 } }, -- Horde_Barrens.route:105
-        { turnin = 900, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Horde_Barrens.route:106
-        { accept = 901, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 14, pre = { 900 } }, -- Horde_Barrens.route:107
-        { complete = 901, title = "Samophlange", text = "Collect Console Key (Tinkerer Sniggles).", x = 52.8, y = 10.4, tip = "Get the Console Key from Tinkerer Sniggles to use on the control console.", targets = { "Tinkerer Sniggles" } }, -- Horde_Barrens.route:108
-        { turnin = 901, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Horde_Barrens.route:109
-        { accept = 902, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 16, pre = { 901 } }, -- Horde_Barrens.route:110
+        { accept = 895, title = "WANTED: Baron Longshore", npc = "WANTED", x = 62.6, y = 37.5, qlevel = 16 }, -- Horde_Barrens.route:52
+        { turnin = 1492, title = "Wharfmaster Dizzywig", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5 }, -- Horde_Barrens.route:53
+        { complete = { 887, 903 }, titles = { "Southsea Freebooters", "Prowlers of the Barrens" }, text = "Kill Southsea Brigand. Kill Southsea Cannoneer. Collect Prowler Claws (Savannah Prowler).", x = 62.6, y = 43.4, spots = { { 63.8, 46.7 }, { 43.2, 33.5 } }, targets = { "Southsea Brigand", "Southsea Cannoneer", "Savannah Prowler" }, area = { 62.9, 44, 63.9, 45.3, 59.5, 40.9, 64.2, 47.8, 57.7, 39.3, 62.6, 50.2, 59, 36.5, 59.7, 34.4, 63.2, 29.5 } }, -- Horde_Barrens.route:54
+        { complete = { 895, 97253 }, titles = { "WANTED: Baron Longshore", "Parts and Pieces" }, text = "Collect Baron Longshore's Head (Baron Longshore). Collect Handful of Complicated Parts (Pile of Complicated Parts).", x = 62.3, y = 47, targets = { "Baron Longshore" }, area = { 62.2, 47.4, 61.6, 48, 64.2, 47.1, 63.3, 49, 61.4, 44.3 } }, -- Horde_Barrens.route:55
+        { turnin = 903, title = "Prowlers of the Barrens", npc = "Sergra Darkthorn", x = 52.2, y = 31 }, -- Horde_Barrens.route:56
+        { accept = 881, title = "Echeyakee", npc = "Sergra Darkthorn", x = 52.2, y = 31, qlevel = 16, pre = { 903 } }, -- Horde_Barrens.route:57
+        { turnin = 3281, title = "Stolen Silver", npc = "Gazrog", x = 51.9, y = 30.3 }, -- Horde_Barrens.route:58
+        { turnin = 848, title = "Fungal Spores", npc = "Apothecary Helbrim", x = 51.4, y = 30.1 }, -- Horde_Barrens.route:59
+        { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:60
+        { turnin = 887, title = "Southsea Freebooters", npc = "Gazlowe", x = 62.7, y = 36.2 }, -- Horde_Barrens.route:61
+        { turnin = 895, title = "WANTED: Baron Longshore", npc = "Gazlowe", x = 62.7, y = 36.2 }, -- Horde_Barrens.route:62
+        { accept = 890, title = "The Missing Shipment", npc = "Gazlowe", x = 62.7, y = 36.2, qlevel = 14, pre = { 887 } }, -- Horde_Barrens.route:63
+        { turnin = 890, title = "The Missing Shipment", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5 }, -- Horde_Barrens.route:64
+        { accept = 896, title = "Miner's Fortune", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5, qlevel = 18 }, -- Horde_Barrens.route:65
+        { accept = 892, title = "The Missing Shipment", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5, qlevel = 14, pre = { 890 } }, -- Horde_Barrens.route:66
+        { turnin = 892, title = "The Missing Shipment", npc = "Gazlowe", x = 62.7, y = 36.2 }, -- Horde_Barrens.route:67
+        { accept = 888, title = "Stolen Booty", npc = "Gazlowe", x = 62.7, y = 36.2, qlevel = 16, pre = { 892 } }, -- Horde_Barrens.route:68
+        { complete = 888, title = "Stolen Booty", text = "Collect Shipment of Boots (Drizzlik's Emporium). Collect Telescopic Lens (Fragile - Do Not Drop).", x = 56.3, y = 51.3 }, -- Horde_Barrens.route:69
+        { turnin = 888, title = "Stolen Booty", npc = "Gazlowe", x = 62.7, y = 36.2 }, -- Horde_Barrens.route:70
+        { turnin = 97253, title = "Parts and Pieces", npc = "Wrenix the Wretched", x = 63.1, y = 36.3 }, -- Horde_Barrens.route:71
+        { fly = "Crossroads", npc = "Bragok", x = 63.1, y = 37.2 }, -- Horde_Barrens.route:72
+        { complete = 881, title = "Echeyakee", text = "Collect Echeyakee's Hide (Echeyakee).", x = 55.9, y = 17.2, items = { 10327 }, targets = { "Echeyakee" } }, -- Horde_Barrens.route:73
+        { complete = 896, title = "Miner's Fortune", text = "Collect Cats Eye Emerald (Venture Co. Enforcer, Venture Co. Overseer).", x = 60.7, y = 4.1, targets = { "Venture Co. Enforcer", "Venture Co. Overseer", "Boss Copperplug" }, area = { 60.4, 4, 60, 4.1, 61.1, 5.1 } }, -- Horde_Barrens.route:74
+        { accept = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5, qlevel = 18 }, -- Horde_Barrens.route:75
+        { turnin = 894, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Horde_Barrens.route:76
+        { accept = 900, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 14, pre = { 894 } }, -- Horde_Barrens.route:77
+        { complete = { 858, 900 }, titles = { "Ignition", "Samophlange" }, text = "Collect Ignition Key (Supervisor Lugwizzle). Use Shut off Main Control Valve. Use Shut off Fuel Control Valve. Use Shut off Regulator Valve.", x = 53.3, y = 10.7, tip = "Close off the Fuel Control Valve, the Regulator Valve and the Main Control Valve then use the control console again.", spots = { { 56.3, 8.6 }, { 52.3, 11.5 } }, targets = { "Supervisor Lugwizzle" }, area = { 52.4, 11.4, 56.3, 8.6 } }, -- Horde_Barrens.route:78
+        { turnin = 900, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Horde_Barrens.route:79
+        { accept = 901, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 14, pre = { 900 } }, -- Horde_Barrens.route:80
+        { complete = 901, title = "Samophlange", text = "Collect Console Key (Tinkerer Sniggles).", x = 52.8, y = 10.4, tip = "Get the Console Key from Tinkerer Sniggles to use on the control console.", targets = { "Tinkerer Sniggles" } }, -- Horde_Barrens.route:81
+        { turnin = 901, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7 }, -- Horde_Barrens.route:82
+        { accept = 902, title = "Samophlange", npc = "Control Console", x = 52.4, y = 11.7, qlevel = 16, pre = { 901 } }, -- Horde_Barrens.route:83
+        { accept = 819, title = "Chen's Empty Keg", text = "Loot the Chen's Empty Keg and use it to start the quest", x = 43.8, y = 12.2, qlevel = 15, items = { 4926 } }, -- Horde_Barrens.route:84
+        { accept = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18 }, -- Horde_Barrens.route:85
+        { accept = 95507, title = "Vrang's Game", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18 }, -- Horde_Barrens.route:86
+        { complete = { 95494, 95507 }, titles = { "Bruised Pride and Lion Hides", "Vrang's Game" }, text = "Collect Savannah Lion Hide (Savannah Patriarch, Savannah Matriarch). Collect Trapped Game (Sprung Trap).", x = 45.2, y = 14.6, targets = { "Savannah Matriarch", "Savannah Patriarch" }, area = { 45.3, 14, 45.4, 15.3, 44.5, 14.1, 44.4, 15.8, 47, 12.4, 47.6, 12.6, 47.9, 11.1, 50.2, 12.7, 42.7, 21.2 } }, -- Horde_Barrens.route:87
+        { turnin = 95494, title = "Bruised Pride and Lion Hides", npc = "Vrang Wildgore", x = 43.8, y = 12.2 }, -- Horde_Barrens.route:88
+        { turnin = 95507, title = "Vrang's Game", npc = "Vrang Wildgore", x = 43.8, y = 12.2 }, -- Horde_Barrens.route:89
+        { accept = 95495, title = "The Hermit Tanner", npc = "Vrang Wildgore", x = 43.8, y = 12.2, qlevel = 18, preall = { 95494, 95507 } }, -- Horde_Barrens.route:90
+        { turnin = 95495, title = "The Hermit Tanner", npc = "Walton", x = 42, y = 11.4 }, -- Horde_Barrens.route:91
+        { accept = 95621, title = "Trouble in the Valley", npc = "Walton", x = 42, y = 11.4, qlevel = 18, pre = { 95495 } }, -- Horde_Barrens.route:92
+        { complete = { 867, 850, 95621 }, titles = { "Harpy Raiders", "Kolkar Leaders", "Trouble in the Valley" }, text = "Collect Witchwing Talon (Witchwing Harpy, Witchwing Roguefeather). Collect Barak's Head (Barak Kodobane). Collect Benedict's Orders (Corporal Adamore).", x = 39.6, y = 15.4, spots = { { 39.3, 14.9 }, { 42.8, 23.5 }, { 41.8, 15.8 } }, targets = { "Witchwing Slayer", "Witchwing Harpy", "Witchwing Windcaller" }, area = { 39.5, 15.2, 40.1, 15.3, 39.5, 14.7, 40.6, 14.8, 37.2, 15.7, 38.8, 17.6, 40.5, 17.7, 38.9, 12.4, 42.8, 23.5 } }, -- Horde_Barrens.route:93
+        { complete = 870, title = "The Forgotten Pools", text = "Explore the waters of the Forgotten Pools.", x = 45.1, y = 22.5 }, -- Horde_Barrens.route:94
+        { turnin = 850, title = "Kolkar Leaders", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Horde_Barrens.route:95
+        { accept = 851, title = "Verog the Dervish", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 18, pre = { 850 } }, -- Horde_Barrens.route:96
+        { accept = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6, qlevel = 22 }, -- Horde_Barrens.route:97
+        { accept = 6541, title = "Report to Kadrak", npc = "Thork", x = 51.5, y = 30.9, qlevel = 19 }, -- Horde_Barrens.route:98
+        { turnin = 867, title = "Harpy Raiders", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Horde_Barrens.route:99
+        { accept = 875, title = "Harpy Lieutenants", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9, qlevel = 16, pre = { 867 } }, -- Horde_Barrens.route:100
+        { turnin = 881, title = "Echeyakee", npc = "Sergra Darkthorn", x = 52.2, y = 31 }, -- Horde_Barrens.route:101
+        { accept = 905, title = "The Angry Scytheclaws", npc = "Sergra Darkthorn", x = 52.2, y = 31, qlevel = 17, pre = { 881 } }, -- Horde_Barrens.route:102
+        { turnin = 870, title = "The Forgotten Pools", npc = "Tonga Runetotem", x = 52.3, y = 31.9 }, -- Horde_Barrens.route:103
+        { accept = 877, title = "The Stagnant Oasis", npc = "Tonga Runetotem", x = 52.3, y = 31.9, qlevel = 16, pre = { 870 } }, -- Horde_Barrens.route:104
+        { complete = { 851, 877 }, titles = { "Verog the Dervish", "The Stagnant Oasis" }, text = "Collect Verog's Head (Verog the Dervish). Use Test the Dried Seeds.", x = 54.3, y = 42.2, items = { 5068 }, targets = { "Verog the Dervish" }, area = { 53.1, 41.7, 55.6, 42.8 } }, -- Horde_Barrens.route:105
+        { complete = 905, title = "The Angry Scytheclaws", text = "Use Visit Blue Raptor Nest. Use Visit Yellow Raptor Nest. Use Visit Red Raptor Nest.", x = 52.4, y = 46.4, tip = "Use the feathers on the 3 Scytheclaw nests.", items = { 5165 }, area = { 52.5, 46.6, 52.6, 46.1 } }, -- Horde_Barrens.route:106
+        { turnin = 877, title = "The Stagnant Oasis", npc = "Tonga Runetotem", x = 52.3, y = 31.9 }, -- Horde_Barrens.route:107
+        { accept = 880, title = "Altered Beings", npc = "Tonga Runetotem", x = 52.3, y = 31.9, qlevel = 16, pre = { 877 } }, -- Horde_Barrens.route:108
+        { turnin = 905, title = "The Angry Scytheclaws", npc = "Sergra Darkthorn", x = 52.2, y = 31 }, -- Horde_Barrens.route:109
+        { accept = 3261, title = "Jorn Skyseer", npc = "Sergra Darkthorn", x = 52.2, y = 31, qlevel = 18, pre = { 905 } }, -- Horde_Barrens.route:110
         { turnin = 858, title = "Ignition", npc = "Wizzlecrank's Shredder", x = 56.5, y = 7.5 }, -- Horde_Barrens.route:111
-        { complete = 896, title = "Miner's Fortune", text = "Collect Cats Eye Emerald (Venture Co. Enforcer, Venture Co. Overseer).", x = 60.7, y = 4.1, targets = { "Venture Co. Enforcer", "Venture Co. Overseer", "Boss Copperplug" }, area = { 60.4, 4, 60, 4.1, 61.1, 5.1 } }, -- Horde_Barrens.route:112
-        { complete = 870, title = "The Forgotten Pools", text = "Explore the waters of the Forgotten Pools.", x = 45.1, y = 22.5 }, -- Horde_Barrens.route:113
-        { turnin = 850, title = "Kolkar Leaders", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Horde_Barrens.route:114
-        { accept = 851, title = "Verog the Dervish", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 18, pre = { 850 } }, -- Horde_Barrens.route:115
-        { turnin = 867, title = "Harpy Raiders", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Horde_Barrens.route:116
-        { accept = 875, title = "Harpy Lieutenants", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9, qlevel = 16, pre = { 867 } }, -- Horde_Barrens.route:117
-        { turnin = 870, title = "The Forgotten Pools", npc = "Tonga Runetotem", x = 52.3, y = 31.9 }, -- Horde_Barrens.route:118
-        { accept = 877, title = "The Stagnant Oasis", npc = "Tonga Runetotem", x = 52.3, y = 31.9, qlevel = 16, pre = { 870 } }, -- Horde_Barrens.route:119
-        { complete = { 851, 877 }, titles = { "Verog the Dervish", "The Stagnant Oasis" }, text = "Collect Verog's Head (Verog the Dervish). Use Test the Dried Seeds.", x = 54.3, y = 42.2, items = { 5068 }, targets = { "Verog the Dervish" }, area = { 53.1, 41.7, 55.6, 42.8 } }, -- Horde_Barrens.route:120
-        { turnin = 877, title = "The Stagnant Oasis", npc = "Tonga Runetotem", x = 52.3, y = 31.9 }, -- Horde_Barrens.route:121
-        { accept = 880, title = "Altered Beings", npc = "Tonga Runetotem", x = 52.3, y = 31.9, qlevel = 16, pre = { 877 } }, -- Horde_Barrens.route:122
-        { accept = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20 }, -- Horde_Barrens.route:123
-        { turnin = 4921, title = "Lost in Battle", npc = "Mankrik", x = 52, y = 31.6 }, -- Horde_Barrens.route:124
-        { turnin = 851, title = "Verog the Dervish", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Horde_Barrens.route:125
-        { accept = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 19, pre = { 851 } }, -- Horde_Barrens.route:126
-        { complete = { 852, 880 }, titles = { "Hezrul Bloodmark", "Altered Beings" }, text = "Collect Hezrul's Head (Hezrul Bloodmark). Collect Altered Snapjaw Shell (Oasis Snapjaw, Oasis Snapjaw Hatchling).", x = 46.8, y = 39.8, targets = { "Hezrul Bloodmark", "Oasis Snapjaw" }, area = { 46.8, 39.9, 46.4, 40, 47.6, 39.5, 47.7, 40.2, 55, 42.2, 55.1, 43 } }, -- Horde_Barrens.route:127
-        { turnin = 880, title = "Altered Beings", npc = "Tonga Runetotem", x = 52.3, y = 31.9 }, -- Horde_Barrens.route:128
+        { turnin = 6541, title = "Report to Kadrak", npc = "Kadrak", x = 48.1, y = 5.4 }, -- Horde_Barrens.route:112
+        { turnin = 95621, title = "Trouble in the Valley", npc = "Walton", x = 42, y = 11.4 }, -- Horde_Barrens.route:113
+        { accept = 95508, title = "Unwelcome Guests", npc = "Walton", x = 42, y = 11.4, qlevel = 18, pre = { 95621 } }, -- Horde_Barrens.route:114
+        { complete = 95508, title = "Unwelcome Guests", text = "Kill Terry Longdrink.", x = 41.9, y = 11.4, targets = { "Terry Longdrink" } }, -- Horde_Barrens.route:115
+        { turnin = 95508, title = "Unwelcome Guests", npc = "Walton", x = 42, y = 11.4 }, -- Horde_Barrens.route:116
+        { complete = 875, title = "Harpy Lieutenants", text = "Collect Harpy Lieutenant Ring (Witchwing Slayer).", x = 38.8, y = 14.8, targets = { "Witchwing Slayer" }, area = { 38.8, 15.1, 39.2, 14.7, 40.1, 15.3, 37.2, 15.7, 39, 12.3, 38.5, 17.5 } }, -- Horde_Barrens.route:117
+        { turnin = 851, title = "Verog the Dervish", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Horde_Barrens.route:118
+        { accept = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 19, pre = { 851 } }, -- Horde_Barrens.route:119
+        { complete = { 852, 880 }, titles = { "Hezrul Bloodmark", "Altered Beings" }, text = "Collect Hezrul's Head (Hezrul Bloodmark). Collect Altered Snapjaw Shell (Oasis Snapjaw, Oasis Snapjaw Hatchling).", x = 46.8, y = 39.8, targets = { "Hezrul Bloodmark", "Oasis Snapjaw" }, area = { 46.8, 39.9, 46.4, 40, 47.6, 39.5, 47.7, 40.2, 55, 42.2, 55.1, 43 } }, -- Horde_Barrens.route:120
+        { turnin = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Horde_Barrens.route:121
+        { accept = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 20, pre = { 852 } }, -- Horde_Barrens.route:122
+        { complete = 4021, title = "Counterattack!", text = "Collect Piece of Krom'zar's Banner (Krom'zar's Banner).", x = 44.5, y = 28.1 }, -- Horde_Barrens.route:123
+        { turnin = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Horde_Barrens.route:124
+        { turnin = 875, title = "Harpy Lieutenants", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Horde_Barrens.route:125
+        { accept = 876, title = "Serena Bloodfeather", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9, qlevel = 20, pre = { 875 } }, -- Horde_Barrens.route:126
+        { accept = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20 }, -- Horde_Barrens.route:127
+        { turnin = 4921, title = "Lost in Battle", npc = "Mankrik", x = 52, y = 31.6 }, -- Horde_Barrens.route:128
         { accept = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6, qlevel = 20, pre = { 4921 } }, -- Horde_Barrens.route:129
-        { turnin = 852, title = "Hezrul Bloodmark", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Horde_Barrens.route:130
-        { accept = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4, qlevel = 20, pre = { 852 } }, -- Horde_Barrens.route:131
-        { complete = 4021, title = "Counterattack!", text = "Collect Piece of Krom'zar's Banner (Krom'zar's Banner).", x = 44.5, y = 28.1 }, -- Horde_Barrens.route:132
-        { turnin = 4021, title = "Counterattack!", npc = "Regthar Deathgate", x = 45.3, y = 28.4 }, -- Horde_Barrens.route:133
-        { complete = 875, title = "Harpy Lieutenants", text = "Collect Harpy Lieutenant Ring (Witchwing Slayer).", x = 38.8, y = 14.8, targets = { "Witchwing Slayer" }, area = { 38.8, 15.1, 39.2, 14.7, 40.1, 15.3, 37.2, 15.7, 39, 12.3, 38.5, 17.5 } }, -- Horde_Barrens.route:134
-        { turnin = 875, title = "Harpy Lieutenants", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Horde_Barrens.route:135
-        { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:136
-        { accept = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39, qlevel = 20 }, -- Horde_Barrens.route:137
-        { turnin = 819, title = "Chen's Empty Keg", npc = "Brewmaster Drohn", x = 62.3, y = 38.4 }, -- Horde_Barrens.route:138
-        { turnin = 1491, title = "Smart Drinks", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6 }, -- Horde_Barrens.route:139
-        { turnin = 902, title = "Samophlange", npc = "Sputtervalve", x = 63, y = 37.2 }, -- Horde_Barrens.route:140
-        { turnin = 896, title = "Miner's Fortune", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5 }, -- Horde_Barrens.route:141
-        { complete = { 891, 95774 }, titles = { "The Guns of Northwatch", "Her Name Is Olgra" }, text = "Kill Captain Fairmount. Kill Cannoneer Whessan. Kill Cannoneer Smythe. Collect Theramore Medal (Theramore Marine, Theramore Preserver). Collect Olgra's Adornments (Razormane Raider).", x = 61.3, y = 54.5, spots = { { 61.7, 54.6 }, { 49.9, 51.9 } }, targets = { "Captain Fairmount", "Cannoneer Whessan", "Cannoneer Smythe" }, area = { 61.6, 54.8, 61.6, 55.1, 61.9, 52.4, 62.5, 52.6, 62.8, 56.5, 53.4, 51.3, 52.1, 54, 53.1, 49.9, 52.4, 50.2, 50.9, 55.8 } }, -- Horde_Barrens.route:142
-        { level = 20, text = "Kill what is around here until level 20 (the next quests need it).", x = 61.3, y = 54.5, tip = "Rather not grind? A dungeon run with a group, like Wailing Caverns, gets you there too." }, -- Horde_Barrens.route:143
-        { turnin = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39 }, -- Horde_Barrens.route:144
-        { accept = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21 }, -- Horde_Barrens.route:145
-        { complete = { 878, 899 }, titles = { "Tribes at War", "Consumed by Hatred" }, text = "Kill Bristleback Water Seeker. Kill Bristleback Thornweaver. Kill Bristleback Geomancer. Collect Bristleback Quilboar Tusk (Bristleback Hunter, Bristleback Water Seeker).", x = 44, y = 50.9, targets = { "Bristleback Water Seeker", "Bristleback Thornweaver", "Bristleback Geomancer" }, area = { 44, 51.3, 45, 51.3, 43.3, 52.5, 43.2, 48.9, 45.1, 53.7, 43.5, 47.3, 47.7, 52.8, 43.5, 55.2, 42.5, 46.7, 45.1, 55.3 } }, -- Horde_Barrens.route:146
-        { turnin = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Horde_Barrens.route:147
-        { accept = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21, pre = { 878 } }, -- Horde_Barrens.route:148
-        { complete = { 868, 5052 }, titles = { "Egg Hunt", "Blood Shards of Agamaggan" }, text = "Collect Silithid Egg (Silithid Mound). Collect Blood Shard (Bristleback Hunter, Bristleback Water Seeker, Copper Vein, Tin Vein).", x = 44.4, y = 73.8, spots = { { 45.4, 71.4 }, { 41.8, 80.5 } }, items = { 5059 }, targets = { "Bristleback Hunter", "Oasis Snapjaw", "Bristleback Geomancer" }, area = { 43.4, 74.5, 44.1, 72.2, 45.2, 72.3, 42.9, 69.9, 47.8, 70.9, 42.1, 77.8, 47.5, 69.8, 42.6, 79, 48.6, 69.8, 49.6, 76.8 } }, -- Horde_Barrens.route:149
-        { turnin = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Horde_Barrens.route:150
-        { turnin = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6 }, -- Horde_Barrens.route:151
-        { turnin = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6 }, -- Horde_Barrens.route:152
-        { turnin = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6 }, -- Horde_Barrens.route:153
-        { fly = "Orgrimmar", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:156
-        { train = "Orgrimmar" }, -- Horde_Barrens.route:157
-        { note = "Run to Durotar." }, -- Horde_Barrens.route:158
-        { note = "Take the zeppelin from Orgrimmar to Undercity (the zeppelin tower outside Orgrimmar's front gate)." }, -- Horde_Barrens.route:159
-        { note = "Run to Hillsbrad Foothills, through Silverpine Forest." }, -- Horde_Barrens.route:160
+        { turnin = 880, title = "Altered Beings", npc = "Tonga Runetotem", x = 52.3, y = 31.9 }, -- Horde_Barrens.route:130
+        { fly = "Ratchet", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:131
+        { turnin = 819, title = "Chen's Empty Keg", npc = "Brewmaster Drohn", x = 62.3, y = 38.4 }, -- Horde_Barrens.route:132
+        { turnin = 896, title = "Miner's Fortune", npc = "Wharfmaster Dizzywig", x = 63.4, y = 38.5 }, -- Horde_Barrens.route:133
+        { turnin = 902, title = "Samophlange", npc = "Sputtervalve", x = 63, y = 37.2 }, -- Horde_Barrens.route:134
+        { accept = 3921, title = "Wenikee Boltbucket", npc = "Sputtervalve", x = 63, y = 37.2, qlevel = 14, pre = { 902 } }, -- Horde_Barrens.route:135
+        { accept = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39, qlevel = 20 }, -- Horde_Barrens.route:136
+        { accept = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18 }, -- Horde_Barrens.route:137
+        { complete = 865, title = "Raptor Horns", text = "Collect Intact Raptor Horn (Sunscale Scytheclaw, Ishamuhale).", x = 56.3, y = 51.3, targets = { "Sunscale Scytheclaw", "Ishamuhale", "Takk the Leaper" }, area = { 55.8, 51.9, 57.1, 52.9, 56.6, 49, 58.3, 50, 54.3, 49.4, 57.9, 53.9, 53, 51.2, 56.7, 47.4, 60.3, 50.4, 51.8, 50.7 } }, -- Horde_Barrens.route:138
+        { complete = { 891, 95774 }, titles = { "The Guns of Northwatch", "Her Name Is Olgra" }, text = "Kill Captain Fairmount. Kill Cannoneer Whessan. Kill Cannoneer Smythe. Collect Theramore Medal (Theramore Marine, Theramore Preserver). Collect Olgra's Adornments (Razormane Raider).", x = 61.3, y = 54.5, spots = { { 61.7, 54.6 }, { 49.9, 51.9 } }, targets = { "Captain Fairmount", "Cannoneer Whessan", "Cannoneer Smythe" }, area = { 61.6, 54.8, 61.6, 55.1, 61.9, 52.4, 62.5, 52.6, 62.8, 56.5, 53.4, 51.3, 52.1, 54, 53.1, 49.9, 52.4, 50.2, 50.9, 55.8 } }, -- Horde_Barrens.route:139
+        { turnin = 891, title = "The Guns of Northwatch", npc = "Captain Thalo'thas Brightsun", x = 62.3, y = 39 }, -- Horde_Barrens.route:140
+        { turnin = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6 }, -- Horde_Barrens.route:141
+        { turnin = 3261, title = "Jorn Skyseer", npc = "Jorn Skyseer", x = 44.9, y = 59.1 }, -- Horde_Barrens.route:142
+        { accept = 882, title = "Ishamuhale", npc = "Jorn Skyseer", x = 44.9, y = 59.1, qlevel = 19, pre = { 3261 } }, -- Horde_Barrens.route:143
+        { accept = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21 }, -- Horde_Barrens.route:144
+        { getfp = "Camp Taurajo", npc = "Omusa Thunderhorn", x = 44.4, y = 59.1 }, -- Horde_Barrens.route:145
+        { complete = 899, title = "Consumed by Hatred", text = "Collect Bristleback Quilboar Tusk (Bristleback Hunter, Bristleback Water Seeker).", x = 44, y = 50.9, tip = "On the way you pass objectives of \"Tribes at War\" (Bristleback Water Seeker, Bristleback Thornweaver) - do them as you go.", targets = { "Bristleback Hunter", "Bristleback Geomancer", "Bristleback Water Seeker" }, area = { 44, 51.3, 45, 51.3, 43.3, 52.5, 43.2, 48.9, 45.1, 53.7, 43.5, 47.3, 47.7, 52.8, 43.5, 55.2, 42.5, 46.7, 45.1, 55.3 } }, -- Horde_Barrens.route:146
+        { complete = 882, title = "Ishamuhale", text = "Collect Ishamuhale's Fang (Ishamuhale).", x = 59.8, y = 30.6, tip = "On the way you pass objectives of \"Tribes at War\" (Bristleback Thornweaver) - do them as you go.", items = { 10338 }, targets = { "Ishamuhale" } }, -- Horde_Barrens.route:147
+        { turnin = 899, title = "Consumed by Hatred", npc = "Mankrik", x = 52, y = 31.6 }, -- Horde_Barrens.route:148
+        { fly = "Camp Taurajo", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:149
+        { complete = 878, title = "Tribes at War", text = "Kill Bristleback Water Seeker. Kill Bristleback Thornweaver. Kill Bristleback Geomancer.", x = 44, y = 50.9, targets = { "Bristleback Water Seeker", "Bristleback Thornweaver", "Bristleback Geomancer" }, area = { 44, 51.3, 45, 51.3, 43.3, 52.5, 42.8, 48.7, 45.1, 53.7, 43.1, 46.9, 47.7, 52.8, 43.5, 55.2, 42.5, 46.7, 45.1, 55.3 } }, -- Horde_Barrens.route:150
+        { turnin = 882, title = "Ishamuhale", npc = "Jorn Skyseer", x = 44.9, y = 59.1 }, -- Horde_Barrens.route:151
+        { accept = 907, title = "Enraged Thunder Lizards", npc = "Jorn Skyseer", x = 44.9, y = 59.1, qlevel = 18, pre = { 882 } }, -- Horde_Barrens.route:152
+        { complete = 907, title = "Enraged Thunder Lizards", text = "Collect Thunder Lizard Blood (Stormhide, Thunderhead).", x = 48.5, y = 58.4, targets = { "Stormsnout", "Thunderhead", "Stormhide" }, area = { 48.1, 58.4, 48.3, 57, 50.1, 59.1, 48.8, 60.5, 50.4, 60.3, 47.5, 60.9, 46.8, 56.2, 52.3, 57.1, 49.6, 54.4, 49.4, 62.6 } }, -- Horde_Barrens.route:153
+        { turnin = 907, title = "Enraged Thunder Lizards", npc = "Jorn Skyseer", x = 44.9, y = 59.1 }, -- Horde_Barrens.route:154
+        { accept = 913, title = "Cry of the Thunderhawk", npc = "Jorn Skyseer", x = 44.9, y = 59.1, qlevel = 20, pre = { 907 } }, -- Horde_Barrens.route:155
+        { turnin = 878, title = "Tribes at War", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Horde_Barrens.route:156
+        { accept = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3, qlevel = 21, pre = { 878 } }, -- Horde_Barrens.route:157
+        { complete = 913, title = "Cry of the Thunderhawk", text = "Collect Thunderhawk Wings (Thunderhawk Hatchling, Greater Thunderhawk).", x = 45.5, y = 75.5, tip = "On the way you pass objectives of \"Egg Hunt\" (Silithid Egg) - do them as you go.", targets = { "Greater Thunderhawk", "Thunderhawk Hatchling", "Thunderhawk Cloudscraper" }, area = { 44.8, 75.4, 46.9, 76.2, 44.9, 73.9, 47.1, 74.4, 47.5, 75.2, 44.8, 78.2, 46.7, 79.2, 45.5, 81.2, 45.5, 67, 44.8, 63 } }, -- Horde_Barrens.route:158
+        { complete = { 868, 5052 }, titles = { "Egg Hunt", "Blood Shards of Agamaggan" }, text = "Collect Silithid Egg (Silithid Mound). Collect Blood Shard (Bristleback Hunter, Bristleback Water Seeker, Copper Vein, Tin Vein).", x = 44.4, y = 73.8, spots = { { 45.4, 71.4 }, { 41.8, 80.5 } }, items = { 5059 }, targets = { "Bristleback Hunter", "Oasis Snapjaw", "Bristleback Geomancer" }, area = { 43.4, 74.5, 44.1, 72.2, 45.2, 72.3, 42.9, 69.9, 47.8, 70.9, 42.1, 77.8, 47.5, 69.8, 42.6, 79, 48.6, 69.8, 49.6, 76.8 } }, -- Horde_Barrens.route:159
+        { turnin = 913, title = "Cry of the Thunderhawk", npc = "Jorn Skyseer", x = 44.9, y = 59.1 }, -- Horde_Barrens.route:160
+        { turnin = 5052, title = "Blood Shards of Agamaggan", npc = "Mangletooth", x = 44.5, y = 59.3 }, -- Horde_Barrens.route:161
+        { fly = "Crossroads", npc = "Omusa Thunderhorn", x = 44.4, y = 59.1 }, -- Horde_Barrens.route:162
+        { complete = 876, title = "Serena Bloodfeather", text = "Collect Serena's Head (Serena Bloodfeather).", x = 39.2, y = 12.2, targets = { "Serena Bloodfeather" } }, -- Horde_Barrens.route:163
+        { turnin = 3921, title = "Wenikee Boltbucket", npc = "Wenikee Boltbucket", x = 49, y = 11.2 }, -- Horde_Barrens.route:164
+        { turnin = 868, title = "Egg Hunt", npc = "Korran", x = 51.1, y = 29.6 }, -- Horde_Barrens.route:165
+        { turnin = 876, title = "Serena Bloodfeather", npc = "Darsok Swiftdagger", x = 51.6, y = 30.9 }, -- Horde_Barrens.route:166
+        { turnin = 95774, title = "Her Name Is Olgra", npc = "Mankrik", x = 52, y = 31.6 }, -- Horde_Barrens.route:167
+        { fly = "Orgrimmar", npc = "Devrak", x = 51.5, y = 30.3 }, -- Horde_Barrens.route:170
+        { train = "Orgrimmar" }, -- Horde_Barrens.route:171
+        { note = "Run to Durotar." }, -- Horde_Barrens.route:172
+        { note = "Take the zeppelin from Orgrimmar to Undercity (the zeppelin tower outside Orgrimmar's front gate)." }, -- Horde_Barrens.route:173
+        { note = "Run to Hillsbrad Foothills, through Silverpine Forest." }, -- Horde_Barrens.route:174
     },
 })

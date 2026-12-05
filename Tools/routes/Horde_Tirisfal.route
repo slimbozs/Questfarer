@@ -10,11 +10,10 @@ levels 10 15
 map 1420
 next Horde 14-21 The Barrens
 
-sethearth Tirisfal Glades @61.7,52.0 {npc=Innkeeper Renee} || Talk to the innkeeper and choose "Make this inn your home".
 
 accept   96895
-accept   354
 accept   362
+accept   354
 accept   358
 accept   398
 accept   427
@@ -26,43 +25,44 @@ turnin   404
 accept   426
 turnin   99134
 complete 358, 362, 367 @57.3,42.5
-accept   361 @48.8,43.4
 complete 398, 426 @47.6,33.7
 complete 354 @45.8,29.4
 accept   99144
 complete 427, 99144 @32.7,48.0
+accept   361 @48.8,43.4
 turnin   426
 turnin   367
+accept   368
 turnin   99144
 turnin   398
 turnin   427
 accept   370
-turnin   358
-accept   359
-turnin   361
 turnin   354
 turnin   362
 accept   355
+sethearth Tirisfal Glades @61.7,52.0 {npc=Innkeeper Renee} || Talk to the innkeeper and choose "Make this inn your home".
 turnin   355
 accept   408
+turnin   358
+accept   359
+turnin   361
 turnin   359
 accept   360
 turnin   96895
 accept   96897
 accept   96898
-complete 96897, 96898 @68.1,63.8
-turnin   96897
-turnin   96898
 complete 370 @51.5,67.4
-turnin   370
-accept   371
-accept   368
 complete 368, 408 @54.3,28.3 || The Agamand crypt is tight: pull one ancestor at a time and clear the way back out.
 turnin   408
 turnin   360
+turnin   370
+accept   371
 turnin   368
 accept   369
 complete 369, 371 @81.7,55.2
+complete 96897, 96898 @68.1,63.8
+turnin   96897
+turnin   96898
 turnin   371
 turnin   369
 accept   492

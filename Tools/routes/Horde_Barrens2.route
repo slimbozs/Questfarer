@@ -12,6 +12,10 @@ next Horde 27-28 Stonetalon Mountains (part 3)
 
 sethearth Crossroads @52.0,29.9 {npc=Innkeeper Boorand Plainswind} || Talk to the innkeeper and choose "Make this inn your home".
 
+accept   883 {rare=1}
+accept   884 {rare=1}
+accept   885 {rare=1}
+accept   897 {rare=1}
 accept   893
 accept   97250
 accept   879
@@ -34,6 +38,10 @@ turnin   879
 accept   906
 turnin   893
 turnin   906
+turnin   883
+turnin   884
+turnin   885
+turnin   897
 
 # On to Stonetalon Mountains (the best zone from here)
 fly Sun Rock Retreat @51.5,30.3 {npc=Devrak}

@@ -10,26 +10,15 @@ levels 13 22
 map 1413
 next Horde 21-23 Hillsbrad Foothills
 
-accept   887
-getfp Ratchet @63.1,37.2 {npc=Bragok}
-accept   97253
-accept   894
-getfp Crossroads @51.5,30.3 {npc=Devrak}
-sethearth Crossroads @52.0,29.9 {npc=Innkeeper Boorand Plainswind} || Talk to the innkeeper and choose "Make this inn your home".
-accept   870
-accept   4921
 accept   844
 accept   869
 accept   867
 accept   871
 accept   5041
+getfp Crossroads @51.5,30.3 {npc=Devrak}
 accept   848
 accept   1492
-accept   6365
-turnin   6365
 complete 5041, 844 @52.4,23.0
-turnin   844
-accept   845
 accept   855
 accept   850
 complete 871, 855 @47.7,24.5
@@ -37,52 +26,61 @@ turnin   855
 turnin   871
 turnin   5041
 accept   872
+turnin   844
+accept   845
 complete 872, 845, 869 @57.8,22.7
+accept   6365 {race=Orc,Troll}
+sethearth Crossroads @52.0,29.9 {npc=Innkeeper Boorand Plainswind} || Talk to the innkeeper and choose "Make this inn your home".
 turnin   869
 accept   3281
+turnin   6365 {race=Orc,Troll}
+accept   6361 {race=Tauren}
+turnin   6361 {race=Tauren}
 turnin   872
 turnin   845
 accept   903
+accept   4921
+accept   870
+accept   887
+accept   97253
+getfp Ratchet @63.1,37.2 {npc=Bragok}
+accept   894
 fly Ratchet @51.5,30.3 {npc=Devrak}
+complete 848 @47.9,36.4
+complete 4921 @49.3,50.3
+complete 3281 @58.0,53.9
 accept   895
 turnin   1492
 complete 887, 903 @62.6,43.4
 complete 895, 97253 @62.3,47.0
-complete 3281 @58.0,53.9
-complete 4921 @49.3,50.3
-accept   883 @46.2,51.1
-turnin   883
-accept   884 @44.8,62.4
-accept   3513 @46.0,70.0 {rare=1}
-accept   897 @42.0,70.0 {rare=1}
-accept   885 @45.1,79.9
-turnin   885
-turnin   884
-turnin   897
-complete 848 @47.9,36.4
-level 17 @47.9,36.4 | Kill what is around here until level 17 (the next quests need it).
-accept   6541
-turnin   848
-accept   868
-turnin   3281
 turnin   903
+accept   881
+turnin   3281
+turnin   848
 fly Ratchet @51.5,30.3 {npc=Devrak}
-accept   865
 turnin   887
 turnin   895
 accept   890
-turnin   97253
 turnin   890
 accept   896
 accept   892
 turnin   892
 accept   888
-complete 888, 865 @56.3,51.3
-turnin   865
-accept   1491
+complete 888 @56.3,51.3
 turnin   888
+turnin   97253
 fly Crossroads @63.1,37.2 {npc=Bragok}
-complete 1491 @47.8,33.3
+complete 881
+complete 896 @60.7,4.1
+accept   858
+turnin   894
+accept   900
+complete 858, 900 @53.3,10.7
+turnin   900
+accept   901
+complete 901 @52.8,10.4
+turnin   901
+accept   902
 accept   819 @43.8,12.2
 accept   95494
 accept   95507
@@ -93,64 +91,80 @@ accept   95495
 turnin   95495
 accept   95621
 complete 867, 850, 95621 @39.6,15.4
+complete 870 @45.1,22.5
+turnin   850
+accept   851
+accept   868
+accept   6541
+turnin   867
+accept   875
+turnin   881
+accept   905
+turnin   870
+accept   877
+complete 851, 877 @54.3,42.2
+complete 905
+turnin   877
+accept   880
+turnin   905
+accept   3261
+turnin   858
+turnin   6541
 turnin   95621
 accept   95508
 complete 95508 @41.9,11.4
 turnin   95508
-turnin   3513
-turnin   6541
-turnin   894
-accept   900
-accept   858
-complete 858, 900 @53.3,10.7
-turnin   900
-accept   901
-complete 901 @52.8,10.4
-turnin   901
-accept   902
-turnin   858
-complete 896 @60.7,4.1
-complete 870 @45.1,22.5
-turnin   850
-accept   851
-turnin   867
-accept   875
-turnin   870
-accept   877
-complete 851, 877 @54.3,42.2
-turnin   877
-accept   880
-accept   899
-turnin   4921
+complete 875 @38.8,14.8
 turnin   851
 accept   852
 complete 852, 880 @46.8,39.8
-turnin   880
-accept   95774
 turnin   852
 accept   4021
 complete 4021 @44.5,28.1
 turnin   4021
-complete 875 @38.8,14.8
 turnin   875
+accept   876
+accept   899
+turnin   4921
+accept   95774
+turnin   880
 fly Ratchet @51.5,30.3 {npc=Devrak}
-accept   891
 turnin   819
-turnin   1491
-turnin   902
 turnin   896
+turnin   902
+accept   3921
+accept   891
+accept   865
+complete 865 @56.3,51.3
 complete 891, 95774 @61.3,54.5
-level 20 @61.3,54.5 | Kill what is around here until level 20 (the next quests need it).
 turnin   891
+turnin   865
+turnin   3261
+accept   882
 accept   878
-complete 878, 899 @44.0,50.9
+getfp Camp Taurajo @44.4,59.1 {npc=Omusa Thunderhorn}
+complete 899 @44.0,50.9
+complete 882
+turnin   899
+fly Camp Taurajo @51.5,30.3 {npc=Devrak}
+complete 878 @44.0,50.9
+turnin   882
+accept   907
+complete 907
+turnin   907
+accept   913
 turnin   878
 accept   5052
+complete 913
 complete 868, 5052 @44.4,73.8
+turnin   913
 turnin   5052
-turnin   899
-turnin   95774
+fly Crossroads @44.4,59.1 {npc=Omusa Thunderhorn}
+complete 876
+turnin   3921
 turnin   868
+turnin   876
+turnin   95774
 
 # On to Hillsbrad Foothills (the best zone from here)
 fly Orgrimmar @51.5,30.3 {npc=Devrak}

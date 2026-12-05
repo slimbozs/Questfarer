@@ -25,15 +25,18 @@ train Deathknell
 accept 3901
 complete 3901 @33.2,62.0
 complete 376 @35.6,59.0
+accept 8 || Calvin Montague stands by the road out of Deathknell.
 turnin 376
 turnin 3901
 accept 6395
 accept 98389
 complete 6395 @31.2,65.1
-turnin 6395
+accept   3902
 accept 380
+complete 3902
 complete 380 @27.6,58.3
 complete 98389 @25.0,59.6
+turnin 6395
 turnin 98389
 turnin 380
 accept 381
@@ -42,8 +45,9 @@ turnin 381
 accept 382
 complete 382 @36.6,68.5
 turnin 382
+accept 96656
 
 # Train, then on to Brill
 train Deathknell
 accept 383
-accept 8 || Calvin Montague stands by the road out of Deathknell.
+turnin   3902

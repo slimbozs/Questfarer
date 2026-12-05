@@ -83,11 +83,14 @@ local SETTINGS = {
     followRoads = true, roadDetour = 50,
 }
 
--- Crossings where the engine finds a climb over the ridge that players can't make: walk to the road first.
+-- Crossings where the engine finds a climb players can't make: go to the road or lift first.
 -- Keyed "from zone>to zone".
 local VIA = {
     ["1431>1434"] = { map = 1434, x = 37.7, y = 2.3, title = "the road to Stranglethorn" },
     ["1434>1431"] = { map = 1434, x = 37.7, y = 2.3, title = "the road to Duskwood" },
+    -- the engine shuns the guarded Great Lift and climbs down the cliffs instead
+    ["1413>1441"] = { map = 1413, x = 44.0, y = 93.0, title = "the Great Lift" },
+    ["1441>1413"] = { map = 1441, x = 31.9, y = 23.9, title = "the Great Lift" },
 }
 
 function Nav:Configure()

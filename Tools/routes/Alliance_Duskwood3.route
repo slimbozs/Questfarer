@@ -11,15 +11,15 @@ next Alliance 29-30 Ashenvale (part 2)
 
 sethearth Darkshire @73.9,44.4 {npc=Innkeeper Trelayne} || Talk to the innkeeper and choose "Make this inn your home".
 
-turnin   1243
-accept   1244
+turnin   1243 @74.6,41.8
+accept   1244 @74.6,41.8
 turnin   68
 accept   69
 turnin   174
 accept   175
 
 accept   221
-complete 221 @64.0,51.1
+complete 221 @62.3,43.1
 turnin   221
 accept   225
 accept   323
@@ -49,8 +49,8 @@ complete 58 @24.6,34.8
 turnin   96138
 turnin   58
 turnin   181
-turnin   1244
-accept   1245
+turnin   1244 @74.6,42.1
+accept   1245 @74.6,42.1
 
 # On to Ashenvale (the best zone from here)
 fly Stormwind @77.5,44.3 {npc=Felicia Maline}

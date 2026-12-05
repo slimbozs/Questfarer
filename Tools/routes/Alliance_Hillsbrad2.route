@@ -19,7 +19,7 @@ level 32 @54.4,62.0 | Kill Daggerspine Shorehunter and Daggerspine Siren here un
 accept   564
 accept   565
 complete 565 @44.3,29.6
-complete 564
+complete 564 @37.3,83.1,1416
 turnin   565
 turnin   564
 

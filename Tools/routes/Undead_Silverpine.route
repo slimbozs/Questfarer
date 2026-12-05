@@ -1,0 +1,57 @@
+# Undead 13-15 Silverpine Forest
+# Drafted with plan_zone.py, then trimmed by hand: no Pyrewood Ambush (group fight), no Decrepit Ferry chain, no grind step.
+
+guide Undead 13-15 Silverpine Forest
+file Undead_Silverpine
+faction Horde
+races Scourge
+levels 12 16
+map 1421
+next Horde 14-21 The Barrens
+
+accept   435
+accept   429
+complete 435 @54.4,13.4
+turnin   435
+accept   449
+complete 429 @57.1,10.2
+accept   421
+turnin   449
+turnin   429
+accept   430
+accept   428
+accept   437
+accept   3221
+turnin   3221
+accept   6321
+turnin   6321
+getfp The Sepulcher @45.6,42.6 {npc=Karos Razok}
+complete 421 @49.0,36.3
+turnin   421
+accept   422
+complete 422 @52.8,28.6
+complete 437 @45.0,20.8
+turnin   428
+turnin   430
+accept   91920
+complete 91920 @56.7,26.1
+turnin   422
+turnin   437
+turnin   91920
+accept   91921
+accept   423
+complete 423 @43.2,30.0
+turnin   423
+accept   424
+complete 424 @58.6,44.9
+turnin   424
+turnin   91921
+accept   425
+complete 425 @51.5,13.9
+turnin   425
+
+# On to The Barrens
+note Run north to the Undercity.
+note Take the zeppelin from Undercity to Orgrimmar (the zeppelin tower north of the Undercity ruins).
+getfp Orgrimmar @45.1,63.9,1454 {npc=Doras} || Orgrimmar's flight master is on the tower in the Valley of Strength.
+note Leave Orgrimmar by the front gate and run south through Durotar to Ratchet in the Barrens.

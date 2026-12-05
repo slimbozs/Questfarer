@@ -1,0 +1,101 @@
+# Skyborne (Horde) 13-15 Durotar
+# From Skywatcher Plateau through the Barrens to Durotar's later quests, ending in Orgrimmar for Thrall,
+# so Horde Skyborne reach the shared Barrens guide without the trip to Tirisfal Glades.
+guide Skyborne (Horde) 13-15 Durotar
+file SkyborneH_Durotar
+faction Horde
+races Skyborne
+levels 11 16
+map 1411
+next Horde 14-21 The Barrens
+
+note Run east to the Crossroads, then follow the road east, over the river into Durotar, to Razor Hill.
+accept   791
+accept   815
+accept   96825
+
+# Razor Hill
+accept   784
+accept   837
+accept   99048
+
+# The coast and Tiragarde Keep
+turnin   99048
+accept   99049
+complete 99049 @62.7,49.2
+accept   830 @59.3,57.6
+complete 784, 791 @58.4,56.7
+accept   96876 @51.9,55.9
+turnin   96876
+accept   817
+
+# Sen'jin Village and the Echo Isles
+accept   808
+accept   823
+accept   826
+accept   818
+accept   97225
+accept   97223
+accept   786
+accept   99123
+complete 786, 99123 @48.8,79.2
+complete 818 @53.5,83.4
+complete 815, 817 @65.0,79.8
+complete 826, 808, 97225 @67.1,85.0
+complete 97223 @68.8,71.8
+turnin   817
+turnin   99123
+turnin   818
+turnin   808
+turnin   826
+turnin   97225
+turnin   786
+turnin   97223
+
+# Back north to Razor Hill
+complete 837, 96825 @44.8,50.1
+turnin   815
+turnin   96825
+turnin   99049
+accept   99051
+turnin   823
+accept   806
+turnin   837
+turnin   830
+turnin   784
+accept   97281 @52.1,21.7
+accept   834
+turnin   97281
+accept   97282
+complete 834, 97282 @45.9,28.1
+turnin   834
+turnin   97282
+accept   835
+complete 835, 99051 @56.2,24.0
+turnin   835
+
+# Thunder Ridge and the Drygulch
+accept   816
+complete 806, 816 @36.5,25.7
+turnin   816
+turnin   791
+
+# Razor Hill, then Margoz, Skull Rock and Orgrimmar
+turnin   806
+turnin   99051
+accept   828
+accept   99052
+turnin   828
+accept   827
+complete 827 @52.6,26.8
+turnin   827
+accept   829
+complete 99052 @59.2,17.6
+getfp Orgrimmar @45.1,63.9,1454 {npc=Doras}
+turnin 95350 || Thrall is in Grommash Hold, in the Valley of Wisdom.
+turnin   829 || Neeru Fireblade is in the Cleft of Shadow.
+train Orgrimmar
+turnin   99052
+
+# On to the Barrens
+note Follow the road west out of Razor Hill into the Barrens, then south to Ratchet on the coast.

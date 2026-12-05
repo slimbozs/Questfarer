@@ -35,7 +35,7 @@ SOLO_ELITE_MARGIN = 3  # elites this far below the zone's top level, and not abo
 # Time model in seconds. Rough, but the same for every quest, so comparisons are fair.
 RUN_SPEED = 7.0       # yards per second on foot
 SEC_PER_KILL = 20     # fight + loot + short downtime, quest mob of your level (they are clustered)
-GRIND_SEC_PER_KILL = 80  # hand-picked guess, 30 made grinding beat too many quests; calibrate from recorded play
+GRIND_SEC_PER_KILL = 43  # from 1682 recorded kills (priest, ~45 s per fight + gap), 2026-12-06
 OBJECT_SECONDS = 25   # per object to click / item to pick up from the ground
 AREA_SECONDS = 30     # finding the mobs/objects once you are in the area
 TALK_SECONDS = 6      # accept or turn in
@@ -52,7 +52,7 @@ if QUEST_FIRST:
 def kill_factor(diff):
     if diff <= 0:
         return max(0.7, 1 + 0.1 * diff)
-    return 1 + 0.12 * diff + 0.04 * diff * diff
+    return 1 + 0.08 * diff  # recorded fights: +3/+4 levels took ~1.3x as long
 
 
 def load_bounds():
@@ -81,6 +81,7 @@ NEVER_PLAN = {338, 339, 340, 341, 342,
               7826, 7827, 7831, 7833, 7834, 7835,  # cloth donations: the DB has no count or source
               79624, 79677, 79678,  # Skonk's cooking quests: Season of Discovery, not confirmed on Forever
               96137,                # Ira's Dagger: Lost Stalkers are too rare to wait for
+              87318,                # Hearts of the Lost: not in the live game
               # escorts with ambushes at about your own level, too hard solo
               219, 863, 898, 1440, 2767, 3367, 5821, 5943, 6641,
               # deep in caves where you get swarmed, and nothing needs them

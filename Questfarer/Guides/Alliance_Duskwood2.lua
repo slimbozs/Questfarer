@@ -14,8 +14,8 @@ QF:RegisterGuide({
     map = 1431,
     next = "Alliance 29-30 Ashenvale (part 2)",
     steps = {
-        { turnin = 1243, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:12
-        { accept = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1243 }, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:13
+        { turnin = 1243, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.6, y = 41.8, patrol = { 72.4, 34.1, 72.9, 33.3, 73.3, 32.5, 72.3, 35, 72.2, 36.1, 72.2, 37.2, 72.6, 38.4, 73.2, 39, 73.8, 39.6, 74.2, 40.4, 74.5, 41.3, 74.7, 42.8, 74.8, 44.3 } }, -- Alliance_Duskwood2.route:12
+        { accept = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.6, y = 41.8, qlevel = 30, pre = { 1243 }, patrol = { 72.4, 34.1, 72.9, 33.3, 73.3, 32.5, 72.3, 35, 72.2, 36.1, 72.2, 37.2, 72.6, 38.4, 73.2, 39, 73.8, 39.6, 74.2, 40.4, 74.5, 41.3, 74.7, 42.8, 74.8, 44.3 } }, -- Alliance_Duskwood2.route:13
         { accept = 173, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 28 }, -- Alliance_Duskwood2.route:14
         { complete = 173, title = "Worgen in the Woods", text = "Kill 6 Nightbane Shadow Weavers.", x = 63.6, y = 44.7, targets = { "Nightbane Shadow Weaver" }, area = { 63.4, 44.2, 65, 45.8, 61.4, 45.9, 62, 47.8, 65.1, 38.6, 63.5, 37.2, 61.9, 52, 61.1, 37.3, 59.7, 52.8 } }, -- Alliance_Duskwood2.route:15
         { turnin = 68, title = "The Legend of Stalvan", npc = "Clerk Daltry", x = 72.5, y = 46.9 }, -- Alliance_Duskwood2.route:16
@@ -23,7 +23,7 @@ QF:RegisterGuide({
         { accept = 58, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8, qlevel = 30, pre = { 57 } }, -- Alliance_Duskwood2.route:18
         { turnin = 173, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6 }, -- Alliance_Duskwood2.route:19
         { accept = 221, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 29, pre = { 173 } }, -- Alliance_Duskwood2.route:20
-        { complete = 221, title = "Worgen in the Woods", text = "Kill 12 Nightbane Dark Runners.", x = 64, y = 51.1, targets = { "Nightbane Dark Runner" }, area = { 64.3, 50.9, 64, 49.8, 67.1, 49.6, 67.6, 45.9, 66.3, 44.8, 60, 45.2, 62.1, 42.7, 60.4, 42.2, 63.9, 40.9, 60.6, 39.9 } }, -- Alliance_Duskwood2.route:21
+        { complete = 221, title = "Worgen in the Woods", text = "Kill 12 Nightbane Dark Runners.", x = 62.3, y = 43.1, targets = { "Nightbane Dark Runner" }, area = { 62.1, 42.7, 60.9, 41.7, 63.9, 40.9, 60, 45.2, 60.9, 39.8, 66.3, 44.8, 67.6, 45.9, 66.2, 47.8, 64, 49.8, 63.2, 50.8 } }, -- Alliance_Duskwood2.route:21
         { turnin = 221, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6 }, -- Alliance_Duskwood2.route:22
         { accept = 222, title = "Worgen in the Woods", npc = "Calor", x = 75.8, y = 47.6, qlevel = 31, pre = { 221 } }, -- Alliance_Duskwood2.route:23
         { turnin = 174, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood2.route:24
@@ -51,8 +51,8 @@ QF:RegisterGuide({
         { turnin = 96138, title = "Merrick's Bow", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, optional = { 96138 } }, -- Alliance_Duskwood2.route:46
         { turnin = 227, title = "Morgan Ladimore", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood2.route:47
         { turnin = 58, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood2.route:48
-        { turnin = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:49
-        { accept = 1245, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.8, y = 44.2, qlevel = 30, pre = { 1244 }, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:50
+        { turnin = 1244, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.6, y = 42.1, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:49
+        { accept = 1245, title = "The Missing Diplomat", npc = "Watcher Backus", x = 74.6, y = 42.1, qlevel = 30, pre = { 1244 }, patrol = { 74.8, 44.2, 74.7, 43.2, 74.6, 42.1, 74.5, 41.1, 74.1, 39.9, 73.3, 39.1, 72.6, 38.4, 72.3, 37.5, 72.2, 36.4, 72.2, 35.3, 72.4, 34.5, 72.5, 33.7, 73.3, 32.5 } }, -- Alliance_Duskwood2.route:50
         { turnin = 181, title = "Look To The Stars", npc = "Viktori Prism'Antras", x = 79.8, y = 48 }, -- Alliance_Duskwood2.route:51
         { fly = "Stormwind", npc = "Felicia Maline", x = 77.5, y = 44.3 }, -- Alliance_Duskwood2.route:54
         { turnin = 1245, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Duskwood2.route:55

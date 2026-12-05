@@ -9,8 +9,8 @@ levels 1 6
 map 1412
 next Tauren 6-12 Mulgore
 
-accept 747
 accept 752
+accept 747
 accept 753
 turnin 752
 complete 753, 747 @49.0,81.2
@@ -22,8 +22,10 @@ turnin 3091, 3092, 3093, 3094 || The trainers are around the tents of Camp Narac
 train CampNarache
 
 accept 750
+accept   3376
 turnin 753
 accept 755
+accept 1656 || Antur Fallow is at the small camp just west of Camp Narache.
 complete 750 @41.8,85.0
 turnin 755
 accept 757
@@ -32,13 +34,14 @@ turnin 750
 accept 780
 complete 780 @52.0,77.0
 complete 757 @57.7,78.9
+complete 3376
 accept 781 @59.8,82.2
 turnin 95805
 turnin 780
+turnin   3376
 turnin 757
 turnin 781
 
 # Train, then on to Bloodhoof Village
 train CampNarache
 accept 763
-accept 1656 || Antur Fallow is at the small camp just west of Camp Narache.

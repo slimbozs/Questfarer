@@ -41,68 +41,69 @@ QF:RegisterGuide({
         { accept = 57, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8, qlevel = 26, pre = { 56 } }, -- Alliance_Duskwood.route:36
         { turnin = 154, title = "Return the Comb", npc = "Madame Eva", x = 75.8, y = 45.3 }, -- Alliance_Duskwood.route:37
         { accept = 157, title = "Deliver the Thread", npc = "Madame Eva", x = 75.8, y = 45.3, qlevel = 24, pre = { 154 } }, -- Alliance_Duskwood.route:38
-        { complete = { 93, 245 }, titles = { "Dusky Crab Cakes", "Eight-Legged Menaces" }, text = "Collect 6 Gooey Spider Legs (Venom Web Spider, Pygmy Venom Web Spider). Kill 15 Pygmy Venom Web Spiders.", x = 67.1, y = 20.5, tip = "On the way you pass objectives of \"The Totem of Infliction\" (Ghoul Fang, Vial of Spider Venom) - do them as you go.", spots = { { 67.1, 20.5 }, { 66.9, 17.2 } }, targets = { "Black Widow Hatchling", "Pygmy Venom Web Spider", "Venom Web Spider" }, area = { 66.7, 20.8, 68.6, 20.2, 66.6, 18.8, 66.8, 22.5, 68.1, 22.7, 64.8, 22.4, 69.6, 18.6, 66.3, 17.1, 70.8, 21.6, 68.2, 15.9 } }, -- Alliance_Duskwood.route:39
-        { turnin = 93, title = "Dusky Crab Cakes", npc = "Chef Grual", x = 73.8, y = 43.5, tip = "On the way you pass objectives of \"The Totem of Infliction\" (Ghoul Fang, Vial of Spider Venom) - do them as you go." }, -- Alliance_Duskwood.route:40
-        { accept = 240, title = "Return to Jitters", npc = "Chef Grual", x = 73.8, y = 43.5, qlevel = 20, pre = { 93 } }, -- Alliance_Duskwood.route:41
-        { complete = 96139, title = "The Valor Family", text = "Collect Raven Hill Tome (Memory of Valor).", x = 21.1, y = 55.6, tip = "On the way you pass objectives of \"The Totem of Infliction\" (Vial of Spider Venom) - do them as you go." }, -- Alliance_Duskwood.route:42
-        { turnin = 163, title = "Raven Hill", npc = "Jitters", x = 18.4, y = 56.4 }, -- Alliance_Duskwood.route:43
-        { turnin = 240, title = "Return to Jitters", npc = "Jitters", x = 18.4, y = 56.4 }, -- Alliance_Duskwood.route:44
-        { accept = 95, title = "Sven's Revenge", npc = "Sven Yorgen", x = 7.8, y = 34.1, tip = "On the way you pass objectives of \"The Night Watch\", \"The Totem of Infliction\" (Skeletal Horror, Skeletal Fiend, Vial of Spider Venom, Skeleton Finger) - do them as you go.", qlevel = 25 }, -- Alliance_Duskwood.route:45
-        { turnin = 164, title = "Deliveries to Sven", npc = "Sven Yorgen", x = 7.8, y = 34.1 }, -- Alliance_Duskwood.route:46
-        { turnin = 226, title = "Wolves at Our Heels", npc = "Lars", x = 7.7, y = 33.2 }, -- Alliance_Duskwood.route:47
-        { complete = 101, title = "The Totem of Infliction", text = "Collect 10 Ghoul Fangs (Flesh Eater, Bone Chewer). Collect 5 Vials of Spider Venom (Venom Web Spider, Pygmy Venom Web Spider). Collect 10 Skeleton Fingers (Skeletal Warrior, Skeletal Horror).", x = 24.4, y = 35, tip = "Lost Stalkers can drop Ira's Dagger. If one does, it starts a quest for Sirra Von'Indi in Darkshire, otherwise don't hunt for it.", targets = { "Plague Spreader", "Brain Eater", "Fetid Corpse" }, area = { 24.4, 34.8, 24.1, 35, 25, 34.7, 25.1, 35.9, 22.4, 35.7, 24.3, 37.5, 21.9, 34.1, 25.4, 37.9, 21.6, 37.5, 25.4, 30.6 } }, -- Alliance_Duskwood.route:48
-        { turnin = 157, title = "Deliver the Thread", npc = "Abercrombie", x = 28.1, y = 31.5 }, -- Alliance_Duskwood.route:49
-        { turnin = 165, title = "The Hermit", npc = "Abercrombie", x = 28.1, y = 31.5 }, -- Alliance_Duskwood.route:50
-        { accept = 158, title = "Zombie Juice", npc = "Abercrombie", x = 28.1, y = 31.5, qlevel = 24, pre = { 157 } }, -- Alliance_Duskwood.route:51
-        { turnin = 245, title = "Eight-Legged Menaces", npc = "Watcher Dodds", x = 45.1, y = 67, tip = "Watcher Dodds can be dead after Stitches comes down the road - wait for him to respawn." }, -- Alliance_Duskwood.route:52
-        { turnin = 95, title = "Sven's Revenge", npc = "Mound of loose dirt", x = 49.9, y = 77.7 }, -- Alliance_Duskwood.route:53
-        { accept = 230, title = "Sven's Camp", npc = "Mound of loose dirt", x = 49.9, y = 77.7, qlevel = 25, pre = { 95 } }, -- Alliance_Duskwood.route:54
-        { turnin = 96139, title = "The Valor Family", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood.route:55
-        { turnin = 158, title = "Zombie Juice", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5 }, -- Alliance_Duskwood.route:56
-        { accept = 156, title = "Gather Rot Blossoms", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5, qlevel = 24, pre = { 158 } }, -- Alliance_Duskwood.route:57
-        { sethearth = "Darkshire", npc = "Innkeeper Trelayne", x = 73.9, y = 44.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Duskwood.route:58
-        { turnin = 101, title = "The Totem of Infliction", npc = "Madame Eva", x = 75.8, y = 45.3 }, -- Alliance_Duskwood.route:59
-        { complete = 156, title = "Gather Rot Blossoms", text = "Collect 8 Rot Blossoms (Skeletal Horror, Skeletal Fiend).", x = 80.5, y = 59.5, tip = "On the way you pass objectives of \"The Night Watch\" (Skeletal Horror) - do them as you go.", targets = { "Skeletal Horror", "Skeletal Fiend" }, area = { 80.6, 59.4, 80.1, 60.5, 79.4, 59.1, 79.7, 61.9, 82, 57.1 } }, -- Alliance_Duskwood.route:60
-        { turnin = 156, title = "Gather Rot Blossoms", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5, tip = "On the way you pass objectives of \"The Night Watch\" (Skeletal Horror) - do them as you go." }, -- Alliance_Duskwood.route:61
-        { accept = 159, title = "Juice Delivery", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5, qlevel = 24, pre = { 156 } }, -- Alliance_Duskwood.route:62
-        { turnin = 159, title = "Juice Delivery", npc = "Abercrombie", x = 28.1, y = 31.5 }, -- Alliance_Duskwood.route:63
-        { accept = 133, title = "Ghoulish Effigy", npc = "Abercrombie", x = 28.1, y = 31.5, qlevel = 27, pre = { 159 } }, -- Alliance_Duskwood.route:64
-        { complete = 57, title = "The Night Watch", text = "Kill 15 Skeletal Fiends and 15 Skeletal Horrors.", x = 23.7, y = 42.5, tip = "On the way you pass objectives of \"Ghoulish Effigy\" (Ghoul Rib) - do them as you go.", targets = { "Skeletal Fiend", "Skeletal Horror" }, area = { 23.3, 42.6, 24.6, 41.9, 22.4, 43, 22.2, 42.3, 23.1, 47.1, 20.6, 46.4, 22.3, 47.6, 16.2, 42.8, 17.6, 47.1, 17.8, 47.9 } }, -- Alliance_Duskwood.route:65
-        { turnin = 230, title = "Sven's Camp", npc = "Sven Yorgen", x = 7.8, y = 34.1, tip = "On the way you pass objectives of \"Ghoulish Effigy\" (Ghoul Rib) - do them as you go." }, -- Alliance_Duskwood.route:66
-        { accept = 262, title = "The Shadowy Figure", npc = "Sven Yorgen", x = 7.8, y = 34.1, qlevel = 25, pre = { 230 } }, -- Alliance_Duskwood.route:67
-        { level = 26, text = "Kill Lost Stalker and Green Recluse here until level 26 (the next quests need it).", x = 8.6, y = 35.6, tip = "Rather not grind? A dungeon run with a group, like the Stockade or Blackfathom Deeps, gets you there too." }, -- Alliance_Duskwood.route:68
-        { complete = 133, title = "Ghoulish Effigy", text = "Collect 7 Ghoul Ribs (Flesh Eater, Bone Chewer).", x = 24.4, y = 35, targets = { "Plague Spreader", "Brain Eater", "Bone Chewer" }, area = { 24.4, 34.8, 24.1, 35, 25, 34.7, 25.1, 35.9, 22.4, 35.7, 24.3, 37.5, 21.9, 34.1, 25.4, 37.9, 21.6, 37.5, 25.4, 30.6 } }, -- Alliance_Duskwood.route:69
-        { turnin = 133, title = "Ghoulish Effigy", npc = "Abercrombie", x = 28.1, y = 31.5 }, -- Alliance_Duskwood.route:70
-        { accept = 134, title = "Ogre Thieves", npc = "Abercrombie", x = 28.1, y = 31.5, qlevel = 30, pre = { 133 } }, -- Alliance_Duskwood.route:71
-        { complete = 134, title = "Ogre Thieves", text = "Collect Abercrombie's Crate.", x = 33.4, y = 76.3 }, -- Alliance_Duskwood.route:72
-        { turnin = 134, title = "Ogre Thieves", npc = "Abercrombie", x = 28.1, y = 31.5 }, -- Alliance_Duskwood.route:73
-        { accept = 160, title = "Note to the Mayor", npc = "Abercrombie", x = 28.1, y = 31.5, qlevel = 30, pre = { 134 } }, -- Alliance_Duskwood.route:74
-        { turnin = 160, title = "Note to the Mayor", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4 }, -- Alliance_Duskwood.route:75
-        { accept = 251, title = "Translate Abercrombie's Note", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4, qlevel = 30, pre = { 160 } }, -- Alliance_Duskwood.route:76
-        { turnin = 251, title = "Translate Abercrombie's Note", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood.route:77
-        { accept = 401, title = "Wait for Sirra to Finish", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 30, pre = { 251 } }, -- Alliance_Duskwood.route:78
-        { turnin = 401, title = "Wait for Sirra to Finish", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood.route:79
-        { accept = 252, title = "Translation to Ello", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 30, pre = { 401 } }, -- Alliance_Duskwood.route:80
-        { turnin = 252, title = "Translation to Ello", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4 }, -- Alliance_Duskwood.route:81
-        { turnin = 262, title = "The Shadowy Figure", npc = "Madame Eva", x = 75.8, y = 45.3 }, -- Alliance_Duskwood.route:82
-        { accept = 265, title = "The Shadowy Search Continues", npc = "Madame Eva", x = 75.8, y = 45.3, qlevel = 25, pre = { 262 } }, -- Alliance_Duskwood.route:83
-        { turnin = 57, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood.route:84
-        { turnin = 265, title = "The Shadowy Search Continues", npc = "Clerk Daltry", x = 72.5, y = 46.9 }, -- Alliance_Duskwood.route:85
-        { accept = 266, title = "Inquire at the Inn", npc = "Clerk Daltry", x = 72.5, y = 46.9, qlevel = 25, pre = { 265 } }, -- Alliance_Duskwood.route:86
-        { turnin = 266, title = "Inquire at the Inn", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5 }, -- Alliance_Duskwood.route:87
-        { accept = 453, title = "Finding the Shadowy Figure", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5, qlevel = 25, pre = { 266 } }, -- Alliance_Duskwood.route:88
-        { turnin = 453, title = "Finding the Shadowy Figure", npc = "Jitters", x = 18.4, y = 56.4 }, -- Alliance_Duskwood.route:89
-        { accept = 268, title = "Return to Sven", npc = "Jitters", x = 18.4, y = 56.4, qlevel = 25, pre = { 453 } }, -- Alliance_Duskwood.route:90
-        { turnin = 268, title = "Return to Sven", npc = "Sven Yorgen", x = 7.8, y = 34.1 }, -- Alliance_Duskwood.route:91
-        { note = "Run to Westfall." }, -- Alliance_Duskwood.route:94
-        { turnin = 67, title = "The Legend of Stalvan", npc = "Old Footlocker", map = 1436, x = 41.5, y = 66.7 }, -- Alliance_Duskwood.route:95
-        { accept = 68, title = "The Legend of Stalvan", npc = "Old Footlocker", map = 1436, x = 41.5, y = 66.7, qlevel = 28, pre = { 67 } }, -- Alliance_Duskwood.route:96
-        { complete = 174, title = "Look To The Stars", text = "Collect Bronze Tube (Box of Assorted Parts).", map = 1436, x = 41.3, y = 66.4, tip = "No Bronze Tube in the crate? Go on without it, the guide has you buy one in Stormwind." }, -- Alliance_Duskwood.route:97
-        { fly = "Stormwind", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- Alliance_Duskwood.route:98
-        { train = "Stormwind" }, -- Alliance_Duskwood.route:99
-        { complete = 174, title = "Look To The Stars", text = "Buy a Bronze Tube from Billibub Cogspinner in the Dwarven District.", map = 1453, x = 62.4, y = 29.9, tip = "Only if the crate didn't give you one: with a tube in your bags this step is done. Sold out? Try the Auction House." }, -- Alliance_Duskwood.route:100
-        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood.route:101
-        { accept = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", map = 1439, x = 38.3, y = 43, qlevel = 24 }, -- Alliance_Duskwood.route:102
-        { note = "Run to Ashenvale." }, -- Alliance_Duskwood.route:103
+        { complete = 245, title = "Eight-Legged Menaces", text = "Kill 15 Pygmy Venom Web Spiders.", x = 9.2, y = 53.7, tip = "On the way you pass objectives of \"The Night Watch\", \"Dusky Crab Cakes\", \"The Totem of Infliction\" (Skeletal Horror, Skeletal Fiend, Gooey Spider Leg, Vial of Spider Venom, Skeleton Finger) - do them as you go.", targets = { "Pygmy Venom Web Spider" }, area = { 9.5, 53.8, 10.8, 53, 10.8, 55.4, 9.4, 57.2, 12, 51.2, 9.5, 49.6, 10.4, 59.1, 9.2, 60.8, 9, 46.2, 7.9, 44.8 } }, -- Alliance_Duskwood.route:39
+        { complete = 93, title = "Dusky Crab Cakes", text = "Collect 6 Gooey Spider Legs (Venom Web Spider, Pygmy Venom Web Spider).", x = 33, y = 53.2, tip = "On the way you pass objectives of \"The Totem of Infliction\" (Vial of Spider Venom) - do them as you go.", targets = { "Black Widow Hatchling", "Pygmy Venom Web Spider", "Venom Web Spider" }, area = { 32.8, 51.7, 34.4, 54.1, 32.4, 54.8, 35.6, 54.7, 30.4, 55.2, 30.1, 51.4, 29.5, 53.5, 33.8, 49.7, 35.7, 55.8, 31.3, 49.5 } }, -- Alliance_Duskwood.route:40
+        { turnin = 93, title = "Dusky Crab Cakes", npc = "Chef Grual", x = 73.8, y = 43.5, tip = "On the way you pass objectives of \"The Totem of Infliction\" (Vial of Spider Venom) - do them as you go." }, -- Alliance_Duskwood.route:41
+        { accept = 240, title = "Return to Jitters", npc = "Chef Grual", x = 73.8, y = 43.5, qlevel = 20, pre = { 93 } }, -- Alliance_Duskwood.route:42
+        { complete = 96139, title = "The Valor Family", text = "Collect Raven Hill Tome (Memory of Valor).", x = 21.1, y = 55.6, tip = "On the way you pass objectives of \"The Totem of Infliction\" (Vial of Spider Venom) - do them as you go." }, -- Alliance_Duskwood.route:43
+        { turnin = 163, title = "Raven Hill", npc = "Jitters", x = 18.4, y = 56.4 }, -- Alliance_Duskwood.route:44
+        { turnin = 240, title = "Return to Jitters", npc = "Jitters", x = 18.4, y = 56.4 }, -- Alliance_Duskwood.route:45
+        { accept = 95, title = "Sven's Revenge", npc = "Sven Yorgen", x = 7.8, y = 34.1, tip = "On the way you pass objectives of \"The Night Watch\", \"The Totem of Infliction\" (Skeletal Horror, Skeletal Fiend, Vial of Spider Venom, Skeleton Finger) - do them as you go.", qlevel = 25 }, -- Alliance_Duskwood.route:46
+        { turnin = 164, title = "Deliveries to Sven", npc = "Sven Yorgen", x = 7.8, y = 34.1 }, -- Alliance_Duskwood.route:47
+        { turnin = 226, title = "Wolves at Our Heels", npc = "Lars", x = 7.7, y = 33.2 }, -- Alliance_Duskwood.route:48
+        { complete = 101, title = "The Totem of Infliction", text = "Collect 10 Ghoul Fangs (Flesh Eater, Bone Chewer). Collect 5 Vials of Spider Venom (Venom Web Spider, Pygmy Venom Web Spider). Collect 10 Skeleton Fingers (Skeletal Warrior, Skeletal Horror).", x = 24.4, y = 35, tip = "Lost Stalkers can drop Ira's Dagger. If one does, it starts a quest for Sirra Von'Indi in Darkshire, otherwise don't hunt for it.", targets = { "Plague Spreader", "Brain Eater", "Fetid Corpse" }, area = { 24.4, 34.8, 24.1, 35, 25, 34.7, 25.1, 35.9, 22.4, 35.7, 24.3, 37.5, 21.9, 34.1, 25.4, 37.9, 21.6, 37.5, 25.4, 30.6 } }, -- Alliance_Duskwood.route:49
+        { turnin = 157, title = "Deliver the Thread", npc = "Abercrombie", x = 28.1, y = 31.5 }, -- Alliance_Duskwood.route:50
+        { turnin = 165, title = "The Hermit", npc = "Abercrombie", x = 28.1, y = 31.5 }, -- Alliance_Duskwood.route:51
+        { accept = 158, title = "Zombie Juice", npc = "Abercrombie", x = 28.1, y = 31.5, qlevel = 24, pre = { 157 } }, -- Alliance_Duskwood.route:52
+        { turnin = 245, title = "Eight-Legged Menaces", npc = "Watcher Dodds", x = 45.1, y = 67, tip = "Watcher Dodds can be dead after Stitches comes down the road - wait for him to respawn." }, -- Alliance_Duskwood.route:53
+        { turnin = 95, title = "Sven's Revenge", npc = "Mound of loose dirt", x = 49.9, y = 77.7 }, -- Alliance_Duskwood.route:54
+        { accept = 230, title = "Sven's Camp", npc = "Mound of loose dirt", x = 49.9, y = 77.7, qlevel = 25, pre = { 95 } }, -- Alliance_Duskwood.route:55
+        { turnin = 96139, title = "The Valor Family", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood.route:56
+        { turnin = 158, title = "Zombie Juice", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5 }, -- Alliance_Duskwood.route:57
+        { accept = 156, title = "Gather Rot Blossoms", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5, qlevel = 24, pre = { 158 } }, -- Alliance_Duskwood.route:58
+        { sethearth = "Darkshire", npc = "Innkeeper Trelayne", x = 73.9, y = 44.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Duskwood.route:59
+        { turnin = 101, title = "The Totem of Infliction", npc = "Madame Eva", x = 75.8, y = 45.3 }, -- Alliance_Duskwood.route:60
+        { complete = 156, title = "Gather Rot Blossoms", text = "Collect 8 Rot Blossoms (Skeletal Horror, Skeletal Fiend).", x = 80.5, y = 59.5, tip = "On the way you pass objectives of \"The Night Watch\" (Skeletal Horror) - do them as you go.", targets = { "Skeletal Horror", "Skeletal Fiend" }, area = { 80.6, 59.4, 80.1, 60.5, 79.4, 59.1, 79.7, 61.9, 82, 57.1 } }, -- Alliance_Duskwood.route:61
+        { turnin = 156, title = "Gather Rot Blossoms", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5, tip = "On the way you pass objectives of \"The Night Watch\" (Skeletal Horror) - do them as you go." }, -- Alliance_Duskwood.route:62
+        { accept = 159, title = "Juice Delivery", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5, qlevel = 24, pre = { 156 } }, -- Alliance_Duskwood.route:63
+        { turnin = 159, title = "Juice Delivery", npc = "Abercrombie", x = 28.1, y = 31.5 }, -- Alliance_Duskwood.route:64
+        { accept = 133, title = "Ghoulish Effigy", npc = "Abercrombie", x = 28.1, y = 31.5, qlevel = 27, pre = { 159 } }, -- Alliance_Duskwood.route:65
+        { complete = 57, title = "The Night Watch", text = "Kill 15 Skeletal Fiends and 15 Skeletal Horrors.", x = 23.7, y = 42.5, tip = "On the way you pass objectives of \"Ghoulish Effigy\" (Ghoul Rib) - do them as you go.", targets = { "Skeletal Fiend", "Skeletal Horror" }, area = { 23.3, 42.6, 24.6, 41.9, 22.4, 43, 22.2, 42.3, 23.1, 47.1, 20.6, 46.4, 22.3, 47.6, 16.2, 42.8, 17.6, 47.1, 17.8, 47.9 } }, -- Alliance_Duskwood.route:66
+        { turnin = 230, title = "Sven's Camp", npc = "Sven Yorgen", x = 7.8, y = 34.1, tip = "On the way you pass objectives of \"Ghoulish Effigy\" (Ghoul Rib) - do them as you go." }, -- Alliance_Duskwood.route:67
+        { accept = 262, title = "The Shadowy Figure", npc = "Sven Yorgen", x = 7.8, y = 34.1, qlevel = 25, pre = { 230 } }, -- Alliance_Duskwood.route:68
+        { level = 26, text = "Kill Lost Stalker and Green Recluse here until level 26 (the next quests need it).", x = 8.6, y = 35.6, tip = "Rather not grind? A dungeon run with a group, like the Stockade or Blackfathom Deeps, gets you there too." }, -- Alliance_Duskwood.route:69
+        { complete = 133, title = "Ghoulish Effigy", text = "Collect 7 Ghoul Ribs (Flesh Eater, Bone Chewer).", x = 24.4, y = 35, targets = { "Plague Spreader", "Brain Eater", "Bone Chewer" }, area = { 24.4, 34.8, 24.1, 35, 25, 34.7, 25.1, 35.9, 22.4, 35.7, 24.3, 37.5, 21.9, 34.1, 25.4, 37.9, 21.6, 37.5, 25.4, 30.6 } }, -- Alliance_Duskwood.route:70
+        { turnin = 133, title = "Ghoulish Effigy", npc = "Abercrombie", x = 28.1, y = 31.5 }, -- Alliance_Duskwood.route:71
+        { accept = 134, title = "Ogre Thieves", npc = "Abercrombie", x = 28.1, y = 31.5, qlevel = 30, pre = { 133 } }, -- Alliance_Duskwood.route:72
+        { complete = 134, title = "Ogre Thieves", text = "Collect Abercrombie's Crate.", x = 33.4, y = 76.3 }, -- Alliance_Duskwood.route:73
+        { turnin = 134, title = "Ogre Thieves", npc = "Abercrombie", x = 28.1, y = 31.5 }, -- Alliance_Duskwood.route:74
+        { accept = 160, title = "Note to the Mayor", npc = "Abercrombie", x = 28.1, y = 31.5, qlevel = 30, pre = { 134 } }, -- Alliance_Duskwood.route:75
+        { turnin = 160, title = "Note to the Mayor", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4 }, -- Alliance_Duskwood.route:76
+        { accept = 251, title = "Translate Abercrombie's Note", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4, qlevel = 30, pre = { 160 } }, -- Alliance_Duskwood.route:77
+        { turnin = 251, title = "Translate Abercrombie's Note", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood.route:78
+        { accept = 401, title = "Wait for Sirra to Finish", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 30, pre = { 251 } }, -- Alliance_Duskwood.route:79
+        { turnin = 401, title = "Wait for Sirra to Finish", npc = "Sirra Von'Indi", x = 72.6, y = 47.6 }, -- Alliance_Duskwood.route:80
+        { accept = 252, title = "Translation to Ello", npc = "Sirra Von'Indi", x = 72.6, y = 47.6, qlevel = 30, pre = { 401 } }, -- Alliance_Duskwood.route:81
+        { turnin = 252, title = "Translation to Ello", npc = "Lord Ello Ebonlocke", x = 71.9, y = 46.4 }, -- Alliance_Duskwood.route:82
+        { turnin = 262, title = "The Shadowy Figure", npc = "Madame Eva", x = 75.8, y = 45.3 }, -- Alliance_Duskwood.route:83
+        { accept = 265, title = "The Shadowy Search Continues", npc = "Madame Eva", x = 75.8, y = 45.3, qlevel = 25, pre = { 262 } }, -- Alliance_Duskwood.route:84
+        { turnin = 57, title = "The Night Watch", npc = "Commander Althea Ebonlocke", x = 73.5, y = 46.8 }, -- Alliance_Duskwood.route:85
+        { turnin = 265, title = "The Shadowy Search Continues", npc = "Clerk Daltry", x = 72.5, y = 46.9 }, -- Alliance_Duskwood.route:86
+        { accept = 266, title = "Inquire at the Inn", npc = "Clerk Daltry", x = 72.5, y = 46.9, qlevel = 25, pre = { 265 } }, -- Alliance_Duskwood.route:87
+        { turnin = 266, title = "Inquire at the Inn", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5 }, -- Alliance_Duskwood.route:88
+        { accept = 453, title = "Finding the Shadowy Figure", npc = "Tavernkeep Smitts", x = 73.8, y = 44.5, qlevel = 25, pre = { 266 } }, -- Alliance_Duskwood.route:89
+        { turnin = 453, title = "Finding the Shadowy Figure", npc = "Jitters", x = 18.4, y = 56.4 }, -- Alliance_Duskwood.route:90
+        { accept = 268, title = "Return to Sven", npc = "Jitters", x = 18.4, y = 56.4, qlevel = 25, pre = { 453 } }, -- Alliance_Duskwood.route:91
+        { turnin = 268, title = "Return to Sven", npc = "Sven Yorgen", x = 7.8, y = 34.1 }, -- Alliance_Duskwood.route:92
+        { note = "Run to Westfall." }, -- Alliance_Duskwood.route:95
+        { turnin = 67, title = "The Legend of Stalvan", npc = "Old Footlocker", map = 1436, x = 41.5, y = 66.7 }, -- Alliance_Duskwood.route:96
+        { accept = 68, title = "The Legend of Stalvan", npc = "Old Footlocker", map = 1436, x = 41.5, y = 66.7, qlevel = 28, pre = { 67 } }, -- Alliance_Duskwood.route:97
+        { complete = 174, title = "Look To The Stars", text = "Collect Bronze Tube (Box of Assorted Parts).", map = 1436, x = 41.3, y = 66.4, tip = "No Bronze Tube in the crate? Go on without it, the guide has you buy one in Stormwind." }, -- Alliance_Duskwood.route:98
+        { fly = "Stormwind", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- Alliance_Duskwood.route:99
+        { train = "Stormwind" }, -- Alliance_Duskwood.route:100
+        { complete = 174, title = "Look To The Stars", text = "Buy a Bronze Tube from Billibub Cogspinner in the Dwarven District.", map = 1453, x = 62.4, y = 29.9, tip = "Only if the crate didn't give you one: with a tube in your bags this step is done. Sold out? Try the Auction House." }, -- Alliance_Duskwood.route:101
+        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood.route:102
+        { accept = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", map = 1439, x = 38.3, y = 43, qlevel = 24 }, -- Alliance_Duskwood.route:103
+        { note = "Run to Ashenvale." }, -- Alliance_Duskwood.route:104
     },
 })

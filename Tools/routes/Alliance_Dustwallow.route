@@ -9,19 +9,26 @@ levels 34 37
 map 1445
 next Alliance 36-37 Desolace
 
-sethearth Theramore @66.6,45.2 {npc=Innkeeper Janene} || Talk to the innkeeper and choose "Make this inn your home".
 getfp Theramore @67.5,51.3 {npc=Baldruc}
-accept   1135
+sethearth Theramore @66.6,45.2 {npc=Innkeeper Janene} || Talk to the innkeeper and choose "Make this inn your home".
 accept   1282
 turnin   1264
 accept   1265
 turnin   1282
 complete 1265 @59.9,40.9
+turnin   1265 @59.9,40.9 || Archmage Tervosh is not always at the tower. If he is missing, he is in his tower in Theramore (66.4,49.3).
+accept   1266 @59.9,40.9
+accept   1219
+accept   1218
+turnin   1266 || Careful: when you hand this in, Private Hendel and two deserters (level 37) attack you. Not ready? Skip this and the next step, the guide brings you back here at the end.
+accept   1324 {optional=1}
+complete 1324 @45.2,24.6 | Beat Private Hendel and his two deserters until Hendel gives up.
 accept   1177
 accept   1284
 accept   1252
 accept   1253
-complete 1135
+
+# Back in Theramore
 turnin   1252
 turnin   1253
 turnin   1284
@@ -31,37 +38,37 @@ accept   1285
 turnin   1285
 accept   1286
 accept   1319
-turnin   1265
-accept   1266
-accept   1219
-accept   1218
-complete 1177 @56.7,15.7
-turnin   1266
-accept   1324
-complete 1324 @45.2,24.6 | Talk to Private Hendel, then beat him in the fight that follows.
-turnin   1286
-accept   1287
-turnin   1177
 turnin   1319
 accept   1320
+turnin   1320
 turnin   1324
 accept   1267 | Talk to Archmage Tervosh or Lady Jaina Proudmoore for the last part.
 turnin   1267
-turnin   1320
-turnin   1287
-turnin   1135
 turnin   1219
 accept   1220
 turnin   1220
 buy      3713 {count=3}
 accept   1204
+
+# One loop through the north and west
 turnin   1218
 accept   1206
+complete 1177 @56.7,15.7
 complete 1206 @31.5,22.0
+turnin   1177
+turnin   1286
+accept   1287
 turnin   1206
 level 36 @60.0,21.6 | Kill Mirefin Puddlejumper and Mirefin Murloc here until level 36 (the next quests need it).
 complete 1204 @62.2,29.5
+turnin   1266 {again=1} || If you skipped Private Hendel earlier: he and two deserters (level 37) attack you when you hand this in.
+accept   1324 {again=1}
+complete 1324 @45.2,24.6 | Beat Private Hendel and his two deserters until Hendel gives up.
 turnin   1204
+turnin   1287
+turnin   1324 {again=1}
+accept   1267 {again=1} | Talk to Archmage Tervosh or Lady Jaina Proudmoore for the last part.
+turnin   1267 {again=1}
 
 # On to Desolace (the best zone from here)
 fly Astranaar @67.5,51.3 {npc=Baldruc}

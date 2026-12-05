@@ -15,30 +15,42 @@ next Orc & Troll 6-12 Durotar
 accept 4641
 accept 788
 turnin 4641
+accept 97279
 complete 788 @44.3,63.3
+complete 97279
 turnin 788
+
+accept 789
+accept 4402
 
 # Class letters (quick XP + leads you to the trainer). Class and race filters are added automatically.
 accept 3065, 3082, 3083, 3084, 3085, 3086, 98575, 2383, 3087, 3088, 3089, 3090, 98576
 turnin 3065, 3082, 3083, 3084, 3085, 3086, 98575, 2383, 3087, 3088, 3089, 3090, 98576 || The trainers are in and around the den behind Gornek.
 train ValleyOfTrials
-
-accept 789
+complete 4402
+accept 790
 complete 789 @40.6,63.8
 turnin 789
+turnin 4402
 accept 792
 accept 5441
 complete 5441 @42.8,72.9
-turnin 5441
-accept 790
+turnin 97279 || Kzan Thornslash is at the back of the Den.
 complete 790 @40.5,66.8
 turnin 790
+accept   804
 complete 792 @44.6,55.9
 turnin 792
-accept 794
-complete 794 @42.7,53.0
-turnin 794
+turnin   804
 
 # Train, then on to Sen'jin Village
 train ValleyOfTrials
+accept 794
+turnin 5441
+accept   6394
+complete 794 @42.7,53.0
+complete 6394
+turnin 794
+accept 96652 @42.8,69.1 || The Lost Journal lies in the Den.
 accept 805
+turnin   6394
