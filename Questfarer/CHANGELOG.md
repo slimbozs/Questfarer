@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.5.0
+
+A big overhaul of the look and the quest routes. Every window has a new design, the Alliance route that has
+been rebuilt over the last releases gets another round of fixes, and a new dungeon journal shows each dungeon's
+quests, quest chains and loot.
 
 - Dungeon journal (`/qf dungeons` or the gate button in the header): level ranges, entrances, the quests for each
   dungeon and where to pick them up, whether your route passes the quest giver, and each boss's loot with upgrades
