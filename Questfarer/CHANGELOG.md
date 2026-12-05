@@ -1,9 +1,20 @@
 # Changelog
 
-## Unreleased
+## 1.5.3
 
 - Navigation uses the engine's usual road weighting again. The stronger road preference in 1.5.2 made routes slow
-  to work out, or left them half drawn. The road between Duskwood and Stranglethorn stays.
+  to work out, or left them half drawn. The road between Duskwood and Stranglethorn stays,
+  and between the Barrens and Thousand Needles it takes the Great Lift instead of climbing down the cliffs.
+- Horde 1-20 is rebuilt: Tauren and Skyborne go on through Durotar, Undead through Silverpine, and every race
+  shares one Barrens guide. All races reach level 20 without grinding and go back to old quest givers less often.
+- Dustwallow Marsh (Alliance) takes two trips out of Theramore instead of three. Off the boat you get the flight path
+  first, The Missing Diplomat is handed in at Sentry Point and at Private Hendel on the way, and Highperch Venom is
+  left out (it sent you back to Thousand Needles).
+- Handing in The Missing Diplomat to Private Hendel starts a fight with three level 37 deserters. The step says so,
+  and if you skip it the guide brings you back to Hendel at the end of Dustwallow.
+- Guide arrows moved to where the quests are really done, from recorded play: A Baying of Gnolls and Underbelly
+  Scales (Redridge), Young Crocolisk Skins and Apprentice's Duties (Wetlands), Private Thorsen (Stranglethorn),
+  the spiders in Duskwood, Worgen in the Woods and Watcher Backus (Duskwood) and Costly Menace (Alterac Mountains).
 
 ## 1.5.2
 
