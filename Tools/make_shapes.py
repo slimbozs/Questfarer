@@ -72,6 +72,10 @@ def diamond(x, y):
     return abs(x - 16) + abs(y - 16) <= 14
 
 
+def diamond_ring(x, y):
+    return 17 <= abs(x - 32) + abs(y - 32) <= 30
+
+
 def square(x, y):
     qx, qy = abs(x - 16) - 9, abs(y - 16) - 9
     return math.hypot(max(qx, 0), max(qy, 0)) + min(max(qx, qy), 0) <= 4
@@ -239,6 +243,23 @@ def menu_about(x, y):
     return math.hypot(x - 32, y - 19) <= 4.5 or stroke(x, y, (32, 29), (32, 46), 3.5)
 
 
+def gate(x, y, inset):
+    """A doorway with a round top, inset pixels smaller all round."""
+    r = 17 - inset
+    if y >= 25:
+        return 15 + inset <= x <= 49 - inset and y <= 58 - inset
+    return math.hypot(x - 32, y - 25) <= r
+
+
+def icon_dungeon(x, y):
+    if gate(x, y, 0) and not gate(x, y, 4.5):
+        return True
+    # the portcullis
+    if gate(x, y, 4.5) and y < 50 and (abs(x - 26) <= 1.6 or abs(x - 38) <= 1.6 or abs(y - 30) <= 1.6):
+        return True
+    return stroke(x, y, (8, 59), (56, 59), 2)
+
+
 def icon_target(x, y):
     if ring_at(x, y, 32, 32, 17, 3):
         return True
@@ -251,14 +272,16 @@ def icon_target(x, y):
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     for name, size, test in (('shape_circle', 64, circle), ('shape_ring', 64, ring),
-                             ('shape_diamond', 32, diamond), ('shape_square', 32, square),
+                             ('shape_diamond', 32, diamond), ('shape_diamond_ring', 64, diamond_ring),
+                             ('shape_square', 32, square),
                              ('icon_close', 32, cross), ('icon_minus', 32, minus),
                              ('icon_plus', 32, plus), ('icon_gear', 32, gear),
                              ('compass_disc', 128, disc), ('compass_ring', 128, compass_ring),
                              ('menu_automation', 64, menu_automation), ('menu_helpers', 64, menu_helpers),
                              ('menu_appearance', 64, menu_appearance), ('menu_character', 64, menu_character),
                              ('menu_travels', 64, menu_travels), ('menu_data', 64, menu_data),
-                             ('menu_about', 64, menu_about), ('icon_target', 64, icon_target)):
+                             ('menu_about', 64, menu_about), ('icon_target', 64, icon_target),
+                             ('icon_dungeon', 64, icon_dungeon)):
         write(name, size, white(test))
     write('compass_needle', 128, needle)
     for name, fn in (('menu_guide', menu_guide), ('menu_navigation', menu_navigation),

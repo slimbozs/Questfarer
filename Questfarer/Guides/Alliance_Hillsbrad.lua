@@ -42,33 +42,34 @@ QF:RegisterGuide({
         { accept = 510, title = "Foreboding Plans", npc = "Syndicate Documents", map = 1416, x = 58.3, y = 67.9, qlevel = 34 }, -- Alliance_Hillsbrad.route:39
         { accept = 511, title = "Encrypted Letter", npc = "Syndicate Documents", map = 1416, x = 58.3, y = 67.9, qlevel = 34 }, -- Alliance_Hillsbrad.route:40
         { complete = 555, title = "Soothing Turtle Bisque", text = "Collect Turtle Meat (Snapjaw). Collect Soothing Spices.", x = 68.2, y = 18.1, tip = "Soothing Spices is sold by vendors such as Micha Yance, Christoph Jeffcoat.", area = { 68.1, 19.2, 68.3, 16.9, 69.1, 13.6, 68, 22.9, 68.4, 25.7, 68.1, 28.9, 67.8, 32 } }, -- Alliance_Hillsbrad.route:41
-        { complete = 505, title = "Syndicate Assassins", text = "Kill 12 Syndicate Footpads and 8 Syndicate Thieves.", map = 1416, x = 58.3, y = 68, targets = { "Syndicate Footpad", "Syndicate Thief" }, area = { 58.4, 67.7, 59, 67.2, 58.4, 70, 56.5, 66 } }, -- Alliance_Hillsbrad.route:42
-        { complete = 564, title = "Costly Menace", text = "Kill 8 Mountain Lions and 10 Hulking Mountain Lions.", x = 38.8, y = 24.6, targets = { "Mountain Lion", "Hulking Mountain Lion" } }, -- Alliance_Hillsbrad.route:43
-        { turnin = 510, title = "Foreboding Plans", npc = "Magistrate Henry Maleb", x = 48.1, y = 59.1 }, -- Alliance_Hillsbrad.route:44
-        { turnin = 505, title = "Syndicate Assassins", npc = "Magistrate Henry Maleb", x = 48.1, y = 59.1 }, -- Alliance_Hillsbrad.route:45
-        { turnin = 511, title = "Encrypted Letter", npc = "Loremaster Dibbs", x = 50.6, y = 57.1 }, -- Alliance_Hillsbrad.route:46
-        { turnin = 555, title = "Soothing Turtle Bisque", npc = "Chef Jessen", x = 51.9, y = 58.7 }, -- Alliance_Hillsbrad.route:47
-        { turnin = 564, title = "Costly Menace", npc = "Darren Malvew", x = 52.4, y = 56 }, -- Alliance_Hillsbrad.route:48
-        { fly = "Menethil Harbor", npc = "Darla Harris", x = 49.3, y = 52.3 }, -- Alliance_Hillsbrad.route:51
-        { accept = 1249, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8, qlevel = 33, pre = { 1248 } }, -- Alliance_Hillsbrad.route:52
-        { complete = 1249, title = "The Missing Diplomat", text = "Subdue Tapoke \"Slim\" Jahn before he escapes.", map = 1437, x = 10.5, y = 60.3, tip = "Slim is level 34 and a level 34 friend can join the fight. Start with full health and your cooldowns ready.", targets = { "Tapoke \"Slim\" Jahn" } }, -- Alliance_Hillsbrad.route:53
-        { turnin = 1249, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8 }, -- Alliance_Hillsbrad.route:54
-        { accept = 1250, title = "The Missing Diplomat", npc = "Tapoke \"Slim\" Jahn", map = 1437, x = 10.5, y = 60.3, qlevel = 33, pre = { 1249 } }, -- Alliance_Hillsbrad.route:55
-        { turnin = 1250, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8 }, -- Alliance_Hillsbrad.route:56
-        { accept = 1264, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8, qlevel = 33, pre = { 1250 } }, -- Alliance_Hillsbrad.route:57
-        { fly = "Darkshire", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Hillsbrad.route:58
-        { turnin = 74, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4 }, -- Alliance_Hillsbrad.route:59
-        { accept = 75, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4, qlevel = 28, pre = { 74 } }, -- Alliance_Hillsbrad.route:60
-        { complete = 75, title = "The Legend of Stalvan", text = "Collect A Faded Journal Page (Marshal Haggard's Chest).", map = 1429, x = 85.7, y = 69.5, tip = "The chest is upstairs in Marshal Haggard's house." }, -- Alliance_Hillsbrad.route:61
-        { turnin = 75, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4 }, -- Alliance_Hillsbrad.route:62
-        { accept = 78, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4, qlevel = 28, pre = { 75 } }, -- Alliance_Hillsbrad.route:63
-        { turnin = 78, title = "The Legend of Stalvan", npc = "Tavernkeep Smitts", map = 1431, x = 73.8, y = 44.5 }, -- Alliance_Hillsbrad.route:64
-        { accept = 79, title = "The Legend of Stalvan", npc = "Tavernkeep Smitts", map = 1431, x = 73.8, y = 44.5, qlevel = 28, pre = { 78 } }, -- Alliance_Hillsbrad.route:65
-        { turnin = 79, title = "The Legend of Stalvan", npc = "Commander Althea Ebonlocke", map = 1431, x = 73.5, y = 46.8 }, -- Alliance_Hillsbrad.route:66
-        { accept = 80, title = "The Legend of Stalvan", npc = "Commander Althea Ebonlocke", map = 1431, x = 73.5, y = 46.8, qlevel = 28, pre = { 79 } }, -- Alliance_Hillsbrad.route:67
-        { turnin = 80, title = "The Legend of Stalvan", npc = "Clerk Daltry", map = 1431, x = 72.5, y = 46.9 }, -- Alliance_Hillsbrad.route:68
-        { accept = 97, title = "The Legend of Stalvan", npc = "Clerk Daltry", map = 1431, x = 72.5, y = 46.9, qlevel = 28, pre = { 80 } }, -- Alliance_Hillsbrad.route:69
-        { turnin = 97, title = "The Legend of Stalvan", npc = "Commander Althea Ebonlocke", map = 1431, x = 73.5, y = 46.8 }, -- Alliance_Hillsbrad.route:70
-        { note = "Run to Stranglethorn Vale." }, -- Alliance_Hillsbrad.route:71
+        { level = 32, text = "Kill Syndicate Footpads and Thieves here until level 32; they count for Syndicate Assassins too.", map = 1416, x = 58.3, y = 68, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_Hillsbrad.route:42
+        { complete = 505, title = "Syndicate Assassins", text = "Kill 12 Syndicate Footpads and 8 Syndicate Thieves.", map = 1416, x = 58.3, y = 68, targets = { "Syndicate Footpad", "Syndicate Thief" }, area = { 58.4, 67.7, 59, 67.2, 58.4, 70, 56.5, 66 } }, -- Alliance_Hillsbrad.route:43
+        { complete = 564, title = "Costly Menace", text = "Kill 8 Mountain Lions and 10 Hulking Mountain Lions.", x = 38.8, y = 24.6, targets = { "Mountain Lion", "Hulking Mountain Lion" } }, -- Alliance_Hillsbrad.route:44
+        { turnin = 510, title = "Foreboding Plans", npc = "Magistrate Henry Maleb", x = 48.1, y = 59.1 }, -- Alliance_Hillsbrad.route:45
+        { turnin = 505, title = "Syndicate Assassins", npc = "Magistrate Henry Maleb", x = 48.1, y = 59.1 }, -- Alliance_Hillsbrad.route:46
+        { turnin = 511, title = "Encrypted Letter", npc = "Loremaster Dibbs", x = 50.6, y = 57.1 }, -- Alliance_Hillsbrad.route:47
+        { turnin = 555, title = "Soothing Turtle Bisque", npc = "Chef Jessen", x = 51.9, y = 58.7 }, -- Alliance_Hillsbrad.route:48
+        { turnin = 564, title = "Costly Menace", npc = "Darren Malvew", x = 52.4, y = 56 }, -- Alliance_Hillsbrad.route:49
+        { fly = "Menethil Harbor", npc = "Darla Harris", x = 49.3, y = 52.3 }, -- Alliance_Hillsbrad.route:52
+        { accept = 1249, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8, qlevel = 33, pre = { 1248 } }, -- Alliance_Hillsbrad.route:53
+        { complete = 1249, title = "The Missing Diplomat", text = "Subdue Tapoke \"Slim\" Jahn before he escapes.", map = 1437, x = 10.5, y = 60.3, tip = "Slim is level 34 and a level 34 friend can join the fight. Start with full health and your cooldowns ready.", targets = { "Tapoke \"Slim\" Jahn" } }, -- Alliance_Hillsbrad.route:54
+        { turnin = 1249, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8 }, -- Alliance_Hillsbrad.route:55
+        { accept = 1250, title = "The Missing Diplomat", npc = "Tapoke \"Slim\" Jahn", map = 1437, x = 10.5, y = 60.3, qlevel = 33, pre = { 1249 } }, -- Alliance_Hillsbrad.route:56
+        { turnin = 1250, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8 }, -- Alliance_Hillsbrad.route:57
+        { accept = 1264, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8, qlevel = 33, pre = { 1250 } }, -- Alliance_Hillsbrad.route:58
+        { fly = "Darkshire", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Hillsbrad.route:59
+        { turnin = 74, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4 }, -- Alliance_Hillsbrad.route:60
+        { accept = 75, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4, qlevel = 28, pre = { 74 } }, -- Alliance_Hillsbrad.route:61
+        { complete = 75, title = "The Legend of Stalvan", text = "Collect A Faded Journal Page (Marshal Haggard's Chest).", map = 1429, x = 85.7, y = 69.5, tip = "The chest is upstairs in Marshal Haggard's house." }, -- Alliance_Hillsbrad.route:62
+        { turnin = 75, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4 }, -- Alliance_Hillsbrad.route:63
+        { accept = 78, title = "The Legend of Stalvan", npc = "Marshal Haggard", map = 1429, x = 84.6, y = 69.4, qlevel = 28, pre = { 75 } }, -- Alliance_Hillsbrad.route:64
+        { turnin = 78, title = "The Legend of Stalvan", npc = "Tavernkeep Smitts", map = 1431, x = 73.8, y = 44.5 }, -- Alliance_Hillsbrad.route:65
+        { accept = 79, title = "The Legend of Stalvan", npc = "Tavernkeep Smitts", map = 1431, x = 73.8, y = 44.5, qlevel = 28, pre = { 78 } }, -- Alliance_Hillsbrad.route:66
+        { turnin = 79, title = "The Legend of Stalvan", npc = "Commander Althea Ebonlocke", map = 1431, x = 73.5, y = 46.8 }, -- Alliance_Hillsbrad.route:67
+        { accept = 80, title = "The Legend of Stalvan", npc = "Commander Althea Ebonlocke", map = 1431, x = 73.5, y = 46.8, qlevel = 28, pre = { 79 } }, -- Alliance_Hillsbrad.route:68
+        { turnin = 80, title = "The Legend of Stalvan", npc = "Clerk Daltry", map = 1431, x = 72.5, y = 46.9 }, -- Alliance_Hillsbrad.route:69
+        { accept = 97, title = "The Legend of Stalvan", npc = "Clerk Daltry", map = 1431, x = 72.5, y = 46.9, qlevel = 28, pre = { 80 } }, -- Alliance_Hillsbrad.route:70
+        { turnin = 97, title = "The Legend of Stalvan", npc = "Commander Althea Ebonlocke", map = 1431, x = 73.5, y = 46.8 }, -- Alliance_Hillsbrad.route:71
+        { note = "Run to Stranglethorn Vale." }, -- Alliance_Hillsbrad.route:72
     },
 })

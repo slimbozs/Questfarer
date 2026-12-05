@@ -1,0 +1,18 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Nekrum's Medallion
+file Chain_2991
+faction Alliance
+levels 41 61
+map 1425
+chain zf
+ability Nekrum's Medallion
+
+accept 2988
+complete 2988
+turnin 2988
+accept 2989
+complete 2989
+turnin 2989
+accept 2990
+turnin 2990
+accept 2991

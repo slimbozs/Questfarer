@@ -804,6 +804,7 @@ local COMMANDS = {
     { "/qf cp", "skip the arrow's current checkpoint" },
     { "/qf time", "how long your levels have taken" },
     { "/qf journal", "open the travel journal" },
+    { "/qf dungeons", "open the dungeon journal" },
     { "/qf talents", "your talent plan" },
     { "/qf paths [reset]", "learned zone crossings and paths (reset: forget them)" },
     { "/qf guides", "list guides" },
@@ -927,6 +928,8 @@ SlashCmdList.QUESTFARER = function(msg)
         QF.Timer:Print()
     elseif cmd == "journal" then
         QF.Options:OpenPage("journal")
+    elseif cmd == "dungeons" or cmd == "dungeon" or cmd == "dj" then
+        QF.Dungeons:Toggle()
     elseif cmd == "talents" then
         QF.Talents:Print()
     elseif cmd == "class" then

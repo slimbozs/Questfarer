@@ -47,6 +47,8 @@ MapSteps.lua
 Timer.lua
 Talents.lua
 Gear.lua
+Data\Dungeons.lua
+Dungeons.lua
 Contribute.lua
 Options.lua
 

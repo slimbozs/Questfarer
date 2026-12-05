@@ -1,0 +1,12 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Lethtendris's Web
+file Chain_7488
+faction Alliance
+levels 54 61
+map 1453
+chain dire
+ability Lethtendris's Web
+
+accept 7494
+turnin 7494
+accept 7488

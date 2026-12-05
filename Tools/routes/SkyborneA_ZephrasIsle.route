@@ -60,7 +60,7 @@ accept   92553
 sethearth Shen'dar Village @43.0,43.2 {npc=Coriella Calmbreeze} || Talk to the innkeeper and choose "Make this inn your home".
 turnin   96638
 accept   96101
-complete 96101
+complete 96101 | Sit by the campfire until you get the Boosted Rest buff.
 turnin   96101
 complete 92515 @42.4,50.1
 turnin   92515

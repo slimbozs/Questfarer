@@ -1,0 +1,28 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: The Lost Tablets of Will
+file Chain_1139
+faction Alliance
+levels 45 61
+map 1418
+chain ulda
+ability The Lost Tablets of Will
+
+accept 720
+turnin 720
+accept 721
+turnin 721
+accept 722
+complete 722
+turnin 722
+accept 723
+turnin 723
+accept 724
+turnin 724
+accept 725
+turnin 725
+accept 726
+turnin 726
+accept 762
+complete 762
+turnin 762
+accept 1139

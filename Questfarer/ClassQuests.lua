@@ -1,4 +1,5 @@
--- Questfarer - ClassQuests: side guides, afterwards back to the route step you left
+-- Questfarer - ClassQuests: side guides, afterwards back to the route step you left.
+-- Dungeon quest chains are side guides too, started from the dungeon journal.
 
 local _, ns = ...
 local QF = ns.QF
@@ -24,7 +25,7 @@ function CQ:Available()
     local level = UnitLevel("player")
     for _, name in ipairs(QF.guideOrder) do
         local g = QF.guides[name]
-        if g.side and QF:GuideApplies(g) and level >= (g.minLevel or 1)
+        if g.side and not g.chain and QF:GuideApplies(g) and level >= (g.minLevel or 1)
             and not QF.char.sideHidden[name] and not finished(g) then
             table.insert(list, g)
         end
@@ -43,7 +44,8 @@ function CQ:Start(name)
     if cur and not cur.side then
         QF.char.sideReturn = { guide = cur.name, step = QF.char.step }
     end
-    QF:Print(("Class quest: |cffffd100%s|r. |cffffd100/qf class stop|r takes you back to the route."):format(g.ability or g.name))
+    QF:Print(("%s: |cffffd100%s|r. |cffffd100/qf class stop|r takes you back to the route."):format(
+        g.chain and "Quest chain" or "Class quest", g.ability or g.name))
     QF:LoadGuide(name, 1)
 end
 
@@ -59,7 +61,8 @@ function CQ:Stop()
 end
 
 function CQ:OnFinished()
-    QF:Print(("|cff00ff00Class quest done:|r %s. Back to the route."):format(QF.guide.ability or QF.guide.name))
+    local what = QF.guide.chain and "Quest chain done" or "Class quest done"
+    QF:Print(("|cff00ff00%s:|r %s. Back to the route."):format(what, QF.guide.ability or QF.guide.name))
     self:Stop()
 end
 
@@ -89,7 +92,7 @@ end
 
 function CQ:AddTooltip(tip)
     if QF.guide and QF.guide.side then
-        tip:AddLine("Class quest", 1, 1, 1)
+        tip:AddLine(QF.guide.chain and "Quest chain" or "Class quest", 1, 1, 1)
         tip:AddLine("Click: stop here and go back to the route.", 0.6, 0.8, 1)
         return
     end
@@ -106,7 +109,7 @@ function CQ:All()
     local all = {}
     for _, name in ipairs(QF.guideOrder) do
         local g = QF.guides[name]
-        if g.side and QF:GuideApplies(g) and not finished(g) then table.insert(all, g) end
+        if g.side and not g.chain and QF:GuideApplies(g) and not finished(g) then table.insert(all, g) end
     end
     table.sort(all, function(a, b)
         local la, lb = a.minLevel or 1, b.minLevel or 1

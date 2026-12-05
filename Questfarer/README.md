@@ -83,6 +83,12 @@ settings don't carry over, but the guide finds your place again from your quests
   ("Lundgren, Wayfarer") and how many days you have been on the road. New lands, dungeons, titles and seals get a
   line in the journal, and a small note above the guide window that you can click to read the page. The Travels page
   counts miles, flights, quests and more, and shows the 16 seals. `/qf journal` opens it.
+- **Dungeon journal**: every Alliance dungeon with its level range, and the ones that fit your level marked. For
+  each one: where the entrance is (Show the way puts a pin on the map), its quests with where to pick them up and
+  whether your route already passes the quest giver, and what each boss drops, in the item's colour and marked when
+  it is an upgrade for you. The gate button in the guide window's header or `/qf dungeons` opens it.
+  Quests that need a chain done first say so; hover one to see the chain's quests and roughly how long it takes,
+  and Start chain runs a short guide for it, then takes you back to your route.
 - **Guide arrow**: an on-screen compass points to the current step and shows the distance, and the needle turns green when you are close (drag it to move it,
   right-click it for the settings). The world map shows numbered circles for the current
   step and the next five, and Blizzard's map pin can be turned on too.
@@ -140,6 +146,7 @@ Everything here is also in the settings window.
 | `/qf class [nr\|stop]` | list your class quests, start one, or stop and go back to the route |
 | `/qf time` | how long your levels have taken |
 | `/qf journal` | open the travel journal |
+| `/qf dungeons` | open the dungeon journal |
 | `/qf cp` | skip the arrow's current checkpoint |
 | `/qf paths [reset]` | learned zone crossings and paths (reset forgets them) |
 | `/qf guides`, `/qf load <nr>` | list guides / switch to one and stay in it |
@@ -285,6 +292,9 @@ You may share and change it, but copies and changed versions must stay GPLv3 and
 - **Class spell lists** in `Data/Spells/` come from [What's Training?](https://www.curseforge.com/wow/addons/whats-training)
   by Sveng, used under the MIT License (see `Data/LICENSE-WhatsTraining.txt`). Forever uses the Classic Era spell
   list. Costs are Classic prices and may differ slightly on Forever.
+- **Forever corrections** (NPC names Forever shows, quests missing from the live game, prerequisites, campfire and
+  escort objectives) were checked against the forever-db of [Polestar](https://github.com/fitzforge/polestar),
+  used under the GPLv3. The step texts are our own.
 
 ## Reporting a problem
 

@@ -17,7 +17,7 @@ QF:RegisterGuide({
     steps = {
         { accept = 96606, title = "The Great Outdoors", npc = "Lyreena Duskblade", x = 57.6, y = 56.6, qlevel = 6 }, -- NightElf_Teldrassil.route:13
         { accept = 488, title = "Zenn's Bidding", npc = "Zenn Foulhoof", x = 60.4, y = 56.2, qlevel = 5 }, -- NightElf_Teldrassil.route:14
-        { complete = 96606, title = "The Great Outdoors", text = "Use Basic Campfire.", x = 57.7, y = 56.7 }, -- NightElf_Teldrassil.route:15
+        { complete = 96606, title = "The Great Outdoors", text = "Sit by the campfire until you get the Boosted Rest buff.", x = 57.7, y = 56.7 }, -- NightElf_Teldrassil.route:15
         { turnin = 96606, title = "The Great Outdoors", npc = "Lyreena Duskblade", x = 57.6, y = 56.6 }, -- NightElf_Teldrassil.route:16
         { accept = 96634, title = "Camping 101: Cooking", npc = "Lyreena Duskblade", x = 57.6, y = 56.6, qlevel = 6, pre = { 95998, 96101, 96604, 96605, 96606, 96607, 96608 } }, -- NightElf_Teldrassil.route:17
         { accept = 2459, title = "Ferocitas the Dream Eater", npc = "Tallonkai Swiftroot", x = 55.6, y = 57, qlevel = 8, pre = { 2438 } }, -- NightElf_Teldrassil.route:18

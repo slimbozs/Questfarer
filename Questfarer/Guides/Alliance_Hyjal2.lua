@@ -42,27 +42,28 @@ QF:RegisterGuide({
         { accept = 96209, title = "The Ancient, Orokai", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, qlevel = 58, pre = { 92612 } }, -- Alliance_Hyjal2.route:39
         { turnin = 96209, title = "The Ancient, Orokai", npc = "Orokai", map = 1450, x = 41.5, y = 43.6 }, -- Alliance_Hyjal2.route:40
         { accept = 95006, title = "Stolen Power", npc = "Orokai", map = 1450, x = 41.5, y = 43.6, qlevel = 58, pre = { 96209 } }, -- Alliance_Hyjal2.route:41
-        { turnin = 95006, title = "Stolen Power", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6 }, -- Alliance_Hyjal2.route:42
-        { accept = 93773, title = "The Pact", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, qlevel = 58, pre = { 95006 } }, -- Alliance_Hyjal2.route:43
-        { complete = { 92533, 93584 }, titles = { "Twisted Tools", "Cult Closure" }, text = "Collect Wicked Ritualist's Kris (Blackthorne Cultist). Collect Recoiling Gnarlybark Staff (Blackthorne Adept). Kill Blackthorne Cultist and 10 Blackthorne Adepts.", x = 77.5, y = 45, spots = { { 74.1, 43.2 }, { 74.4, 43.9 } }, targets = { "Blackthorne Cultist", "Blackthorne Outrunner", "Blackthorne Adept" }, area = { 77.5, 45, 77.4, 45.4, 77.9, 45.5, 76.9, 44.3, 74.7, 45.5, 74.6, 44.8, 75.8, 42.2, 79.6, 42.2, 74.9, 42.2, 81.2, 43.9 } }, -- Alliance_Hyjal2.route:44
-        { turnin = 92533, title = "Twisted Tools", npc = "Toron Rockhoof", x = 68.9, y = 48.4 }, -- Alliance_Hyjal2.route:45
-        { turnin = 93584, title = "Cult Closure", npc = "Thisalee Crow", x = 69, y = 50 }, -- Alliance_Hyjal2.route:46
-        { accept = 93197, title = "Mending Communications", npc = "Sebelia", x = 70.9, y = 51.5, qlevel = 58 }, -- Alliance_Hyjal2.route:47
-        { turnin = 93773, title = "The Pact", npc = "Ketharas", x = 73.3, y = 81.9 }, -- Alliance_Hyjal2.route:48
-        { accept = 96930, title = "The Capricious Corvid", npc = "Ketharas", x = 73.3, y = 81.9, qlevel = 58, pre = { 93773 } }, -- Alliance_Hyjal2.route:49
-        { turnin = 96930, title = "The Capricious Corvid", npc = "Curious Crow", x = 48.3, y = 85.7 }, -- Alliance_Hyjal2.route:50
-        { accept = 96931, title = "Heading Up the Mountain", npc = "Curious Crow", x = 48.3, y = 85.7, qlevel = 58, pre = { 96930 } }, -- Alliance_Hyjal2.route:51
-        { turnin = 96931, title = "Heading Up the Mountain", npc = "Jereman", x = 41.3, y = 45.3 }, -- Alliance_Hyjal2.route:52
-        { accept = 96978, title = "Violent Venison", npc = "Jereman", x = 41.3, y = 45.3, qlevel = 57, pre = { 96931 } }, -- Alliance_Hyjal2.route:53
-        { turnin = 96978, title = "Violent Venison", npc = "Kala'th", x = 28.7, y = 43 }, -- Alliance_Hyjal2.route:54
-        { accept = 93617, title = "Prey and Predator", npc = "Kala'th", x = 28.7, y = 43, qlevel = 57, pre = { 96978 } }, -- Alliance_Hyjal2.route:55
-        { complete = 93617, title = "Prey and Predator", text = "Kill Predatory Hyjal Stag.", x = 33.1, y = 43.7, targets = { "Predatory Hyjal Stag" }, area = { 33.3, 43.6, 32.4, 44.1, 33.1, 42.4, 33.1, 45.1, 32.4, 45, 35.2, 43.3, 32, 41.8, 35.2, 41.8, 35.6, 45.2, 29.7, 43.3 } }, -- Alliance_Hyjal2.route:56
-        { turnin = 93617, title = "Prey and Predator", npc = "Kala'th", x = 28.7, y = 43 }, -- Alliance_Hyjal2.route:57
-        { sethearth = "Mount Hyjal", npc = "Caitir Flinthew", x = 15.7, y = 50.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Hyjal2.route:58
-        { accept = 92591, title = "Final Death", npc = "Sefira Everbright", x = 15.7, y = 54.7, qlevel = 59 }, -- Alliance_Hyjal2.route:59
-        { complete = 92591, title = "Final Death", text = "Collect Reanimator's Amulet (Scourge Reanimator).", x = 27.7, y = 57.7, tip = "Use the Survivor's Torch on the Bone Pile, then collect the Reanimator's Amulet.", items = { 274411 }, targets = { "Scourge Reanimator" }, area = { 27.9, 57.7, 27.4, 57.8 } }, -- Alliance_Hyjal2.route:60
-        { turnin = 92591, title = "Final Death", npc = "Sefira Everbright", x = 15.7, y = 54.7 }, -- Alliance_Hyjal2.route:61
-        { hearth = "Mount Hyjal" }, -- Alliance_Hyjal2.route:64
-        { note = "Run to Winterspring." }, -- Alliance_Hyjal2.route:65
+        { complete = 95006, title = "Stolen Power", text = "Talk to Orokai again and watch what he shows you.", map = 1450, x = 41.5, y = 43.6 }, -- Alliance_Hyjal2.route:42
+        { turnin = 95006, title = "Stolen Power", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6 }, -- Alliance_Hyjal2.route:43
+        { accept = 93773, title = "The Pact", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, qlevel = 58, pre = { 95006 } }, -- Alliance_Hyjal2.route:44
+        { complete = { 92533, 93584 }, titles = { "Twisted Tools", "Cult Closure" }, text = "Collect Wicked Ritualist's Kris (Blackthorne Cultist). Collect Recoiling Gnarlybark Staff (Blackthorne Adept). Kill Blackthorne Cultist and 10 Blackthorne Adepts.", x = 77.5, y = 45, spots = { { 74.1, 43.2 }, { 74.4, 43.9 } }, targets = { "Blackthorne Cultist", "Blackthorne Outrunner", "Blackthorne Adept" }, area = { 77.5, 45, 77.4, 45.4, 77.9, 45.5, 76.9, 44.3, 74.7, 45.5, 74.6, 44.8, 75.8, 42.2, 79.6, 42.2, 74.9, 42.2, 81.2, 43.9 } }, -- Alliance_Hyjal2.route:45
+        { turnin = 92533, title = "Twisted Tools", npc = "Toron Rockhoof", x = 68.9, y = 48.4 }, -- Alliance_Hyjal2.route:46
+        { turnin = 93584, title = "Cult Closure", npc = "Thisalee Crow", x = 69, y = 50 }, -- Alliance_Hyjal2.route:47
+        { accept = 93197, title = "Mending Communications", npc = "Sebelia", x = 70.9, y = 51.5, qlevel = 58 }, -- Alliance_Hyjal2.route:48
+        { turnin = 93773, title = "The Pact", npc = "Ketharas", x = 73.3, y = 81.9 }, -- Alliance_Hyjal2.route:49
+        { accept = 96930, title = "The Capricious Corvid", npc = "Ketharas", x = 73.3, y = 81.9, qlevel = 58, pre = { 93773 } }, -- Alliance_Hyjal2.route:50
+        { turnin = 96930, title = "The Capricious Corvid", npc = "Curious Crow", x = 48.3, y = 85.7 }, -- Alliance_Hyjal2.route:51
+        { accept = 96931, title = "Heading Up the Mountain", npc = "Curious Crow", x = 48.3, y = 85.7, qlevel = 58, pre = { 96930 } }, -- Alliance_Hyjal2.route:52
+        { turnin = 96931, title = "Heading Up the Mountain", npc = "Jereman", x = 41.3, y = 45.3 }, -- Alliance_Hyjal2.route:53
+        { accept = 96978, title = "Violent Venison", npc = "Jereman", x = 41.3, y = 45.3, qlevel = 57, pre = { 96931 } }, -- Alliance_Hyjal2.route:54
+        { turnin = 96978, title = "Violent Venison", npc = "Kala'th", x = 28.7, y = 43 }, -- Alliance_Hyjal2.route:55
+        { accept = 93617, title = "Prey and Predator", npc = "Kala'th", x = 28.7, y = 43, qlevel = 57, pre = { 96978 } }, -- Alliance_Hyjal2.route:56
+        { complete = 93617, title = "Prey and Predator", text = "Kill Predatory Hyjal Stag.", x = 33.1, y = 43.7, targets = { "Predatory Hyjal Stag" }, area = { 33.3, 43.6, 32.4, 44.1, 33.1, 42.4, 33.1, 45.1, 32.4, 45, 35.2, 43.3, 32, 41.8, 35.2, 41.8, 35.6, 45.2, 29.7, 43.3 } }, -- Alliance_Hyjal2.route:57
+        { turnin = 93617, title = "Prey and Predator", npc = "Kala'th", x = 28.7, y = 43 }, -- Alliance_Hyjal2.route:58
+        { sethearth = "Mount Hyjal", npc = "Caitir Flinthew", x = 15.7, y = 50.4, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Hyjal2.route:59
+        { accept = 92591, title = "Final Death", npc = "Sefira Everbright", x = 15.7, y = 54.7, qlevel = 59 }, -- Alliance_Hyjal2.route:60
+        { complete = 92591, title = "Final Death", text = "Collect Reanimator's Amulet (Scourge Reanimator).", x = 27.7, y = 57.7, tip = "Use the Survivor's Torch on the Bone Pile, then collect the Reanimator's Amulet.", items = { 274411 }, targets = { "Scourge Reanimator" }, area = { 27.9, 57.7, 27.4, 57.8 } }, -- Alliance_Hyjal2.route:61
+        { turnin = 92591, title = "Final Death", npc = "Sefira Everbright", x = 15.7, y = 54.7 }, -- Alliance_Hyjal2.route:62
+        { hearth = "Mount Hyjal" }, -- Alliance_Hyjal2.route:65
+        { note = "Run to Winterspring." }, -- Alliance_Hyjal2.route:66
     },
 })

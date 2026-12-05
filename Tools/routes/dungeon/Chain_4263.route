@@ -1,0 +1,13 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Incendius!
+file Chain_4263
+faction Alliance
+levels 55 61
+map 1428
+chain brd
+ability Incendius!
+
+accept 4262
+complete 4262
+turnin 4262
+accept 4263

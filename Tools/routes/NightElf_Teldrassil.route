@@ -12,7 +12,7 @@ next Night Elf 11-14 Darkshore
 
 accept   96606
 accept   488
-complete 96606 @57.7,56.7
+complete 96606 @57.7,56.7 | Sit by the campfire until you get the Boosted Rest buff.
 turnin   96606
 accept   96634
 accept   2459

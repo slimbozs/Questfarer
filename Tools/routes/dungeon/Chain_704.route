@@ -1,0 +1,15 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Agmond's Fate
+file Chain_704
+faction Alliance
+levels 40 61
+map 1432
+chain ulda
+ability Agmond's Fate
+
+accept 738
+turnin 738
+accept 739
+complete 739
+turnin 739
+accept 704

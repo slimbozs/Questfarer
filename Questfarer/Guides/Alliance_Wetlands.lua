@@ -37,8 +37,8 @@ QF:RegisterGuide({
         { accept = 285, title = "Search More Hovels", npc = "Sealed Barrel", x = 13.6, y = 38.2, qlevel = 25, pre = { 284 } }, -- Alliance_Wetlands.route:32
         { turnin = 285, title = "Search More Hovels", npc = "Half-buried Barrel", x = 13.9, y = 34.8 }, -- Alliance_Wetlands.route:33
         { accept = 286, title = "Return the Statuette", npc = "Half-buried Barrel", x = 13.9, y = 34.8, qlevel = 25, pre = { 285 } }, -- Alliance_Wetlands.route:34
-        { accept = 484, title = "Young Crocolisk Skins", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 22 }, -- Alliance_Wetlands.route:35
-        { turnin = 469, title = "Daily Delivery", npc = "James Halloran", x = 8.6, y = 55.7 }, -- Alliance_Wetlands.route:36
+        { turnin = 469, title = "Daily Delivery", npc = "James Halloran", x = 8.6, y = 55.7 }, -- Alliance_Wetlands.route:35
+        { accept = 484, title = "Young Crocolisk Skins", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 22 }, -- Alliance_Wetlands.route:36
         { turnin = 286, title = "Return the Statuette", npc = "Karl Boran", x = 8.3, y = 58.6 }, -- Alliance_Wetlands.route:37
         { accept = 98189, title = "Return the Statuette", npc = "Karl Boran", x = 8.3, y = 58.6, qlevel = 25, pre = { 286 } }, -- Alliance_Wetlands.route:38
         { turnin = 98189, title = "Return the Statuette", npc = "Captain Stoutfist", x = 9.9, y = 57.5 }, -- Alliance_Wetlands.route:39

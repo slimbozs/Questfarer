@@ -6,38 +6,38 @@ local QF = ns.QF
 local W = {}
 QF.W = W
 
--- worn leather with a bronze rim, sealed in red wax. Modules keep a reference to this table.
+-- dusk blue with one gold accent. Modules keep a reference to this table.
 W.colors = {
-    bg = { 0.105, 0.085, 0.065 },
-    header = { 0.075, 0.06, 0.045 },
-    surface = { 0.15, 0.12, 0.09 },
-    surfaceHover = { 0.20, 0.16, 0.12 },
-    selected = { 0.25, 0.19, 0.13 },
-    border = { 0.33, 0.26, 0.18 },
-    frame = { 0.45, 0.35, 0.22 },
-    accent = { 0.80, 0.32, 0.20 },
-    accentHover = { 0.90, 0.40, 0.26 },
+    bg = { 0.078, 0.094, 0.137 },
+    header = { 0.063, 0.075, 0.106 },
+    surface = { 0.106, 0.125, 0.176 },
+    surfaceHover = { 0.137, 0.161, 0.224 },
+    selected = { 0.165, 0.196, 0.275 },
+    border = { 0.173, 0.200, 0.271 },
+    frame = { 0.239, 0.275, 0.365 },
+    accent = { 0.93, 0.76, 0.42 },
+    accentHover = { 1.0, 0.85, 0.55 },
     gold = { 0.93, 0.76, 0.42 },
-    text = { 0.92, 0.87, 0.77 },
-    muted = { 0.65, 0.58, 0.47 },
-    button = { 0.18, 0.145, 0.11 },
-    buttonHover = { 0.26, 0.20, 0.15 },
-    off = { 0.30, 0.25, 0.19 },
+    text = { 0.90, 0.91, 0.94 },
+    muted = { 0.60, 0.64, 0.72 },
+    button = { 0.125, 0.145, 0.204 },
+    buttonHover = { 0.169, 0.196, 0.267 },
+    off = { 0.20, 0.235, 0.31 },
     purple = { 0.62, 0.46, 0.82 },
     purpleHover = { 0.70, 0.55, 0.88 },
-    danger = { 0.72, 0.24, 0.16 },
-    dangerHover = { 0.84, 0.32, 0.22 },
-    good = { 0.48, 0.74, 0.36 },
-    leather = { 0.055, 0.045, 0.035 },
-    leatherHover = { 0.17, 0.13, 0.10 },
-    leatherText = { 0.95, 0.88, 0.72 },
-    leatherMuted = { 0.68, 0.59, 0.45 },
-    -- the header runs from wine red to a dark teal
-    headerFrom = { 0.24, 0.12, 0.08 },
-    headerTo = { 0.07, 0.09, 0.09 },
+    danger = { 0.78, 0.30, 0.26 },
+    dangerHover = { 0.88, 0.38, 0.32 },
+    good = { 0.48, 0.78, 0.50 },
+    -- the darkest blue, behind icons and in the header
+    leather = { 0.05, 0.06, 0.09 },
+    leatherHover = { 0.15, 0.17, 0.23 },
+    leatherText = { 0.93, 0.94, 0.97 },
+    leatherMuted = { 0.62, 0.66, 0.75 },
+    headerFrom = { 0.063, 0.075, 0.106 },
+    headerTo = { 0.063, 0.075, 0.106 },
     highlight = { 1, 0.94, 0.80 },
-    rim = { 0.36, 0.27, 0.16 },
-    inner = { 0.50, 0.38, 0.22 },
+    rim = { 0.239, 0.275, 0.365 },
+    inner = { 0.30, 0.34, 0.44 },
     shade = { 0, 0, 0 },
 }
 
@@ -76,8 +76,8 @@ end
 local MEDIA = "Interface\\AddOns\\" .. addonName .. "\\Media\\"
 W.MEDIA = MEDIA
 
--- Rounded boxes. The textures come from Tools/make_corners.py: a 32 unit tile where
--- a 12 unit corner piece holds a 3 unit margin, a 6 unit radius and a 2 unit border.
+-- Boxes with cut corners. The textures come from Tools/make_corners.py: a 32 unit tile where
+-- a 12 unit corner piece holds a 3 unit margin, a 6 unit cut and a 2 unit border.
 -- Shapes, icons and the compass come from Tools/make_shapes.py.
 local ROUND = MEDIA .. "round_"
 local PIECE, MARGIN, CUT = 12, 3, 12 / 32
@@ -165,7 +165,7 @@ function W.Round(f, kind, corner, layer, sub)
     return p
 end
 
--- rounded background. ringed adds a border that W.BorderColor tints.
+-- background with cut corners. ringed adds a border that W.BorderColor tints.
 function W.Box(f, corner, ringed)
     if not ringed then return W.Round(f, "solid", corner) end
     f.borderEdges = { W.Round(f, "ring", corner, "BORDER") }
@@ -184,32 +184,58 @@ function W.Panel(f, flat)
     local bg = W.Round(f, "fill")
     W.Color(bg, C.bg)
     W.Color(W.Round(f, "shadow", nil, "BACKGROUND", -8), { 0, 0, 0 }, 0.5)
-    -- darker towards the edges, like old paper
-    W.Color(W.Round(f, "shade", nil, "BACKGROUND", 1), C.shade, 0.2)
     W.Color(W.Round(f, "ring", nil, "BORDER"), C.rim)
-    W.Color(W.Round(f, "inner", nil, "BORDER"), C.inner, 0.55)
     return bg
 end
 
 local DOT = "Interface\\CHARACTERFRAME\\TempPortraitAlphaMask"
 
--- round trail marker, hollow ones are a ring
+-- a waypoint on the trail: a diamond, hollow ones are just the outline
 function W.Marker(parent, size)
     local m = CreateFrame("Frame", nil, parent)
     m:SetSize(size, size)
-    local dot = m:CreateTexture(nil, "ARTWORK")
-    dot:SetAllPoints()
-    dot:SetTexture(DOT)
-    local hole = m:CreateTexture(nil, "OVERLAY")
-    hole:SetPoint("TOPLEFT", 1.5, -1.5)
-    hole:SetPoint("BOTTOMRIGHT", -1.5, 1.5)
-    hole:SetTexture(DOT)
-    hole:SetVertexColor(C.bg[1], C.bg[2], C.bg[3])
+    local mark = m:CreateTexture(nil, "ARTWORK")
+    mark:SetAllPoints()
     function m:Style(c, hollow)
-        dot:SetVertexColor(c[1], c[2], c[3])
-        hole:SetShown(hollow and true or false)
+        W.SetMark(mark, c, hollow)
     end
     return m
+end
+
+function W.SetMark(tex, c, hollow)
+    tex:SetTexture(MEDIA .. (hollow and "shape_diamond_ring" or "shape_diamond") .. ".tga")
+    tex:SetVertexColor(c[1], c[2], c[3])
+end
+
+-- a dotted line down at x, in parent coordinates. spans: { { top, bottom }, ... }, the gaps between waypoints.
+function W.Trail(parent)
+    local trail = { dots = {} }
+    function trail:Place(x, spans, c, a)
+        local n = 0
+        for _, span in ipairs(spans) do
+            local y = span[1] - 2
+            while y >= span[2] do
+                n = n + 1
+                local d = self.dots[n]
+                if not d then
+                    d = parent:CreateTexture(nil, "BORDER")
+                    d:SetSize(2, 2)
+                    d:SetTexture(MEDIA .. "shape_circle.tga")
+                    self.dots[n] = d
+                end
+                d:ClearAllPoints()
+                d:SetPoint("CENTER", parent, "TOPLEFT", x, y)
+                W.Color(d, c, a or 1)
+                d:Show()
+                y = y - 4
+            end
+        end
+        for i = n + 1, #self.dots do self.dots[i]:Hide() end
+    end
+    function trail:Hide()
+        for _, d in ipairs(self.dots) do d:Hide() end
+    end
+    return trail
 end
 
 local NOTE_ICON = "Interface\\Icons\\INV_Misc_Note_01"
@@ -221,6 +247,7 @@ function W.IconFrame(parent, size)
     local back = f:CreateTexture(nil, "BACKGROUND")
     back:SetAllPoints()
     W.Color(back, C.leather)
+    W.Border(f, C.border)
     local tex = f:CreateTexture(nil, "ARTWORK")
     tex:SetPoint("TOPLEFT", 1, -1)
     tex:SetPoint("BOTTOMRIGHT", -1, 1)
@@ -272,7 +299,7 @@ function W.TextHeight(s)
     return math.max(s:GetStringHeight() or 0, 12)
 end
 
--- the header is dark leather in both themes, so its trim is always this gold
+-- the header's trim and title
 local HEADER_GOLD = { 0.93, 0.76, 0.42 }
 
 -- dragging the header moves f. Children check h.dark to pick light colours.
@@ -296,21 +323,16 @@ function W.Header(f, height, icon)
     p[5]:ClearAllPoints()
     p[5]:SetPoint("TOPLEFT", p[1], "BOTTOMRIGHT")
     p[5]:SetPoint("BOTTOMRIGHT", p[6], "BOTTOMLEFT")
-    for _, i in ipairs({ 1, 4 }) do p[i]:SetVertexColor(unpack(C.headerFrom)) end
-    for _, i in ipairs({ 3, 6 }) do p[i]:SetVertexColor(unpack(C.headerTo)) end
-    for _, i in ipairs({ 2, 5 }) do gradient(p[i], "HORIZONTAL", C.headerFrom, C.headerTo) end
+    for i = 1, 6 do p[i]:SetVertexColor(unpack(C.header)) end
     h.bg = setmetatable({ p[1], p[2], p[3], p[4], p[5], p[6] }, Box)
 
-    local band = h:CreateTexture(nil, "BORDER")
-    band:SetPoint("BOTTOMLEFT"); band:SetPoint("BOTTOMRIGHT"); band:SetHeight(2)
-    band:SetColorTexture(1, 1, 1)
-    gradient(band, "HORIZONTAL", C.accent, HEADER_GOLD, 1, 0.35)
-    local shade = f:CreateTexture(nil, "BORDER")
-    shade:SetPoint("TOPLEFT", h, "BOTTOMLEFT", 0, 0)
-    shade:SetPoint("TOPRIGHT", h, "BOTTOMRIGHT", 0, 0)
-    shade:SetHeight(4)
-    shade:SetColorTexture(1, 1, 1)
-    gradient(shade, "VERTICAL", C.shade, C.shade, 0, 0.3)
+    -- a double rule under the header, like the edge of a chart
+    local rule = h:CreateTexture(nil, "BORDER")
+    rule:SetPoint("BOTTOMLEFT"); rule:SetPoint("BOTTOMRIGHT"); rule:SetHeight(1)
+    W.Color(rule, C.frame)
+    local rule2 = h:CreateTexture(nil, "BORDER")
+    rule2:SetPoint("BOTTOMLEFT", 0, 3); rule2:SetPoint("BOTTOMRIGHT", 0, 3); rule2:SetHeight(1)
+    W.Color(rule2, HEADER_GOLD, 0.35)
 
     local left
     if icon then
@@ -328,20 +350,18 @@ function W.Header(f, height, icon)
         h.icon = ic
         left = height + 2
     else
-        -- a small gem where the icon would be
+        -- a gold waypoint where the icon would be
         local gem = h:CreateTexture(nil, "ARTWORK")
         gem:SetSize(14, 14)
-        gem:SetPoint("LEFT", 9, 0)
-        gem:SetTexture(MEDIA .. "shape_diamond.tga")
-        gem:SetVertexColor(C.accent[1], C.accent[2], C.accent[3])
+        gem:SetPoint("LEFT", 9, 1)
+        W.SetMark(gem, HEADER_GOLD, true)
         local dot = h:CreateTexture(nil, "OVERLAY")
-        dot:SetSize(5, 5)
+        dot:SetSize(6, 6)
         dot:SetPoint("CENTER", gem)
-        dot:SetTexture(MEDIA .. "shape_circle.tga")
-        dot:SetVertexColor(unpack(HEADER_GOLD))
+        W.SetMark(dot, HEADER_GOLD)
         left = 30
     end
-    h.title = W.Text(h, "GameFontNormal", C.leatherText, 13)
+    h.title = W.Text(h, "GameFontNormal", HEADER_GOLD, 13)
     h.title:SetPoint("LEFT", left, 1)
     h.title:SetWordWrap(false)
     h:EnableMouse(true)
@@ -375,13 +395,9 @@ end
 function W.Button(parent, text, width, height, onClick, kind)
     local b = CreateFrame("Button", nil, parent)
     b:SetSize(width, height or 22)
-    local bg = W.Pill(b, "circle")
+    local bg = W.Box(b, 8, true)
     W.Color(bg, C.button)
-    b.borderEdges = { W.Pill(b, "ring", "BORDER") }
     W.BorderColor(b, C.border)
-    -- light from above
-    local gloss = W.Pill(b, "circle", "BACKGROUND", 1)
-    gloss:SetGradient({ 1, 1, 1 }, { 1, 1, 1 }, 0, kind == "primary" and 0.22 or 0.08)
     b.bg = bg
     b.label = W.Text(b, "GameFontHighlightSmall", C.text)
     b.label:SetPoint("CENTER")
@@ -404,9 +420,8 @@ function W.Button(parent, text, width, height, onClick, kind)
     b:SetScript("OnMouseUp", function() b.label:SetPoint("CENTER") end)
     b:SetScript("OnClick", onClick)
     if kind == "primary" then
-        b:SetColor(C.accent, 1, C.accentHover)
-        W.BorderColor(b, C.accentHover)
-        b.label:SetTextColor(C.leatherText[1], C.leatherText[2], C.leatherText[3])
+        W.BorderColor(b, C.accent, 0.8)
+        b.label:SetTextColor(C.accent[1], C.accent[2], C.accent[3])
     elseif kind == "train" then
         local c = W.StepStyle("train").color
         W.BorderColor(b, c, 0.8)
@@ -447,16 +462,16 @@ function W.ConfirmButton(parent, text, width, height, onConfirm, confirmText)
     return b
 end
 
-local GLYPH = { x = "icon_close", ["-"] = "icon_minus", ["+"] = "icon_plus", gear = "icon_gear" }
+local GLYPH = { x = "icon_close", ["-"] = "icon_minus", ["+"] = "icon_plus", gear = "icon_gear", dungeon = "icon_dungeon" }
 
--- glyph is x, -, + or gear, drawn from Media. SetGlyph swaps it later.
+-- glyph is x, -, +, gear or dungeon, drawn from Media. SetGlyph swaps it later.
 function W.IconButton(parent, size, texture, glyph, tooltip, onClick)
     local b = CreateFrame("Button", nil, parent)
     b:SetSize(size, size)
     local dark = parent.dark
     local idle, hot, hover = C.muted, C.accent, C.buttonHover
     if dark then idle, hot, hover = C.leatherMuted, C.highlight, C.leatherHover end
-    local bg = W.Pill(b, "circle")
+    local bg = W.Round(b, "solid", 6)
     W.Color(bg, hover, 0)
     local t = b:CreateTexture(nil, "ARTWORK")
     t:SetPoint("TOPLEFT", 3, -3)
@@ -505,7 +520,7 @@ function W.Switch(parent, width, label, desc, get, set)
     local track = W.Box(pill, 9)
     local knob = pill:CreateTexture(nil, "OVERLAY")
     knob:SetSize(10, 10)
-    knob:SetTexture(DOT)
+    knob:SetTexture(MEDIA .. "shape_diamond.tga")
     row.text = W.Text(row, "GameFontHighlight", C.text)
     row.text:SetPoint("TOPLEFT", 12, -8)
     row.text:SetWidth(width - 66)
@@ -906,8 +921,8 @@ function W.ActionBar(parent, def, height)
     bar:SetHeight(height or 22)
     bar:RegisterForClicks("LeftButtonUp", "RightButtonUp")
     local bg = W.Box(bar, 6, true)
-    W.Color(bg, def.color, 0.12)
-    W.BorderColor(bar, def.color, 0.55)
+    W.Color(bg, C.surface)
+    W.BorderColor(bar, def.color, 0.4)
     local icon = bar:CreateTexture(nil, "ARTWORK")
     icon:SetSize(16, 16)
     icon:SetPoint("LEFT", 7, 0)
@@ -922,13 +937,13 @@ function W.ActionBar(parent, def, height)
     bar.text:SetWordWrap(false)
     bar:SetScript("OnClick", function(_, button) def.onClick(button) end)
     bar:SetScript("OnEnter", function(self)
-        W.Color(bg, def.color, 0.25)
+        W.Color(bg, C.surfaceHover)
         GameTooltip:SetOwner(self, "ANCHOR_LEFT")
         def.tooltip(GameTooltip)
         GameTooltip:Show()
     end)
     bar:SetScript("OnLeave", function()
-        W.Color(bg, def.color, 0.12)
+        W.Color(bg, C.surface)
         GameTooltip:Hide()
     end)
     return bar
@@ -969,7 +984,7 @@ local STEP_STYLES = {
     go = { color = { 0.24, 0.30, 0.45 }, label = "Travel", short = "Go", shape = "square" },
     note = { color = { 0.40, 0.34, 0.26 }, label = "Note", short = "Note", shape = "ring" },
 }
--- lightened to read on leather
+-- lightened to read on the dark window
 for _, style in pairs(STEP_STYLES) do
     for i = 1, 3 do
         local v = style.color[i]
@@ -1005,25 +1020,40 @@ function W.SetShape(tex, stepType)
     tex:SetVertexColor(style.color[1], style.color[2], style.color[3])
 end
 
--- a thin rounded bar, SetValue takes 0-1
+-- a row of dots, gold up to the value. SetValue takes 0-1.
 function W.Progress(parent, height)
     local f = CreateFrame("Frame", nil, parent)
     f:SetHeight(height)
-    W.Color(W.Pill(f, "circle"), C.off, 0.6)
-    local fill = CreateFrame("Frame", nil, f)
-    fill:SetPoint("TOPLEFT")
-    fill:SetPoint("BOTTOMLEFT")
-    fill:SetSize(height, height)
-    W.PillAcross(W.Pill(fill, "circle", "ARTWORK"), C.accent, C.gold)
-    local value = 0
+    local dots, value = {}, 0
+    local function draw()
+        local w = f:GetWidth() or 0
+        local n = math.max(0, math.floor((w + 3) / (height + 3)))
+        local lit = math.floor(n * math.min(1, value) + 0.5)
+        local gap = n > 1 and (w - height) / (n - 1) or 0
+        for i = 1, math.max(n, #dots) do
+            local d = dots[i]
+            if i <= n then
+                if not d then
+                    d = f:CreateTexture(nil, "ARTWORK")
+                    d:SetSize(height, height)
+                    d:SetTexture(MEDIA .. "shape_circle.tga")
+                    dots[i] = d
+                end
+                d:ClearAllPoints()
+                d:SetPoint("LEFT", (i - 1) * gap, 0)
+                W.Color(d, i <= lit and C.accent or C.off)
+                d:Show()
+            elseif d then
+                d:Hide()
+            end
+        end
+    end
     function f:SetValue(v)
         value = v
-        local w = f:GetWidth() or 0
-        fill:SetShown(v > 0 and w > 0)
-        fill:SetWidth(math.max(height, w * math.min(1, v)))
+        draw()
     end
     -- the width is 0 until the window is laid out
-    f:SetScript("OnSizeChanged", function() f:SetValue(value) end)
+    f:SetScript("OnSizeChanged", draw)
     return f
 end
 

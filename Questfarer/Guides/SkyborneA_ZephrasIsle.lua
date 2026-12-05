@@ -68,7 +68,7 @@ QF:RegisterGuide({
         { sethearth = "Shen'dar Village", npc = "Coriella Calmbreeze", x = 43, y = 43.2, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- SkyborneA_ZephrasIsle.route:60
         { turnin = 96638, title = "The Adventurer", npc = "Raan Wildwind", x = 41.7, y = 44.8 }, -- SkyborneA_ZephrasIsle.route:61
         { accept = 96101, title = "The Great Outdoors", npc = "Raan Wildwind", x = 41.7, y = 44.8, qlevel = 6 }, -- SkyborneA_ZephrasIsle.route:62
-        { complete = 96101, title = "The Great Outdoors", text = "Use Basic Campfire.", x = 41.7, y = 44.8 }, -- SkyborneA_ZephrasIsle.route:63
+        { complete = 96101, title = "The Great Outdoors", text = "Sit by the campfire until you get the Boosted Rest buff.", x = 41.7, y = 44.8 }, -- SkyborneA_ZephrasIsle.route:63
         { turnin = 96101, title = "The Great Outdoors", npc = "Raan Wildwind", x = 41.7, y = 44.8 }, -- SkyborneA_ZephrasIsle.route:64
         { complete = 92515, title = "The Problem With Prideclaws", text = "Collect 10 Prideclaw Pelts (Prideclaw).", x = 42.4, y = 50.1, tip = "On the way you pass objectives of \"Hippogryph Harassment\", \"Restocking the Larders\" (Hippogryph Youth, Strider Meat, Small Egg) - do them as you go.", targets = { "Prideclaw" }, area = { 42.7, 50.2, 42, 50.2, 42.8, 49.6, 41.8, 49.4, 39.9, 50.9, 42.1, 47.4, 41.6, 52.7, 45.1, 49.7, 42.5, 53, 43.5, 47.4 } }, -- SkyborneA_ZephrasIsle.route:65
         { turnin = 92515, title = "The Problem With Prideclaws", npc = "Indari Sunseam", x = 44.7, y = 44.5, tip = "On the way you pass objectives of \"Hippogryph Harassment\", \"Restocking the Larders\" (Hippogryph Youth, Strider Meat, Small Egg) - do them as you go." }, -- SkyborneA_ZephrasIsle.route:66

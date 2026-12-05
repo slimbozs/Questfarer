@@ -1,0 +1,12 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Dark Iron Legacy
+file Chain_3802
+faction Alliance
+levels 48 61
+map 1428
+chain brd
+ability Dark Iron Legacy
+
+accept 3801
+turnin 3801
+accept 3802

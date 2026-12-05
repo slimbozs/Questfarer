@@ -39,22 +39,20 @@ QF:RegisterGuide({
         { turnin = 98240, title = "Crimson Crate Delivery", npc = "Howin Kindfeather", x = 49.4, y = 42.1 }, -- Alliance_Wetlands2.route:35
         { turnin = 275, title = "Blisters on The Land", npc = "Rethiel the Greenwarden", x = 56.4, y = 40.4 }, -- Alliance_Wetlands2.route:36
         { accept = 631, title = "The Thandol Span", npc = "Rhag Garmason", x = 49.9, y = 18.2, qlevel = 31 }, -- Alliance_Wetlands2.route:37
-        { accept = 87318, title = "Hearts of the Lost", npc = "Comar Villard", x = 49.9, y = 12.6, qlevel = 33 }, -- Alliance_Wetlands2.route:38
-        { turnin = 631, title = "The Thandol Span", npc = "Ebenezer Rustlocke's Corpse", x = 51.3, y = 8 }, -- Alliance_Wetlands2.route:39
-        { accept = 632, title = "The Thandol Span", npc = "Ebenezer Rustlocke's Corpse", x = 51.3, y = 8, qlevel = 31, pre = { 631 } }, -- Alliance_Wetlands2.route:40
-        { turnin = 87318, title = "Hearts of the Lost", npc = "Essene Villard", x = 51.5, y = 9 }, -- Alliance_Wetlands2.route:41
-        { turnin = 632, title = "The Thandol Span", npc = "Rhag Garmason", x = 49.9, y = 18.2 }, -- Alliance_Wetlands2.route:42
-        { turnin = 472, title = "Fall of Dun Modr", npc = "Longbraid the Grim", x = 49.8, y = 18.3 }, -- Alliance_Wetlands2.route:43
-        { hearth = "Menethil Harbor" }, -- Alliance_Wetlands2.route:46
-        { fly = "Stormwind", npc = "Shellei Brondir", x = 9.5, y = 59.7 }, -- Alliance_Wetlands2.route:47
-        { accept = 1274, title = "The Missing Diplomat", npc = "Thomas", map = 1453, x = 51.3, y = 47.6, qlevel = 28 }, -- Alliance_Wetlands2.route:48
-        { turnin = 1274, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1 }, -- Alliance_Wetlands2.route:49
-        { accept = 1241, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1, qlevel = 28, pre = { 1274 } }, -- Alliance_Wetlands2.route:50
-        { turnin = 1241, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1 }, -- Alliance_Wetlands2.route:51
-        { accept = 1242, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1, qlevel = 28, pre = { 1241 } }, -- Alliance_Wetlands2.route:52
-        { turnin = 1242, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Wetlands2.route:53
-        { accept = 1243, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 28, pre = { 1242 } }, -- Alliance_Wetlands2.route:54
-        { train = "Stormwind" }, -- Alliance_Wetlands2.route:55
-        { fly = "Darkshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Wetlands2.route:56
+        { turnin = 631, title = "The Thandol Span", npc = "Ebenezer Rustlocke's Corpse", x = 51.3, y = 8 }, -- Alliance_Wetlands2.route:38
+        { accept = 632, title = "The Thandol Span", npc = "Ebenezer Rustlocke's Corpse", x = 51.3, y = 8, qlevel = 31, pre = { 631 } }, -- Alliance_Wetlands2.route:39
+        { turnin = 632, title = "The Thandol Span", npc = "Rhag Garmason", x = 49.9, y = 18.2 }, -- Alliance_Wetlands2.route:40
+        { turnin = 472, title = "Fall of Dun Modr", npc = "Longbraid the Grim", x = 49.8, y = 18.3 }, -- Alliance_Wetlands2.route:41
+        { hearth = "Menethil Harbor" }, -- Alliance_Wetlands2.route:44
+        { fly = "Stormwind", npc = "Shellei Brondir", x = 9.5, y = 59.7 }, -- Alliance_Wetlands2.route:45
+        { accept = 1274, title = "The Missing Diplomat", npc = "Thomas", map = 1453, x = 51.3, y = 47.6, qlevel = 28 }, -- Alliance_Wetlands2.route:46
+        { turnin = 1274, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1 }, -- Alliance_Wetlands2.route:47
+        { accept = 1241, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1, qlevel = 28, pre = { 1274 } }, -- Alliance_Wetlands2.route:48
+        { turnin = 1241, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1 }, -- Alliance_Wetlands2.route:49
+        { accept = 1242, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1, qlevel = 28, pre = { 1241 } }, -- Alliance_Wetlands2.route:50
+        { turnin = 1242, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Wetlands2.route:51
+        { accept = 1243, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 28, pre = { 1242 } }, -- Alliance_Wetlands2.route:52
+        { train = "Stormwind" }, -- Alliance_Wetlands2.route:53
+        { fly = "Darkshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Wetlands2.route:54
     },
 })

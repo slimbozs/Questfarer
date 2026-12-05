@@ -1,5 +1,21 @@
 # Changelog
 
+## Unreleased
+
+- Dungeon journal (`/qf dungeons` or the gate button in the header): level ranges, entrances, the quests for each
+  dungeon and where to pick them up, whether your route passes the quest giver, and each boss's loot with upgrades
+  marked.
+- Dungeon journal: quests that need a quest chain first are marked, the tooltip lists the chain with a rough time,
+  and Start chain runs a short side guide for it (30 chains).
+- New look: a calm dusk blue with gold, windows and buttons with cut corners, and the steps drawn as a trail. The
+  current step is a gold waypoint, a dotted line leads to the next ones, and progress is a row of dots.
+- Alliance fixes from Polestar's forever-db: Hearts of the Lost (Wetlands) is left out, since it isn't in the live
+  game; The Adventurer is handed in before The Great Outdoors, which now says to sit by the campfire for Boosted
+  Rest; More Work?, Stolen Power and Biting the Hand get a step for what you do between pick-up and hand-in;
+  Smuggler's Paradise and Daily Delivery come in the order the game offers them; and Searing Gorge uses the names
+  Forever shows (Velarok Windblade, Searing Lava Spider).
+- Hillsbrad: a short "until level 32" step before Syndicate Assassins, whose Syndicate mobs are up to level 34.
+
 ## 1.4.0
 
 - Alliance quests from level 20 to 60 are done in clumps: pick up everything at a town, do the objectives that lie

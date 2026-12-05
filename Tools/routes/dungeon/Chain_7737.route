@@ -1,0 +1,13 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Gaining Acceptance
+file Chain_7737
+faction Alliance
+levels 45 61
+map 1427
+chain brd
+ability Gaining Acceptance
+
+accept 7722
+complete 7722
+turnin 7722
+accept 7737

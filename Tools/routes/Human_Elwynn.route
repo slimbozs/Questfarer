@@ -15,9 +15,9 @@ complete 91772 @46.9,52.3 | Follow the kobold tracks along the road south to Gol
 accept   99129
 
 # Goldshire
-accept 95998
 turnin 96627
-complete 95998 @44.9,63.2
+accept 95998
+complete 95998 @44.9,63.2 | Sit by the campfire until you get the Boosted Rest buff.
 turnin 95998
 accept 96626
 accept 60

@@ -1,0 +1,13 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: The Fury Runs Deep
+file Chain_378
+faction Alliance
+levels 34 61
+map 1437
+chain stocks
+ability The Fury Runs Deep
+
+accept 303
+complete 303
+turnin 303
+accept 378

@@ -1,0 +1,13 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Smart Drinks
+file Chain_1491
+faction Alliance
+levels 17 61
+map 1413
+chain wc
+ability Smart Drinks
+
+accept 865
+complete 865
+turnin 865
+accept 1491

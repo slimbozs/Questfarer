@@ -1,0 +1,13 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: The Demon Forge
+file Chain_5127
+faction Alliance
+levels 55 61
+map 1452
+chain brs
+ability The Demon Forge
+
+accept 5126
+complete 5126
+turnin 5126
+accept 5127

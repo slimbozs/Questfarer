@@ -1,0 +1,12 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: A Sign of Hope
+file Chain_721
+faction Alliance
+levels 35 61
+map 1418
+chain ulda
+ability A Sign of Hope
+
+accept 720
+turnin 720
+accept 721

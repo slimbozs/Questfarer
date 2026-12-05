@@ -15,11 +15,11 @@ QF:RegisterGuide({
     map = 1426,
     next = "Dwarf & Gnome 11-15 Darkshore",
     steps = {
-        { accept = 96608, title = "The Great Outdoors", npc = "Eric Brighthammer", x = 46.6, y = 53.9, qlevel = 6 }, -- Dwarf_DunMorogh.route:13
-        { turnin = 96628, title = "The Adventurer", npc = "Eric Brighthammer", x = 46.6, y = 53.9 }, -- Dwarf_DunMorogh.route:14
+        { turnin = 96628, title = "The Adventurer", npc = "Eric Brighthammer", x = 46.6, y = 53.9 }, -- Dwarf_DunMorogh.route:13
+        { accept = 96608, title = "The Great Outdoors", npc = "Eric Brighthammer", x = 46.6, y = 53.9, qlevel = 6 }, -- Dwarf_DunMorogh.route:14
         { turnin = 420, title = "Senir's Observations", npc = "Senir Whitebeard", x = 46.7, y = 53.8 }, -- Dwarf_DunMorogh.route:15
         { accept = 98322, title = "Secure the Mountain", npc = "Senir Whitebeard", x = 46.7, y = 53.8, qlevel = 8 }, -- Dwarf_DunMorogh.route:16
-        { complete = 96608, title = "The Great Outdoors", text = "Use Basic Campfire.", x = 46.7, y = 53.8 }, -- Dwarf_DunMorogh.route:17
+        { complete = 96608, title = "The Great Outdoors", text = "Sit by the campfire until you get the Boosted Rest buff.", x = 46.7, y = 53.8 }, -- Dwarf_DunMorogh.route:17
         { turnin = 96608, title = "The Great Outdoors", npc = "Eric Brighthammer", x = 46.6, y = 53.9 }, -- Dwarf_DunMorogh.route:18
         { accept = 96629, title = "Camping 101: Cooking", npc = "Eric Brighthammer", x = 46.6, y = 53.9, qlevel = 6, pre = { 95998, 96101, 96604, 96605, 96606, 96607, 96608 } }, -- Dwarf_DunMorogh.route:19
         { turnin = 2160, title = "Supplies to Tannok", npc = "Tannok Frosthammer", x = 47.2, y = 52.2 }, -- Dwarf_DunMorogh.route:20

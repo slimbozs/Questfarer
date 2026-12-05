@@ -78,16 +78,17 @@ QF:RegisterGuide({
         { turnin = 90702, title = "Disturbed Grave", npc = "Sefira Everbright", x = 15.7, y = 54.7 }, -- Alliance_Hyjal.route:74
         { turnin = 92449, title = "Blight No More", npc = "Sefira Everbright", x = 15.7, y = 54.7 }, -- Alliance_Hyjal.route:75
         { accept = 90750, title = "More Work?", npc = "Sefira Everbright", x = 15.7, y = 54.7, qlevel = 55, pre = { 92449, 95026 } }, -- Alliance_Hyjal.route:76
-        { turnin = 90750, title = "More Work?", npc = "Daythor Brellan", x = 15.6, y = 52.1 }, -- Alliance_Hyjal.route:77
-        { accept = 95218, title = "More of the Same", npc = "Daythor Brellan", x = 15.6, y = 52.1, qlevel = 56, pre = { 90750 } }, -- Alliance_Hyjal.route:78
-        { turnin = 95218, title = "More of the Same", npc = "Sefira Everbright", x = 15.7, y = 54.7 }, -- Alliance_Hyjal.route:79
-        { accept = 94832, title = "Belle's Ring", npc = "Sefira Everbright", x = 15.7, y = 54.7, qlevel = 58, pre = { 95218 } }, -- Alliance_Hyjal.route:80
-        { turnin = 94832, title = "Belle's Ring", npc = "Daythor Brellan", x = 15.6, y = 52.1 }, -- Alliance_Hyjal.route:81
-        { turnin = 91698, title = "Barkskin Breakout", npc = "Barkskin Matriarch", x = 31.5, y = 58.6 }, -- Alliance_Hyjal.route:82
-        { note = "Run to Felwood, through Winterspring." }, -- Alliance_Hyjal.route:85
-        { fly = "Auberdine", npc = "Mishellena", map = 1448, x = 62.5, y = 24.2 }, -- Alliance_Hyjal.route:86
-        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Hyjal.route:87
-        { fly = "Southshore", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Hyjal.route:88
-        { note = "Run to Western Plaguelands, through Alterac Mountains." }, -- Alliance_Hyjal.route:89
+        { complete = 90750, title = "More Work?", text = "Talk to the Peasant north of Sefira Everbright.", x = 15.1, y = 51.3 }, -- Alliance_Hyjal.route:77
+        { turnin = 90750, title = "More Work?", npc = "Daythor Brellan", x = 15.6, y = 52.1 }, -- Alliance_Hyjal.route:78
+        { accept = 95218, title = "More of the Same", npc = "Daythor Brellan", x = 15.6, y = 52.1, qlevel = 56, pre = { 90750 } }, -- Alliance_Hyjal.route:79
+        { turnin = 95218, title = "More of the Same", npc = "Sefira Everbright", x = 15.7, y = 54.7 }, -- Alliance_Hyjal.route:80
+        { accept = 94832, title = "Belle's Ring", npc = "Sefira Everbright", x = 15.7, y = 54.7, qlevel = 58, pre = { 95218 } }, -- Alliance_Hyjal.route:81
+        { turnin = 94832, title = "Belle's Ring", npc = "Daythor Brellan", x = 15.6, y = 52.1 }, -- Alliance_Hyjal.route:82
+        { turnin = 91698, title = "Barkskin Breakout", npc = "Barkskin Matriarch", x = 31.5, y = 58.6 }, -- Alliance_Hyjal.route:83
+        { note = "Run to Felwood, through Winterspring." }, -- Alliance_Hyjal.route:86
+        { fly = "Auberdine", npc = "Mishellena", map = 1448, x = 62.5, y = 24.2 }, -- Alliance_Hyjal.route:87
+        { note = "Take the boat from Auberdine to Menethil Harbor.", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Hyjal.route:88
+        { fly = "Southshore", npc = "Shellei Brondir", map = 1437, x = 9.5, y = 59.7 }, -- Alliance_Hyjal.route:89
+        { note = "Run to Western Plaguelands, through Alterac Mountains." }, -- Alliance_Hyjal.route:90
     },
 })

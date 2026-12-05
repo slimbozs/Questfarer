@@ -1,0 +1,24 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Red Silk Bandanas
+file Chain_214
+faction Alliance
+levels 18 61
+map 1436
+chain dm
+ability Red Silk Bandanas
+
+accept 65
+turnin 65
+accept 132
+turnin 132
+accept 135
+turnin 135
+accept 141
+turnin 141
+accept 142
+complete 142
+turnin 142
+accept 155
+complete 155
+turnin 155
+accept 214

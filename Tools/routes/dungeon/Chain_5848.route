@@ -1,0 +1,30 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Of Love and Family
+file Chain_5848
+faction Alliance
+levels 56 61
+map 1423
+chain strat
+ability Of Love and Family
+
+accept 5542
+complete 5542
+turnin 5542
+accept 5543
+complete 5543
+turnin 5543
+accept 5544
+complete 5544
+turnin 5544
+accept 5742
+complete 5742
+turnin 5742
+accept 5781
+complete 5781
+turnin 5781
+accept 5845
+complete 5845
+turnin 5845
+accept 5846
+turnin 5846
+accept 5848

@@ -10,11 +10,11 @@ levels 5 12
 map 1426
 next Dwarf & Gnome 11-15 Darkshore
 
-accept   96608
 turnin   96628
+accept   96608
 turnin   420
 accept   98322
-complete 96608 @46.7,53.8
+complete 96608 @46.7,53.8 | Sit by the campfire until you get the Boosted Rest buff.
 turnin   96608
 accept   96629
 turnin 2160

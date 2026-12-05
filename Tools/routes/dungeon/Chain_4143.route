@@ -1,0 +1,15 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Haze of Evil
+file Chain_4143
+faction Alliance
+levels 50 61
+map 1449
+chain st
+ability Haze of Evil
+
+accept 4141
+complete 4141
+turnin 4141
+accept 4142
+turnin 4142
+accept 4143

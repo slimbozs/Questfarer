@@ -1,0 +1,24 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Into The Temple of Atal'Hakkar
+file Chain_1475
+faction Alliance
+levels 41 61
+map 1453
+chain st
+ability Into The Temple of Atal'Hakkar
+
+accept 1448
+complete 1448
+turnin 1448
+accept 1449
+turnin 1449
+accept 1450
+turnin 1450
+accept 1451
+turnin 1451
+accept 1452
+complete 1452
+turnin 1452
+accept 1469
+turnin 1469
+accept 1475

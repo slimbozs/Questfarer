@@ -1,0 +1,13 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: The Prophecy of Mosh'aru
+file Chain_3527
+faction Alliance
+levels 40 61
+map 1446
+chain zf
+ability The Prophecy of Mosh'aru
+
+accept 3520
+complete 3520
+turnin 3520
+accept 3527

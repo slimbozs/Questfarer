@@ -39,6 +39,7 @@ accept   564
 accept   510
 accept   511
 complete 555 @68.2,18.1
+level 32 @58.3,68.0,1416 | Kill Syndicate Footpads and Thieves here until level 32; they count for Syndicate Assassins too.
 complete 505
 complete 564
 turnin   510

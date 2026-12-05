@@ -1,0 +1,12 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: The Restless Souls
+file Chain_5282
+faction Alliance
+levels 55 61
+map 1423
+chain strat
+ability The Restless Souls
+
+accept 5281
+turnin 5281
+accept 5282

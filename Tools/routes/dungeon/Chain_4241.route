@@ -1,0 +1,27 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Marshal Windsor
+file Chain_4241
+faction Alliance
+levels 57 61
+map 1428
+chain brd
+ability Marshal Windsor
+
+accept 4182
+complete 4182
+turnin 4182
+accept 4183
+turnin 4183
+accept 4184
+turnin 4184
+accept 4185
+complete 4185
+turnin 4185
+accept 4186
+turnin 4186
+accept 4223
+turnin 4223
+accept 4224
+complete 4224
+turnin 4224
+accept 4241

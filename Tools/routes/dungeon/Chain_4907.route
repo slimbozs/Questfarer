@@ -1,0 +1,20 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Tinkee Steamboil
+file Chain_4907
+faction Alliance
+levels 57 61
+map 1428
+chain brs
+ability Tinkee Steamboil
+
+accept 4726
+complete 4726
+turnin 4726
+accept 4808
+turnin 4808
+accept 4809
+complete 4809
+turnin 4809
+accept 4810
+turnin 4810
+accept 4907

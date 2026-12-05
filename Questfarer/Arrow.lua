@@ -16,8 +16,8 @@ local TAG = 18     -- the distance pill
 local GOLD = { 0.95, 0.77, 0.35 }
 local GREEN = { 0.45, 0.86, 0.36 }
 local BLUE = { 0.45, 0.78, 1 }
-local BRONZE = { 0.62, 0.47, 0.27 }
-local DARK = { 0.08, 0.065, 0.05 }
+local RIM = { 0.80, 0.66, 0.38 }
+local DARK = { 0.05, 0.06, 0.09 }
 
 -- map size in yards { width, height }, cached per map
 local mapSize = {}
@@ -98,7 +98,7 @@ function Arrow:Create()
     end)
     f:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
-    -- a compass: dark disc, bronze ring, and the needle that turns
+    -- a compass: dark disc, gold ring, and the needle that turns
     local dial = CreateFrame("Frame", nil, f)
     dial:SetSize(SIZE, SIZE)
     dial:SetPoint("TOP")
@@ -110,24 +110,24 @@ function Arrow:Create()
     local ring = dial:CreateTexture(nil, "BORDER")
     ring:SetAllPoints()
     ring:SetTexture(W.MEDIA .. "compass_ring.tga")
-    ring:SetVertexColor(BRONZE[1], BRONZE[2], BRONZE[3])
+    ring:SetVertexColor(RIM[1], RIM[2], RIM[3])
     local needle = dial:CreateTexture(nil, "ARTWORK")
     needle:SetAllPoints()
     needle:SetTexture(W.MEDIA .. "compass_needle.tga")
     self.tex = needle
 
-    -- over the game world, so light text on a dark pill, not the panel ink
+    -- over the game world, so light text on a dark tag, not the panel ink
     local tag = CreateFrame("Frame", nil, f)
     tag:SetSize(60, TAG)
     tag:SetPoint("TOP", dial, "BOTTOM", 0, -3)
-    W.Color(W.Pill(tag, "circle"), DARK, 0.78)
-    W.Color(W.Pill(tag, "ring", "BORDER"), BRONZE, 0.8)
+    W.Color(W.Box(tag, 6, true), DARK, 0.78)
+    W.BorderColor(tag, RIM, 0.8)
     self.tag = tag
-    self.dist = W.Text(tag, "GameFontHighlight", { 0.96, 0.93, 0.85 }, 12)
+    self.dist = W.Text(tag, "GameFontHighlight", { 0.93, 0.94, 0.97 }, 12)
     self.dist:SetPoint("CENTER", 0, 0)
     self.dist:SetJustifyH("CENTER")
     self.dist:SetWordWrap(false)
-    self.label = W.Text(f, "GameFontHighlightSmall", { 0.85, 0.80, 0.70 })
+    self.label = W.Text(f, "GameFontHighlightSmall", { 0.75, 0.79, 0.86 })
     self.label:SetShadowOffset(1, -1)
     self.label:SetPoint("TOP", tag, "BOTTOM", 0, -3)
     self.label:SetWidth(200)

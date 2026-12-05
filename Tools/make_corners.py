@@ -1,8 +1,9 @@
-"""Writes the rounded corner textures in Questfarer/Media.
+"""Writes the corner textures in Questfarer/Media.
 
-Each texture is a white rounded box on a 32x32 unit tile, 4 pixels per unit.
-Widgets.lua cuts it into nine pieces and tints it, so the numbers here must
-match ROUND_* there: corner piece 12 units, margin 3, radius 6, border 2.
+Each texture is a white box with its corners cut off at 45 degrees, on a 32x32
+unit tile, 4 pixels per unit. Widgets.lua cuts it into nine pieces and tints it,
+so the numbers here must match ROUND_* there: corner piece 12 units, margin 3,
+cut 6, border 2. The files keep their round_ names.
 """
 import math
 import os
@@ -20,12 +21,11 @@ OUT = os.path.join(os.path.dirname(__file__), '..', 'Questfarer', 'Media')
 
 
 def dist(x, y):
-    """Signed distance to the box edge, negative inside."""
+    """Distance to the box edge, negative inside. Exact inside, close enough outside."""
     half = TILE / 2 - MARGIN
-    qx = abs(x - TILE / 2) - (half - RADIUS)
-    qy = abs(y - TILE / 2) - (half - RADIUS)
-    outside = math.hypot(max(qx, 0), max(qy, 0))
-    return outside + min(max(qx, qy), 0) - RADIUS
+    ax, ay = abs(x - TILE / 2), abs(y - TILE / 2)
+    cut = (ax + ay - (2 * half - RADIUS)) / math.sqrt(2)
+    return max(ax - half, ay - half, cut)
 
 
 def solid(d): return 1.0 if d <= 0 else 0.0

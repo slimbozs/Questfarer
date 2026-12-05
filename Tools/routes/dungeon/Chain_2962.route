@@ -1,0 +1,13 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: The Only Cure is More Green Glow
+file Chain_2962
+faction Alliance
+levels 29 61
+map 1426
+chain gnomer
+ability The Only Cure is More Green Glow
+
+accept 2926
+complete 2926
+turnin 2926
+accept 2962

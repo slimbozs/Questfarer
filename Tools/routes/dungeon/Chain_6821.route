@@ -1,0 +1,16 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Eye of the Emberseer
+file Chain_6821
+faction Alliance
+levels 56 61
+map 1447
+chain brs
+ability Eye of the Emberseer
+
+accept 6804
+complete 6804
+turnin 6804
+accept 6805
+complete 6805
+turnin 6805
+accept 6821

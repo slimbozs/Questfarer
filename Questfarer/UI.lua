@@ -14,14 +14,14 @@ local CHAPTER = 30     -- guide name, page and progress under the header
 local PROGRESS = 5
 local BAR = 22
 local BAR_GAP = 3
-local CARD_PAD = 9
-local ICON = 22
-local MEDALLION = ICON + 8 -- the round frame around the icon
-local BADGE = 14       -- step type above the text
+local CARD_PAD = 6
+local MARK = 11        -- the current step's waypoint
+local TRAIL_X = 6      -- middle of the trail, from the card's left edge
+local BADGE = 12       -- step type above the text
 local LOCATION = 14
 local BOX = 11         -- objective check box
 local ROW = 17         -- "then ..." line
-local ROW_ICON = 8
+local ROW_ICON = 9
 local GAP = 6          -- between the card and the "then ..." lines
 local FOOTER = 42      -- buttons
 local BUTTON = 24
@@ -29,8 +29,7 @@ local LINE = 24        -- collapsed mode
 local MAX_UPCOMING = 5
 
 local TOP = HEADER + 3
-local ICON_X = CARD_PAD
-local TEXT_X = ICON_X + MEDALLION + 8
+local TEXT_X = 22
 
 -- journal wording: the step's own text with a verb in front
 local VERB = {
@@ -81,13 +80,17 @@ function UI:CreateHeader(f)
         QF.db.collapsed = not QF.db.collapsed
         QF:SettingsChanged()
     end)
-    self.collapseBtn:SetPoint("RIGHT", self.optBtn, "LEFT", -2, 0)
+    self.dungeonBtn = W.IconButton(h, 20, nil, "dungeon", "Dungeons: level ranges, quests and loot", function()
+        QF.Dungeons:Toggle()
+    end)
+    self.dungeonBtn:SetPoint("RIGHT", self.optBtn, "LEFT", -2, 0)
+    self.collapseBtn:SetPoint("RIGHT", self.dungeonBtn, "LEFT", -2, 0)
     -- "Day 23", hover for the road so far, click for the journal
     local day = CreateFrame("Button", nil, h)
     day:SetSize(52, 16)
     day:SetPoint("RIGHT", self.collapseBtn, "LEFT", -5, 0)
-    W.Color(W.Pill(day, "circle"), C.headerFrom)
-    W.Color(W.Pill(day, "ring", "BORDER"), C.frame, 0.9)
+    W.Color(W.Box(day, 6, true), C.header)
+    W.BorderColor(day, C.frame, 0.9)
     self.day = W.Text(day, "GameFontHighlightSmall", { 0.93, 0.76, 0.42 }, 11)
     self.day:SetPoint("CENTER", 0, 0)
     self.day:SetJustifyH("CENTER")
@@ -123,35 +126,19 @@ end
 function UI:CreateCard(body)
     local card = CreateFrame("Frame", nil, body)
     self.card = card
-    W.Color(W.Box(card, 8, true), C.surface)
-    W.BorderColor(card, C.border)
-
-    -- the step icon sits in a round medallion ringed in the step colour
-    local medal = CreateFrame("Frame", nil, card)
-    medal:SetSize(MEDALLION, MEDALLION)
-    medal:SetPoint("TOPLEFT", ICON_X, -CARD_PAD)
-    local disc = medal:CreateTexture(nil, "BACKGROUND")
-    disc:SetAllPoints()
-    disc:SetTexture(W.MEDIA .. "shape_circle.tga")
-    disc:SetVertexColor(C.leather[1], C.leather[2], C.leather[3])
-    card.medalRing = medal:CreateTexture(nil, "OVERLAY")
-    card.medalRing:SetAllPoints()
-    card.medalRing:SetTexture(W.MEDIA .. "shape_ring.tga")
-    card.icon = medal:CreateTexture(nil, "ARTWORK")
-    card.icon:SetSize(ICON, ICON)
-    card.icon:SetPoint("CENTER")
-    if card.icon.SetMask and pcall(card.icon.SetMask, card.icon, "Interface\\CHARACTERFRAME\\TempPortraitAlphaMask") then
-        card.icon.masked = true
-    end
+    -- the current step is a gold waypoint, a dotted trail runs down to the next ones
+    card.mark = card:CreateTexture(nil, "ARTWORK")
+    card.mark:SetSize(MARK, MARK)
+    card.mark:SetPoint("CENTER", card, "TOPLEFT", TRAIL_X, -CARD_PAD - BADGE / 2)
+    W.SetMark(card.mark, C.accent)
+    self.trail = W.Trail(body)
 
     local badge = CreateFrame("Frame", nil, card)
     badge:SetSize(60, BADGE)
     badge:SetPoint("TOPLEFT", TEXT_X, -CARD_PAD)
     card.badge = badge
-    card.badgeBg = W.Pill(badge, "circle")
-    card.badgeText = W.Text(badge, "GameFontHighlightSmall", C.text, 9)
-    card.badgeText:SetPoint("CENTER", 0, 0)
-    card.badgeText:SetJustifyH("CENTER")
+    card.badgeText = W.Text(badge, "GameFontHighlightSmall", C.text, 10)
+    card.badgeText:SetPoint("LEFT", 0, 0)
     card.badgeText:SetWordWrap(false)
 
     card.text = W.Text(card, "GameFontNormal", C.text, 14)
@@ -181,7 +168,7 @@ function UI:CreateUpcoming(body)
         icon:SetSize(ROW_ICON, ROW_ICON)
         local t = W.Text(body, "GameFontHighlightSmall", C.muted)
         t:SetWordWrap(false)
-        t:SetPoint("LEFT", icon, "RIGHT", 8, 0)
+        t:SetPoint("LEFT", icon, "CENTER", TEXT_X - TRAIL_X, 0)
         t.icon = icon
         self.rows[i] = t
     end
@@ -428,19 +415,17 @@ function UI:LayoutCard(step, y)
 
     local style = W.StepStyle(step and step.type)
     local c = style.color
-    W.BorderColor(card, c, 0.55)
-    card.medalRing:SetVertexColor(c[1], c[2], c[3])
-    W.SetStepIcon(card.icon, step and step.type)
+    card.mark:SetShown(step ~= nil)
     card.badge:SetShown(step ~= nil)
     card.badgeText:SetText(style.label:upper())
     card.badgeText:SetTextColor(c[1], c[2], c[3])
-    card.badge:SetWidth(card.badgeText:GetStringWidth() + 14)
-    W.Color(card.badgeBg, c, 0.22)
+    card.badge:SetWidth(card.badgeText:GetStringWidth() + 4)
+    self.markBottom = y - CARD_PAD - BADGE / 2 - MARK / 2
     local textTop = step and (BADGE + 4) or 0
     card.text:SetPoint("TOPLEFT", TEXT_X, -CARD_PAD - textTop)
     card.text:SetWidth(right - TEXT_X)
     card.text:SetText(step and entryText(step) or noStepText())
-    local cy = -CARD_PAD - math.max(MEDALLION, textTop + W.TextHeight(card.text) + 2) - 5
+    local cy = -CARD_PAD - math.max(MARK, textTop + W.TextHeight(card.text) + 2) - 5
 
     -- fixed height, so the distance can tick without moving anything
     local hasLocation = step and (step.npc or (step.x and step.y)) and true or false
@@ -508,15 +493,18 @@ function UI:LayoutUpcoming(step, idx, y)
     end
     local hasNext = #upcoming > 0
     if hasNext then y = y - GAP end
+    local spans, top = {}, self.markBottom
     for i, t in ipairs(self.rows) do
         local s = upcoming[i]
         t:SetShown(s ~= nil)
         t.icon:SetShown(s ~= nil)
         if s then
-            W.SetShape(t.icon, s.type)
+            W.SetMark(t.icon, W.StepStyle(s.type).color, true)
             t.icon:ClearAllPoints()
-            t.icon:SetPoint("TOPLEFT", PAD + 6, y - 3)
-            t:SetWidth(width() - 2 * PAD - ROW_ICON - 16)
+            t.icon:SetPoint("CENTER", self.body, "TOPLEFT", PAD + TRAIL_X, y - ROW / 2)
+            if top then table.insert(spans, { top - 1, y - ROW / 2 + ROW_ICON / 2 + 1 }) end
+            top = y - ROW / 2 - ROW_ICON / 2
+            t:SetWidth(width() - 2 * PAD - TEXT_X)
             t:SetText("then " .. lowerFirst(plain(entryText(s))))
             local a = i == 1 and 1 or 0.7
             t:SetAlpha(a)
@@ -524,6 +512,7 @@ function UI:LayoutUpcoming(step, idx, y)
             y = y - ROW
         end
     end
+    self.trail:Place(PAD + TRAIL_X, spans, C.frame)
     return hasNext and y - 2 or y
 end
 

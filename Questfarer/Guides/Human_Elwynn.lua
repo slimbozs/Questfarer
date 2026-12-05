@@ -17,9 +17,9 @@ QF:RegisterGuide({
     steps = {
         { complete = 91772, title = "Shhh! We're Hunting Kobolds", text = "Follow the kobold tracks along the road south to Goldshire.", x = 46.9, y = 52.3, optional = { 91772 }, items = { 247970 }, area = { 46, 52.6, 47.9, 52.1, 48.4, 53.5, 45.4, 51, 45.8, 56.5, 45.1, 58.1, 47.7, 45.9, 44.8, 59.6, 44.1, 60.6, 42, 62.3 } }, -- Human_Elwynn.route:14
         { accept = 99129, title = "A Man About a Murloc", npc = "Jason Mathers", x = 47.5, y = 62.2, qlevel = 7, pre = { 99128 } }, -- Human_Elwynn.route:15
-        { accept = 95998, title = "The Great Outdoors", npc = "Sam Sarsaparilla", x = 44.9, y = 63.4, qlevel = 6 }, -- Human_Elwynn.route:18
-        { turnin = 96627, title = "The Adventurer", npc = "Sam Sarsaparilla", x = 44.9, y = 63.4 }, -- Human_Elwynn.route:19
-        { complete = 95998, title = "The Great Outdoors", text = "Use Basic Campfire.", x = 44.9, y = 63.2 }, -- Human_Elwynn.route:20
+        { turnin = 96627, title = "The Adventurer", npc = "Sam Sarsaparilla", x = 44.9, y = 63.4 }, -- Human_Elwynn.route:18
+        { accept = 95998, title = "The Great Outdoors", npc = "Sam Sarsaparilla", x = 44.9, y = 63.4, qlevel = 6 }, -- Human_Elwynn.route:19
+        { complete = 95998, title = "The Great Outdoors", text = "Sit by the campfire until you get the Boosted Rest buff.", x = 44.9, y = 63.2 }, -- Human_Elwynn.route:20
         { turnin = 95998, title = "The Great Outdoors", npc = "Sam Sarsaparilla", x = 44.9, y = 63.4 }, -- Human_Elwynn.route:21
         { accept = 96626, title = "Camping 101: Cooking", npc = "Sam Sarsaparilla", x = 44.9, y = 63.4, qlevel = 6, pre = { 95998, 96101, 96604, 96605, 96606, 96607, 96608 } }, -- Human_Elwynn.route:22
         { accept = 60, title = "Kobold Candles", npc = "William Pestle", x = 43.3, y = 65.7, qlevel = 7 }, -- Human_Elwynn.route:23

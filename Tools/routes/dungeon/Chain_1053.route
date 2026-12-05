@@ -1,0 +1,15 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: In the Name of the Light
+file Chain_1053
+faction Alliance
+levels 37 61
+map 1443
+chain sm
+ability In the Name of the Light
+
+accept 261
+complete 261
+turnin 261
+accept 1052
+turnin 1052
+accept 1053

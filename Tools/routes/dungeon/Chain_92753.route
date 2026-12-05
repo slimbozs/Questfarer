@@ -1,0 +1,33 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Destruction in Deadmines
+file Chain_92753
+faction Alliance
+levels 14 61
+map 1436
+chain dm
+ability Destruction in Deadmines
+
+accept 92742
+complete 92742
+turnin 92742
+accept 92744
+complete 92744
+turnin 92744
+accept 92745
+complete 92745
+turnin 92745
+accept 92747
+complete 92747
+turnin 92747
+accept 92748
+turnin 92748
+accept 92749
+complete 92749
+turnin 92749
+accept 92750
+turnin 92750
+accept 92751
+turnin 92751
+accept 92752
+turnin 92752
+accept 92753
