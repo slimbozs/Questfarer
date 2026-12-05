@@ -51,6 +51,27 @@ local function setWaypoint(map, x, y, label)
     QF:Print(("Map pin: %s, %s %.1f, %.1f."):format(label, zoneName(map) or "", x, y))
 end
 
+-- Show the way: a short side guide to the entrance, so the arrow and the map route lead there.
+-- Not in guideOrder, so no guide list shows it, but a /reload on it still finds it.
+local function wayGuideName(d)
+    return "Dungeon: " .. d.name
+end
+
+local function registerWay(d)
+    if not (d.map and d.x and d.y) then return end
+    local name = wayGuideName(d)
+    QF.guides[name] = {
+        name = name, side = true, way = d.key, ability = d.name, map = d.map, minLevel = 1,
+        steps = {
+            { go = true, text = "to the entrance of " .. d.name, place = d.name, x = d.x, y = d.y, radius = 30 },
+            { note = "You are at the entrance of " .. d.name .. ". Press Onward to go back to your quest guide.",
+                place = d.name, x = d.x, y = d.y },
+        },
+    }
+end
+
+for _, d in ipairs(QF.DungeonData or {}) do registerWay(d) end
+
 -- what the route still does from the current guide on: the quests it picks up,
 -- and in which guide it first meets each npc
 function D:Route()
@@ -593,7 +614,7 @@ function D:Create()
     self.sub:SetWordWrap(false)
     local way = W.Button(f, "Show the way", 104, 22, function()
         local d = D.shown
-        if d then setWaypoint(d.map, d.x, d.y, d.name) end
+        if d and QF.guides[wayGuideName(d)] then QF.ClassQuests:Start(wayGuideName(d)) end
     end, "primary")
     way:SetPoint("TOPRIGHT", -BAR_ROOM, -(TITLE_H + 14))
 

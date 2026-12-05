@@ -127,6 +127,7 @@ local PLACE = { complete = "the quest area", level = "the grinding spot", go = "
 
 local function targetName(step)
     if step.npc then return step.npc end
+    if step.place then return step.place end
     return PLACE[step.type] or plainText(QF:StepText(step))
 end
 

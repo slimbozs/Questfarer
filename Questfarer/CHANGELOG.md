@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.1
+
+- Dungeon journal: Show the way now starts a short guide to the dungeon entrance, so the arrow and the map route
+  lead there instead of to your quest. Return to quest guide in the guide window, or Onward once you're there,
+  takes you back to the step you were on.
+
 ## 1.5.0
 
 A big overhaul of the look and the quest routes. Every window has a new design, the Alliance route that has

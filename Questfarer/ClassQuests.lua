@@ -1,5 +1,5 @@
 -- Questfarer - ClassQuests: side guides, afterwards back to the route step you left.
--- Dungeon quest chains are side guides too, started from the dungeon journal.
+-- Dungeon quest chains and the way to a dungeon are side guides too, started from the dungeon journal.
 
 local _, ns = ...
 local QF = ns.QF
@@ -44,8 +44,12 @@ function CQ:Start(name)
     if cur and not cur.side then
         QF.char.sideReturn = { guide = cur.name, step = QF.char.step }
     end
-    QF:Print(("%s: |cffffd100%s|r. |cffffd100/qf class stop|r takes you back to the route."):format(
-        g.chain and "Quest chain" or "Class quest", g.ability or g.name))
+    if g.way then
+        QF:Print(("The way to |cffffd100%s|r. Return to quest guide in the guide window takes you back to your step."):format(g.ability))
+    else
+        QF:Print(("%s: |cffffd100%s|r. |cffffd100/qf class stop|r takes you back to the route."):format(
+            g.chain and "Quest chain" or "Class quest", g.ability or g.name))
+    end
     QF:LoadGuide(name, 1)
 end
 
@@ -61,6 +65,11 @@ function CQ:Stop()
 end
 
 function CQ:OnFinished()
+    if QF.guide.way then
+        QF:Print("Back to your quest guide.")
+        self:Stop()
+        return
+    end
     local what = QF.guide.chain and "Quest chain done" or "Class quest done"
     QF:Print(("|cff00ff00%s:|r %s. Back to the route."):format(what, QF.guide.ability or QF.guide.name))
     self:Stop()
@@ -68,7 +77,7 @@ end
 
 function CQ:BarText()
     if QF.guide and QF.guide.side then
-        return "|cffffffffBack to the route|r"
+        return QF.guide.way and "|cffffffffReturn to quest guide|r" or "|cffffffffBack to the route|r"
     end
     local g = self:Available()[1]
     return g and ("|cffffffffClass quest:|r |cffffd100" .. (g.ability or g.name) .. "|r") or nil
@@ -92,6 +101,11 @@ end
 
 function CQ:AddTooltip(tip)
     if QF.guide and QF.guide.side then
+        if QF.guide.way then
+            tip:AddLine("The way to " .. QF.guide.ability, 1, 1, 1)
+            tip:AddLine("Click: back to the step you were on.", 0.6, 0.8, 1)
+            return
+        end
         tip:AddLine(QF.guide.chain and "Quest chain" or "Class quest", 1, 1, 1)
         tip:AddLine("Click: stop here and go back to the route.", 0.6, 0.8, 1)
         return
