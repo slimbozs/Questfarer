@@ -79,9 +79,8 @@ local SETTINGS = {
     tracker = false, alerts = false, flightPathReminder = false, journeyHint = false, minimapHint = false,
     npcArrows = false, stats = false, whatsNew = false, mapPinRoutes = false,
     restedxp = false, guidelime = false, dugi = false, zygor = false, tomtomFollow = false,
-    -- off-road counts 2.5 times its length (the engine's default is 1.5), so a road wins unless the shortcut
-    -- saves a lot
-    followRoads = true, roadDetour = 150,
+    -- the engine's own road weighting, written back over the 150 that 1.5.2 saved
+    followRoads = true, roadDetour = 50,
 }
 
 -- Crossings where the engine finds a climb over the ridge that players can't make: walk to the road first.

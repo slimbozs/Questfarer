@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Navigation uses the engine's usual road weighting again. The stronger road preference in 1.5.2 made routes slow
+  to work out, or left them half drawn. The road between Duskwood and Stranglethorn stays.
+
 ## 1.5.2
 
 - The best quest reward for your class is marked with a green arrow instead of "UP", so it stands out more.
