@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.5.2
 
 - The best quest reward for your class is marked with a green arrow instead of "UP", so it stands out more.
 - Clean up quest log (`/qf cleanup`, the full quest log bar or the Helpers settings): lists the quests your route
@@ -19,6 +19,8 @@
   If you were in the old Badlands guide, you pick up in Dustwallow.
 - Quests taken in a guide you're already past no longer count as planned, so the guide skips their turn-ins and
   follow-ups later on (like Martek the Exiled and Indurium in Badlands) when you don't have them.
+- Navigation sticks to roads more: a shortcut off the road has to save a lot more time before the route takes it,
+  so it climbs fewer ridges. Between Duskwood and Stranglethorn it always takes the road instead of the mountains.
 
 ## 1.5.1
 

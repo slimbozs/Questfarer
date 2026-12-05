@@ -79,6 +79,16 @@ local SETTINGS = {
     tracker = false, alerts = false, flightPathReminder = false, journeyHint = false, minimapHint = false,
     npcArrows = false, stats = false, whatsNew = false, mapPinRoutes = false,
     restedxp = false, guidelime = false, dugi = false, zygor = false, tomtomFollow = false,
+    -- off-road counts 2.5 times its length (the engine's default is 1.5), so a road wins unless the shortcut
+    -- saves a lot
+    followRoads = true, roadDetour = 150,
+}
+
+-- Crossings where the engine finds a climb over the ridge that players can't make: walk to the road first.
+-- Keyed "from zone>to zone".
+local VIA = {
+    ["1431>1434"] = { map = 1434, x = 37.7, y = 2.3, title = "the road to Stranglethorn" },
+    ["1434>1431"] = { map = 1434, x = 37.7, y = 2.3, title = "the road to Duskwood" },
 }
 
 function Nav:Configure()
@@ -156,11 +166,22 @@ function Nav:SecondsTo(step)
     return ok and seconds or nil
 end
 
+local function viaRoad(target)
+    if not target or Nav:OnTaxi() then return target end
+    local here = C_Map.GetBestMapForUnit("player")
+    local v = here and VIA[here .. ">" .. target.map]
+    if not v then return target end
+    return {
+        map = v.map, x = v.x / 100, y = v.y / 100, title = v.title,
+        key = ("via:%d:%.1f:%.1f>%s"):format(v.map, v.x, v.y, target.key),
+    }
+end
+
 -- Hands the current step to the engine. The engine refuses calls in combat, so a refused one is tried again.
 function Nav:Push()
     local api = self.api
     if not (api and QF.db.nav) then return end
-    local target = stepTarget(QF:CurrentStep())
+    local target = viaRoad(stepTarget(QF:CurrentStep()))
     if not target then
         if self.sent then pcall(api.Cancel, OWNER) end
         self.sent, self.pending = nil, nil
@@ -313,3 +334,6 @@ end)
 QF:On("PLAYER_REGEN_ENABLED", function()
     if Nav.pending then Nav:Push() end
 end)
+
+-- a road detour (VIA) ends at the zone border
+QF:On("ZONE_CHANGED_NEW_AREA", function() Nav:Push() end)
