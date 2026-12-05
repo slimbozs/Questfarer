@@ -75,8 +75,10 @@ settings don't carry over, but the guide finds your place again from your quests
 - **Vendors**: opening a vendor sells your gray items and repairs your gear. It never buys anything for you.
   Hold **Shift** while opening the vendor to skip both. Each part can be turned off in the settings.
 - **Full bags and quest log**: a bar in the guide window warns you before you run out of room.
-- **Gear upgrades**: the best quest reward for your class is marked "UP", and a bar offers upgrades from your bags
-  (click to equip, right-click to ignore). This is a rough estimate from one stat weighting per class.
+- **Clean up quest log**: `/qf cleanup` lists the quests your route no longer uses, like outleveled ones, and
+  abandons the ones you tick. Quests on your route, dungeon quests and class quests are always kept.
+- **Gear upgrades**: the best quest reward for your class is marked with a green arrow, and a bar offers upgrades
+  from your bags (click to equip, right-click to ignore). This is a rough estimate from one stat weighting per class.
 - **Leveling times**: the addon measures how long each level takes, not counting time spent away from the keyboard.
   `/qf time` shows it.
 - **Travel journal**: the guide window reads like a journal, with your name and a title that grows with your level
@@ -147,6 +149,7 @@ Everything here is also in the settings window.
 | `/qf time` | how long your levels have taken |
 | `/qf journal` | open the travel journal |
 | `/qf dungeons` | open the dungeon journal |
+| `/qf cleanup` | abandon quests your route no longer uses |
 | `/qf cp` | skip the arrow's current checkpoint |
 | `/qf paths [reset]` | learned zone crossings and paths (reset forgets them) |
 | `/qf guides`, `/qf load <nr>` | list guides / switch to one and stay in it |

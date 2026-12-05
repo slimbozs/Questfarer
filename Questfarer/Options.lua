@@ -332,6 +332,8 @@ local function buildHelpersPage(page)
 
     page:Section("Warnings")
     page:Toggle("fullWarning", "Full bags and quest log", "Warns in the guide window when your bags or quest log are nearly full.")
+    local clean = page:Row("Clean up quest log", "Abandon quests your route no longer uses. Dungeon and class quests are kept (/qf cleanup).")
+    clean:AddButton(W.Button(clean, "Open...", 96, 24, function() QF.Cleanup:Open() end))
     page:Toggle("trainReminder", "Trainer reminder", "Shows a bar when you have new spells to train (/qf reminder).")
 
     page:Section("Suggestions")

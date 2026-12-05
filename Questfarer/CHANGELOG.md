@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- The best quest reward for your class is marked with a green arrow instead of "UP", so it stands out more.
+- Clean up quest log (`/qf cleanup`, the full quest log bar or the Helpers settings): lists the quests your route
+  no longer uses, like outleveled ones, and abandons the ones you tick. Quests on your route, dungeon quests and
+  class quests are always kept; finished quests and profession quests are listed but not ticked.
+
 ## 1.5.1
 
 - Dungeon journal: Show the way now starts a short guide to the dungeon entrance, so the arrow and the map route

@@ -49,6 +49,7 @@ Talents.lua
 Gear.lua
 Data\Dungeons.lua
 Dungeons.lua
+Cleanup.lua
 Contribute.lua
 Options.lua
 

@@ -120,12 +120,22 @@ QF:AddBar({
         return #parts > 0 and ("|cffffffff" .. table.concat(parts, "   ") .. "|r") or nil
     end,
     onClick = function()
-        if logFull() and not bagsFull() then ToggleQuestLog() else ToggleAllBags() end
+        if logFull() and not bagsFull() then
+            if QF.Cleanup:Count() > 0 then QF.Cleanup:Open() else ToggleQuestLog() end
+        else
+            ToggleAllBags()
+        end
     end,
     tooltip = function(tip)
         tip:AddLine("Running out of room", 1, 1, 1)
         if bagsFull() then tip:AddLine("Sell or destroy something so you can loot quest items.", 0.85, 0.85, 0.87, true) end
-        if logFull() then tip:AddLine("A full quest log stops the guide from accepting quests.", 0.85, 0.85, 0.87, true) end
+        if logFull() then
+            tip:AddLine("A full quest log stops the guide from accepting quests.", 0.85, 0.85, 0.87, true)
+            local n = QF.Cleanup:Count()
+            if n > 0 and not bagsFull() then
+                tip:AddLine(("Click: clean up %d quest%s your route no longer uses."):format(n, n == 1 and "" or "s"), 0.6, 0.8, 1, true)
+            end
+        end
     end,
 })
 

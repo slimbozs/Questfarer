@@ -171,9 +171,11 @@ local function upMarker(btn)
     glow:SetPoint("TOPLEFT", -2, 2)
     glow:SetPoint("BOTTOMRIGHT", 2, -2)
     glow:SetColorTexture(0.2, 1, 0.3, 0.22)
-    m.label = m:CreateFontString(nil, "OVERLAY", "NumberFontNormal")
-    m.label:SetPoint("BOTTOMLEFT", 1, 1)
-    m.label:SetTextColor(0.3, 1, 0.4)
+    local arrow = m:CreateTexture(nil, "OVERLAY", nil, 2)
+    arrow:SetSize(20, 20)
+    arrow:SetPoint("BOTTOMLEFT", -4, -4)
+    arrow:SetTexture(QF.W.MEDIA .. "icon_upgrade.tga")
+    arrow:SetVertexColor(0.3, 1, 0.4)
     btn:HookScript("OnEnter", function()
         if m:IsShown() and m.note then
             GameTooltip:AddLine("Questfarer: " .. m.note, 0.3, 1, 0.4)
@@ -208,7 +210,6 @@ function G:MarkReward(tries)
     local btn = QF.Rewards.ChoiceButton(best.index)
     if btn then
         local m = upMarker(btn)
-        m.label:SetText("UP")
         m.note = "the best upgrade for you (" .. gainText(best.share) .. ")"
         m:Show()
         self.marker = m

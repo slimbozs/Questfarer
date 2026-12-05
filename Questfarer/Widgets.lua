@@ -436,13 +436,14 @@ local CONFIRM_TIME = 4 -- seconds
 function W.ConfirmButton(parent, text, width, height, onConfirm, confirmText)
     local b
     local armedAt = 0
+    local function label() return type(text) == "function" and text() or text end
     local function disarm()
         armedAt = armedAt + 1
         b.armed = false
-        b:SetText(text)
+        b:SetText(label())
         b:SetColor(C.button)
     end
-    b = W.Button(parent, text, width, height, function()
+    b = W.Button(parent, label(), width, height, function()
         if b.armed then
             disarm()
             onConfirm()

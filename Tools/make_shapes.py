@@ -260,6 +260,19 @@ def icon_dungeon(x, y):
     return stroke(x, y, (8, 59), (56, 59), 2)
 
 
+UP_ARROW = [(16, 3), (28, 15), (21, 15), (21, 29), (11, 29), (11, 15), (4, 15)]
+
+
+def icon_upgrade(x, y):
+    # an arrow up with a dark outline, so it reads on any item icon
+    d = poly_dist(x, y, UP_ARROW)
+    if d > 2.5:
+        return 0.0, 0.0
+    if d > 0:
+        return 0.08, 0.95
+    return (1.0 if x >= 16 else 0.8), 1.0
+
+
 def icon_target(x, y):
     if ring_at(x, y, 32, 32, 17, 3):
         return True
@@ -287,4 +300,5 @@ if __name__ == '__main__':
     for name, fn in (('menu_guide', menu_guide), ('menu_navigation', menu_navigation),
                      ('menu_journal', menu_journal)):
         write(name, 64, fn)
+    write('icon_upgrade', 32, icon_upgrade)
     print('ok')
