@@ -6,6 +6,9 @@
 - Clean up quest log (`/qf cleanup`, the full quest log bar or the Helpers settings): lists the quests your route
   no longer uses, like outleveled ones, and abandons the ones you tick. Quests on your route, dungeon quests and
   class quests are always kept; finished quests and profession quests are listed but not ticked.
+- Badlands: Solution to Doom is left out. Its tablet lies in a cave full of elites well above your level.
+- Quests taken in a guide you're already past no longer count as planned, so the guide skips their turn-ins and
+  follow-ups later on (like Martek the Exiled and Indurium in Badlands) when you don't have them.
 
 ## 1.5.1
 

@@ -9,12 +9,9 @@ levels 33 36
 map 1418
 next Alliance 35-36 Dustwallow Marsh
 
-accept   709
 accept   705 {via=crosszone}
 turnin   1106 {via=crosszone}
 accept   1108 {via=crosszone}
-complete 709 @39.3,18.8
-turnin   709
 level 35 @53.2,52.0 | Kill Crag Coyote here until level 35 (the next quests need it).
 accept   719
 accept   718

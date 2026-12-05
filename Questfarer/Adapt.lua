@@ -78,15 +78,34 @@ function QF:ApplicableGuides()
     return list
 end
 
+-- the route guide you're on, also while a side guide runs
+function QF:RouteGuideName()
+    local g = self.guide
+    if g and g.side then return self.char.sideReturn and self.char.sideReturn.guide end
+    return g and g.name
+end
+
 -- obsolete steps count as done
 function QF:PlanRoute()
     local planned, count = {}, 0
     -- read the quest log once instead of once per title
     self.logTitles = self:ReadLogTitles()
     local ok, err = pcall(function()
-        for _, entry in ipairs(self:ApplicableGuides()) do
+        local guides = self:ApplicableGuides()
+        local current, level = self:RouteGuideName(), UnitLevel("player")
+        local curIndex
+        for gi, entry in ipairs(guides) do
+            if entry.guide.name == current then curIndex = gi end
+        end
+        for _, id in pairs(self.logTitles) do planned[id] = true end
+        -- you won't go back to guides you're past, so what they take only counts among them
+        local past = setmetatable({}, { __index = planned })
+        for gi, entry in ipairs(guides) do
+            local g = entry.guide
+            local behind = g.name ~= current and ((curIndex and gi < curIndex) or (g.maxLevel and level >= g.maxLevel))
+            local view = behind and past or planned
             for _, step in ipairs(entry.steps) do
-                step.obsolete = self:IsObsolete(step, planned) or nil
+                step.obsolete = self:IsObsolete(step, view) or nil
                 if step.obsolete then count = count + 1 end
             end
         end

@@ -14,31 +14,28 @@ QF:RegisterGuide({
     map = 1418,
     next = "Alliance 35-36 Dustwallow Marsh",
     steps = {
-        { accept = 709, title = "Solution to Doom", npc = "Theldurin the Lost", x = 51.4, y = 76.9, qlevel = 40 }, -- Alliance_Badlands.route:12
-        { accept = 705, title = "Pearl Diving", npc = "Rigglefuzz", x = 42.4, y = 52.9, qlevel = 37 }, -- Alliance_Badlands.route:13
-        { turnin = 1106, title = "Martek the Exiled", npc = "Martek the Exiled", x = 42.2, y = 52.7 }, -- Alliance_Badlands.route:14
-        { accept = 1108, title = "Indurium", npc = "Martek the Exiled", x = 42.2, y = 52.7, qlevel = 39, pre = { 1106 } }, -- Alliance_Badlands.route:15
-        { complete = 709, title = "Solution to Doom", text = "Collect Tablet of Ryun'eh (Ancient Chest).", x = 39.3, y = 18.8, tip = "Elite nearby, well above you: Magregan Deepshadow (38). Keep an eye out. Careful: The straight way here passes mobs well above your level near 40,30: Shadowforge Chanter (39). Go around them." }, -- Alliance_Badlands.route:16
-        { turnin = 709, title = "Solution to Doom", npc = "Theldurin the Lost", x = 51.4, y = 76.9 }, -- Alliance_Badlands.route:17
-        { level = 35, text = "Kill Crag Coyote here until level 35 (the next quests need it).", x = 53.2, y = 52, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_Badlands.route:18
-        { accept = 719, title = "A Dwarf and His Tools", npc = "Prospector Ryedol", x = 53.4, y = 43.4, qlevel = 35 }, -- Alliance_Badlands.route:19
-        { accept = 718, title = "Mirages", npc = "Sigrun Ironhew", x = 53.8, y = 43.3, qlevel = 38 }, -- Alliance_Badlands.route:20
-        { accept = 720, title = "A Sign of Hope", npc = "Crumpled Map", x = 53, y = 33.9, qlevel = 35 }, -- Alliance_Badlands.route:21
-        { complete = 719, title = "A Dwarf and His Tools", text = "Collect Ryedol's Lucky Pick (Shadowforge Tunneler, Shadowforge Darkweaver).", x = 53.2, y = 32.8, targets = { "Shadowforge Warrior", "Shadowforge Chanter", "Shadowforge Tunneler" }, area = { 53.3, 32.7, 53.8, 32.3, 52.3, 32.7, 51.9, 31.8, 45.7, 33.8, 45.3, 30.6, 44.5, 31.6, 44.4, 33.5, 44.2, 29.5, 42.3, 30.1 } }, -- Alliance_Badlands.route:22
-        { complete = 718, title = "Mirages", text = "Collect Supply Crate (Excavation Supply Crate).", x = 66.6, y = 22 }, -- Alliance_Badlands.route:23
-        { turnin = 719, title = "A Dwarf and His Tools", npc = "Prospector Ryedol", x = 53.4, y = 43.4 }, -- Alliance_Badlands.route:24
-        { turnin = 720, title = "A Sign of Hope", npc = "Prospector Ryedol", x = 53.4, y = 43.4 }, -- Alliance_Badlands.route:25
-        { accept = 721, title = "A Sign of Hope", npc = "Prospector Ryedol", x = 53.4, y = 43.4, qlevel = 35, pre = { 720 } }, -- Alliance_Badlands.route:26
-        { turnin = 718, title = "Mirages", npc = "Sigrun Ironhew", x = 53.8, y = 43.3 }, -- Alliance_Badlands.route:27
-        { turnin = 721, title = "A Sign of Hope", npc = "Hammertoe Grez", x = 37.9, y = 10.6 }, -- Alliance_Badlands.route:28
-        { accept = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9, qlevel = 37 }, -- Alliance_Badlands.route:29
-        { complete = 710, title = "Study of the Elements: Rock", text = "Collect 10 Small Stone Shards (Lesser Rock Elemental).", x = 21.4, y = 45.7, targets = { "Lesser Rock Elemental" }, area = { 21.2, 45.9, 21.3, 44.1, 23.5, 45.5, 21.6, 47.9, 19.1, 45.8, 23.1, 47.8, 18.8, 43, 19.3, 41.2, 16.8, 42.7, 14.7, 41.8 } }, -- Alliance_Badlands.route:30
-        { turnin = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9 }, -- Alliance_Badlands.route:31
-        { hearth = "Booty Bay" }, -- Alliance_Badlands.route:34
-        { note = "Take the boat from Booty Bay to Ratchet.", map = 1413, x = 63.1, y = 37.2 }, -- Alliance_Badlands.route:35
-        { turnin = 1178, title = "Goblin Sponsorship", npc = "Gazlowe", map = 1413, x = 62.7, y = 36.2 }, -- Alliance_Badlands.route:36
-        { accept = 1180, title = "Goblin Sponsorship", npc = "Gazlowe", map = 1413, x = 62.7, y = 36.2, qlevel = 37, pre = { 1178 } }, -- Alliance_Badlands.route:37
-        { turnin = 1111, title = "Wharfmaster Dizzywig", npc = "Wharfmaster Dizzywig", map = 1413, x = 63.4, y = 38.5 }, -- Alliance_Badlands.route:38
-        { note = "Run to Dustwallow Marsh." }, -- Alliance_Badlands.route:39
+        { accept = 705, title = "Pearl Diving", npc = "Rigglefuzz", x = 42.4, y = 52.9, qlevel = 37 }, -- Alliance_Badlands.route:12
+        { turnin = 1106, title = "Martek the Exiled", npc = "Martek the Exiled", x = 42.2, y = 52.7 }, -- Alliance_Badlands.route:13
+        { accept = 1108, title = "Indurium", npc = "Martek the Exiled", x = 42.2, y = 52.7, qlevel = 39, pre = { 1106 } }, -- Alliance_Badlands.route:14
+        { level = 35, text = "Kill Crag Coyote here until level 35 (the next quests need it).", x = 53.2, y = 52, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_Badlands.route:15
+        { accept = 719, title = "A Dwarf and His Tools", npc = "Prospector Ryedol", x = 53.4, y = 43.4, qlevel = 35 }, -- Alliance_Badlands.route:16
+        { accept = 718, title = "Mirages", npc = "Sigrun Ironhew", x = 53.8, y = 43.3, qlevel = 38 }, -- Alliance_Badlands.route:17
+        { accept = 720, title = "A Sign of Hope", npc = "Crumpled Map", x = 53, y = 33.9, qlevel = 35 }, -- Alliance_Badlands.route:18
+        { complete = 719, title = "A Dwarf and His Tools", text = "Collect Ryedol's Lucky Pick (Shadowforge Tunneler, Shadowforge Darkweaver).", x = 53.2, y = 32.8, targets = { "Shadowforge Warrior", "Shadowforge Chanter", "Shadowforge Tunneler" }, area = { 53.3, 32.7, 53.8, 32.3, 52.3, 32.7, 51.9, 31.8, 45.7, 33.8, 45.3, 30.6, 44.5, 31.6, 44.4, 33.5, 44.2, 29.5, 42.3, 30.1 } }, -- Alliance_Badlands.route:19
+        { complete = 718, title = "Mirages", text = "Collect Supply Crate (Excavation Supply Crate).", x = 66.6, y = 22 }, -- Alliance_Badlands.route:20
+        { turnin = 719, title = "A Dwarf and His Tools", npc = "Prospector Ryedol", x = 53.4, y = 43.4 }, -- Alliance_Badlands.route:21
+        { turnin = 720, title = "A Sign of Hope", npc = "Prospector Ryedol", x = 53.4, y = 43.4 }, -- Alliance_Badlands.route:22
+        { accept = 721, title = "A Sign of Hope", npc = "Prospector Ryedol", x = 53.4, y = 43.4, qlevel = 35, pre = { 720 } }, -- Alliance_Badlands.route:23
+        { turnin = 718, title = "Mirages", npc = "Sigrun Ironhew", x = 53.8, y = 43.3 }, -- Alliance_Badlands.route:24
+        { turnin = 721, title = "A Sign of Hope", npc = "Hammertoe Grez", x = 37.9, y = 10.6 }, -- Alliance_Badlands.route:25
+        { accept = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9, qlevel = 37 }, -- Alliance_Badlands.route:26
+        { complete = 710, title = "Study of the Elements: Rock", text = "Collect 10 Small Stone Shards (Lesser Rock Elemental).", x = 21.4, y = 45.7, targets = { "Lesser Rock Elemental" }, area = { 21.2, 45.9, 21.3, 44.1, 23.5, 45.5, 21.6, 47.9, 19.1, 45.8, 23.1, 47.8, 18.8, 43, 19.3, 41.2, 16.8, 42.7, 14.7, 41.8 } }, -- Alliance_Badlands.route:27
+        { turnin = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9 }, -- Alliance_Badlands.route:28
+        { hearth = "Booty Bay" }, -- Alliance_Badlands.route:31
+        { note = "Take the boat from Booty Bay to Ratchet.", map = 1413, x = 63.1, y = 37.2 }, -- Alliance_Badlands.route:32
+        { turnin = 1178, title = "Goblin Sponsorship", npc = "Gazlowe", map = 1413, x = 62.7, y = 36.2 }, -- Alliance_Badlands.route:33
+        { accept = 1180, title = "Goblin Sponsorship", npc = "Gazlowe", map = 1413, x = 62.7, y = 36.2, qlevel = 37, pre = { 1178 } }, -- Alliance_Badlands.route:34
+        { turnin = 1111, title = "Wharfmaster Dizzywig", npc = "Wharfmaster Dizzywig", map = 1413, x = 63.4, y = 38.5 }, -- Alliance_Badlands.route:35
+        { note = "Run to Dustwallow Marsh." }, -- Alliance_Badlands.route:36
     },
 })

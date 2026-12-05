@@ -185,8 +185,11 @@ function QF:LoadGuide(name, stepIndex)
     end
     -- class quests come back to a picked guide, anything else ends the pick
     if not guide.side and self.char.picked ~= name then self.char.picked = nil end
+    local before = self.char.guide
     self.char.guide = name
     self.char.step = math.max(1, math.min(stepIndex or 1, #self.steps + 1))
+    -- what the route still takes depends on the guide you're in
+    if self.routePlanned and not guide.side and before ~= name then self:PlanRoute() end
     self.lastShownStep = nil
     self:RequestUpdate()
 end
