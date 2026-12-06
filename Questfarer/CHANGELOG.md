@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.5.6
+
+- Dun Morogh (Dwarf & Gnome): Tundra MacGrann's Stolen Stash (Old Icebeard is an elite) and Frosthowl (deep in
+  the Grizzled Den) are left out. So is Rejold's New Brew: the guide gives you Shimmer Stout first, and then
+  Tharek no longer offers it.
+- Dun Morogh: Beer Basted Boar Ribs is in. Buy the Rhapsody Malt in Kharanos and take the ribs from the boars
+  you kill anyway.
+- Darkshore (Dwarf & Gnome): Cave Mushrooms and The Tower of Althalaxx are taken one Auberdine visit later,
+  when you have the level they need.
+- With navigation on, the arrow now goes through a step's checkpoints, like a cave mouth or a camp entrance,
+  before the step itself. The Grizzled Den steps lead to its entrance first.
+- Desolace (Alliance): Return to Vahlarriel, Dalinda's escort out of Thunder Axe Fortress, is in.
+
 ## 1.5.5
 
 - Dun Morogh (Dwarf & Gnome): Frostmane Hold is left out. It sends you deep into a cave full of trolls. Its
