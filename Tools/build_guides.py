@@ -1046,6 +1046,10 @@ class Compiler:
             out["notclass"] = [c.strip().upper() for c in st["opts"]["notclass"].split(",")]
         if st["tip"]:
             out["tip"] = st["tip"]
+        # only for characters that know (or don't know) this flight path
+        for k in ("known", "unknown"):
+            if k in st["opts"]:
+                out["if" + k] = st["opts"][k]
         if "cp" in st["opts"]:
             # {cp=x,y/x,y,map}: arrow checkpoints in order, map defaults to the step's (not "via", crosszone uses that)
             via = []
@@ -1447,7 +1451,7 @@ def lua_val(v):
 
 
 KEY_ORDER = ["accept", "turnin", "complete", "buy", "train", "getfp", "fly", "sethearth", "hearth", "level", "go", "note",
-             "title", "titles", "npc", "quest", "counts", "text", "map", "x", "y", "radius", "class", "race", "notclass", "tip",
+             "title", "titles", "npc", "quest", "counts", "text", "map", "x", "y", "radius", "class", "race", "notclass", "ifknown", "ifunknown", "tip",
              "qlevel", "pre", "preall", "optional", "elite", "rare", "via", "spots", "items", "targets", "area", "patrol"]
 
 

@@ -303,6 +303,8 @@ class Run:
             self.city.append((int(lvl), area, ev["guide"], area in self.trainers))
 
     def step(self, ev, out):
+        if out.get("ifknown"):  # the route never learns that flight path itself
+            return
         lvl = self.level(ev["xp0"])
         mp = out.get("map")
         self.city_pass(next((a for a, m in CITY_AREAS.items() if m == mp), None), lvl, ev)

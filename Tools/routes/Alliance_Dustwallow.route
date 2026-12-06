@@ -56,7 +56,7 @@ accept   1206
 complete 1177 @56.7,15.7
 complete 1206 @31.5,22.0
 turnin   1177
-turnin   1286
+turnin   1286 || Balos Jacken attacks you when you talk to him. Beat him until he gives up, then hand in the quest.
 accept   1287
 turnin   1206
 level 36 @60.0,21.6 | Kill Mirefin Puddlejumper and Mirefin Murloc here until level 36 (the next quests need it).
@@ -71,5 +71,7 @@ accept   1267 {again=1} | Talk to Archmage Tervosh or Lady Jaina Proudmoore for 
 turnin   1267 {again=1}
 
 # On to Desolace (the best zone from here)
-fly Astranaar @67.5,51.3 {npc=Baldruc}
-note Run to Desolace, through Stonetalon Mountains.
+fly Astranaar @67.5,51.3 {npc=Baldruc;unknown=Ratchet}
+note Run to Desolace, through Stonetalon Mountains. {unknown=Ratchet}
+fly Ratchet @67.5,51.3 {npc=Baldruc;known=Ratchet}
+note Run west across the Barrens into Stonetalon Mountains, then on to Desolace. {known=Ratchet}

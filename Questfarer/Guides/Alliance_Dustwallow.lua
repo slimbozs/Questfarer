@@ -57,7 +57,7 @@ QF:RegisterGuide({
         { complete = 1177, title = "Hungry!", text = "Collect 12 Mirefin Heads (Mirefin Oracle, Mirefin Coastrunner).", x = 56.7, y = 15.7, tip = "On the way you pass objectives of \"Mudrock Soup and Bugs\" (Forked Mudrock Tongue) - do them as you go.", targets = { "Mirefin Warrior", "Mirefin Murloc", "Mirefin Coastrunner" }, area = { 57.3, 15.5, 57.5, 15.7, 57.4, 14.9, 57.6, 14.9, 55, 16.3, 54.7, 14.9, 57.8, 19.2, 57.8, 11.6, 57.6, 20, 57.1, 11.3 } }, -- Alliance_Dustwallow.route:56
         { complete = 1206, title = "Jarl Needs Eyes", text = "Collect 40 Unpopped Darkmist Eyes (Darkmist Spider, Darkmist Lurker).", x = 31.5, y = 22, tip = "On the way you pass objectives of \"Mudrock Soup and Bugs\" (Forked Mudrock Tongue) - do them as you go.", targets = { "Darkmist Silkspinner", "Darkmist Spider", "Darkmist Lurker" }, area = { 31.5, 21.9, 31.5, 22.6, 32.6, 22.4, 32.6, 22.6, 35, 21.5, 35, 22.5, 34.4, 25.6 } }, -- Alliance_Dustwallow.route:57
         { turnin = 1177, title = "Hungry!", npc = "Mudcrush Durtfeet", x = 35.1, y = 38.3 }, -- Alliance_Dustwallow.route:58
-        { turnin = 1286, title = "The Deserters", npc = "Balos Jacken", x = 36.1, y = 54.3 }, -- Alliance_Dustwallow.route:59
+        { turnin = 1286, title = "The Deserters", npc = "Balos Jacken", x = 36.1, y = 54.3, tip = "Balos Jacken attacks you when you talk to him. Beat him until he gives up, then hand in the quest." }, -- Alliance_Dustwallow.route:59
         { accept = 1287, title = "The Deserters", npc = "Balos Jacken", x = 36.1, y = 54.3, qlevel = 38, pre = { 1286 } }, -- Alliance_Dustwallow.route:60
         { turnin = 1206, title = "Jarl Needs Eyes", npc = "\"Swamp Eye\" Jarl", x = 55.4, y = 26.3, tip = "On the way you pass objectives of \"Mudrock Soup and Bugs\" (Forked Mudrock Tongue) - do them as you go." }, -- Alliance_Dustwallow.route:61
         { level = 36, text = "Kill Mirefin Puddlejumper and Mirefin Murloc here until level 36 (the next quests need it).", x = 60, y = 21.6, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too. On the way you pass objectives of \"Mudrock Soup and Bugs\" (Forked Mudrock Tongue) - do them as you go." }, -- Alliance_Dustwallow.route:62
@@ -70,7 +70,9 @@ QF:RegisterGuide({
         { turnin = 1324, title = "The Missing Diplomat", npc = "Archmage Tervosh", x = 66.4, y = 49.3, optional = { 1324 } }, -- Alliance_Dustwallow.route:69
         { accept = 1267, title = "The Missing Diplomat", npc = "Lady Jaina Proudmoore", text = "Talk to Archmage Tervosh or Lady Jaina Proudmoore for the last part.", x = 66.3, y = 49, qlevel = 38, pre = { 1324 }, optional = { 1267 } }, -- Alliance_Dustwallow.route:70
         { turnin = 1267, title = "The Missing Diplomat", npc = "Lady Jaina Proudmoore", x = 66.3, y = 49, optional = { 1267 } }, -- Alliance_Dustwallow.route:71
-        { fly = "Astranaar", npc = "Baldruc", x = 67.5, y = 51.3 }, -- Alliance_Dustwallow.route:74
-        { note = "Run to Desolace, through Stonetalon Mountains." }, -- Alliance_Dustwallow.route:75
+        { fly = "Astranaar", npc = "Baldruc", x = 67.5, y = 51.3, ifunknown = "Ratchet" }, -- Alliance_Dustwallow.route:74
+        { note = "Run to Desolace, through Stonetalon Mountains.", ifunknown = "Ratchet" }, -- Alliance_Dustwallow.route:75
+        { fly = "Ratchet", npc = "Baldruc", x = 67.5, y = 51.3, ifknown = "Ratchet" }, -- Alliance_Dustwallow.route:76
+        { note = "Run west across the Barrens into Stonetalon Mountains, then on to Desolace.", ifknown = "Ratchet" }, -- Alliance_Dustwallow.route:77
     },
 })

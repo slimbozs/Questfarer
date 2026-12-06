@@ -266,9 +266,34 @@ local function taxiNodes()
     return list
 end
 
+-- flight paths seen on a flight master's map, kept in the travel journal
+function QF:KnowsFlightPath(name)
+    local fps = self.char and self.char.journal and self.char.journal.flightPaths
+    if not fps then return false end
+    name = name:lower()
+    for node in pairs(fps) do
+        if node:lower():find(name, 1, true) then return true end
+    end
+    return false
+end
+
 QF:On("TAXIMAP_OPENED", function(self)
     local step = self:CurrentStep()
     if not step then return end
+
+    -- the journal may not have seen this flight path yet: the map shows it now
+    if step.ifunknown and self.char.journal and self.char.journal.flightPaths then
+        local want = step.ifunknown:lower()
+        for _, n in ipairs(taxiNodes()) do
+            if n.name and n.reachable and n.name:lower():find(want, 1, true) then
+                self.char.journal.flightPaths[n.name] = true
+                self:Update()
+                step = self:CurrentStep()
+                if not step then return end
+                break
+            end
+        end
+    end
 
     if step.type == "getfp" then
         -- learned automatically when the map opens
