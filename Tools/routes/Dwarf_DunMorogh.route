@@ -34,7 +34,6 @@ turnin   98319
 accept   98323
 complete 317 @43.0,61.5 | Kill Crag Boars for 4 Chunks of Boar Meat and Young Black Bears for 2 Thick Bear Furs. || They roam most of the valley, so pick them off on your way.
 turnin   98323
-accept   287
 turnin   313
 turnin   317
 accept   318
@@ -44,7 +43,6 @@ turnin   318
 accept   319
 accept   310
 complete 319 @29.1,41.4
-complete 287 @23.8,51.3
 accept   312
 complete 312
 complete 98326
@@ -58,8 +56,6 @@ turnin   312
 accept   412
 turnin   310
 accept   311
-turnin   287
-accept   291
 turnin   98321
 accept   415
 turnin 320
@@ -105,7 +101,6 @@ turnin   96391
 turnin   95212
 
 train Kharanos
-turnin   291
 
 # On to Darkshore (the best zone from here)
 note Run to Stormwind, through Ironforge (take the Deeprun Tram to Stormwind).
