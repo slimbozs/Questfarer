@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.5
+
+- Dun Morogh (Dwarf & Gnome): Frostmane Hold is left out. It sends you deep into a cave full of trolls. Its
+  follow-up, The Reports, goes with it.
+
 ## 1.5.4
 
 - Leaving Dustwallow Marsh (Alliance), the guide flies you to Ratchet if you have that flight path and runs you west
