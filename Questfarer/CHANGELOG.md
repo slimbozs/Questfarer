@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.4
+
+- Leaving Dustwallow Marsh (Alliance), the guide flies you to Ratchet if you have that flight path and runs you west
+  through the Barrens to Desolace. Without it you fly to Astranaar as before.
+- The Deserters: the step says that Balos Jacken attacks you when you talk to him, and that you beat him until he
+  gives up before you hand in the quest.
+- The guide window has a Clean up quest log button next to the dungeon button. Its tooltip shows how many quests
+  in your log the route no longer uses.
+
 ## 1.5.3
 
 - Navigation uses the engine's usual road weighting again. The stronger road preference in 1.5.2 made routes slow
