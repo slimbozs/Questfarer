@@ -282,6 +282,12 @@ CRITTER_FACTIONS = {31, 188}
 # The Silithus dukes only show up when someone summons them
 LONE_MOBS = {263380, 263315, 257059, 256899, 251488, 264867, 249051, 267439, 267182,
              15206, 15207, 15208, 15220}
+# object objectives that already read as an order ("Check First Cage")
+ORDER_VERBS = {"Check", "Read", "View", "Destroy", "Extinguish", "Search", "Open", "Light", "Burn", "Examine",
+               "Investigate", "Find", "Place", "Plant", "Inspect", "Activate"}
+SAME_PLURAL = {"shaman", "satyr", "sheep", "elite", "shrubbery", "deer", "fish", "felsworn", "dragonspawn", "wyrmkin",
+               "pterrordax", "ursa", "lightning"}
+NOT_DONE = {"hatred", "sacred", "kindred", "hundred", "steed", "creed", "breed", "speed"}
 
 
 def pack_mobs(data, mp):
@@ -298,6 +304,9 @@ def pack_mobs(data, mp):
             out += [(px, py, n["level"], n["elite"], n["name"]) for px, py in n["pts"]]
         cache[mp] = out
     return cache[mp]
+
+
+CAREFUL_MAX_RUN = 40.0  # map %, longer runs follow roads or fly
 
 
 def pack_near(data, mp, x, y, level, radius=PACK_RADIUS):
@@ -354,6 +363,7 @@ def is_elite(data, q):
 
 # Mount Hyjal required levels missing from the DB, as reported by foreverchanges.pro (not confirmed)
 REQUIRED_LEVEL_OVERRIDES = {92100: 54, 92147: 55, 93197: 56, 94479: 54, 95320: 54, 96145: 55, 96321: 54, 96796: 54}
+NPC_NAMES = {8479: "Velarok Windblade", 5858: "Searing Lava Spider"}
 # the DB gives the level range of the whole template, the summoned one is the low end
 NPC_LEVELS = {3475: 16}
 
@@ -366,6 +376,13 @@ class Data:
         # 5249 and 5250 exclude each other, either one opens The Ruins of Kel'Theril
         self.quests["5244"].update(preQuestGroup=None, preQuestSingle=[5249, 5250])
         self.npcs = load_json("npcs.json")
+        # names Forever shows, from Polestar's forever-db (GPL-3.0); the quest texts get them too, for the counts
+        for nid, name in NPC_NAMES.items():
+            old = self.npcs[str(nid)]["name"]
+            self.npcs[str(nid)]["name"] = name
+            for q in self.quests.values():
+                if q.get("objectivesText"):
+                    q["objectivesText"] = [str(t).replace(old, name) for t in as_list(q["objectivesText"])]
         for nid, level in NPC_LEVELS.items():
             self.npcs[str(nid)].update(minLevel=level, maxLevel=level)
         self.objects = load_json("objects.json")
@@ -511,7 +528,7 @@ def parse_route(path):
             line = (line[:m.start()] + line[m.end():]).strip()
         verb, _, args = line.partition(" ")
         args = args.strip()
-        if verb in ("guide", "file", "faction", "races", "levels", "map", "next", "side", "ability") and not steps:
+        if verb in ("guide", "file", "faction", "races", "levels", "map", "next", "side", "chain", "ability") and not steps:
             header[verb] = args
             continue
         steps.append({"verb": verb, "args": args, "opts": opts, "coord": coord, "text": text, "tip": tip,
@@ -694,6 +711,112 @@ class Compiler:
                         pts.append((ui, float(p[0]), float(p[1]), ("t", q.get("name"))))
         return pts, parts
 
+    def objective_text(self, q, mp):
+        """Step text for a quest's objectives, with the counts from the quest text: "Kill 6 Ice Claw Bears and
+        8 Snow Leopards. Talk to Gremlock Pilsnor." None when there is nothing to say."""
+        said = " ".join(str(t) for t in as_list(q.get("objectivesText")))
+        first = re.split(r"(?<=[.!?])\s+", said.strip())[0] if said.strip() else ""
+
+        def forms(w):
+            """w and its plurals: wolf, wolves, highwaymen, ..."""
+            out = {w, w + "s", w + "es"}
+            if w.endswith("y"):
+                out.add(w[:-1] + "ies")
+            if w.endswith("f"):
+                out.add(w[:-1] + "ves")
+            if w.endswith("man"):
+                out.add(w[:-3] + "men")
+            if w.endswith("mage"):
+                out.add(w[:-1] + "i")
+            return out
+
+        def counted(name):
+            words = name.lower().split()
+            for m in re.finditer(r"\b(\d+)\s+((?:[A-Za-z'\-]+\s*){%d})" % len(words), said):
+                got = m.group(2).split()
+                if said[m.end():m.end() + 1].isupper():  # "20 Plaguehound Runts" is not Plaguehound's count
+                    continue
+                # the noun must be the same word, the others may differ a little ("Corrupt Brain stems")
+                noun = words.index("of") - 1 if "of" in words[1:] else len(words) - 1
+                if len(got) == len(words) and all(g.lower() in forms(w) if k == noun else g.lower().startswith(w[:max(3, len(w) - 2)])
+                                                  for k, (w, g) in enumerate(zip(words, got))):
+                    if m.group(1) == "1":
+                        return name
+                    # the DB's words, with the quest text's plural on the noun ("Flasks of Oil", "Highwaymen")
+                    dbw = name.split()
+                    g = got[noun]
+                    dbw[noun] = dbw[noun] + g[len(dbw[noun]):] if g.lower().startswith(words[noun]) else g[:1].upper() + g[1:]
+                    return m.group(1) + " " + " ".join(dbw)
+            return name
+
+        def plural(text, name):
+            """"6 Nightbane Shadow Weaver": some quest texts leave out the plural."""
+            n, _, rest = text.partition(" ")
+            w = name.split()[-1]
+            if not n.isdigit() or n == "1" or rest != name or w.endswith("s") or w.lower() in SAME_PLURAL:
+                return text
+            if w.endswith("y") and w[-2:-1] not in "aeiou":
+                w2 = w[:-1] + "ies"
+            elif w.endswith("man"):
+                w2 = w[:-3] + "men"
+            else:
+                w2 = w + "s"
+            return n + " " + rest[:-len(w)] + w2
+
+        def done_state(text):
+            last = text.rstrip(". ").split()[-1].lower() if text.strip() else ""
+            return last.endswith("ed") and len(last) > 4 and last not in NOT_DONE or last == "ablaze"
+
+        kills, talks, parts = [], [], []
+        ob = slots(q.get("objectives"))
+        for c in as_list(ob.get(1)):
+            cid, kind = (c[0], c[2] if len(c) > 2 else 0) if isinstance(c, list) else (c, 0)
+            name = self.d.name("npc", cid) or "?"
+            if kind == 5:
+                talks.append(name)
+            elif kind == 0:
+                kills.append(plural(counted(name), name))
+            elif first:
+                parts.append(first.rstrip("."))
+        if kills:
+            parts.insert(0, "Kill " + (", ".join(kills[:-1]) + " and " + kills[-1] if len(kills) > 1 else kills[0]))
+        talks = [t for t in talks if not any(t in p for p in parts)]
+        if talks:
+            parts.append("Talk to " + " and ".join(talks))
+        for o in as_list(ob.get(2)):
+            oid = o[0] if isinstance(o, list) else o
+            label = (o[1] if isinstance(o, list) and len(o) > 1 and o[1] else None) or self.d.name("object", oid) or "?"
+            words = label.split()
+            if done_state(label) and first:
+                parts.append(first)
+            # "Read the Lay of Ameth'Aran" is already an order, "Basic Campfire" is not
+            elif words[0] in ORDER_VERBS or len(words) > 1 and words[1] in ("the", "a", "an", "your"):
+                parts.append(label)
+            else:
+                parts.append("Use " + label)
+        _, old = self.objectives(q, mp)
+        for p in old:
+            if p.startswith("Collect "):
+                name, _, who = p[len("Collect "):].partition(" (")
+                who = ", ".join(dict.fromkeys(who.rstrip(")").split(", ")))
+                if name.endswith(" Cloth"):  # cloth drops from any humanoid, not from the chests the DB lists
+                    who = ""
+                parts.append("Collect " + counted(name) + (" (%s)" % who if who else ""))
+            elif p.startswith(("Kill ", "Use ")):
+                continue
+            elif (done_state(p) or p.rstrip(".").endswith(" Escort")) and first:
+                parts.append(first)  # "Sentry Point explored." says what is done, not what to do
+            else:
+                parts.append(p)
+        if not parts and first:
+            parts.append(first)
+        out = []
+        for p in parts:
+            p = p.rstrip(".")
+            if p not in out:
+                out.append(p)
+        return ". ".join(out) + "." if out else None
+
     def compile_guide(self, header, steps):
         guide = {
             "name": header["guide"],
@@ -705,6 +828,7 @@ class Compiler:
             # no races header: every race of the faction (new races too), the addon only checks the faction
             "raceLimited": bool(header.get("races", "").strip()),
             "side": header.get("side"),        # class quest side guide: the class it is for
+            "chain": header.get("chain"),      # dungeon quest chain side guide: the dungeon it leads to
             "ability": header.get("ability"),  # what the class quests teach
         }
         lv = header.get("levels", "1 60").split()
@@ -728,13 +852,59 @@ class Compiler:
                     if path:
                         r["patrol"] = path
                 self.add_helpers(r, guide)
+                if "x" in r and not r.get("class") and guide["faction"] == "Alliance" and not guide.get("side"):
+                    self.careful_tip(r, guide, prev)
                 if "x" in r:
                     prev = (r.get("map") or guide["map"], r["x"], r["y"])
                 out_steps.append(r)
         guide["steps"] = out_steps
         self.on_the_way(guide, before)
+        for r in out_steps:  # last, the addon reads everything after "Careful:" as the warning
+            if "_careful" in r:
+                r["tip"] = " ".join(([r["tip"]] if r.get("tip") else []) + [r.pop("_careful")])
         guide["_endLevel"] = self.est_level()
         return guide
+
+    def careful_tip(self, r, guide, prev):
+        """A Careful line for packs of mobs well above you at the step, or on the straight run to it."""
+        level = max(self.level, self.xp_level())
+        mp, x, y = r.get("map") or guide["map"], r["x"], r["y"]
+        mine = set(r.get("targets") or [])
+
+        def pack(px, py, radius):
+            worst, n = None, 0
+            for mx, my, mlv, elite, name in pack_mobs(self.d, mp):
+                if name in mine or abs(mx - px) > radius or abs(my - py) > radius or math.hypot(mx - px, my - py) > radius:
+                    continue
+                if (mlv > level) if elite else (mlv >= level + PACK_ABOVE):
+                    n += 1
+                    if not worst or mlv > worst[1]:
+                        worst = (name, mlv, elite)
+            return worst if n >= DANGER_PACK else None
+
+        def who(w):
+            return "%s (%d%s)" % (w[0], w[1], ", elite" if w[2] else "")
+        said = []
+        hit = pack(x, y, PACK_RADIUS)
+        if hit:
+            said.append("mobs well above your level stand close to this spot: %s. Come in from the quiet side and "
+                        "pull one at a time." % who(hit))
+        if prev and prev[0] == mp:
+            dist = math.hypot(x - prev[1], y - prev[2])
+            if PACK_RADIUS < dist <= CAREFUL_MAX_RUN:
+                n = int(dist / PACK_PATH)
+                for i in range(1, n):
+                    f = i / n
+                    px, py = prev[1] + (x - prev[1]) * f, prev[2] + (y - prev[2]) * f
+                    if math.hypot(px - x, py - y) <= PACK_RADIUS:
+                        break
+                    w = pack(px, py, PACK_PATH)
+                    if w and (not hit or w[0] != hit[0]):
+                        said.append("the straight way here passes mobs well above your level near %.0f,%.0f: %s. "
+                                    "Go around them." % (px, py, who(w)))
+                        break
+        if said:
+            r["_careful"] = "Careful: " + " ".join(t[0].upper() + t[1:] for t in said)
 
     def add_helpers(self, r, guide):
         """Adds items, targets and area (flat x, y list) for the addon's buttons and map dots."""
@@ -927,9 +1097,11 @@ class Compiler:
         elif v == "note":
             out["note"] = st["text"] or a
             st = dict(st, text=None)
+        elif v == "buy":
+            out.update(self.buy_step(st, guide, prev))
         else:
             raise ValueError("unknown step '%s'" % v)
-        if st["coord"]:
+        if st["coord"] and v != "buy":
             mp, x, y = st["coord"]
             out["map"], out["x"], out["y"] = mp or guide["map"], x, y
         if st["text"]:
@@ -940,6 +1112,50 @@ class Compiler:
             if tip:
                 res["tip"] = " ".join(t for t in (res.get("tip"), tip) if t)
         return [res]
+
+    def buy_step(self, st, guide, prev):
+        """buy <item>[, <item>]: the arrow to the nearest vendor who sells them all, done once they are in your bags."""
+        ids = [int(s) for s in st["args"].split(",") if s.strip()]
+        side = guide["faction"][0]
+        sellers = None
+        for i in ids:
+            it = self.d.items.get(str(i))
+            if not it:
+                raise ValueError("item %d does not exist in the Forever DB" % i)
+            vs = {v for v in as_list(it.get("vendors"))
+                  if side in ((self.d.npcs.get(str(v)) or {}).get("friendlyToFaction") or "")}
+            sellers = vs if sellers is None else sellers & vs
+        if not sellers:
+            raise ValueError("no %s vendor sells %s" % (guide["faction"], st["args"]))
+        cands = [(p, n) for n in sellers for p in self.d.points("npc", n)]
+        if "npc" in st["opts"]:
+            want = st["opts"]["npc"].lower()
+            cands = [c for c in cands if (self.d.name("npc", c[1]) or "").lower() == want] or cands
+        if st["coord"]:
+            here = (st["coord"][0] or guide["map"], st["coord"][1], st["coord"][2])
+        else:
+            here = prev or (guide["map"], 50.0, 50.0)
+        cands = [c for c in cands if c[0][0] == here[0]]
+        if not cands:
+            raise ValueError("no vendor for %s on map %s" % (st["args"], here[0]))
+        p, npc = min(cands, key=lambda c: math.hypot(c[0][1] - here[1], c[0][2] - here[2]))
+        if st["coord"] and math.hypot(p[1] - here[1], p[2] - here[2]) > 2:
+            self.warn(st["where"], "nearest vendor for %s is %s at %.1f,%.1f" % (st["args"], self.d.name("npc", npc), p[1], p[2]))
+        names = [self.d.name("item", i) for i in ids]
+        out = {"buy": ids, "title": " and ".join(names), "npc": self.d.name("npc", npc), "_npcid": int(npc),
+               "map": p[0], "x": round(p[1], 1), "y": round(p[2], 1)}
+        if "count" in st["opts"]:
+            out["counts"] = [int(c) for c in st["opts"]["count"].split(",")]
+        open_ = {q for q, _ in self.accepted} - {q for q, _ in self.turned}
+        for q in sorted(open_):
+            items = [i[0] if isinstance(i, list) else i for i in as_list(slots(self.d.quest(q).get("objectives")).get(3))]
+            if set(ids) & set(items):
+                out["quest"] = q
+                out["text"] = "For %s." % self.d.quest(q).get("name")
+                break
+        else:
+            self.warn(st["where"], "no quest in the log needs %s" % st["args"])
+        return out
 
     def quest_step(self, v, qid, st, guide, prev):
         q = self.d.quest(qid)
@@ -1145,7 +1361,12 @@ class Compiler:
             out["titles"] = titles
         else:
             out["title"] = titles[0]
-        out["text"] = st["text"] or (". ".join(parts) + "." if parts else None)
+        if st["text"] or guide["faction"] != "Alliance" or guide.get("side"):
+            out["text"] = st["text"] or (". ".join(parts) + "." if parts else None)
+        else:
+            texts = [self.objective_text(self.d.quest(q), (st["coord"] and st["coord"][0]) or guide["map"])
+                     for q in qids]
+            out["text"] = " ".join(t for t in texts if t) or None
         if not out["text"]:
             del out["text"]
         skip = [q for q in qids if q in self.optional]
@@ -1225,8 +1446,8 @@ def lua_val(v):
     return lua_str(v)
 
 
-KEY_ORDER = ["accept", "turnin", "complete", "train", "getfp", "fly", "sethearth", "hearth", "level", "go", "note",
-             "title", "titles", "npc", "text", "map", "x", "y", "radius", "class", "race", "notclass", "tip",
+KEY_ORDER = ["accept", "turnin", "complete", "buy", "train", "getfp", "fly", "sethearth", "hearth", "level", "go", "note",
+             "title", "titles", "npc", "quest", "counts", "text", "map", "x", "y", "radius", "class", "race", "notclass", "tip",
              "qlevel", "pre", "preall", "optional", "elite", "rare", "via", "spots", "items", "targets", "area", "patrol"]
 
 
@@ -1254,7 +1475,11 @@ def write_guide(guide, fname, route_name):
         lines.append("    map = %d," % guide["map"])
     if guide.get("next"):
         lines.append("    next = %s," % lua_str(guide["next"]))
-    if guide.get("side"):
+    if guide.get("chain"):
+        lines.append("    side = true,")
+        lines.append("    chain = %s," % lua_str(guide["chain"]))
+        lines.append("    ability = %s," % lua_str(guide["ability"]))
+    elif guide.get("side"):
         lines.append("    side = true,")
         lines.append("    class = %s," % lua_str(guide["side"]))
         lines.append("    ability = %s," % lua_str(guide["ability"]))
@@ -1341,21 +1566,24 @@ def compile_track(data, order_name):
 
 
 def compile_side_guides(data):
-    """routes/class side guides, each compiled on its own. Returns (guides, warnings, errors)."""
-    folder = os.path.join(ROUTES, "class")
+    """routes/class and routes/dungeon side guides, each compiled on its own. Returns (guides, warnings, errors)."""
     guides, warnings, errors = [], [], []
-    if not os.path.isdir(folder):
-        return guides, warnings, errors
-    for rf in sorted(f for f in os.listdir(folder) if f.endswith(".route")):
-        comp = Compiler(data)
-        header, steps = parse_route(os.path.join(folder, rf))
-        g = comp.compile_guide(header, steps)
-        comp.finish()
-        g["_file"] = header["file"]
-        g["_route"] = "class/" + rf
-        guides.append(g)
-        warnings += ["[class] " + w for w in comp.warnings]
-        errors += ["[class] " + e for e in comp.errors]
+    for sub_dir in ("class", "dungeon"):
+        folder = os.path.join(ROUTES, sub_dir)
+        if not os.path.isdir(folder):
+            continue
+        for rf in sorted(f for f in os.listdir(folder) if f.endswith(".route")):
+            comp = Compiler(data)
+            header, steps = parse_route(os.path.join(folder, rf))
+            g = comp.compile_guide(header, steps)
+            comp.finish()
+            g["_file"] = header["file"]
+            g["_route"] = sub_dir + "/" + rf
+            guides.append(g)
+            # a chain ends on picking up the dungeon quest, it's handed in inside
+            warnings += ["[%s] %s" % (sub_dir, w) for w in comp.warnings
+                         if not (sub_dir == "dungeon" and w.endswith("is accepted but never turned in"))]
+            errors += ["[%s] %s" % (sub_dir, e) for e in comp.errors]
     return guides, warnings, errors
 
 
@@ -1377,7 +1605,7 @@ def main():
     for g in guides + track_guides:
         print("%-32s %3d steps   est. level at the end: %.1f" % (g["name"], len(g["steps"]), g["_endLevel"]))
     for g in side_guides:
-        print("%-32s %3d steps   class quests" % (g["name"], len(g["steps"])))
+        print("%-32s %3d steps   %s" % (g["name"], len(g["steps"]), "dungeon chain" if g.get("chain") else "class quests"))
     for w in warnings:
         print("WARN  " + w)
     for e in errors:
@@ -1396,6 +1624,10 @@ def main():
         guides = guides + all_side
         for g in guides:
             write_guide(g, g["_file"], g["_route"])
+        current = {g["_file"] + ".lua" for g in guides}
+        for f in os.listdir(OUT):
+            if f.startswith("Chain_") and f.endswith(".lua") and f not in current:
+                os.remove(os.path.join(OUT, f))
         # Guides.xml load list for the TOC, in route order
         xml = ['<Ui xmlns="http://www.blizzard.com/wow/ui/">',
                "    <!-- GENERATED by Tools/build_guides.py from Tools/routes/ORDER and ORDER.<race> -->"]
