@@ -16,12 +16,12 @@ accept   3524
 sethearth Auberdine @37.0,44.1 {npc=Innkeeper Shaussiy} || Talk to the innkeeper and choose "Make this inn your home".
 
 accept   983
-accept   947
 complete 3524 @36.4,50.9
 complete 983 @35.7,47.7
 turnin   983
 accept   1001
 turnin   3524
+accept   947
 accept   4681
 complete 4681 @31.8,46.3
 turnin   4681
@@ -46,7 +46,6 @@ turnin   956
 accept   957
 turnin   2118
 accept   2138
-accept   965
 turnin   984
 accept   985
 accept   4761
@@ -79,6 +78,7 @@ accept   982
 turnin   958
 turnin   4761
 accept   4762
+accept   965
 complete 1001 @33.7,37.5
 complete 982 @38.9,28.1
 turnin   1001

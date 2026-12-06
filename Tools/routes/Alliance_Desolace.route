@@ -27,6 +27,8 @@ complete 1439 @53.0,29.1
 complete 5741 @55.2,30.1
 complete 97284 @54.7,28.2
 turnin   1439
+accept   1440
+complete 1440 @55.4,26.5 | Escort Dalinda Malem out of Thunder Axe Fortress. || Stay close and keep her alive until she is out of the fortress.
 turnin   5741
 accept   6027
 accept   6161
@@ -42,6 +44,7 @@ complete 5501 @52.5,58.9
 turnin   5561
 turnin   5501
 turnin   97284
+turnin   1440
 turnin   1387
 level 37 @70.1,15.6 | Kill Hatefury Betrayer and Hatefury Hellcaller here until level 37 (the next quests need it).
 accept   261

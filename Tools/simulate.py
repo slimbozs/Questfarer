@@ -305,6 +305,15 @@ class Run:
     def step(self, ev, out):
         if out.get("ifknown"):  # the route never learns that flight path itself
             return
+        # a quest you only have if someone shared it: the route doesn't count on it
+        shared = self.__dict__.setdefault("shared", set())
+        if out.get("shared"):
+            shared.add(out["accept"])
+            return
+        ids = [out.get(k) for k in ("turnin", "complete") if out.get(k) is not None]
+        ids = [i for x in ids for i in (x if isinstance(x, list) else [x])]
+        if ids and set(ids) <= shared:
+            return
         lvl = self.level(ev["xp0"])
         mp = out.get("map")
         self.city_pass(next((a for a, m in CITY_AREAS.items() if m == mp), None), lvl, ev)

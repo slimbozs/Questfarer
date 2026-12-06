@@ -106,6 +106,8 @@ function QF:IsStepDone(step)
     -- the other way: you know (or don't know) the flight path it needs
     if step.ifknown and not self:KnowsFlightPath(step.ifknown) then return true end
     if step.ifunknown and self:KnowsFlightPath(step.ifunknown) then return true end
+    -- shared with you or not, there is nothing to take up here
+    if step.shared then return true end
     local t = step.type
     if t == "accept" then
         return self:IsTurnedIn(step.qid, step.qtitle) or self:FindInLog(step.qid, step.qtitle) ~= nil

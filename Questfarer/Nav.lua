@@ -150,6 +150,13 @@ local function stepTarget(step)
     if step.type == "note" then step = Nav:NoteTarget(step) end
     if not (step and placed(step)) then return nil end
     local title = targetName(step)
+    -- the guide's way in first (a cave mouth), then the step
+    local vm, vx, vy, vi
+    if QF.Paths then vm, vx, vy, vi = QF.Paths:ViaTarget(step) end
+    if vm then
+        return { map = vm, x = vx / 100, y = vy / 100, title = title,
+            key = ("cp%d:%d:%.1f:%.1f"):format(vi, vm, vx, vy) }
+    end
     return {
         map = step.map, x = step.x / 100, y = step.y / 100, title = title,
         key = ("%d:%.1f:%.1f"):format(step.map, step.x, step.y),
@@ -255,6 +262,9 @@ end
 -- The point the arrow should aim at: the end of the leg under way, so a walk points at the flight master, the dock
 -- or the step itself, never at a turn on a road you didn't take. Nil means use Paths.lua.
 function Nav:Next()
+    -- a passed checkpoint moves the target on
+    local step = QF:CurrentStep()
+    if step and step.via and not InCombatLockdown() then self:Push() end
     local journey = self:Read()
     if not journey then return nil end
     local leg = journey.legs and journey.legs[1]

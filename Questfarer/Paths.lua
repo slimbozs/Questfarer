@@ -253,7 +253,7 @@ function Paths:RawCheckpoints(step, pc, px, py)
     if step.via then
         for _, v in ipairs(step.via) do
             local c, x, y = self:World(v[3] or step.map, v[1], v[2])
-            if c then table.insert(list, { c = c, x = x, y = y }) end
+            if c then table.insert(list, { c = c, x = x, y = y, map = v[3] or step.map, mx = v[1], my = v[2] }) end
         end
         return list
     end
@@ -271,6 +271,14 @@ function Paths:RawCheckpoints(step, pc, px, py)
         end
     end
     return list
+end
+
+-- the guide's next way point for a step as map, x, y (0-100), for the navigation engine
+function Paths:ViaTarget(step)
+    if not (step and step.via) then return nil end
+    self:Next(step)
+    local cp = self.step == step and self.checkpoints and self.checkpoints[self.cpIndex]
+    if cp and cp.mx then return cp.map, cp.mx, cp.my, self.cpIndex end
 end
 
 -- returns continent, X, Y, label, or nil to point at the step itself

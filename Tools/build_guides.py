@@ -157,7 +157,9 @@ def mob_level(data, q):
         it = data.items.get(str(i[0] if isinstance(i, list) else i)) or {}
         if it.get("objectDrops"):
             continue  # can be looted from objects
-        drops = [top(data.npcs.get(str(n)) or {}) for n in as_list(it.get("npcDrops"))]
+        # a vendor listed as a "dropper" (Rhapsody Malt from the innkeeper) is bought from, not killed
+        sellers = set(as_list(it.get("vendors")))
+        drops = [top(data.npcs.get(str(n)) or {}) for n in as_list(it.get("npcDrops")) if n not in sellers]
         if drops:
             lv = max(lv, min(drops))
     return lv
@@ -543,6 +545,7 @@ class Compiler:
         self.accepted, self.turned = [], []  # (qid, classes or None)
         self.solo_checked = set()
         self.optional = set()  # elite quests and the quests that follow them
+        self.shared = set()  # quests the route only finishes if you already have them (shared by someone)
         self.level = 1
         self.class_level = {}
         self.xp_total = 0
@@ -1191,6 +1194,10 @@ class Compiler:
                 self.optional.add(qid)
             if st["opts"].get("optional"):  # a drop not every mob gives, skipping it drops the rest too
                 self.optional.add(qid)
+            if st["opts"].get("shared"):  # started far off route: only if someone shared it with you
+                self.optional.add(qid)
+                self.shared.add(qid)
+                out["shared"] = True
             if st["opts"].get("rare"):  # started by a rare's drop: a hunt step you can skip
                 self.optional.add(qid)
                 out["rare"] = True
@@ -1210,7 +1217,7 @@ class Compiler:
             if self.has(self.turned, qid, classes) and not again:
                 self.err(w, "quest %d turned in twice" % qid)
             self.turned.append((qid, classes))
-            if not classes and not again:
+            if not classes and not again and qid not in self.shared:
                 self.xp_total += self.quest_xp(qid)
         if st["text"]:
             out["text"] = st["text"]
@@ -1452,7 +1459,7 @@ def lua_val(v):
 
 KEY_ORDER = ["accept", "turnin", "complete", "buy", "train", "getfp", "fly", "sethearth", "hearth", "level", "go", "note",
              "title", "titles", "npc", "quest", "counts", "text", "map", "x", "y", "radius", "class", "race", "notclass", "ifknown", "ifunknown", "tip",
-             "qlevel", "pre", "preall", "optional", "elite", "rare", "via", "spots", "items", "targets", "area", "patrol"]
+             "qlevel", "pre", "preall", "optional", "shared", "elite", "rare", "via", "spots", "items", "targets", "area", "patrol"]
 
 
 def write_guide(guide, fname, route_name):
