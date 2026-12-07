@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.7
+
+- Dun Morogh (Dwarf & Gnome): Stolen Blasting Powder is taken as soon as the Empty Powder Keg drops from the
+  Rockjaw Skullthumpers. You hand it in with Those Blasted Troggs! at the quarry and pick up the second part
+  before heading east.
+
 ## 1.5.6
 
 - Dun Morogh (Dwarf & Gnome): Tundra MacGrann's Stolen Stash (Old Icebeard is an elite) and Frosthowl (deep in
