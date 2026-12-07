@@ -76,33 +76,32 @@ QF:RegisterGuide({
         { accept = 433, title = "The Public Servant", npc = "Senator Mehr Stonehallow", x = 68.7, y = 56, qlevel = 11 }, -- Dwarf_DunMorogh.route:71
         { accept = 432, title = "Those Blasted Troggs!", npc = "Foreman Stonebrow", x = 69.1, y = 56.3, qlevel = 9 }, -- Dwarf_DunMorogh.route:72
         { complete = 432, title = "Those Blasted Troggs!", text = "Kill 6 Rockjaw Skullthumpers.", x = 69.1, y = 58.8, targets = { "Rockjaw Skullthumper" }, area = { 69.5, 58.8, 70.3, 59.3, 69.7, 57.1, 67.2, 58.6, 70.3, 57.1, 67.5, 60.2, 70.8, 54, 73.2, 53.3, 72.2, 52.2, 72.6, 52.4 } }, -- Dwarf_DunMorogh.route:73
-        { accept = 96391, title = "Underground Map", text = "Loot the Dark Iron Map (Dark Iron Spy, Captain Beld) and use it to start the quest", x = 77.6, y = 61.3, tip = "On the way you pass objectives of \"The Public Servant\", \"Never Saddle on Quality\" (Rockjaw Bonesnapper, Pristine Leopard Pelt) - do them as you go.", qlevel = 15, items = { 274268 } }, -- Dwarf_DunMorogh.route:74
-        { complete = 95212, title = "Never Saddle on Quality", text = "Collect 6 Pristine Leopard Pelts (Elder Snow Leopard).", x = 78.4, y = 57.3, targets = { "Elder Snow Leopard" }, area = { 78.6, 57.2, 78.8, 57.8, 77.1, 57.2, 77, 57.9, 80.1, 57.2, 80.4, 57.6, 77.9, 54.7, 77.1, 54.9, 79, 60, 76.8, 60.4 } }, -- Dwarf_DunMorogh.route:75
-        { turnin = 413, title = "Shimmer Stout", npc = "Mountaineer Barleybrew", x = 86.3, y = 48.8, tip = "On the way you pass objectives of \"The Public Servant\" (Rockjaw Bonesnapper) - do them as you go." }, -- Dwarf_DunMorogh.route:76
-        { accept = 419, title = "The Lost Pilot", npc = "Pilot Hammerfoot", x = 83.9, y = 39.2, qlevel = 10 }, -- Dwarf_DunMorogh.route:77
-        { turnin = 419, title = "The Lost Pilot", npc = "A Dwarven Corpse", x = 79.7, y = 36.2 }, -- Dwarf_DunMorogh.route:78
-        { accept = 417, title = "A Pilot's Revenge", npc = "A Dwarven Corpse", x = 79.7, y = 36.2, qlevel = 11, pre = { 419 } }, -- Dwarf_DunMorogh.route:79
-        { complete = 417, title = "A Pilot's Revenge", text = "Collect Mangy Claw (Mangeclaw).", x = 78.3, y = 37.8, items = { 3117 }, targets = { "Mangeclaw" } }, -- Dwarf_DunMorogh.route:80
-        { turnin = 417, title = "A Pilot's Revenge", npc = "Pilot Hammerfoot", x = 83.9, y = 39.2 }, -- Dwarf_DunMorogh.route:81
-        { accept = 95213, title = "Stolen Blasting Powder", text = "Loot the Empty Powder Keg (Rockjaw Skullthumper, Rockjaw Ambusher) and use it to start the quest", x = 71.7, y = 52.6, tip = "On the way you pass objectives of \"The Public Servant\" (Rockjaw Bonesnapper) - do them as you go.", qlevel = 10, items = { 268548 } }, -- Dwarf_DunMorogh.route:82
-        { complete = 95213, title = "Stolen Blasting Powder", text = "Collect Empty Powder Keg (Rockjaw Skullthumper, Rockjaw Ambusher).", x = 71.7, y = 52.6, targets = { "Rockjaw Skullthumper", "Rockjaw Bonesnapper", "Rockjaw Ambusher" }, area = { 71.8, 52.4, 71.2, 52.7, 72.6, 52.4, 72.9, 52.7, 72.1, 55, 72, 49.9, 73.4, 55.1, 69.7, 57.1, 70, 57.9, 70.5, 58.4 } }, -- Dwarf_DunMorogh.route:83
-        { complete = 433, title = "The Public Servant", text = "Kill 10 Rockjaw Bonesnappers.", x = 71.4, y = 52.5, targets = { "Rockjaw Bonesnapper" }, area = { 71.2, 52.7, 71.8, 52.4, 72.9, 52.2, 72.9, 54.1, 72, 49.9, 70.6, 55.3, 74.7, 55.9, 79.7, 54, 79.6, 55.1, 76.2, 60.3 } }, -- Dwarf_DunMorogh.route:84
-        { turnin = 95213, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8 }, -- Dwarf_DunMorogh.route:85
-        { accept = 95214, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8, qlevel = 10, pre = { 95213 } }, -- Dwarf_DunMorogh.route:86
+        { accept = 95213, title = "Stolen Blasting Powder", text = "Loot the Empty Powder Keg (Rockjaw Skullthumper, Rockjaw Ambusher) and use it to start the quest", x = 69.1, y = 58.8, qlevel = 10, items = { 268548 } }, -- Dwarf_DunMorogh.route:74
+        { turnin = 432, title = "Those Blasted Troggs!", npc = "Foreman Stonebrow", x = 69.1, y = 56.3 }, -- Dwarf_DunMorogh.route:75
+        { turnin = 95213, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8 }, -- Dwarf_DunMorogh.route:76
+        { accept = 95214, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8, qlevel = 10, pre = { 95213 } }, -- Dwarf_DunMorogh.route:77
+        { accept = 96391, title = "Underground Map", text = "Loot the Dark Iron Map (Dark Iron Spy, Captain Beld) and use it to start the quest", x = 77.6, y = 61.3, tip = "On the way you pass objectives of \"The Public Servant\", \"Never Saddle on Quality\", \"Stolen Blasting Powder\" (Rockjaw Bonesnapper, Pristine Leopard Pelt, Stolen Blasting Powder) - do them as you go.", qlevel = 15, items = { 274268 } }, -- Dwarf_DunMorogh.route:78
+        { complete = 95212, title = "Never Saddle on Quality", text = "Collect 6 Pristine Leopard Pelts (Elder Snow Leopard).", x = 78.4, y = 57.3, targets = { "Elder Snow Leopard" }, area = { 78.6, 57.2, 78.8, 57.8, 77.1, 57.2, 77, 57.9, 80.1, 57.2, 80.4, 57.6, 77.9, 54.7, 77.1, 54.9, 79, 60, 76.8, 60.4 } }, -- Dwarf_DunMorogh.route:79
+        { turnin = 413, title = "Shimmer Stout", npc = "Mountaineer Barleybrew", x = 86.3, y = 48.8, tip = "On the way you pass objectives of \"The Public Servant\", \"Stolen Blasting Powder\" (Rockjaw Bonesnapper, Stolen Blasting Powder) - do them as you go." }, -- Dwarf_DunMorogh.route:80
+        { accept = 419, title = "The Lost Pilot", npc = "Pilot Hammerfoot", x = 83.9, y = 39.2, qlevel = 10 }, -- Dwarf_DunMorogh.route:81
+        { turnin = 419, title = "The Lost Pilot", npc = "A Dwarven Corpse", x = 79.7, y = 36.2 }, -- Dwarf_DunMorogh.route:82
+        { accept = 417, title = "A Pilot's Revenge", npc = "A Dwarven Corpse", x = 79.7, y = 36.2, qlevel = 11, pre = { 419 } }, -- Dwarf_DunMorogh.route:83
+        { complete = 417, title = "A Pilot's Revenge", text = "Collect Mangy Claw (Mangeclaw).", x = 78.3, y = 37.8, items = { 3117 }, targets = { "Mangeclaw" } }, -- Dwarf_DunMorogh.route:84
+        { turnin = 417, title = "A Pilot's Revenge", npc = "Pilot Hammerfoot", x = 83.9, y = 39.2 }, -- Dwarf_DunMorogh.route:85
+        { complete = 433, title = "The Public Servant", text = "Kill 10 Rockjaw Bonesnappers.", x = 71.4, y = 52.5, tip = "On the way you pass objectives of \"Stolen Blasting Powder\" (Stolen Blasting Powder) - do them as you go.", targets = { "Rockjaw Bonesnapper" }, area = { 71.2, 52.7, 71.8, 52.4, 72.9, 52.2, 72.9, 54.1, 72, 49.9, 70.6, 55.3, 74.7, 55.9, 79.7, 54, 79.6, 55.1, 76.2, 60.3 } }, -- Dwarf_DunMorogh.route:86
         { complete = 95214, title = "Stolen Blasting Powder", text = "Collect 16 Stolen Blasting Powder (Rockjaw Ambusher, Rockjaw Backbreaker).", x = 72.5, y = 53.7, targets = { "Rockjaw Ambusher", "Rockjaw Backbreaker" }, area = { 72.6, 53.9, 71.3, 54.3, 72.1, 55, 73.4, 55.1, 73.4, 51.3, 70.3, 52.3, 75.7, 57.7, 79.4, 54.1, 79.5, 55.7, 79.4, 57.8 } }, -- Dwarf_DunMorogh.route:87
         { turnin = 95214, title = "Stolen Blasting Powder", npc = "Quarrymaster Thesten", x = 69.2, y = 54.8 }, -- Dwarf_DunMorogh.route:88
-        { turnin = 432, title = "Those Blasted Troggs!", npc = "Foreman Stonebrow", x = 69.1, y = 56.3 }, -- Dwarf_DunMorogh.route:89
-        { turnin = 433, title = "The Public Servant", npc = "Senator Mehr Stonehallow", x = 68.7, y = 56 }, -- Dwarf_DunMorogh.route:90
-        { accept = 96392, title = "Farsen's Watch", npc = "Earthseer Farsen", x = 64.9, y = 58.5, qlevel = 13 }, -- Dwarf_DunMorogh.route:91
-        { turnin = 96408, title = "A Visitor to Dun Morogh", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:92
-        { complete = 96392, title = "Farsen's Watch", text = "Talk to Earthseer Farsen.", x = 64.9, y = 58.5, targets = { "Earthseer Farsen" } }, -- Dwarf_DunMorogh.route:93
-        { turnin = 96392, title = "Farsen's Watch", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:94
-        { turnin = 96391, title = "Underground Map", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:95
-        { turnin = 95212, title = "Never Saddle on Quality", npc = "Rudra Amberstill", x = 63.1, y = 49.9 }, -- Dwarf_DunMorogh.route:96
-        { train = "Kharanos" }, -- Dwarf_DunMorogh.route:98
-        { note = "Run to Stormwind, through Ironforge (take the Deeprun Tram to Stormwind)." }, -- Dwarf_DunMorogh.route:101
-        { train = "Stormwind" }, -- Dwarf_DunMorogh.route:102
-        { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Dwarf_DunMorogh.route:103
-        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Dwarf_DunMorogh.route:104
+        { turnin = 433, title = "The Public Servant", npc = "Senator Mehr Stonehallow", x = 68.7, y = 56 }, -- Dwarf_DunMorogh.route:89
+        { accept = 96392, title = "Farsen's Watch", npc = "Earthseer Farsen", x = 64.9, y = 58.5, qlevel = 13 }, -- Dwarf_DunMorogh.route:90
+        { turnin = 96408, title = "A Visitor to Dun Morogh", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:91
+        { complete = 96392, title = "Farsen's Watch", text = "Talk to Earthseer Farsen.", x = 64.9, y = 58.5, targets = { "Earthseer Farsen" } }, -- Dwarf_DunMorogh.route:92
+        { turnin = 96392, title = "Farsen's Watch", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:93
+        { turnin = 96391, title = "Underground Map", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:94
+        { turnin = 95212, title = "Never Saddle on Quality", npc = "Rudra Amberstill", x = 63.1, y = 49.9 }, -- Dwarf_DunMorogh.route:95
+        { train = "Kharanos" }, -- Dwarf_DunMorogh.route:97
+        { note = "Run to Stormwind, through Ironforge (take the Deeprun Tram to Stormwind)." }, -- Dwarf_DunMorogh.route:100
+        { train = "Stormwind" }, -- Dwarf_DunMorogh.route:101
+        { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Dwarf_DunMorogh.route:102
+        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Dwarf_DunMorogh.route:103
     },
 })

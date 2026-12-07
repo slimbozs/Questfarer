@@ -71,6 +71,10 @@ accept   95212
 accept   433
 accept   432
 complete 432 @69.1,58.8
+accept   95213 @69.1,58.8
+turnin   432
+turnin   95213
+accept   95214
 accept   96391 @77.6,61.3
 complete 95212 @78.4,57.3
 turnin   413
@@ -79,14 +83,9 @@ turnin   419
 accept   417
 complete 417 @78.3,37.8
 turnin   417
-accept   95213 @71.7,52.6
-complete 95213 @71.7,52.6
 complete 433 @71.4,52.5
-turnin   95213
-accept   95214
 complete 95214 @72.5,53.7
 turnin   95214
-turnin   432
 turnin   433
 accept   96392
 turnin   96408
