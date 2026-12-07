@@ -13,7 +13,7 @@ QF:RegisterGuide({
     minLevel = 5,
     maxLevel = 12,
     map = 1426,
-    next = "Dwarf & Gnome 11-15 Darkshore",
+    next = "Dwarf & Gnome 12-13 Loch Modan",
     steps = {
         { turnin = 96628, title = "The Adventurer", npc = "Eric Brighthammer", x = 46.6, y = 53.9 }, -- Dwarf_DunMorogh.route:13
         { accept = 96608, title = "The Great Outdoors", npc = "Eric Brighthammer", x = 46.6, y = 53.9, qlevel = 6 }, -- Dwarf_DunMorogh.route:14
@@ -99,9 +99,7 @@ QF:RegisterGuide({
         { turnin = 96391, title = "Underground Map", npc = "Earthseer Farsen", x = 64.9, y = 58.5 }, -- Dwarf_DunMorogh.route:94
         { turnin = 95212, title = "Never Saddle on Quality", npc = "Rudra Amberstill", x = 63.1, y = 49.9 }, -- Dwarf_DunMorogh.route:95
         { train = "Kharanos" }, -- Dwarf_DunMorogh.route:97
-        { note = "Run to Stormwind, through Ironforge (take the Deeprun Tram to Stormwind)." }, -- Dwarf_DunMorogh.route:100
-        { train = "Stormwind" }, -- Dwarf_DunMorogh.route:101
-        { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Dwarf_DunMorogh.route:102
-        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Dwarf_DunMorogh.route:103
+        { getfp = "Ironforge", npc = "Gryth Thurden", map = 1455, x = 55.5, y = 47.7, tip = "The Auction House is in the Commons, on the west side of the city. It often sells Boar Intestines, Bear Meat and Spider Ichor: Thelsamar Blood Sausages in Loch Modan needs 3 of each." }, -- Dwarf_DunMorogh.route:100
+        { note = "Run to Loch Modan." }, -- Dwarf_DunMorogh.route:101
     },
 })

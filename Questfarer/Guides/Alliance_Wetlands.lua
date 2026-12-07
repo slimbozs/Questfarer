@@ -66,9 +66,7 @@ QF:RegisterGuide({
         { complete = 294, title = "Ormer's Revenge", text = "Kill 10 Mottled Raptors and 10 Mottled Screechers.", x = 24.8, y = 48.5, targets = { "Mottled Raptor", "Mottled Screecher" }, area = { 24.2, 48.3, 25.8, 48.9, 26, 47.5, 23.9, 47.1, 24.1, 50.4, 24.2, 52.5, 20.7, 48.8, 21.4, 51.9, 29.5, 46.5, 27.2, 43.5 } }, -- Alliance_Wetlands.route:61
         { turnin = 294, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, via = { { 34.4, 41.4 }, { 37.2, 43 } } }, -- Alliance_Wetlands.route:62
         { hearth = "Menethil Harbor" }, -- Alliance_Wetlands.route:65
-        { fly = "Sentinel Hill", npc = "Shellei Brondir", x = 9.5, y = 59.7, race = { "Human", "NightElf", "Skyborne" } }, -- Alliance_Wetlands.route:66
-        { fly = "Stormwind", npc = "Shellei Brondir", x = 9.5, y = 59.7, race = { "Dwarf", "Gnome" } }, -- Alliance_Wetlands.route:67
-        { getfp = "Sentinel Hill", npc = "Thor", map = 1436, x = 56.5, y = 52.6, race = { "Dwarf", "Gnome" }, tip = "You don't have this flight path yet: run here from Stormwind." }, -- Alliance_Wetlands.route:68
-        { note = "Run to Duskwood." }, -- Alliance_Wetlands.route:69
+        { fly = "Sentinel Hill", npc = "Shellei Brondir", x = 9.5, y = 59.7 }, -- Alliance_Wetlands.route:66
+        { note = "Run to Duskwood." }, -- Alliance_Wetlands.route:67
     },
 })

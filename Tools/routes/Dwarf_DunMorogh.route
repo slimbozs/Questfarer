@@ -8,7 +8,7 @@ faction Alliance
 races Dwarf,Gnome
 levels 5 12
 map 1426
-next Dwarf & Gnome 11-15 Darkshore
+next Dwarf & Gnome 12-13 Loch Modan
 
 turnin   96628
 accept   96608
@@ -96,8 +96,6 @@ turnin   95212
 
 train Kharanos
 
-# On to Darkshore (the best zone from here)
-note Run to Stormwind, through Ironforge (take the Deeprun Tram to Stormwind).
-train Stormwind
-getfp Stormwind @71.3,72.2,1453 {npc=Dungar Longdrink}
-note Take the boat from Stormwind Harbor to Auberdine. @36.3,45.6,1439
+# On to Loch Modan, through Ironforge for its flight path
+getfp Ironforge @55.5,47.7,1455 {npc=Gryth Thurden} || The Auction House is in the Commons, on the west side of the city. It often sells Boar Intestines, Bear Meat and Spider Ichor: Thelsamar Blood Sausages in Loch Modan needs 3 of each.
+note Run to Loch Modan.

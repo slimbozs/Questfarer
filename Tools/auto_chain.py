@@ -147,6 +147,13 @@ TIER_MIN_RATE = 0.5
 TIER_SHARE = 0.6
 TIER_MIN_MINUTES = 30
 GRIND_MARGIN = 1.0       # a zone must beat grinding by this factor
+# --flow: among zones close to the best, take the one that leaves you best placed. Each is played out
+# whole, then the best zone from where it ends is added for another 90 minutes. Going back to a zone
+# you already left costs extra, so the chain doesn't zigzag between neighbours.
+FLOW = False
+FLOW_SHARE = 0.8
+FLOW_HORIZON = 5400
+FLOW_REVISIT = 20 * 60
 
 
 def run(*args):
@@ -494,6 +501,62 @@ def tier_rows(rows):
     return [pick] + [zr for zr in rows if zr is not pick]
 
 
+def flow_score(state, data, z, r, visits, rows):
+    """XP/s over playing zone z out, then the best next zone for FLOW_HORIZON."""
+    comp = state.comp
+    xp0, nturned, lvl0 = comp.xp_total, len(comp.turned), cz.PLAYER_LEVEL
+    allfps = fp_npcs(data)
+    fms = [allfps[n][0] for n in state.fps if n in allfps]
+    here = state.pos[0] if state.pos else None
+    try:
+        level = comp.est_level()
+        pl = pz.Planner(data, comp, z, int(level), int(level) + 8, TRACK["races"], faction())
+        runner = next((rr for zz, rr in rows if zz != z), None)
+        if runner:
+            pl.next_rate, pl.next_level, pl.next_ref = runner["hrate"], level, level
+        steps, _ = pl.plan(r["start"], TIER_MIN_RATE if TIER else pz.MIN_RATE)
+        xp, secs = pl.summary
+        if not xp:
+            return 0, None
+        end = next((s[2] for s in reversed(steps) if len(s) > 2 and s[2]), r["start"])
+        cost = r["trip"] + secs
+        if z != here and visits.get(z):
+            cost += FLOW_REVISIT
+        cz.PLAYER_LEVEL = comp.est_level()
+        best, then = 0, None
+        for z2 in cz.FACTION_ZONES[faction()]:
+            r2 = cz.evaluate_zone(data, comp, z2, comp.est_level(), end, TRACK["races"], faction(), fms,
+                                  min_rate=TIER_MIN_RATE if TIER else pz.MIN_RATE, horizon=FLOW_HORIZON)
+            if not r2 or not r2["quests"]:
+                continue
+            h = r2["hrate"]
+            if z2 == z or visits.get(z2):
+                h *= FLOW_HORIZON / (FLOW_HORIZON + FLOW_REVISIT)
+            if h > best:
+                best, then = h, z2
+        return (xp + best * FLOW_HORIZON / 3600) / (cost + FLOW_HORIZON), then
+    finally:
+        comp.xp_total = xp0
+        del comp.turned[nturned:]
+        cz.PLAYER_LEVEL = lvl0
+
+
+def flow_rows(rows, state, data, visits):
+    if not FLOW or len(rows) < 2:
+        return rows
+    pool = [zr for zr in rows if zr[1]["hrate"] >= rows[0][1]["hrate"] * FLOW_SHARE]
+    if len(pool) < 2:
+        return rows
+    scored = []
+    for z, r in pool:
+        score, then = flow_score(state, data, z, r, visits, rows)
+        scored.append((score, z, r, then))
+        print("   flow at %.1f: %-12s %6.0f XP/h@90 -> %6.0f XP/h with %s after" % (
+            state.level, SHORT.get(z, z), r["hrate"], score * 3600, SHORT.get(then, then)), flush=True)
+    score, z, r, then = max(scored, key=lambda t: t[0])
+    return [(z, r)] + [zr for zr in rows if zr[0] != z]
+
+
 def best_zones(state, data, level=None):
     comp = state.comp
     if level:
@@ -520,9 +583,11 @@ def main():
                     help="keep the track's chained guides from routes/ORDER* and carry on after the last one")
     ap.add_argument("--bands", help="zone band file (see load_bands): only use these zones per level band")
     ap.add_argument("--tier", action="store_true", help="fewer, longer zone visits (see TIER above)")
+    ap.add_argument("--flow", action="store_true", help="pick zones by where they leave you (see FLOW above)")
     a = ap.parse_args()
-    global TRACK, FIXED, TIER
+    global TRACK, FIXED, TIER, FLOW
     TIER = a.tier
+    FLOW = a.flow
     if TIER:
         pz.MAX_GRIND = TIER_MAX_GRIND
         pz.CHAIN_GRAY = True
@@ -575,7 +640,7 @@ def main():
                 break
             rows, z, r = [], None, None
             if ranked:
-                rows = tier_rows(band_rows(ranked, st.level))
+                rows = flow_rows(tier_rows(band_rows(ranked, st.level)), st, data, visits)
                 z, r = rows[0]
                 if step == 0 and not a.resume and TRACK["first"] and TRACK["first"] not in banned:
                     z = TRACK["first"]
@@ -598,7 +663,7 @@ def main():
                 ranked = [zr for zr in best_zones(st, data, grind_to) if zr[0] not in banned]
                 if not ranked:
                     break
-                rows = tier_rows(band_rows(ranked, grind_to))
+                rows = flow_rows(tier_rows(band_rows(ranked, grind_to)), st, data, visits)
                 z, r = rows[0]
             # runner-up from the free ranking, a one-zone band has none
             runner = next((rr for zz, rr in ranked if zz != z), None)

@@ -4,9 +4,9 @@
     <Script file="Human_Elwynn.lua"/>
     <Script file="Dwarf_Coldridge.lua"/>
     <Script file="Dwarf_DunMorogh.lua"/>
-    <Script file="Dwarf_Darkshore.lua"/>
     <Script file="Dwarf_LochModan.lua"/>
-    <Script file="Dwarf_Darkshore2.lua"/>
+    <Script file="Dwarf_Westfall.lua"/>
+    <Script file="Dwarf_Darkshore.lua"/>
     <Script file="OrcTroll_ValleyOfTrials.lua"/>
     <Script file="OrcTroll_Durotar.lua"/>
     <Script file="NightElf_Shadowglen.lua"/>
