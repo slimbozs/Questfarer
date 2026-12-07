@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.8
+
+- Dwarf & Gnome 12-20: after Dun Morogh you pick up the Ironforge flight path, do Loch Modan next door, then
+  Westfall, then all of Darkshore in one visit before Redridge. No more Darkshore, Loch Modan, Darkshore back and
+  forth, and two boat trips less.
+- Loch Modan: Thelsamar Blood Sausages is done on the way to your other quests. The Ironforge step tells you the
+  Auction House often has the parts. Silver of the Waves waits until you are level 13 and warns about the Young
+  Threshadons in the loch. Ironband's Excavation and Excavation Tools are left out (level 17-19 troggs).
+- Westfall (Dwarf & Gnome): The Killing Fields and The People's Militia part 2 come later, when you have the
+  level for them.
+
 ## 1.5.7
 
 - Dun Morogh (Dwarf & Gnome): Stolen Blasting Powder is taken as soon as the Empty Powder Keg drops from the
