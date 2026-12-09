@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.5.9
+
+- The arrow follows a quest's objectives: when they are in different places (Testing the Wells), it moves on to
+  the one left once the first is done.
+- When the route suggests your Hearthstone, the arrow keeps to the way on foot until you use it. The step card
+  still shows the Hearthstone option.
+- Item tooltips say which quest still needs the item. If you sell one to a vendor, a popup offers to buy it back.
+- Kill-and-collect steps drop the "Collect ..." line once you have the items.
+- Drop steps name the mobs at the step's spot first, and the "on the way" tips are shorter.
+- Quest givers with several quests: the pick from their list waits a moment. This should stop the rare case
+  where the NPC stopped answering until /reload.
+- Westfall (Dwarf, Gnome and Night Elf): the Sentinel Hill flight path is taken when you arrive. Patrolling
+  Westfall points at the gnoll camp, and The Killing Fields is done with the Saldean's Farm quests. The Forgotten
+  Heirloom is back in for Dwarf & Gnome.
+- Dun Morogh (Dwarf & Gnome): a warning at the Leper Gnome camp, a corrected spot for Underground Map, and The
+  Public Servant is done together with Never Saddle on Quality.
+
 ## 1.5.8
 
 - Dwarf & Gnome 12-20: after Dun Morogh you pick up the Ironforge flight path, do Loch Modan next door, then
