@@ -17,10 +17,10 @@ QF:RegisterGuide({
     ability = "Eye of the Emberseer",
     steps = {
         { accept = 6804, title = "Poisoned Water", npc = "Duke Hydraxis", x = 79.3, y = 73.7, qlevel = 56 }, -- Chain_6821.route:10
-        { complete = 6804, title = "Poisoned Water", text = "Collect 12 Discordant Bracers (Blighted Surge, Plague Ravager).", map = 1423, x = 53.6, y = 68.1, tip = "Use the Aspect of Neptulon on poisoned elementals of Eastern Plaguelands.", items = { 17310 }, targets = { "Plague Ravager", "Blighted Surge", "Blighted Horror" }, area = { 53.9, 67.9, 52.1, 69, 54.5, 66.5, 51.9, 67.3, 55.5, 67.6, 54, 70.2, 57, 70.1, 57.8, 69.5 } }, -- Chain_6821.route:11
-        { turnin = 6804, title = "Poisoned Water", npc = "Duke Hydraxis", x = 79.3, y = 73.7 }, -- Chain_6821.route:12
+        { complete = 6804, title = "Poisoned Water", text = "Collect 12 Discordant Bracers (Blighted Surge, Plague Ravager).", map = 1423, x = 53.6, y = 68.1, tip = "Use the Aspect of Neptulon on poisoned elementals of Eastern Plaguelands.", items = { 17310 }, targets = { "Plague Ravager", "Blighted Surge", "Blighted Horror" }, area = { 53.9, 67.9, 52.1, 69, 54.5, 66.5, 51.9, 67.3, 55.5, 67.6, 54, 70.2, 57, 70.1, 57.8, 69.5 }, need = { 17309 } }, -- Chain_6821.route:11
+        { turnin = 6804, title = "Poisoned Water", npc = "Duke Hydraxis", x = 79.3, y = 73.7, need = { 17309 } }, -- Chain_6821.route:12
         { accept = 6805, title = "Stormers and Rumblers", npc = "Duke Hydraxis", x = 79.3, y = 73.7, qlevel = 57 }, -- Chain_6821.route:13
-        { complete = 6805, title = "Stormers and Rumblers", text = "Kill 15 Dust Stormers and 15 Desert Rumblers.", map = 1451, x = 30.8, y = 15.8, targets = { "Dust Stormer", "Desert Rumbler" }, area = { 31, 15.8, 29.8, 15.4, 31.4, 14.4, 32.6, 16.8, 31.8, 17.8, 29.2, 14.2, 33, 14.2, 29.2, 18, 27.2, 15.2, 33.4, 12.4 } }, -- Chain_6821.route:14
+        { complete = 6805, title = "Stormers and Rumblers", text = "Kill 15 Dust Stormers and 15 Desert Rumblers.", map = 1451, x = 30.8, y = 15.8, ospots = { { 31, 15.9 }, { 24.5, 12.5 } }, targets = { "Dust Stormer", "Desert Rumbler" }, area = { 31, 15.8, 29.8, 15.4, 31.4, 14.4, 32.6, 16.8, 31.8, 17.8, 29.2, 14.2, 33, 14.2, 29.2, 18, 27.2, 15.2, 33.4, 12.4 } }, -- Chain_6821.route:14
         { turnin = 6805, title = "Stormers and Rumblers", npc = "Duke Hydraxis", x = 79.3, y = 73.7 }, -- Chain_6821.route:15
         { accept = 6821, title = "Eye of the Emberseer", npc = "Duke Hydraxis", x = 79.3, y = 73.7, qlevel = 60, preall = { 6804, 6805 }, optional = { 6821 }, elite = true }, -- Chain_6821.route:16
     },

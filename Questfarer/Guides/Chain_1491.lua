@@ -17,8 +17,8 @@ QF:RegisterGuide({
     ability = "Smart Drinks",
     steps = {
         { accept = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18 }, -- Chain_1491.route:10
-        { complete = 865, title = "Raptor Horns", text = "Collect 5 Intact Raptor Horns (Sunscale Scytheclaw, Ishamuhale).", x = 57.2, y = 52.8, targets = { "Sunscale Scytheclaw", "Ishamuhale", "Takk the Leaper" }, area = { 57.1, 52.9, 57.1, 52, 57.9, 53.9, 58.3, 50, 56.6, 49, 60.3, 50.4, 54.3, 49.4, 53, 51.2, 60.9, 49.9, 56.7, 47.4 } }, -- Chain_1491.route:11
-        { turnin = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6 }, -- Chain_1491.route:12
+        { complete = 865, title = "Raptor Horns", text = "Collect 5 Intact Raptor Horns (Sunscale Scytheclaw, Ishamuhale).", x = 57.2, y = 52.8, targets = { "Sunscale Scytheclaw", "Ishamuhale", "Takk the Leaper" }, area = { 57.1, 52.9, 57.1, 52, 57.9, 53.9, 58.3, 50, 56.6, 49, 60.3, 50.4, 54.3, 49.4, 53, 51.2, 60.9, 49.9, 56.7, 47.4 }, need = { 5055 } }, -- Chain_1491.route:11
+        { turnin = 865, title = "Raptor Horns", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, need = { 5055 } }, -- Chain_1491.route:12
         { accept = 1491, title = "Smart Drinks", npc = "Mebok Mizzyrix", x = 62.4, y = 37.6, qlevel = 18, pre = { 865 } }, -- Chain_1491.route:13
     },
 })

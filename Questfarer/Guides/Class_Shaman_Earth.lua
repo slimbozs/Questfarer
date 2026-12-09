@@ -18,8 +18,8 @@ QF:RegisterGuide({
     ability = "Earth totems",
     steps = {
         { accept = 94373, title = "Call of Earth", npc = "Teo Hammerstorm", x = 28.8, y = 66.2, class = "SHAMAN", qlevel = 4 }, -- Class_Shaman_Earth.route:11
-        { complete = 94373, title = "Call of Earth", text = "Collect Iceclaw Bear Pendant (Frostmane Troll Whelp, Frostmane Novice).", x = 28.6, y = 80.4, class = "SHAMAN", targets = { "Frostmane Troll Whelp", "Frostmane Novice" }, area = { 28.8, 80.6, 28.5, 79.6, 27.1, 80.5, 30.1, 79.8, 30.2, 80.3, 26.8, 79.9, 29, 82.6, 23.8, 80.3, 23.3, 80, 22.3, 79.3 } }, -- Class_Shaman_Earth.route:12
-        { turnin = 94373, title = "Call of Earth", npc = "Teo Hammerstorm", x = 28.8, y = 66.2, class = "SHAMAN" }, -- Class_Shaman_Earth.route:13
+        { complete = 94373, title = "Call of Earth", text = "Collect Iceclaw Bear Pendant (Frostmane Troll Whelp, Frostmane Novice).", x = 28.6, y = 80.4, class = "SHAMAN", targets = { "Frostmane Troll Whelp", "Frostmane Novice" }, area = { 28.8, 80.6, 28.5, 79.6, 27.1, 80.5, 30.1, 79.8, 30.2, 80.3, 26.8, 79.9, 29, 82.6, 23.8, 80.3, 23.3, 80, 22.3, 79.3 }, need = { 264356 } }, -- Class_Shaman_Earth.route:12
+        { turnin = 94373, title = "Call of Earth", npc = "Teo Hammerstorm", x = 28.8, y = 66.2, class = "SHAMAN", need = { 264356 } }, -- Class_Shaman_Earth.route:13
         { accept = 94374, title = "Call of Earth", npc = "Teo Hammerstorm", x = 28.8, y = 66.2, class = "SHAMAN", qlevel = 4, pre = { 94373 } }, -- Class_Shaman_Earth.route:14
         { turnin = 94374, title = "Call of Earth", npc = "Minor Manifestation of Earth", x = 24.8, y = 61.9, class = "SHAMAN" }, -- Class_Shaman_Earth.route:15
         { accept = 94375, title = "Call of Earth", npc = "Minor Manifestation of Earth", x = 24.8, y = 61.9, class = "SHAMAN", qlevel = 4, pre = { 94374 } }, -- Class_Shaman_Earth.route:16

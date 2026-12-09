@@ -16,8 +16,8 @@ QF:RegisterGuide({
     steps = {
         { sethearth = "Sun Rock Retreat", npc = "Innkeeper Jayka", x = 47.5, y = 62.1, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Horde_Stonetalon3.route:12
         { accept = 1058, title = "Jin'Zil's Forest Magic", npc = "Witch Doctor Jin'Zil", x = 74.5, y = 97.9, qlevel = 26 }, -- Horde_Stonetalon3.route:14
-        { complete = 1058, title = "Jin'Zil's Forest Magic", text = "Collect Stonetalon Sap (Sap Beast). Collect Twilight Whisker (Twilight Runner). Collect Courser Eye (Antlered Courser, Great Courser). Collect Fey Dragon Scale (Fey Dragon, Wily Fey Dragon).", x = 35.3, y = 18.1, targets = { "Sap Beast", "Twilight Runner", "Fey Dragon" }, area = { 35.7, 18.3, 34.8, 17.4, 34.7, 19, 36.3, 16.4, 35.7, 20.1, 38.1, 18.9, 32, 16.6, 38.2, 15.4, 33.1, 13.2, 40.1, 15.3 } }, -- Horde_Stonetalon3.route:15
-        { turnin = 1058, title = "Jin'Zil's Forest Magic", npc = "Witch Doctor Jin'Zil", x = 74.5, y = 97.9 }, -- Horde_Stonetalon3.route:16
+        { complete = 1058, title = "Jin'Zil's Forest Magic", text = "Collect Stonetalon Sap (Sap Beast). Collect Twilight Whisker (Twilight Runner). Collect Courser Eye (Antlered Courser, Great Courser). Collect Fey Dragon Scale (Fey Dragon, Wily Fey Dragon).", x = 35.3, y = 18.1, ospots = { { 35.1, 18.3 }, { 32.6, 10.4 }, { 39.9, 9.7 }, { 37.4, 20.9 } }, targets = { "Sap Beast", "Twilight Runner", "Fey Dragon" }, area = { 35.7, 18.3, 34.8, 17.4, 34.7, 19, 36.3, 16.4, 35.7, 20.1, 38.1, 18.9, 32, 16.6, 38.2, 15.4, 33.1, 13.2, 40.1, 15.3 }, need = { 5582, 5584, 5585, 5583 } }, -- Horde_Stonetalon3.route:15
+        { turnin = 1058, title = "Jin'Zil's Forest Magic", npc = "Witch Doctor Jin'Zil", x = 74.5, y = 97.9, need = { 5582, 5584, 5585, 5583 } }, -- Horde_Stonetalon3.route:16
         { note = "Run to Thousand Needles, through the Barrens." }, -- Horde_Stonetalon3.route:19
     },
 })

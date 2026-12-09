@@ -15,8 +15,8 @@ QF:RegisterGuide({
     next = "Alliance 47 Azshara",
     steps = {
         { accept = 4449, title = "Caught!", npc = "Wooden Outhouse", x = 65.6, y = 62.2, qlevel = 45 }, -- Alliance_SearingGorge.route:12
-        { complete = 4449, title = "Caught!", text = "Kill 8 Dark Iron Geologists. Collect Silk Cloth.", x = 63.1, y = 60.9, targets = { "Dark Iron Geologist" }, area = { 63.1, 61.3, 63.1, 59.6, 62.3, 62.6 } }, -- Alliance_SearingGorge.route:13
-        { turnin = 4449, title = "Caught!", npc = "Wooden Outhouse", x = 65.6, y = 62.2 }, -- Alliance_SearingGorge.route:14
+        { complete = 4449, title = "Caught!", text = "Kill 8 Dark Iron Geologists. Collect Silk Cloth.", x = 63.1, y = 60.9, targets = { "Dark Iron Geologist" }, area = { 63.1, 61.3, 63.1, 59.6, 62.3, 62.6 }, need = { 4306 } }, -- Alliance_SearingGorge.route:13
+        { turnin = 4449, title = "Caught!", npc = "Wooden Outhouse", x = 65.6, y = 62.2, need = { 4306 } }, -- Alliance_SearingGorge.route:14
         { accept = 7728, title = "STOLEN: Smithing Tuyere and Lookout's Spyglass", npc = "Wanted/Missing/Lost & Found", x = 37.6, y = 26.5, qlevel = 48 }, -- Alliance_SearingGorge.route:15
         { accept = 7729, title = "JOB OPPORTUNITY: Culling the Competition", npc = "Wanted/Missing/Lost & Found", x = 37.6, y = 26.5, qlevel = 48 }, -- Alliance_SearingGorge.route:16
         { getfp = "Thorium Point", npc = "Lanie Reed", x = 37.9, y = 30.9 }, -- Alliance_SearingGorge.route:17
@@ -24,13 +24,13 @@ QF:RegisterGuide({
         { complete = { 3441, 7729 }, titles = { "Divine Retribution", "JOB OPPORTUNITY: Culling the Competition" }, text = "Talk to Velarok Windblade. Kill 15 Dark Iron Taskmasters and 15 Dark Iron Slavers.", x = 42.7, y = 35.9, tip = "Elite nearby, well above you: Overseer Maltorius (50). Keep an eye out.", spots = { { 39.1, 39 }, { 43.5, 33.1 } }, targets = { "Velarok Windblade", "Dark Iron Taskmaster", "Dark Iron Slaver" }, area = { 42.7, 36.4, 42.5, 33.8, 42.5, 33.6, 39.1, 37.9, 42.6, 31.6, 43.1, 40.4, 45.8, 39.2, 40.2, 32, 38, 31.9, 37.5, 39.6 } }, -- Alliance_SearingGorge.route:19
         { turnin = 3441, title = "Divine Retribution", npc = "Velarok Windblade", x = 39.1, y = 39 }, -- Alliance_SearingGorge.route:20
         { accept = 3442, title = "The Flawless Flame", npc = "Velarok Windblade", x = 39.1, y = 39, qlevel = 48, pre = { 3441 } }, -- Alliance_SearingGorge.route:21
-        { complete = { 3442, 7728 }, titles = { "The Flawless Flame", "STOLEN: Smithing Tuyere and Lookout's Spyglass" }, text = "Collect 4 Hearts of Flame (Blazing Elemental, Inferno Elemental). Collect Golem Oil (Tempered War Golem, Heavy War Golem). Collect Smithing Tuyere (Dark Iron Steamsmith). Collect Lookout's Spyglass (Dark Iron Lookout).", x = 47.2, y = 56.2, spots = { { 54.3, 54.4 }, { 39.1, 49.7 } }, targets = { "Magma Elemental", "Blazing Elemental", "Inferno Elemental" }, area = { 45.9, 55.7, 49.8, 56, 51.9, 58.7, 49.7, 51.4, 52.5, 58, 46.2, 61.8, 43, 51.7, 52.8, 53.4, 41, 57.1, 53.7, 55.1 } }, -- Alliance_SearingGorge.route:22
-        { turnin = 3442, title = "The Flawless Flame", npc = "Velarok Windblade", x = 39.1, y = 39 }, -- Alliance_SearingGorge.route:23
+        { complete = { 3442, 7728 }, titles = { "The Flawless Flame", "STOLEN: Smithing Tuyere and Lookout's Spyglass" }, text = "Collect 4 Hearts of Flame (Magma Elemental, Inferno Elemental). Collect Golem Oil (Heavy War Golem, Magma Elemental). Collect Smithing Tuyere (Dark Iron Steamsmith). Collect Lookout's Spyglass (Dark Iron Lookout).", x = 47.2, y = 56.2, spots = { { 54.3, 54.4 }, { 39.1, 49.7 } }, targets = { "Magma Elemental", "Inferno Elemental", "Blazing Elemental" }, area = { 45.9, 55.7, 49.8, 56, 51.9, 58.7, 49.7, 51.4, 52.5, 58, 46.2, 61.8, 43, 51.7, 52.8, 53.4, 41, 57.1, 53.7, 55.1 }, need = { 10509, 10511, 18959, 18960 } }, -- Alliance_SearingGorge.route:22
+        { turnin = 3442, title = "The Flawless Flame", npc = "Velarok Windblade", x = 39.1, y = 39, need = { 10509, 10511 } }, -- Alliance_SearingGorge.route:23
         { accept = 3443, title = "Forging the Shaft", npc = "Velarok Windblade", x = 39.1, y = 39, qlevel = 48, pre = { 3442 } }, -- Alliance_SearingGorge.route:24
-        { complete = 3443, title = "Forging the Shaft", text = "Collect 8 Thorium Plated Daggers (Dark Iron Geologist, Dark Iron Steamsmith).", x = 36, y = 41.8, targets = { "Dark Iron Taskmaster", "Dark Iron Slaver", "Dark Iron Lookout" }, area = { 36.2, 41.9, 35.5, 42.9, 34.3, 42.3, 38.3, 41, 34.4, 43.7, 37.5, 39.6, 38.9, 39.6, 39.2, 44, 40.1, 41.4, 38.6, 45.1 } }, -- Alliance_SearingGorge.route:25
-        { turnin = 3443, title = "Forging the Shaft", npc = "Velarok Windblade", x = 39.1, y = 39 }, -- Alliance_SearingGorge.route:26
+        { complete = 3443, title = "Forging the Shaft", text = "Collect 8 Thorium Plated Daggers (Slave Worker, Dark Iron Taskmaster).", x = 36, y = 41.8, targets = { "Dark Iron Taskmaster", "Dark Iron Slaver", "Dark Iron Steamsmith" }, area = { 36.2, 41.9, 35.5, 42.9, 34.3, 42.3, 38.3, 41, 34.4, 43.7, 37.5, 39.6, 38.9, 39.6, 39.2, 44, 40.1, 41.4, 38.6, 45.1 }, need = { 10551 } }, -- Alliance_SearingGorge.route:25
+        { turnin = 3443, title = "Forging the Shaft", npc = "Velarok Windblade", x = 39.1, y = 39, need = { 10551 } }, -- Alliance_SearingGorge.route:26
         { turnin = 7729, title = "JOB OPPORTUNITY: Culling the Competition", npc = "Taskmaster Scrange", x = 39, y = 27.5 }, -- Alliance_SearingGorge.route:27
-        { turnin = 7728, title = "STOLEN: Smithing Tuyere and Lookout's Spyglass", npc = "Taskmaster Scrange", x = 39, y = 27.5 }, -- Alliance_SearingGorge.route:28
+        { turnin = 7728, title = "STOLEN: Smithing Tuyere and Lookout's Spyglass", npc = "Taskmaster Scrange", x = 39, y = 27.5, need = { 18959, 18960 } }, -- Alliance_SearingGorge.route:28
         { level = 47, text = "Kill Dark Iron Taskmaster and Dark Iron Slaver here until level 47 (the next quests need it).", x = 41.6, y = 29.3, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_SearingGorge.route:29
         { accept = 7723, title = "Curse These Fat Fingers", npc = "Hansel Heavyhands", x = 38.6, y = 27.8, qlevel = 49 }, -- Alliance_SearingGorge.route:30
         { accept = 7724, title = "Fiery Menace!", npc = "Hansel Heavyhands", x = 38.6, y = 27.8, qlevel = 49 }, -- Alliance_SearingGorge.route:31
@@ -40,8 +40,8 @@ QF:RegisterGuide({
         { fly = "Stormwind", npc = "Lanie Reed", x = 37.9, y = 30.9 }, -- Alliance_SearingGorge.route:37
         { train = "Stormwind" }, -- Alliance_SearingGorge.route:38
         { accept = 7794, title = "A Donation of Mageweave", npc = "Clavicus Knavingham", text = "Donate 60 Mageweave Cloth if you have saved that much.", map = 1453, x = 53.9, y = 81.7, tip = "Short of cloth? Click Onward, nothing else depends on it.", qlevel = 60, optional = { 7794 } }, -- Alliance_SearingGorge.route:39
-        { complete = 7794, title = "A Donation of Mageweave", text = "Have 60 Mageweave Cloth in your bags.", map = 1453, x = 53.9, y = 81.7, optional = { 7794 } }, -- Alliance_SearingGorge.route:40
-        { turnin = 7794, title = "A Donation of Mageweave", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7, optional = { 7794 } }, -- Alliance_SearingGorge.route:41
+        { complete = 7794, title = "A Donation of Mageweave", text = "Have 60 Mageweave Cloth in your bags.", map = 1453, x = 53.9, y = 81.7, optional = { 7794 }, need = { 4338 } }, -- Alliance_SearingGorge.route:40
+        { turnin = 7794, title = "A Donation of Mageweave", npc = "Clavicus Knavingham", map = 1453, x = 53.9, y = 81.7, optional = { 7794 }, need = { 4338 } }, -- Alliance_SearingGorge.route:41
         { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_SearingGorge.route:42
         { fly = "Astranaar", npc = "Caylais Moonfeather", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_SearingGorge.route:43
         { note = "Run to Azshara." }, -- Alliance_SearingGorge.route:44

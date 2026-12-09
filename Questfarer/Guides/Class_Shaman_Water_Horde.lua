@@ -20,19 +20,19 @@ QF:RegisterGuide({
         { accept = 1530, title = "Call of Water", npc = "Islen Waterseer", x = 65.8, y = 43.8, class = "SHAMAN", tip = "The chain also sends you to Tarren Mill and Silverpine Forest: take the zeppelin from Durotar, just outside Orgrimmar, to Tirisfal Glades.", qlevel = 22 }, -- Class_Shaman_Water_Horde.route:11
         { turnin = 1530, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN" }, -- Class_Shaman_Water_Horde.route:12
         { accept = 1535, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN", qlevel = 22, pre = { 1530 } }, -- Class_Shaman_Water_Horde.route:13
-        { complete = 1535, title = "Call of Water", text = "Fill the Empty Brown Waterskin at the watering hole below Brine's hut.", x = 44.3, y = 76.8, class = "SHAMAN", items = { 7766 } }, -- Class_Shaman_Water_Horde.route:14
-        { turnin = 1535, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN" }, -- Class_Shaman_Water_Horde.route:15
+        { complete = 1535, title = "Call of Water", text = "Fill the Empty Brown Waterskin at the watering hole below Brine's hut.", x = 44.3, y = 76.8, class = "SHAMAN", items = { 7766 }, need = { 7769 } }, -- Class_Shaman_Water_Horde.route:14
+        { turnin = 1535, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN", need = { 7769 } }, -- Class_Shaman_Water_Horde.route:15
         { accept = 1536, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN", qlevel = 22, pre = { 1535 } }, -- Class_Shaman_Water_Horde.route:16
-        { complete = 1536, title = "Call of Water", text = "Fill the Empty Red Waterskin at the well in Tarren Mill.", map = 1424, x = 62.2, y = 20.8, class = "SHAMAN", items = { 7768 } }, -- Class_Shaman_Water_Horde.route:17
-        { turnin = 1536, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN" }, -- Class_Shaman_Water_Horde.route:18
+        { complete = 1536, title = "Call of Water", text = "Fill the Empty Red Waterskin at the well in Tarren Mill.", map = 1424, x = 62.2, y = 20.8, class = "SHAMAN", items = { 7768 }, need = { 7771 } }, -- Class_Shaman_Water_Horde.route:17
+        { turnin = 1536, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN", need = { 7771 } }, -- Class_Shaman_Water_Horde.route:18
         { accept = 1534, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN", qlevel = 23, pre = { 1536 } }, -- Class_Shaman_Water_Horde.route:19
-        { complete = 1534, title = "Call of Water", text = "Fill the Empty Blue Waterskin at the fountain in the Ruins of Stardust.", map = 1440, x = 33.5, y = 67.5, class = "SHAMAN", items = { 7767 } }, -- Class_Shaman_Water_Horde.route:20
-        { turnin = 1534, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN" }, -- Class_Shaman_Water_Horde.route:21
+        { complete = 1534, title = "Call of Water", text = "Fill the Empty Blue Waterskin at the fountain in the Ruins of Stardust.", map = 1440, x = 33.5, y = 67.5, class = "SHAMAN", items = { 7767 }, need = { 7770 } }, -- Class_Shaman_Water_Horde.route:20
+        { turnin = 1534, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN", need = { 7770 } }, -- Class_Shaman_Water_Horde.route:21
         { accept = 220, title = "Call of Water", npc = "Brine", x = 43.4, y = 77.4, class = "SHAMAN", qlevel = 23, pre = { 1534 } }, -- Class_Shaman_Water_Horde.route:22
         { turnin = 220, title = "Call of Water", npc = "Islen Waterseer", x = 65.8, y = 43.8, class = "SHAMAN" }, -- Class_Shaman_Water_Horde.route:23
         { accept = 63, title = "Call of Water", npc = "Islen Waterseer", x = 65.8, y = 43.8, class = "SHAMAN", qlevel = 23, pre = { 220 } }, -- Class_Shaman_Water_Horde.route:24
-        { complete = 63, title = "Call of Water", text = "Collect Corrupt Manifestation's Bracers (Corrupt Minor Manifestation of Water).", map = 1421, x = 38.8, y = 44.3, class = "SHAMAN", items = { 7811, 6637 } }, -- Class_Shaman_Water_Horde.route:25
-        { turnin = 63, title = "Call of Water", npc = "Brazier of Everfount", map = 1421, x = 38.3, y = 44.6, class = "SHAMAN" }, -- Class_Shaman_Water_Horde.route:26
+        { complete = 63, title = "Call of Water", text = "Collect Corrupt Manifestation's Bracers (Corrupt Minor Manifestation of Water).", map = 1421, x = 38.8, y = 44.3, class = "SHAMAN", items = { 7811, 6637 }, need = { 7812 } }, -- Class_Shaman_Water_Horde.route:25
+        { turnin = 63, title = "Call of Water", npc = "Brazier of Everfount", map = 1421, x = 38.3, y = 44.6, class = "SHAMAN", need = { 7812 } }, -- Class_Shaman_Water_Horde.route:26
         { accept = 100, title = "Call of Water", npc = "Brazier of Everfount", map = 1421, x = 38.3, y = 44.6, class = "SHAMAN", qlevel = 23, pre = { 63 } }, -- Class_Shaman_Water_Horde.route:27
         { turnin = 100, title = "Call of Water", npc = "Minor Manifestation of Water", map = 1421, x = 38.6, y = 44.6, class = "SHAMAN" }, -- Class_Shaman_Water_Horde.route:28
         { accept = 96, title = "Call of Water", npc = "Minor Manifestation of Water", map = 1421, x = 38.6, y = 44.6, class = "SHAMAN", qlevel = 23, pre = { 100 } }, -- Class_Shaman_Water_Horde.route:29

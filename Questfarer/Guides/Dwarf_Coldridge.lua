@@ -16,8 +16,8 @@ QF:RegisterGuide({
     next = "Dwarf & Gnome 6-12 Dun Morogh",
     steps = {
         { accept = 179, title = "Dwarven Outfitters", npc = "Sten Stoutarm", x = 29.9, y = 71.2, qlevel = 1 }, -- Dwarf_Coldridge.route:13
-        { complete = 179, title = "Dwarven Outfitters", text = "Collect Tough Wolf Meat (Ragged Timber Wolf, Ragged Young Wolf).", x = 28.9, y = 74.4, area = { 29, 74.5, 28.5, 75.1, 30, 73.7, 30.3, 75, 27.4, 75.4, 28.7, 72.4, 26.4, 74.7, 29.2, 78, 27.4, 71.1, 26.9, 78 } }, -- Dwarf_Coldridge.route:14
-        { turnin = 179, title = "Dwarven Outfitters", npc = "Sten Stoutarm", x = 29.9, y = 71.2 }, -- Dwarf_Coldridge.route:15
+        { complete = 179, title = "Dwarven Outfitters", text = "Collect Tough Wolf Meat (Ragged Young Wolf, Ragged Timber Wolf).", x = 28.9, y = 74.4, area = { 29, 74.5, 28.5, 75.1, 30, 73.7, 30.3, 75, 27.4, 75.4, 28.7, 72.4, 26.4, 74.7, 29.2, 78, 27.4, 71.1, 26.9, 78 }, need = { 750 } }, -- Dwarf_Coldridge.route:14
+        { turnin = 179, title = "Dwarven Outfitters", npc = "Sten Stoutarm", x = 29.9, y = 71.2, need = { 750 } }, -- Dwarf_Coldridge.route:15
         { accept = 233, title = "Coldridge Valley Mail Delivery", npc = "Sten Stoutarm", x = 29.9, y = 71.2, qlevel = 3, pre = { 179 } }, -- Dwarf_Coldridge.route:17
         { accept = 3106, title = "Simple Rune", npc = "Sten Stoutarm", x = 29.9, y = 71.2, class = "WARRIOR", race = "Dwarf", qlevel = 1, pre = { 179 } }, -- Dwarf_Coldridge.route:20
         { accept = 3107, title = "Consecrated Rune", npc = "Sten Stoutarm", x = 29.9, y = 71.2, class = "PALADIN", race = "Dwarf", qlevel = 1, pre = { 179 } }, -- Dwarf_Coldridge.route:20
@@ -32,7 +32,7 @@ QF:RegisterGuide({
         { accept = 98574, title = "Hallowed Memorandum", npc = "Sten Stoutarm", x = 29.9, y = 71.2, class = "PRIEST", race = "Gnome", qlevel = 1, pre = { 179 } }, -- Dwarf_Coldridge.route:20
         { accept = 170, title = "A New Threat", npc = "Balir Frosthammer", x = 29.7, y = 71.2, qlevel = 2, pre = { 179 } }, -- Dwarf_Coldridge.route:21
         { train = "Coldridge" }, -- Dwarf_Coldridge.route:22
-        { complete = 170, title = "A New Threat", text = "Kill 6 Rockjaw Troggs and 6 Burly Rockjaw Troggs.", x = 30.6, y = 75.9, targets = { "Rockjaw Trogg", "Burly Rockjaw Trogg" }, area = { 30.7, 75.7, 30.5, 74.9, 29.6, 76.3, 30.4, 77.6, 29.8, 77.7, 32.8, 75.2, 27.4, 73.4, 27.2, 72.1, 24.8, 74.2, 24.1, 77.3 } }, -- Dwarf_Coldridge.route:23
+        { complete = 170, title = "A New Threat", text = "Kill 6 Rockjaw Troggs and 6 Burly Rockjaw Troggs.", x = 30.6, y = 75.9, ospots = { { 30.9, 75.9 }, { 25.2, 73.4 } }, targets = { "Rockjaw Trogg", "Burly Rockjaw Trogg" }, area = { 30.7, 75.7, 30.5, 74.9, 29.6, 76.3, 30.4, 77.6, 29.8, 77.7, 32.8, 75.2, 27.4, 73.4, 27.2, 72.1, 24.8, 74.2, 24.1, 77.3 } }, -- Dwarf_Coldridge.route:23
         { accept = 183, title = "The Boar Hunter", npc = "Talin Keeneye", x = 22.6, y = 71.4, qlevel = 3 }, -- Dwarf_Coldridge.route:24
         { turnin = 233, title = "Coldridge Valley Mail Delivery", npc = "Talin Keeneye", x = 22.6, y = 71.4 }, -- Dwarf_Coldridge.route:25
         { accept = 234, title = "Coldridge Valley Mail Delivery", npc = "Talin Keeneye", x = 22.6, y = 71.4, qlevel = 4, pre = { 233 } }, -- Dwarf_Coldridge.route:26
@@ -44,7 +44,7 @@ QF:RegisterGuide({
         { complete = 182, title = "The Troll Cave", text = "Kill 14 Frostmane Troll Whelps.", x = 28.4, y = 80.2, targets = { "Frostmane Troll Whelp" }, area = { 28.1, 80.2, 28.5, 79.6, 27.1, 80.5, 26.8, 79.9, 30.1, 79.8, 30.5, 80.7, 28.7, 83, 23.8, 80.3, 23.3, 80, 22.3, 79.3 } }, -- Dwarf_Coldridge.route:32
         { turnin = 182, title = "The Troll Cave", npc = "Grelin Whitebeard", x = 25.1, y = 75.7 }, -- Dwarf_Coldridge.route:33
         { accept = 218, title = "The Stolen Journal", npc = "Grelin Whitebeard", x = 25.1, y = 75.7, qlevel = 5, pre = { 182 } }, -- Dwarf_Coldridge.route:34
-        { complete = 218, title = "The Stolen Journal", text = "Collect Grelin Whitebeard's Journal (Grik'nir the Cold).", x = 30.5, y = 80.2, targets = { "Grik'nir the Cold" } }, -- Dwarf_Coldridge.route:35
+        { complete = 218, title = "The Stolen Journal", text = "Collect Grelin Whitebeard's Journal (Grik'nir the Cold).", x = 30.5, y = 80.2, targets = { "Grik'nir the Cold" }, need = { 2004 } }, -- Dwarf_Coldridge.route:35
         { turnin = 170, title = "A New Threat", npc = "Balir Frosthammer", x = 29.7, y = 71.2 }, -- Dwarf_Coldridge.route:36
         { turnin = 3364, title = "Scalding Mornbrew Delivery", npc = "Durnan Furcutter", x = 28.8, y = 66.4 }, -- Dwarf_Coldridge.route:37
         { accept = 5626, title = "In Favor of the Light", npc = "Branstock Khalder", x = 28.6, y = 66.4, class = "PRIEST", qlevel = 4 }, -- Dwarf_Coldridge.route:38
@@ -62,26 +62,26 @@ QF:RegisterGuide({
         { turnin = 98574, title = "Hallowed Memorandum", npc = "Branstock Khalder", x = 28.6, y = 66.4, class = "PRIEST", race = "Gnome", tip = "The trainers are in Anvilmar, north of the camp." }, -- Dwarf_Coldridge.route:40
         { accept = 97277, title = "Grund and Gozwin", npc = "Grund Drokda", x = 28.7, y = 67.5, qlevel = 6 }, -- Dwarf_Coldridge.route:41
         { accept = 3361, title = "A Refugee's Quandary", npc = "Felix Whindlebolt", x = 28.6, y = 67.6, qlevel = 3 }, -- Dwarf_Coldridge.route:42
-        { turnin = 218, title = "The Stolen Journal", npc = "Grelin Whitebeard", x = 25.1, y = 75.7 }, -- Dwarf_Coldridge.route:43
+        { turnin = 218, title = "The Stolen Journal", npc = "Grelin Whitebeard", x = 25.1, y = 75.7, need = { 2004 } }, -- Dwarf_Coldridge.route:43
         { accept = 282, title = "Senir's Observations", npc = "Grelin Whitebeard", x = 25.1, y = 75.7, qlevel = 5, pre = { 218 } }, -- Dwarf_Coldridge.route:44
         { turnin = 3365, title = "Bring Back the Mug", npc = "Nori Pridedrift", x = 25, y = 76 }, -- Dwarf_Coldridge.route:45
-        { complete = 3361, title = "A Refugee's Quandary", text = "Collect Felix's Box. Collect Felix's Chest. Collect Felix's Bucket of Bolts.", x = 22.8, y = 80, area = { 22.8, 80, 26.3, 79.3, 20.9, 76.1 } }, -- Dwarf_Coldridge.route:46
+        { complete = 3361, title = "A Refugee's Quandary", text = "Collect Felix's Box. Collect Felix's Chest. Collect Felix's Bucket of Bolts.", x = 22.8, y = 80, ospots = { { 20.9, 76.1 }, { 22.8, 80 }, { 26.3, 79.3 } }, area = { 22.8, 80, 26.3, 79.3, 20.9, 76.1 }, need = { 10438, 16313, 16314 } }, -- Dwarf_Coldridge.route:46
         { train = "Coldridge" }, -- Dwarf_Coldridge.route:49
-        { complete = 97277, title = "Grund and Gozwin", text = "Kill Snow Leopard Prowler. Collect Gozwin's Mechanic's Log.", x = 27.3, y = 62.9, targets = { "Snow Leopard Prowler" } }, -- Dwarf_Coldridge.route:50
-        { turnin = 3361, title = "A Refugee's Quandary", npc = "Felix Whindlebolt", x = 28.6, y = 67.6 }, -- Dwarf_Coldridge.route:51
-        { turnin = 97277, title = "Grund and Gozwin", npc = "Grund Drokda", x = 28.7, y = 67.5 }, -- Dwarf_Coldridge.route:52
+        { complete = 97277, title = "Grund and Gozwin", text = "Kill Snow Leopard Prowler. Collect Gozwin's Mechanic's Log.", x = 27.3, y = 62.9, targets = { "Snow Leopard Prowler" }, need = { 277976 } }, -- Dwarf_Coldridge.route:50
+        { turnin = 3361, title = "A Refugee's Quandary", npc = "Felix Whindlebolt", x = 28.6, y = 67.6, need = { 10438, 16313, 16314 } }, -- Dwarf_Coldridge.route:51
+        { turnin = 97277, title = "Grund and Gozwin", npc = "Grund Drokda", x = 28.7, y = 67.5, need = { 277976 } }, -- Dwarf_Coldridge.route:52
         { turnin = 282, title = "Senir's Observations", npc = "Mountaineer Thalos", x = 33.5, y = 71.8 }, -- Dwarf_Coldridge.route:53
         { accept = 96628, title = "The Adventurer", npc = "Mountaineer Thalos", x = 33.5, y = 71.8, qlevel = 6, pre = { 282 } }, -- Dwarf_Coldridge.route:54
         { accept = 420, title = "Senir's Observations", npc = "Mountaineer Thalos", x = 33.5, y = 71.8, qlevel = 5, pre = { 282 } }, -- Dwarf_Coldridge.route:55
         { accept = 2160, title = "Supplies to Tannok", npc = "Hands Springsprocket", x = 33.9, y = 72.2, qlevel = 5 }, -- Dwarf_Coldridge.route:56
         { accept = 5541, title = "Ammo for Rumbleshot", npc = "Loslor Rudge", x = 50.1, y = 49.4, qlevel = 6 }, -- Dwarf_Coldridge.route:57
         { accept = 99159, title = "Finding Warmth", npc = "Father Gavin", x = 57.7, y = 44.9, qlevel = 8 }, -- Dwarf_Coldridge.route:58
-        { complete = 99159, title = "Finding Warmth", text = "Collect Mostly Dry Firewood (Fallen Log).", x = 57, y = 54, area = { 57, 53.5, 58.3, 54.4, 56.4, 55.4, 56, 52.2, 58.2, 52, 58.3, 56.2, 60.1, 53, 58.4, 58.6, 57.6, 48.6, 55.9, 48.6 } }, -- Dwarf_Coldridge.route:59
-        { turnin = 99159, title = "Finding Warmth", npc = "Father Gavin", x = 57.7, y = 44.9 }, -- Dwarf_Coldridge.route:60
+        { complete = 99159, title = "Finding Warmth", text = "Collect Mostly Dry Firewood (Fallen Log).", x = 57, y = 54, area = { 57, 53.5, 58.3, 54.4, 56.4, 55.4, 56, 52.2, 58.2, 52, 58.3, 56.2, 60.1, 53, 58.4, 58.6, 57.6, 48.6, 55.9, 48.6 }, need = { 286339 } }, -- Dwarf_Coldridge.route:59
+        { turnin = 99159, title = "Finding Warmth", npc = "Father Gavin", x = 57.7, y = 44.9, need = { 286339 } }, -- Dwarf_Coldridge.route:60
         { accept = 99162, title = "Treacherous Cold", npc = "Father Gavin", x = 57.7, y = 44.9, qlevel = 8, pre = { 99159 } }, -- Dwarf_Coldridge.route:61
-        { complete = 99162, title = "Treacherous Cold", text = "Collect Stoneanvil's Rifle. Collect Sunhammer's Rifle. Collect Coalbeard's Rifle.", x = 59.9, y = 50.1, area = { 59.9, 50.1, 52.1, 44, 53.2, 58.8 } }, -- Dwarf_Coldridge.route:62
-        { turnin = 99162, title = "Treacherous Cold", npc = "Father Gavin", x = 57.7, y = 44.9 }, -- Dwarf_Coldridge.route:63
-        { complete = 5541, title = "Ammo for Rumbleshot", text = "Collect Rumbleshot's Ammo (Ammo Crate).", x = 44.1, y = 57 }, -- Dwarf_Coldridge.route:64
-        { turnin = 5541, title = "Ammo for Rumbleshot", npc = "Hegnar Rumbleshot", x = 40.7, y = 65.1 }, -- Dwarf_Coldridge.route:65
+        { complete = 99162, title = "Treacherous Cold", text = "Collect Stoneanvil's Rifle. Collect Sunhammer's Rifle. Collect Coalbeard's Rifle.", x = 59.9, y = 50.1, ospots = { { 53.2, 58.8 }, { 59.9, 50.1 }, { 52.1, 44 } }, area = { 59.9, 50.1, 52.1, 44, 53.2, 58.8 }, need = { 286360, 286359, 286358 } }, -- Dwarf_Coldridge.route:62
+        { turnin = 99162, title = "Treacherous Cold", npc = "Father Gavin", x = 57.7, y = 44.9, need = { 286360, 286359, 286358 } }, -- Dwarf_Coldridge.route:63
+        { complete = 5541, title = "Ammo for Rumbleshot", text = "Collect Rumbleshot's Ammo (Ammo Crate).", x = 44.1, y = 57, need = { 13850 } }, -- Dwarf_Coldridge.route:64
+        { turnin = 5541, title = "Ammo for Rumbleshot", npc = "Hegnar Rumbleshot", x = 40.7, y = 65.1, need = { 13850 } }, -- Dwarf_Coldridge.route:65
     },
 })

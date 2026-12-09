@@ -25,30 +25,30 @@ QF:RegisterGuide({
         { accept = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14 }, -- Dwarf_Darkshore.route:21
         { accept = 2118, title = "Plagued Lands", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 14 }, -- Dwarf_Darkshore.route:22
         { accept = 984, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 14 }, -- Dwarf_Darkshore.route:23
-        { complete = 3524, title = "Washed Ashore", text = "Collect Sea Creature Bones (Beached Sea Creature).", x = 36.4, y = 50.9, tip = "On the way you pass objectives of \"Buzzbox 827\" (Crawler Leg) - do them as you go." }, -- Dwarf_Darkshore.route:24
-        { complete = 983, title = "Buzzbox 827", text = "Collect 6 Crawler Legs (Pygmy Tide Crawler, Tide Crawler).", x = 35.7, y = 47.7, area = { 35.4, 47.5, 35.6, 47.1, 34.7, 48, 36, 50.1, 35.4, 44.6, 35, 44.4, 35.2, 52.6, 36.9, 41.8, 34.5, 53.7, 35.8, 55.5 } }, -- Dwarf_Darkshore.route:25
-        { turnin = 983, title = "Buzzbox 827", npc = "Buzzbox 827", x = 36.6, y = 46.3 }, -- Dwarf_Darkshore.route:26
+        { complete = 3524, title = "Washed Ashore", text = "Collect Sea Creature Bones (Beached Sea Creature).", x = 36.4, y = 50.9, tip = "On the way: \"Buzzbox 827\" (Crawler Leg).", need = { 12242 } }, -- Dwarf_Darkshore.route:24
+        { complete = 983, title = "Buzzbox 827", text = "Collect 6 Crawler Legs (Pygmy Tide Crawler, Young Reef Crawler).", x = 35.7, y = 47.7, area = { 35.4, 47.5, 35.6, 47.1, 34.7, 48, 36, 50.1, 35.4, 44.6, 35, 44.4, 35.2, 52.6, 36.9, 41.8, 34.5, 53.7, 35.8, 55.5 }, need = { 5385 } }, -- Dwarf_Darkshore.route:25
+        { turnin = 983, title = "Buzzbox 827", npc = "Buzzbox 827", x = 36.6, y = 46.3, need = { 5385 } }, -- Dwarf_Darkshore.route:26
         { accept = 1001, title = "Buzzbox 411", npc = "Buzzbox 827", x = 36.6, y = 46.3, qlevel = 12, pre = { 983 } }, -- Dwarf_Darkshore.route:27
-        { turnin = 3524, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:28
+        { turnin = 3524, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, need = { 12242 } }, -- Dwarf_Darkshore.route:28
         { accept = 4681, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, qlevel = 14, pre = { 3524 } }, -- Dwarf_Darkshore.route:29
-        { complete = 4681, title = "Washed Ashore", text = "Collect Sea Turtle Remains (Skeletal Sea Turtle).", x = 31.8, y = 46.3 }, -- Dwarf_Darkshore.route:30
-        { turnin = 4681, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:31
+        { complete = 4681, title = "Washed Ashore", text = "Collect Sea Turtle Remains (Skeletal Sea Turtle).", x = 31.8, y = 46.3, need = { 12289 } }, -- Dwarf_Darkshore.route:30
+        { turnin = 4681, title = "Washed Ashore", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, need = { 12289 } }, -- Dwarf_Darkshore.route:31
         { accept = 1138, title = "Fruit of the Sea", npc = "Gubber Blump", x = 36.1, y = 44.9, qlevel = 17 }, -- Dwarf_Darkshore.route:32
         { accept = 963, title = "For Love Eternal", npc = "Cerellean Whiteclaw", x = 35.7, y = 43.7, qlevel = 16 }, -- Dwarf_Darkshore.route:34
         { accept = 729, title = "The Absent Minded Prospector", npc = "Archaeologist Hollee", x = 37.4, y = 41.8, qlevel = 20 }, -- Dwarf_Darkshore.route:35
         { accept = 954, title = "Bashal'Aran", npc = "Thundris Windweaver", x = 37.4, y = 40.1, qlevel = 12 }, -- Dwarf_Darkshore.route:36
-        { complete = 1001, title = "Buzzbox 411", text = "Collect 3 Thresher Eyes (Darkshore Thresher, Elder Darkshore Thresher).", x = 33.7, y = 37.5, targets = { "Darkshore Thresher", "Elder Darkshore Thresher" }, area = { 34.4, 37, 33.8, 38.4, 32.2, 38.5, 35.8, 38.2, 36, 36.5, 33.2, 40.2, 33.9, 34.2, 32.2, 43.2, 33.9, 31.1, 36, 30.9 } }, -- Dwarf_Darkshore.route:37
+        { complete = 1001, title = "Buzzbox 411", text = "Collect 3 Thresher Eyes (Darkshore Thresher, Elder Darkshore Thresher).", x = 33.7, y = 37.5, targets = { "Darkshore Thresher", "Elder Darkshore Thresher" }, area = { 34.4, 37, 33.8, 38.4, 32.2, 38.5, 35.8, 38.2, 36, 36.5, 33.2, 40.2, 33.9, 34.2, 32.2, 43.2, 33.9, 31.1, 36, 30.9 }, need = { 5412 } }, -- Dwarf_Darkshore.route:37
         { accept = 4723, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 41.9, y = 31.5, qlevel = 13, pre = { 4681 } }, -- Dwarf_Darkshore.route:38
-        { turnin = 1001, title = "Buzzbox 411", npc = "Buzzbox 411", x = 42, y = 28.6 }, -- Dwarf_Darkshore.route:39
+        { turnin = 1001, title = "Buzzbox 411", npc = "Buzzbox 411", x = 42, y = 28.6, need = { 5412 } }, -- Dwarf_Darkshore.route:39
         { accept = 1002, title = "Buzzbox 323", npc = "Buzzbox 411", x = 42, y = 28.6, qlevel = 14, pre = { 1001 } }, -- Dwarf_Darkshore.route:40
-        { complete = 1002, title = "Buzzbox 323", text = "Collect 6 Moonstalker Fangs (Moonstalker, Moonstalker Runt).", x = 44.5, y = 25.1, targets = { "Moonstalker Runt", "Moonstalker", "Moonstalker Sire" }, area = { 44.6, 24.8, 45.1, 24.8, 43, 26.1, 44.3, 27.7, 45.2, 28, 48.7, 24.3, 48.9, 25.5, 49, 27.8, 50.5, 27, 45.7, 31.7 } }, -- Dwarf_Darkshore.route:41
+        { complete = 1002, title = "Buzzbox 323", text = "Collect 6 Moonstalker Fangs (Moonstalker Runt, Moonstalker).", x = 44.5, y = 25.1, targets = { "Moonstalker Runt", "Moonstalker", "Moonstalker Sire" }, area = { 44.6, 24.8, 45.1, 24.8, 43, 26.1, 44.3, 27.7, 45.2, 28, 48.7, 24.3, 48.9, 25.5, 49, 27.8, 50.5, 27, 45.7, 31.7 }, need = { 5413 } }, -- Dwarf_Darkshore.route:41
         { accept = 4725, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 44.2, y = 20.6, qlevel = 15, pre = { 4681 } }, -- Dwarf_Darkshore.route:42
-        { accept = 4727, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 53.1, y = 18.1, tip = "On the way you pass objectives of \"Fruit of the Sea\" (Fine Crab Chunks) - do them as you go.", qlevel = 15, pre = { 4681 } }, -- Dwarf_Darkshore.route:43
-        { complete = 1138, title = "Fruit of the Sea", text = "Collect 6 Fine Crab Chunks (Encrusted Tide Crawler, Reef Crawler).", x = 52.1, y = 21, area = { 52.2, 20.9, 51.7, 22.5, 52.8, 19.5, 52.2, 18.6, 48.9, 20.1, 46.8, 20.3, 44.8, 21.8 } }, -- Dwarf_Darkshore.route:44
-        { turnin = 1002, title = "Buzzbox 323", npc = "Buzzbox 323", x = 51.3, y = 24.6 }, -- Dwarf_Darkshore.route:45
+        { accept = 4727, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 53.1, y = 18.1, tip = "On the way: \"Fruit of the Sea\" (Fine Crab Chunks).", qlevel = 15, pre = { 4681 } }, -- Dwarf_Darkshore.route:43
+        { complete = 1138, title = "Fruit of the Sea", text = "Collect 6 Fine Crab Chunks (Reef Crawler, Encrusted Tide Crawler).", x = 52.1, y = 21, area = { 52.2, 20.9, 51.7, 22.5, 52.8, 19.5, 52.2, 18.6, 48.9, 20.1, 46.8, 20.3, 44.8, 21.8 }, need = { 12237 } }, -- Dwarf_Darkshore.route:44
+        { turnin = 1002, title = "Buzzbox 323", npc = "Buzzbox 323", x = 51.3, y = 24.6, need = { 5413 } }, -- Dwarf_Darkshore.route:45
         { accept = 1003, title = "Buzzbox 525", npc = "Buzzbox 323", x = 51.3, y = 24.6, qlevel = 16, pre = { 1002 } }, -- Dwarf_Darkshore.route:46
         { accept = 98028, title = "Baron Marinous", text = "Loot the Clouded Water Globe (Baron Marinous) and use it to start the quest", x = 59.6, y = 22.5, qlevel = 21, items = { 279275 } }, -- Dwarf_Darkshore.route:47
-        { complete = 947, title = "Cave Mushrooms", text = "Collect 5 Scaber Stalks. Collect Death Cap.", x = 55.7, y = 35.1, area = { 55.5, 35.3, 55.8, 34.5, 55, 35.6 } }, -- Dwarf_Darkshore.route:48
+        { complete = 947, title = "Cave Mushrooms", text = "Collect 5 Scaber Stalks. Collect Death Cap.", x = 55.7, y = 35.1, area = { 55.5, 35.3, 55.8, 34.5, 55, 35.6 }, need = { 5271, 5270 } }, -- Dwarf_Darkshore.route:48
         { complete = 984, title = "How Big a Threat?", text = "Find a corrupt furbolg camp.", x = 50.9, y = 34.7 }, -- Dwarf_Darkshore.route:49
         { complete = 2118, title = "Plagued Lands", text = "Capture a living Rabid Thistle Bear and bring it back to Tharnariun.", x = 47.6, y = 33.3, items = { 7586 }, targets = { "Rabid Thistle Bear" }, area = { 47.6, 33, 46.7, 33.5, 47.1, 32.4, 48.6, 35.2, 48.4, 31, 44.7, 33, 50.1, 31, 51.2, 34.5, 44, 31.1, 51.2, 35.5 } }, -- Dwarf_Darkshore.route:50
         { complete = 954, title = "Bashal'Aran", text = "Find the source of the strange blue aura in the ruins of Bashal'Aran.", x = 44.3, y = 36.4 }, -- Dwarf_Darkshore.route:51
@@ -57,17 +57,17 @@ QF:RegisterGuide({
         { accept = 985, title = "How Big a Threat?", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 14, pre = { 984 } }, -- Dwarf_Darkshore.route:54
         { turnin = 2118, title = "Plagued Lands", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- Dwarf_Darkshore.route:55
         { accept = 2138, title = "Cleansing of the Infected", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 16, pre = { 2118 } }, -- Dwarf_Darkshore.route:56
-        { turnin = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6 }, -- Dwarf_Darkshore.route:57
+        { turnin = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6, need = { 5271, 5270 } }, -- Dwarf_Darkshore.route:57
         { accept = 948, title = "Onu", npc = "Barithras Moonshade", x = 37.3, y = 43.6, qlevel = 17, pre = { 947 } }, -- Dwarf_Darkshore.route:58
-        { turnin = 1138, title = "Fruit of the Sea", npc = "Gubber Blump", x = 36.1, y = 44.9 }, -- Dwarf_Darkshore.route:59
+        { turnin = 1138, title = "Fruit of the Sea", npc = "Gubber Blump", x = 36.1, y = 44.9, need = { 12237 } }, -- Dwarf_Darkshore.route:59
         { turnin = 4723, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:60
         { turnin = 4725, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:61
         { turnin = 4727, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:62
         { complete = 985, title = "How Big a Threat?", text = "Kill 8 Blackwood Pathfinders and Blackwood Windtalker.", x = 39.6, y = 54.4, targets = { "Blackwood Pathfinder", "Blackwood Windtalker" }, area = { 39.7, 54.4, 40.2, 54.4, 39.9, 55.5, 40.1, 56, 39.3, 52.2 } }, -- Dwarf_Darkshore.route:63
         { complete = 2138, title = "Cleansing of the Infected", text = "Kill 20 Rabid Thistle Bears.", x = 38.9, y = 58.4, targets = { "Rabid Thistle Bear" }, area = { 38.7, 58.9, 40.1, 58.3, 38.1, 56.6, 38.5, 60.7, 38.6, 54.6, 39.3, 63.3, 41.4, 63.2, 39.2, 65.3, 41.7, 65.2, 44.6, 63 } }, -- Dwarf_Darkshore.route:64
         { accept = 953, title = "The Fall of Ameth'Aran", npc = "Sentinel Tysha Moonblade", x = 40.3, y = 59.7, qlevel = 12 }, -- Dwarf_Darkshore.route:65
-        { complete = 963, title = "For Love Eternal", text = "Collect Anaya's Pendant (Anaya Dawnrunner).", x = 41.8, y = 60.7 }, -- Dwarf_Darkshore.route:66
-        { complete = { 953, 98025 }, titles = { "The Fall of Ameth'Aran", "WANTED: Jai'vhanel" }, text = "Read the Lay of Ameth'Aran. Read the Fall of Ameth'Aran. Collect Feather of Jai'vhanel (Jai'vhanel).", x = 43.3, y = 58.7, targets = { "Jai'vhanel" }, area = { 43.3, 58.7, 43.9, 57.5, 43.5, 60.3, 45, 58.1, 45.2, 57.3, 42.6, 63.1 } }, -- Dwarf_Darkshore.route:67
+        { complete = 963, title = "For Love Eternal", text = "Collect Anaya's Pendant (Anaya Dawnrunner).", x = 41.8, y = 60.7, need = { 5382 } }, -- Dwarf_Darkshore.route:66
+        { complete = { 953, 98025 }, titles = { "The Fall of Ameth'Aran", "WANTED: Jai'vhanel" }, text = "Read the Lay of Ameth'Aran. Read the Fall of Ameth'Aran. Collect Feather of Jai'vhanel (Jai'vhanel).", x = 43.3, y = 58.7, targets = { "Jai'vhanel" }, area = { 43.3, 58.7, 43.9, 57.5, 43.5, 60.3, 45, 58.1, 45.2, 57.3, 42.6, 63.1 }, need = { 281038 } }, -- Dwarf_Darkshore.route:67
         { turnin = 953, title = "The Fall of Ameth'Aran", npc = "Sentinel Tysha Moonblade", x = 40.3, y = 59.7 }, -- Dwarf_Darkshore.route:68
         { accept = 4722, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 37.1, y = 62.2, qlevel = 13, pre = { 4681 } }, -- Dwarf_Darkshore.route:69
         { accept = 4728, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 36, y = 70.9, qlevel = 14, pre = { 4681 } }, -- Dwarf_Darkshore.route:70
@@ -77,18 +77,18 @@ QF:RegisterGuide({
         { accept = 4732, title = "Beached Sea Turtle", npc = "Beached Sea Turtle", x = 31.2, y = 85.6, qlevel = 19, pre = { 4681 } }, -- Dwarf_Darkshore.route:74
         { accept = 4733, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 31.3, y = 87.4, qlevel = 19, pre = { 4681 } }, -- Dwarf_Darkshore.route:75
         { turnin = 729, title = "The Absent Minded Prospector", npc = "Prospector Remtravel", x = 35.7, y = 83.7 }, -- Dwarf_Darkshore.route:76
-        { complete = 1003, title = "Buzzbox 525", text = "Collect 4 Grizzled Scalps (Grizzled Thistle Bear, Den Mother).", x = 39.2, y = 81, targets = { "Grizzled Thistle Bear", "Den Mother" }, area = { 39.3, 81.4, 40.4, 81.1, 40.1, 79.8, 37.7, 79.8, 43, 82.5, 39.1, 76.3, 40.3, 75.9, 45, 81.4, 38.2, 71.1, 39.1, 70 } }, -- Dwarf_Darkshore.route:77
+        { complete = 1003, title = "Buzzbox 525", text = "Collect 4 Grizzled Scalps (Grizzled Thistle Bear, Den Mother).", x = 39.2, y = 81, targets = { "Grizzled Thistle Bear", "Den Mother" }, area = { 39.3, 81.4, 40.4, 81.1, 40.1, 79.8, 37.7, 79.8, 43, 82.5, 39.1, 76.3, 40.3, 75.9, 45, 81.4, 38.2, 71.1, 39.1, 70 }, need = { 5414 } }, -- Dwarf_Darkshore.route:77
         { turnin = 948, title = "Onu", npc = "Onu", x = 43.5, y = 76.3 }, -- Dwarf_Darkshore.route:78
         { turnin = 98028, title = "Baron Marinous", npc = "Onu", x = 43.5, y = 76.3 }, -- Dwarf_Darkshore.route:79
         { accept = 944, title = "The Master's Glaive", npc = "Onu", x = 43.5, y = 76.3, qlevel = 17, pre = { 948 } }, -- Dwarf_Darkshore.route:80
-        { turnin = 1003, title = "Buzzbox 525", npc = "Buzzbox 525", x = 41.4, y = 80.6 }, -- Dwarf_Darkshore.route:81
+        { turnin = 1003, title = "Buzzbox 525", npc = "Buzzbox 525", x = 41.4, y = 80.6, need = { 5414 } }, -- Dwarf_Darkshore.route:81
         { complete = 944, title = "The Master's Glaive", text = "Enter the Master's Glaive.", x = 38.5, y = 86.5, tip = "Gather information, then use the Phial of Scrying to create a Scrying Bowl.", items = { 5251 } }, -- Dwarf_Darkshore.route:82
         { turnin = 944, title = "The Master's Glaive", npc = "Scrying Bowl", x = 38.6, y = 86.2 }, -- Dwarf_Darkshore.route:83
         { accept = 949, title = "The Twilight Camp", npc = "Scrying Bowl", x = 38.6, y = 86.2, qlevel = 17, pre = { 944 } }, -- Dwarf_Darkshore.route:84
         { turnin = 949, title = "The Twilight Camp", npc = "Twilight Tome", x = 38.5, y = 86 }, -- Dwarf_Darkshore.route:85
         { accept = 950, title = "Return to Onu", npc = "Twilight Tome", x = 38.5, y = 86, qlevel = 17, pre = { 949 } }, -- Dwarf_Darkshore.route:86
         { accept = 98042, title = "It's All Fun and Games Until...", npc = "Twilight Tome", x = 38.5, y = 86, qlevel = 17, pre = { 949 } }, -- Dwarf_Darkshore.route:87
-        { complete = 98042, title = "It's All Fun and Games Until...", text = "Collect Peerless Eye (Twilight Disciple, Twilight Thug).", x = 38.8, y = 86.6, targets = { "Twilight Thug", "Twilight Disciple" }, area = { 39.1, 86.6, 38.9, 87.8 } }, -- Dwarf_Darkshore.route:88
+        { complete = 98042, title = "It's All Fun and Games Until...", text = "Collect Peerless Eye (Twilight Thug, Twilight Disciple).", x = 38.8, y = 86.6, targets = { "Twilight Thug", "Twilight Disciple" }, area = { 39.1, 86.6, 38.9, 87.8 }, need = { 279279 } }, -- Dwarf_Darkshore.route:88
         { turnin = 950, title = "Return to Onu", npc = "Onu", x = 43.5, y = 76.3 }, -- Dwarf_Darkshore.route:89
         { accept = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3, qlevel = 20, pre = { 950 } }, -- Dwarf_Darkshore.route:90
         { complete = 4811, title = "The Red Crystal", text = "Use Mysterious Red Crystal. Locate the large, red crystal on Darkshore's eastern mountain range.", x = 47.3, y = 48.7 }, -- Dwarf_Darkshore.route:91
@@ -98,9 +98,9 @@ QF:RegisterGuide({
         { accept = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 18, pre = { 2138 } }, -- Dwarf_Darkshore.route:95
         { turnin = 4740, title = "WANTED: Murkdeep!", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Dwarf_Darkshore.route:96
         { turnin = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Dwarf_Darkshore.route:97
-        { turnin = 98025, title = "WANTED: Jai'vhanel", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Dwarf_Darkshore.route:98
+        { turnin = 98025, title = "WANTED: Jai'vhanel", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, need = { 281038 } }, -- Dwarf_Darkshore.route:98
         { accept = 4812, title = "As Water Cascades", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14, pre = { 4811 } }, -- Dwarf_Darkshore.route:99
-        { complete = 4812, title = "As Water Cascades", text = "Collect Moonwell Water Tube (Auberdine Moonwell).", x = 37.8, y = 44, items = { 14338 } }, -- Dwarf_Darkshore.route:100
+        { complete = 4812, title = "As Water Cascades", text = "Collect Moonwell Water Tube (Auberdine Moonwell).", x = 37.8, y = 44, items = { 14338 }, need = { 14339 } }, -- Dwarf_Darkshore.route:100
         { turnin = 4722, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:101
         { turnin = 4728, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:102
         { turnin = 4730, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:103
@@ -108,23 +108,23 @@ QF:RegisterGuide({
         { turnin = 4732, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:105
         { turnin = 4733, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:106
         { accept = 87760, title = "Holy Diver", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, qlevel = 20, preall = { 4722, 4723, 4725, 4727, 4728, 4730, 4731, 4732, 4733 } }, -- Dwarf_Darkshore.route:107
-        { turnin = 4812, title = "As Water Cascades", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7 }, -- Dwarf_Darkshore.route:108
+        { turnin = 4812, title = "As Water Cascades", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7, need = { 14339 } }, -- Dwarf_Darkshore.route:108
         { accept = 4813, title = "The Fragments Within", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7, qlevel = 14, pre = { 4812 } }, -- Dwarf_Darkshore.route:109
         { complete = 2139, title = "Tharnariun's Hope", text = "Kill Den Mother.", x = 51.5, y = 38.3, targets = { "Den Mother" } }, -- Dwarf_Darkshore.route:110
-        { complete = 951, title = "Mathystra Relics", text = "Collect 6 Mathystra Relics.", x = 58.2, y = 21.8, tip = "Careful: The straight way here passes mobs well above your level near 56,27: Dark Strand Voidcaller (29). Go around them.", area = { 58.3, 21.9, 56.7, 22.5, 58.1, 23.7, 60.3, 21.7, 57.7, 19.4, 60.8, 23.2, 58.5, 25, 60.6, 18.9, 59, 17.1 } }, -- Dwarf_Darkshore.route:111
-        { complete = 986, title = "A Lost Master", text = "Collect 5 Fine Moonstalker Pelts (Moonstalker Matriarch, Moonstalker Sire).", x = 60.6, y = 12.3, targets = { "Moonstalker Sire", "Moonstalker Matriarch" }, area = { 61, 11.9, 59.9, 11.8, 60.9, 13.4, 62.9, 7.3 } }, -- Dwarf_Darkshore.route:112
+        { complete = 951, title = "Mathystra Relics", text = "Collect 6 Mathystra Relics.", x = 58.2, y = 21.8, tip = "Careful: The straight way here passes mobs well above your level near 56,27: Dark Strand Voidcaller (29). Go around them.", area = { 58.3, 21.9, 56.7, 22.5, 58.1, 23.7, 60.3, 21.7, 57.7, 19.4, 60.8, 23.2, 58.5, 25, 60.6, 18.9, 59, 17.1 }, need = { 5273 } }, -- Dwarf_Darkshore.route:111
+        { complete = 986, title = "A Lost Master", text = "Collect 5 Fine Moonstalker Pelts (Moonstalker Matriarch, Moonstalker Sire).", x = 60.6, y = 12.3, targets = { "Moonstalker Matriarch", "Moonstalker Sire" }, area = { 61, 11.9, 59.9, 11.8, 60.9, 13.4, 62.9, 7.3 }, need = { 5386 } }, -- Dwarf_Darkshore.route:112
         { accept = 2098, title = "Gyromast's Retrieval", npc = "Gelkak Gyromast", x = 56.7, y = 13.5, qlevel = 20 }, -- Dwarf_Darkshore.route:113
-        { complete = 2098, title = "Gyromast's Retrieval", text = "Collect Top of Gelkak's Key (Giant Foreststrider). Collect Middle of Gelkak's Key (Greymist Raider, Greymist Coastrunner). Collect Bottom of Gelkak's Key (Encrusted Tide Crawler, Raging Reef Crawler).", x = 56.1, y = 14, targets = { "Greymist Coastrunner", "Greymist Seer", "Greymist Tidehunter" }, area = { 56.3, 14.5, 55.2, 12.2, 55, 12.1, 56.4, 16.3, 58.4, 14.2, 54.8, 18.3, 61.2, 14.9, 55.5, 19.2, 61.6, 12.2, 52.2, 18.6 } }, -- Dwarf_Darkshore.route:114
-        { turnin = 2098, title = "Gyromast's Retrieval", npc = "Gelkak Gyromast", x = 56.7, y = 13.5 }, -- Dwarf_Darkshore.route:115
-        { complete = 87760, title = "Holy Diver", text = "Collect Rod of Deep Dominion (Stormscale Beastmistress).", x = 49.5, y = 13.1, targets = { "Stormscale Beastmistress" }, area = { 49.4, 12.9, 50.1, 13.5, 50, 12.1, 49.5, 12, 50.1, 15.1, 49, 15.2, 49.8, 9.9, 50.3, 9.9 } }, -- Dwarf_Darkshore.route:116
-        { turnin = 98042, title = "It's All Fun and Games Until...", npc = "Thundris Windweaver", x = 37.4, y = 40.1 }, -- Dwarf_Darkshore.route:117
+        { complete = 2098, title = "Gyromast's Retrieval", text = "Collect Top of Gelkak's Key (Giant Foreststrider). Collect Middle of Gelkak's Key (Greymist Tidehunter, Greymist Warrior). Collect Bottom of Gelkak's Key (Raging Reef Crawler, Encrusted Tide Crawler).", x = 56.1, y = 14, ospots = { { 60.5, 13 }, { 39.3, 28.4 }, { 55.2, 17.2 } }, targets = { "Greymist Tidehunter", "Greymist Warrior", "Greymist Oracle" }, area = { 56.3, 14.5, 55.2, 12.2, 55, 12.1, 56.4, 16.3, 58.4, 14.2, 54.8, 18.3, 61.2, 14.9, 55.5, 19.2, 61.6, 12.2, 52.2, 18.6 }, need = { 7498, 7499, 7500 } }, -- Dwarf_Darkshore.route:114
+        { turnin = 2098, title = "Gyromast's Retrieval", npc = "Gelkak Gyromast", x = 56.7, y = 13.5, need = { 7498, 7499, 7500 } }, -- Dwarf_Darkshore.route:115
+        { complete = 87760, title = "Holy Diver", text = "Collect Rod of Deep Dominion (Stormscale Beastmistress).", x = 49.5, y = 13.1, targets = { "Stormscale Beastmistress" }, area = { 49.4, 12.9, 50.1, 13.5, 50, 12.1, 49.5, 12, 50.1, 15.1, 49, 15.2, 49.8, 9.9, 50.3, 9.9 }, need = { 280686 } }, -- Dwarf_Darkshore.route:116
+        { turnin = 98042, title = "It's All Fun and Games Until...", npc = "Thundris Windweaver", x = 37.4, y = 40.1, need = { 279279 } }, -- Dwarf_Darkshore.route:117
         { turnin = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- Dwarf_Darkshore.route:118
-        { turnin = 986, title = "A Lost Master", npc = "Terenthis", x = 39.4, y = 43.5 }, -- Dwarf_Darkshore.route:119
+        { turnin = 986, title = "A Lost Master", npc = "Terenthis", x = 39.4, y = 43.5, need = { 5386 } }, -- Dwarf_Darkshore.route:119
         { accept = 993, title = "A Lost Master", npc = "Terenthis", x = 39.4, y = 43.5, qlevel = 20, pre = { 986 } }, -- Dwarf_Darkshore.route:120
         { turnin = 4813, title = "The Fragments Within", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Dwarf_Darkshore.route:121
-        { turnin = 963, title = "For Love Eternal", npc = "Cerellean Whiteclaw", x = 35.7, y = 43.7 }, -- Dwarf_Darkshore.route:122
-        { turnin = 87760, title = "Holy Diver", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Dwarf_Darkshore.route:123
-        { turnin = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3 }, -- Dwarf_Darkshore.route:124
+        { turnin = 963, title = "For Love Eternal", npc = "Cerellean Whiteclaw", x = 35.7, y = 43.7, need = { 5382 } }, -- Dwarf_Darkshore.route:122
+        { turnin = 87760, title = "Holy Diver", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6, need = { 280686 } }, -- Dwarf_Darkshore.route:123
+        { turnin = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3, need = { 5273 } }, -- Dwarf_Darkshore.route:124
         { turnin = 993, title = "A Lost Master", npc = "Volcor", x = 45, y = 85.3 }, -- Dwarf_Darkshore.route:125
         { hearth = "Auberdine" }, -- Dwarf_Darkshore.route:128
         { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Dwarf_Darkshore.route:129

@@ -20,7 +20,7 @@ QF:RegisterGuide({
         { accept = 1684, title = "Elanaria", npc = "Moon Priestess Amara", x = 52.9, y = 57.2, class = "WARRIOR", qlevel = 10, patrol = { 50.2, 53.9, 50.5, 55, 50.4, 55.6, 50.9, 56.5, 52, 56.4, 52.8, 57, 53.4, 57.5, 53.9, 58, 54.5, 58.5, 55.2, 58.4, 55.8, 58.3 } }, -- Class_Warrior_Defensive_NightElf.route:11
         { turnin = 1684, title = "Elanaria", npc = "Elanaria", map = 1457, x = 57.3, y = 34.6, class = "WARRIOR" }, -- Class_Warrior_Defensive_NightElf.route:12
         { accept = 1683, title = "Vorlus Vilehoof", npc = "Elanaria", map = 1457, x = 57.3, y = 34.6, class = "WARRIOR", qlevel = 10 }, -- Class_Warrior_Defensive_NightElf.route:13
-        { complete = 1683, title = "Vorlus Vilehoof", text = "Collect Horn of Vorlus (Vorlus Vilehoof).", x = 47.2, y = 63.6, class = "WARRIOR", targets = { "Vorlus Vilehoof" } }, -- Class_Warrior_Defensive_NightElf.route:14
-        { turnin = 1683, title = "Vorlus Vilehoof", npc = "Elanaria", map = 1457, x = 57.3, y = 34.6, class = "WARRIOR" }, -- Class_Warrior_Defensive_NightElf.route:15
+        { complete = 1683, title = "Vorlus Vilehoof", text = "Collect Horn of Vorlus (Vorlus Vilehoof).", x = 47.2, y = 63.6, class = "WARRIOR", targets = { "Vorlus Vilehoof" }, need = { 6805 } }, -- Class_Warrior_Defensive_NightElf.route:14
+        { turnin = 1683, title = "Vorlus Vilehoof", npc = "Elanaria", map = 1457, x = 57.3, y = 34.6, class = "WARRIOR", need = { 6805 } }, -- Class_Warrior_Defensive_NightElf.route:15
     },
 })

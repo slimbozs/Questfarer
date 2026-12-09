@@ -18,7 +18,7 @@ QF:RegisterGuide({
     ability = "Defensive Stance",
     steps = {
         { accept = 94003, title = "The Skybreaker Bulwark", npc = "Seena Skybreaker", x = 59.9, y = 72.9, class = "WARRIOR", qlevel = 10 }, -- Class_Warrior_Defensive_Skyborne_Horde.route:11
-        { complete = 94003, title = "The Skybreaker Bulwark", text = "Collect Skybreaker Bulwark (Zaal Stormshield).", x = 56.6, y = 50.4, class = "WARRIOR" }, -- Class_Warrior_Defensive_Skyborne_Horde.route:12
-        { turnin = 94003, title = "The Skybreaker Bulwark", npc = "Seena Skybreaker", x = 59.9, y = 72.9, class = "WARRIOR" }, -- Class_Warrior_Defensive_Skyborne_Horde.route:13
+        { complete = 94003, title = "The Skybreaker Bulwark", text = "Collect Skybreaker Bulwark (Zaal Stormshield).", x = 56.6, y = 50.4, class = "WARRIOR", need = { 263993 } }, -- Class_Warrior_Defensive_Skyborne_Horde.route:12
+        { turnin = 94003, title = "The Skybreaker Bulwark", npc = "Seena Skybreaker", x = 59.9, y = 72.9, class = "WARRIOR", need = { 263993 } }, -- Class_Warrior_Defensive_Skyborne_Horde.route:13
     },
 })

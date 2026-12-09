@@ -15,11 +15,11 @@ QF:RegisterGuide({
     next = "Alliance 52 Felwood (part 2)",
     steps = {
         { accept = 3452, title = "The Flame's Casing", npc = "Velarok Windblade", x = 39.1, y = 39, qlevel = 50, pre = { 3443 }, optional = { 3452 }, elite = true }, -- Alliance_SearingGorge2.route:12
-        { accept = 3377, title = "Prayer to Elune", npc = "Zamael Lunthistle", x = 29.6, y = 26.3, tip = "On the way you pass objectives of \"The Flame's Casing\" (Symbol of Ragnaros) - do them as you go.", qlevel = 50 }, -- Alliance_SearingGorge2.route:13
+        { accept = 3377, title = "Prayer to Elune", npc = "Zamael Lunthistle", x = 29.6, y = 26.3, tip = "On the way: \"The Flame's Casing\" (Symbol of Ragnaros).", qlevel = 50 }, -- Alliance_SearingGorge2.route:13
         { complete = 3377, title = "Prayer to Elune", text = "Talk to Zamael Lunthistle.", x = 29.6, y = 26.3, targets = { "Zamael Lunthistle" } }, -- Alliance_SearingGorge2.route:14
         { turnin = 3377, title = "Prayer to Elune", npc = "Zamael Lunthistle", x = 29.6, y = 26.3 }, -- Alliance_SearingGorge2.route:15
-        { complete = 3452, title = "The Flame's Casing", text = "Collect Symbol of Ragnaros (Twilight Dark Shaman, Twilight Fire Guard).", x = 28.6, y = 25.8, optional = { 3452 }, elite = true, targets = { "Twilight Fire Guard", "Twilight Geomancer", "Twilight Dark Shaman" }, area = { 28.6, 25.4, 26.8, 25.5, 30.8, 26.3, 27.5, 23.8, 25.6, 24.9, 24.7, 26.2, 23.5, 27.7, 22.2, 26.2, 25.2, 34.5, 24.1, 34.2 } }, -- Alliance_SearingGorge2.route:16
-        { turnin = 3452, title = "The Flame's Casing", npc = "Velarok Windblade", x = 39.1, y = 39, optional = { 3452 } }, -- Alliance_SearingGorge2.route:17
+        { complete = 3452, title = "The Flame's Casing", text = "Collect Symbol of Ragnaros (Twilight Fire Guard, Twilight Geomancer).", x = 28.6, y = 25.8, optional = { 3452 }, elite = true, targets = { "Twilight Fire Guard", "Twilight Geomancer", "Twilight Dark Shaman" }, area = { 28.6, 25.4, 26.8, 25.5, 30.8, 26.3, 27.5, 23.8, 25.6, 24.9, 24.7, 26.2, 23.5, 27.7, 22.2, 26.2, 25.2, 34.5, 24.1, 34.2 }, need = { 10552 } }, -- Alliance_SearingGorge2.route:16
+        { turnin = 3452, title = "The Flame's Casing", npc = "Velarok Windblade", x = 39.1, y = 39, optional = { 3452 }, need = { 10552 } }, -- Alliance_SearingGorge2.route:17
         { accept = 3453, title = "The Torch of Retribution", npc = "Velarok Windblade", x = 39.1, y = 39, qlevel = 50, pre = { 3452 }, optional = { 3453 } }, -- Alliance_SearingGorge2.route:18
         { complete = 3453, title = "The Torch of Retribution", text = "Wait for Velarok Windblade to complete the Torch of Retribution.", x = 39.1, y = 39, optional = { 3453 }, targets = { "Velarok Windblade" } }, -- Alliance_SearingGorge2.route:19
         { turnin = 3453, title = "The Torch of Retribution", npc = "Velarok Windblade", x = 39.1, y = 39, optional = { 3453 } }, -- Alliance_SearingGorge2.route:20
@@ -28,8 +28,8 @@ QF:RegisterGuide({
         { accept = 3462, title = "Squire Maltrake", npc = "Velarok Windblade", x = 39.1, y = 39, qlevel = 50, pre = { 3454 }, optional = { 3462 } }, -- Alliance_SearingGorge2.route:23
         { turnin = 3462, title = "Squire Maltrake", npc = "Squire Maltrake", x = 39.2, y = 39, optional = { 3462 } }, -- Alliance_SearingGorge2.route:24
         { accept = 3463, title = "Set Them Ablaze!", npc = "Squire Maltrake", x = 39.2, y = 39, qlevel = 52, pre = { 3462 }, optional = { 3463 } }, -- Alliance_SearingGorge2.route:25
-        { complete = 4244, title = "Chasing A-Me 01", text = "Collect Mithril Casing (Clunk).", x = 34.7, y = 51.9, targets = { "Clunk" } }, -- Alliance_SearingGorge2.route:26
-        { complete = 3463, title = "Set Them Ablaze!", text = "Set the North, South, East, and West Sentry Towers on fire by using the Torch of Retribution inside each of the buildings.", x = 35.7, y = 60.7, optional = { 3463 }, items = { 10515 }, area = { 35.7, 60.7, 33.3, 54.5, 44, 60.9 } }, -- Alliance_SearingGorge2.route:27
+        { complete = 4244, title = "Chasing A-Me 01", text = "Collect Mithril Casing (Clunk).", x = 34.7, y = 51.9, targets = { "Clunk" }, need = { 10561 } }, -- Alliance_SearingGorge2.route:26
+        { complete = 3463, title = "Set Them Ablaze!", text = "Set the North, South, East, and West Sentry Towers on fire by using the Torch of Retribution inside each of the buildings.", x = 35.7, y = 60.7, optional = { 3463 }, ospots = { { 35.7, 60.7 }, { 44, 60.9 }, { 50.1, 54.7 }, { 33.3, 54.5 } }, items = { 10515 }, area = { 35.7, 60.7, 33.3, 54.5, 44, 60.9 } }, -- Alliance_SearingGorge2.route:27
         { turnin = 3463, title = "Set Them Ablaze!", npc = "Squire Maltrake", x = 39.2, y = 39, optional = { 3463 } }, -- Alliance_SearingGorge2.route:28
         { accept = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, qlevel = 50, pre = { 3463 }, optional = { 3481 } }, -- Alliance_SearingGorge2.route:29
         { turnin = 3481, title = "Trinkets...", npc = "Hoard of the Black Dragonflight", x = 38.9, y = 39, optional = { 3481 } }, -- Alliance_SearingGorge2.route:30

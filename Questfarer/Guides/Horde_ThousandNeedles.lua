@@ -22,24 +22,24 @@ QF:RegisterGuide({
         { turnin = 4542, title = "Message to Freewind Post", npc = "Cliffwatcher Longhorn", x = 45.7, y = 50.7 }, -- Horde_ThousandNeedles.route:17
         { accept = 5147, title = "WANTED: Arnak Grimtotem", npc = "Wanted Poster - Arnak Grimtotem", x = 46, y = 50.9, qlevel = 29 }, -- Horde_ThousandNeedles.route:18
         { accept = 1149, title = "Test of Faith", npc = "Dorn Plainstalker", x = 54, y = 41.5, qlevel = 26 }, -- Horde_ThousandNeedles.route:19
-        { complete = 4821, title = "Alien Egg", text = "Collect Alien Egg.", x = 56.4, y = 50.4, area = { 56.4, 50.4, 52.3, 55.2 } }, -- Horde_ThousandNeedles.route:20
-        { turnin = 4821, title = "Alien Egg", npc = "Hagar Lightninghoof", x = 44.6, y = 50.3 }, -- Horde_ThousandNeedles.route:21
+        { complete = 4821, title = "Alien Egg", text = "Collect Alien Egg.", x = 56.4, y = 50.4, area = { 56.4, 50.4, 52.3, 55.2 }, need = { 12467 } }, -- Horde_ThousandNeedles.route:20
+        { turnin = 4821, title = "Alien Egg", npc = "Hagar Lightninghoof", x = 44.6, y = 50.3, need = { 12467 } }, -- Horde_ThousandNeedles.route:21
         { accept = 4865, title = "Serpent Wild", npc = "Hagar Lightninghoof", x = 44.6, y = 50.3, qlevel = 26, pre = { 4821 } }, -- Horde_ThousandNeedles.route:22
-        { complete = { 4841, 5147 }, titles = { "Pacify the Centaur", "WANTED: Arnak Grimtotem" }, text = "Kill Galak Scout. Kill Galak Wrangler. Kill Galak Windchaser. Collect Arnak's Hoof (Arnak Grimtotem).", x = 41.9, y = 37.4, spots = { { 42.5, 38.1 }, { 38.1, 26.9 } }, targets = { "Galak Scout", "Galak Wrangler", "Galak Windchaser" }, area = { 42.4, 37.5, 42.1, 37.9, 42.7, 37.1, 42.8, 38.2, 39.9, 38, 41.2, 34.9, 39.3, 36.9, 41.4, 40.5, 42.8, 40.5, 39.8, 34.6 } }, -- Horde_ThousandNeedles.route:23
+        { complete = { 4841, 5147 }, titles = { "Pacify the Centaur", "WANTED: Arnak Grimtotem" }, text = "Kill Galak Scout. Kill Galak Wrangler. Kill Galak Windchaser. Collect Arnak's Hoof (Arnak Grimtotem).", x = 41.9, y = 37.4, spots = { { 42.5, 38.1 }, { 38.1, 26.9 } }, targets = { "Galak Scout", "Galak Wrangler", "Galak Windchaser" }, area = { 42.4, 37.5, 42.1, 37.9, 42.7, 37.1, 42.8, 38.2, 39.9, 38, 41.2, 34.9, 39.3, 36.9, 41.4, 40.5, 42.8, 40.5, 39.8, 34.6 }, need = { 12884 } }, -- Horde_ThousandNeedles.route:23
         { turnin = 4841, title = "Pacify the Centaur", npc = "Cliffwatcher Longhorn", x = 45.7, y = 50.7 }, -- Horde_ThousandNeedles.route:24
-        { turnin = 5147, title = "WANTED: Arnak Grimtotem", npc = "Cliffwatcher Longhorn", x = 45.7, y = 50.7 }, -- Horde_ThousandNeedles.route:25
+        { turnin = 5147, title = "WANTED: Arnak Grimtotem", npc = "Cliffwatcher Longhorn", x = 45.7, y = 50.7, need = { 12884 } }, -- Horde_ThousandNeedles.route:25
         { accept = 5064, title = "Grimtotem Spying", npc = "Cliffwatcher Longhorn", x = 45.7, y = 50.7, qlevel = 28, pre = { 4841 } }, -- Horde_ThousandNeedles.route:26
-        { complete = 5064, title = "Grimtotem Spying", text = "Collect Secret Note #1 (Document Chest). Collect Secret Note #2 (Document Chest). Collect Secret Note #3 (Document Chest).", x = 33.8, y = 40, area = { 33.8, 40, 39.3, 41.5, 31.8, 32.6 } }, -- Horde_ThousandNeedles.route:27
+        { complete = 5064, title = "Grimtotem Spying", text = "Collect Secret Note #1 (Document Chest). Collect Secret Note #2 (Document Chest). Collect Secret Note #3 (Document Chest).", x = 33.8, y = 40, ospots = { { 31.8, 32.6 }, { 33.8, 40 }, { 39.3, 41.5 } }, area = { 33.8, 40, 39.3, 41.5, 31.8, 32.6 }, need = { 12765, 12766, 12768 } }, -- Horde_ThousandNeedles.route:27
         { complete = 1149, title = "Test of Faith", text = "If you have faith, leap from the planks overlooking Thousand Needles..", x = 26.4, y = 32.9 }, -- Horde_ThousandNeedles.route:28
         { turnin = 4865, title = "Serpent Wild", npc = "Motega Firemane", x = 21.5, y = 32.4 }, -- Horde_ThousandNeedles.route:29
-        { complete = 4767, title = "Wind Rider", text = "Collect Highperch Wyvern Egg.", x = 17.6, y = 41.6, tip = "Elite nearby, well above you: Heartrazor (32). Keep an eye out.", area = { 18, 41.7, 17.2, 40.8, 12.6, 37.4, 11.6, 37.1, 11.1, 34.5 } }, -- Horde_ThousandNeedles.route:30
-        { turnin = 4767, title = "Wind Rider", npc = "Elu", x = 44.9, y = 48.9 }, -- Horde_ThousandNeedles.route:31
-        { turnin = 5064, title = "Grimtotem Spying", npc = "Cliffwatcher Longhorn", x = 45.7, y = 50.7 }, -- Horde_ThousandNeedles.route:32
+        { complete = 4767, title = "Wind Rider", text = "Collect Highperch Wyvern Egg.", x = 17.6, y = 41.6, tip = "Elite nearby, well above you: Heartrazor (32). Keep an eye out.", area = { 18, 41.7, 17.2, 40.8, 12.6, 37.4, 11.6, 37.1, 11.1, 34.5 }, need = { 12356 } }, -- Horde_ThousandNeedles.route:30
+        { turnin = 4767, title = "Wind Rider", npc = "Elu", x = 44.9, y = 48.9, need = { 12356 } }, -- Horde_ThousandNeedles.route:31
+        { turnin = 5064, title = "Grimtotem Spying", npc = "Cliffwatcher Longhorn", x = 45.7, y = 50.7, need = { 12765, 12766, 12768 } }, -- Horde_ThousandNeedles.route:32
         { turnin = 1149, title = "Test of Faith", npc = "Dorn Plainstalker", x = 54, y = 41.5 }, -- Horde_ThousandNeedles.route:33
         { accept = 1110, title = "Rocket Car Parts", npc = "Kravel Koalbeard", x = 77.8, y = 77.3, qlevel = 31 }, -- Horde_ThousandNeedles.route:34
         { accept = 5762, title = "Hemet Nesingwary", npc = "Kravel Koalbeard", x = 77.8, y = 77.3, qlevel = 31 }, -- Horde_ThousandNeedles.route:35
-        { complete = 1110, title = "Rocket Car Parts", text = "Collect Rocket Car Parts (Rocket Car Rubble, Rocket Car Rubble).", x = 79.3, y = 86.3, area = { 79.3, 86.5, 80, 87.9, 79.9, 88, 77.4, 86.4, 81.4, 86.3, 77.8, 84.3, 76.8, 84.3, 82.8, 85.5, 78.5, 90, 82.8, 87.9 } }, -- Horde_ThousandNeedles.route:36
-        { turnin = 1110, title = "Rocket Car Parts", npc = "Kravel Koalbeard", x = 77.8, y = 77.3 }, -- Horde_ThousandNeedles.route:37
+        { complete = 1110, title = "Rocket Car Parts", text = "Collect Rocket Car Parts (Rocket Car Rubble, Rocket Car Rubble).", x = 79.3, y = 86.3, area = { 79.3, 86.5, 80, 87.9, 79.9, 88, 77.4, 86.4, 81.4, 86.3, 77.8, 84.3, 76.8, 84.3, 82.8, 85.5, 78.5, 90, 82.8, 87.9 }, need = { 5798 } }, -- Horde_ThousandNeedles.route:36
+        { turnin = 1110, title = "Rocket Car Parts", npc = "Kravel Koalbeard", x = 77.8, y = 77.3, need = { 5798 } }, -- Horde_ThousandNeedles.route:37
         { hearth = "Sun Rock Retreat" }, -- Horde_ThousandNeedles.route:40
         { fly = "Crossroads", npc = "Tharm", map = 1442, x = 45.1, y = 59.8 }, -- Horde_ThousandNeedles.route:41
         { note = "Run to Mulgore." }, -- Horde_ThousandNeedles.route:42

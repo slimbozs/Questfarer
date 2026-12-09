@@ -17,8 +17,8 @@ QF:RegisterGuide({
     ability = "The Only Cure is More Green Glow",
     steps = {
         { accept = 2926, title = "Gnogaine", npc = "Ozzie Togglevolt", x = 45.9, y = 49.4, qlevel = 27, optional = { 2926 }, elite = true }, -- Chain_2962.route:10
-        { complete = 2926, title = "Gnogaine", text = "Collect Full Leaden Collection Phial (Irradiated Invader).", x = 20.9, y = 35.6, tip = "Use the Empty Leaden Collection Phial on Irradiated Invaders or Irradiated Pillagers to collect radioactive fallout.", optional = { 2926 }, elite = true, items = { 9283 }, targets = { "Irradiated Invader" }, area = { 20.9, 36, 19.7, 36.7, 22.1, 34.1, 21.8, 32.2, 19.3, 38.8 } }, -- Chain_2962.route:11
-        { turnin = 2926, title = "Gnogaine", npc = "Ozzie Togglevolt", x = 45.9, y = 49.4, optional = { 2926 } }, -- Chain_2962.route:12
+        { complete = 2926, title = "Gnogaine", text = "Collect Full Leaden Collection Phial (Irradiated Invader).", x = 20.9, y = 35.6, tip = "Use the Empty Leaden Collection Phial on Irradiated Invaders or Irradiated Pillagers to collect radioactive fallout.", optional = { 2926 }, elite = true, items = { 9283 }, targets = { "Irradiated Invader" }, area = { 20.9, 36, 19.7, 36.7, 22.1, 34.1, 21.8, 32.2, 19.3, 38.8 }, need = { 9284 } }, -- Chain_2962.route:11
+        { turnin = 2926, title = "Gnogaine", npc = "Ozzie Togglevolt", x = 45.9, y = 49.4, optional = { 2926 }, need = { 9284 } }, -- Chain_2962.route:12
         { accept = 2962, title = "The Only Cure is More Green Glow", npc = "Ozzie Togglevolt", x = 45.9, y = 49.4, qlevel = 30, pre = { 2926 }, optional = { 2962 }, elite = true }, -- Chain_2962.route:13
     },
 })

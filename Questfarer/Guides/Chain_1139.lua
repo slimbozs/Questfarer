@@ -21,8 +21,8 @@ QF:RegisterGuide({
         { accept = 721, title = "A Sign of Hope", npc = "Prospector Ryedol", x = 53.4, y = 43.4, qlevel = 35, pre = { 720 } }, -- Chain_1139.route:12
         { turnin = 721, title = "A Sign of Hope", npc = "Hammertoe Grez", x = 37.9, y = 10.6 }, -- Chain_1139.route:13
         { accept = 722, title = "Amulet of Secrets", npc = "Hammertoe Grez", x = 37.9, y = 10.6, qlevel = 40, pre = { 721 }, optional = { 722 }, elite = true }, -- Chain_1139.route:14
-        { complete = 722, title = "Amulet of Secrets", text = "Collect Hammertoe's Amulet (Magregan Deepshadow).", x = 39, y = 19.7, optional = { 722 }, elite = true, targets = { "Magregan Deepshadow" } }, -- Chain_1139.route:15
-        { turnin = 722, title = "Amulet of Secrets", npc = "Hammertoe Grez", x = 37.9, y = 10.6, optional = { 722 } }, -- Chain_1139.route:16
+        { complete = 722, title = "Amulet of Secrets", text = "Collect Hammertoe's Amulet (Magregan Deepshadow).", x = 39, y = 19.7, optional = { 722 }, elite = true, targets = { "Magregan Deepshadow" }, need = { 4635 } }, -- Chain_1139.route:15
+        { turnin = 722, title = "Amulet of Secrets", npc = "Hammertoe Grez", x = 37.9, y = 10.6, optional = { 722 }, need = { 4635 } }, -- Chain_1139.route:16
         { accept = 723, title = "Prospect of Faith", npc = "Hammertoe Grez", x = 37.9, y = 10.6, qlevel = 40, pre = { 722 }, optional = { 723 } }, -- Chain_1139.route:17
         { turnin = 723, title = "Prospect of Faith", npc = "Prospector Ryedol", x = 53.4, y = 43.4, optional = { 723 } }, -- Chain_1139.route:18
         { accept = 724, title = "Prospect of Faith", npc = "Prospector Ryedol", x = 53.4, y = 43.4, qlevel = 40, pre = { 723 }, optional = { 724 } }, -- Chain_1139.route:19
@@ -32,8 +32,8 @@ QF:RegisterGuide({
         { accept = 726, title = "Passing Word of a Threat", npc = "Advisor Belgrum", map = 1455, x = 77.3, y = 9.7, qlevel = 40, pre = { 725 }, optional = { 726 } }, -- Chain_1139.route:23
         { turnin = 726, title = "Passing Word of a Threat", npc = "Historian Karnik", map = 1455, x = 77.5, y = 11.8, optional = { 726 } }, -- Chain_1139.route:24
         { accept = 762, title = "An Ambassador of Evil", npc = "Historian Karnik", map = 1455, x = 77.5, y = 11.8, qlevel = 44, pre = { 726 }, optional = { 762 }, elite = true }, -- Chain_1139.route:25
-        { complete = 762, title = "An Ambassador of Evil", text = "Collect Ambassador Infernus' Bracer (Ambassador Infernus).", x = 42.1, y = 28.9, optional = { 762 }, elite = true, targets = { "Ambassador Infernus" } }, -- Chain_1139.route:26
-        { turnin = 762, title = "An Ambassador of Evil", npc = "Advisor Belgrum", map = 1455, x = 77.3, y = 9.7, optional = { 762 } }, -- Chain_1139.route:27
+        { complete = 762, title = "An Ambassador of Evil", text = "Collect Ambassador Infernus' Bracer (Ambassador Infernus).", x = 42.1, y = 28.9, optional = { 762 }, elite = true, targets = { "Ambassador Infernus" }, need = { 4621 } }, -- Chain_1139.route:26
+        { turnin = 762, title = "An Ambassador of Evil", npc = "Advisor Belgrum", map = 1455, x = 77.3, y = 9.7, optional = { 762 }, need = { 4621 } }, -- Chain_1139.route:27
         { accept = 1139, title = "The Lost Tablets of Will", npc = "Advisor Belgrum", map = 1455, x = 77.3, y = 9.7, qlevel = 45, pre = { 762 }, optional = { 1139 } }, -- Chain_1139.route:28
     },
 })

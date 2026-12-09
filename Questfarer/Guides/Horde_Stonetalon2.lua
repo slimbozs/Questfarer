@@ -16,8 +16,8 @@ QF:RegisterGuide({
     steps = {
         { accept = 6282, title = "Harpies Threaten", npc = "Maggran Earthbinder", x = 47.2, y = 61.2, qlevel = 26 }, -- Horde_Stonetalon2.route:13
         { accept = 86576, title = "Bloodfury Trinkets", npc = "Maggran Earthbinder", x = 47.2, y = 61.2, qlevel = 26 }, -- Horde_Stonetalon2.route:14
-        { complete = { 6282, 86576 }, titles = { "Harpies Threaten", "Bloodfury Trinkets" }, text = "Kill Bloodfury Harpy. Kill Bloodfury Ambusher. Kill Bloodfury Slayer. Kill Bloodfury Roguefeather. Collect Glittering Sunstone (Bloodfury Harpy, Bloodfury Roguefeather).", x = 32.1, y = 65.6, targets = { "Bloodfury Harpy", "Bloodfury Ambusher", "Bloodfury Slayer" }, area = { 32.6, 65.6, 32.2, 64.9, 31.9, 66.5, 32.8, 64.5, 29.9, 64, 35.5, 66.6, 34.7, 68, 30.8, 68.9, 35.4, 64.3, 31, 62.1 } }, -- Horde_Stonetalon2.route:15
-        { turnin = 86576, title = "Bloodfury Trinkets", npc = "Mor'rogal", x = 47.2, y = 64 }, -- Horde_Stonetalon2.route:16
+        { complete = { 6282, 86576 }, titles = { "Harpies Threaten", "Bloodfury Trinkets" }, text = "Kill Bloodfury Harpy. Kill Bloodfury Ambusher. Kill Bloodfury Slayer. Kill Bloodfury Roguefeather. Collect Glittering Sunstone (Bloodfury Windcaller, Bloodfury Storm Witch).", x = 32.1, y = 65.6, targets = { "Bloodfury Harpy", "Bloodfury Ambusher", "Bloodfury Slayer" }, area = { 32.6, 65.6, 32.2, 64.9, 31.9, 66.5, 32.8, 64.5, 29.9, 64, 35.5, 66.6, 34.7, 68, 30.8, 68.9, 35.4, 64.3, 31, 62.1 }, need = { 277936 } }, -- Horde_Stonetalon2.route:15
+        { turnin = 86576, title = "Bloodfury Trinkets", npc = "Mor'rogal", x = 47.2, y = 64, need = { 277936 } }, -- Horde_Stonetalon2.route:16
         { turnin = 6282, title = "Harpies Threaten", npc = "Maggran Earthbinder", x = 47.2, y = 61.2 }, -- Horde_Stonetalon2.route:17
         { fly = "Crossroads", npc = "Tharm", x = 45.1, y = 59.8 }, -- Horde_Stonetalon2.route:20
     },

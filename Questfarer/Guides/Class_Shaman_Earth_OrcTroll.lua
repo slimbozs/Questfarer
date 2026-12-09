@@ -18,8 +18,8 @@ QF:RegisterGuide({
     ability = "Earth totems",
     steps = {
         { accept = 1516, title = "Call of Earth", npc = "Canaga Earthcaller", x = 42.4, y = 69.2, class = "SHAMAN", qlevel = 4 }, -- Class_Shaman_Earth_OrcTroll.route:11
-        { complete = 1516, title = "Call of Earth", text = "Collect Felstalker Hoof (Felstalker).", x = 44, y = 53.9, class = "SHAMAN", targets = { "Felstalker" }, area = { 44.3, 54.2, 42.4, 54.2, 44.8, 52.5, 43, 55.3, 45.5, 55.3 } }, -- Class_Shaman_Earth_OrcTroll.route:12
-        { turnin = 1516, title = "Call of Earth", npc = "Canaga Earthcaller", x = 42.4, y = 69.2, class = "SHAMAN" }, -- Class_Shaman_Earth_OrcTroll.route:13
+        { complete = 1516, title = "Call of Earth", text = "Collect Felstalker Hoof (Felstalker).", x = 44, y = 53.9, class = "SHAMAN", targets = { "Felstalker" }, area = { 44.3, 54.2, 42.4, 54.2, 44.8, 52.5, 43, 55.3, 45.5, 55.3 }, need = { 6640 } }, -- Class_Shaman_Earth_OrcTroll.route:12
+        { turnin = 1516, title = "Call of Earth", npc = "Canaga Earthcaller", x = 42.4, y = 69.2, class = "SHAMAN", need = { 6640 } }, -- Class_Shaman_Earth_OrcTroll.route:13
         { accept = 1517, title = "Call of Earth", npc = "Canaga Earthcaller", x = 42.4, y = 69.2, class = "SHAMAN", qlevel = 4, pre = { 1516, 1519 } }, -- Class_Shaman_Earth_OrcTroll.route:14
         { turnin = 1517, title = "Call of Earth", npc = "Minor Manifestation of Earth", x = 44, y = 76.2, class = "SHAMAN" }, -- Class_Shaman_Earth_OrcTroll.route:15
         { accept = 1518, title = "Call of Earth", npc = "Minor Manifestation of Earth", x = 44, y = 76.2, class = "SHAMAN", qlevel = 4, pre = { 1517 } }, -- Class_Shaman_Earth_OrcTroll.route:16

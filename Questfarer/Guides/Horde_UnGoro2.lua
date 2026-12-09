@@ -22,10 +22,10 @@ QF:RegisterGuide({
         { turnin = 4285, title = "The Northern Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Horde_UnGoro2.route:17
         { turnin = 4492, title = "Lost!", npc = "Ringo", x = 51.9, y = 49.9 }, -- Horde_UnGoro2.route:18
         { accept = 4491, title = "A Little Help From My Friends", npc = "Ringo", x = 51.9, y = 49.9, qlevel = 55, pre = { 4492 } }, -- Horde_UnGoro2.route:19
-        { accept = 87492, title = "Uncanny Crystal", npc = "Torwa Pathfinder", x = 71.6, y = 76, tip = "On the way you pass objectives of \"Bone-Bladed Weapons\" (White Ravasaur Claw) - do them as you go.", qlevel = 55 }, -- Horde_UnGoro2.route:20
-        { complete = 87492, title = "Uncanny Crystal", text = "Collect Damaged Blue Crystal.", x = 66.3, y = 75.2 }, -- Horde_UnGoro2.route:21
-        { complete = 4300, title = "Bone-Bladed Weapons", text = "Collect White Ravasaur Claw (Ravasaur, Ravasaur Runner).", x = 60.9, y = 77.9, targets = { "Ravasaur", "Venomhide Ravasaur", "Ravasaur Runner" }, area = { 60.6, 78.1, 59.6, 79.2, 62.5, 76.8, 59.9, 75.9, 63, 77, 62, 80, 63.4, 78.1, 59.6, 81.1, 63.6, 80.2, 57.4, 77.1 } }, -- Horde_UnGoro2.route:22
-        { turnin = 87492, title = "Uncanny Crystal", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Horde_UnGoro2.route:23
+        { accept = 87492, title = "Uncanny Crystal", npc = "Torwa Pathfinder", x = 71.6, y = 76, tip = "On the way: \"Bone-Bladed Weapons\" (White Ravasaur Claw).", qlevel = 55 }, -- Horde_UnGoro2.route:20
+        { complete = 87492, title = "Uncanny Crystal", text = "Collect Damaged Blue Crystal.", x = 66.3, y = 75.2, need = { 280417 } }, -- Horde_UnGoro2.route:21
+        { complete = 4300, title = "Bone-Bladed Weapons", text = "Collect White Ravasaur Claw (Ravasaur, Ravasaur Runner).", x = 60.9, y = 77.9, targets = { "Ravasaur", "Ravasaur Runner", "Lar'korwi Mate" }, area = { 60.6, 78.1, 59.6, 79.2, 62.5, 76.8, 59.9, 75.9, 63, 77, 62, 80, 63.4, 78.1, 59.6, 81.1, 63.6, 80.2, 57.4, 77.1 }, need = { 11477 } }, -- Horde_UnGoro2.route:22
+        { turnin = 87492, title = "Uncanny Crystal", npc = "Torwa Pathfinder", x = 71.6, y = 76, need = { 280417 } }, -- Horde_UnGoro2.route:23
         { complete = 4491, title = "A Little Help From My Friends", text = "Escort Ringo to Spraggle Frock at Marshal's Refuge.", x = 43.7, y = 8.3, tip = "If Ringo faints, use Spraggle's Canteen to revive him.", items = { 11804 } }, -- Horde_UnGoro2.route:24
         { turnin = 4491, title = "A Little Help From My Friends", npc = "Spraggle Frock", x = 43.6, y = 8.5 }, -- Horde_UnGoro2.route:25
         { fly = "Bloodvenom Post", npc = "Gryfe", x = 45.2, y = 5.8 }, -- Horde_UnGoro2.route:28

@@ -24,8 +24,8 @@ QF:RegisterGuide({
         { accept = 1643, title = "The Tome of Divinity", npc = "Duthorian Rall", x = 50.5, y = 47.5, class = "PALADIN", qlevel = 12, pre = { 1642 } }, -- Class_Paladin_Redemption_Human.route:15
         { turnin = 1643, title = "The Tome of Divinity", npc = "Stephanie Turner", x = 63.8, y = 72.2, class = "PALADIN" }, -- Class_Paladin_Redemption_Human.route:16
         { accept = 1644, title = "The Tome of Divinity", npc = "Stephanie Turner", x = 63.8, y = 72.2, class = "PALADIN", qlevel = 13, pre = { 1643 } }, -- Class_Paladin_Redemption_Human.route:17
-        { complete = 1644, title = "The Tome of Divinity", text = "Collect 10 Linen Cloth (humanoids drop it).", x = 63.8, y = 72.2, class = "PALADIN" }, -- Class_Paladin_Redemption_Human.route:18
-        { turnin = 1644, title = "The Tome of Divinity", npc = "Stephanie Turner", x = 63.8, y = 72.2, class = "PALADIN" }, -- Class_Paladin_Redemption_Human.route:19
+        { complete = 1644, title = "The Tome of Divinity", text = "Collect 10 Linen Cloth (humanoids drop it).", x = 63.8, y = 72.2, class = "PALADIN", need = { 2589 } }, -- Class_Paladin_Redemption_Human.route:18
+        { turnin = 1644, title = "The Tome of Divinity", npc = "Stephanie Turner", x = 63.8, y = 72.2, class = "PALADIN", need = { 2589 } }, -- Class_Paladin_Redemption_Human.route:19
         { accept = 1780, title = "The Tome of Divinity", npc = "Stephanie Turner", x = 63.8, y = 72.2, class = "PALADIN", qlevel = 13, pre = { 1644 } }, -- Class_Paladin_Redemption_Human.route:20
         { turnin = 1780, title = "The Tome of Divinity", npc = "Duthorian Rall", x = 50.5, y = 47.5, class = "PALADIN" }, -- Class_Paladin_Redemption_Human.route:21
         { accept = 1781, title = "The Tome of Divinity", npc = "Duthorian Rall", x = 50.5, y = 47.5, class = "PALADIN", qlevel = 13, pre = { 1780 } }, -- Class_Paladin_Redemption_Human.route:22
@@ -34,8 +34,8 @@ QF:RegisterGuide({
         { complete = 1786, title = "The Tome of Divinity", text = "Use the Symbol of Life on Henze Faulk to resurrect him.", map = 1429, x = 72.6, y = 51.4, class = "PALADIN", items = { 6866 }, targets = { "Henze Faulk" } }, -- Class_Paladin_Redemption_Human.route:25
         { turnin = 1786, title = "The Tome of Divinity", npc = "Henze Faulk", map = 1429, x = 72.6, y = 51.4, class = "PALADIN" }, -- Class_Paladin_Redemption_Human.route:26
         { accept = 1787, title = "The Tome of Divinity", npc = "Henze Faulk", map = 1429, x = 72.6, y = 51.4, class = "PALADIN", qlevel = 13, pre = { 1786 } }, -- Class_Paladin_Redemption_Human.route:27
-        { complete = 1787, title = "The Tome of Divinity", text = "Collect Defias Script (Defias Rogue Wizard, Defias Bodyguard).", map = 1429, x = 74, y = 52, class = "PALADIN", targets = { "Defias Rogue Wizard", "Defias Bodyguard" }, area = { 74.1, 51.8, 74.5, 54, 71.7, 52, 73.4, 49.8, 76.6, 53.4, 77.2, 51.7, 71.7, 49.7, 72.3, 55, 74, 55.6, 76.8, 48.6 } }, -- Class_Paladin_Redemption_Human.route:28
-        { turnin = 1787, title = "The Tome of Divinity", npc = "Gazin Tenorm", x = 49.5, y = 45, class = "PALADIN" }, -- Class_Paladin_Redemption_Human.route:29
+        { complete = 1787, title = "The Tome of Divinity", text = "Collect Defias Script (Defias Rogue Wizard, Defias Bodyguard).", map = 1429, x = 74, y = 52, class = "PALADIN", targets = { "Defias Rogue Wizard", "Defias Bodyguard" }, area = { 74.1, 51.8, 74.5, 54, 71.7, 52, 73.4, 49.8, 76.6, 53.4, 77.2, 51.7, 71.7, 49.7, 72.3, 55, 74, 55.6, 76.8, 48.6 }, need = { 6846 } }, -- Class_Paladin_Redemption_Human.route:28
+        { turnin = 1787, title = "The Tome of Divinity", npc = "Gazin Tenorm", x = 49.5, y = 45, class = "PALADIN", need = { 6846 } }, -- Class_Paladin_Redemption_Human.route:29
         { accept = 1788, title = "The Tome of Divinity", npc = "Gazin Tenorm", x = 49.5, y = 45, class = "PALADIN", qlevel = 13, pre = { 1787 } }, -- Class_Paladin_Redemption_Human.route:30
         { turnin = 1788, title = "The Tome of Divinity", npc = "Duthorian Rall", x = 50.5, y = 47.5, class = "PALADIN" }, -- Class_Paladin_Redemption_Human.route:31
     },

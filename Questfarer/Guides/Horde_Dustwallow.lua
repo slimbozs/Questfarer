@@ -33,8 +33,8 @@ QF:RegisterGuide({
         { accept = 1238, title = "The Lost Report", npc = "Loose Dirt", x = 55.4, y = 25.9, qlevel = 35 }, -- Horde_Dustwallow.route:29
         { turnin = 1238, title = "The Lost Report", npc = "Nazeer Bloodpike", x = 35.2, y = 30.7 }, -- Horde_Dustwallow.route:30
         { accept = 1239, title = "The Severed Head", npc = "Loose Dirt", x = 55.4, y = 25.9, qlevel = 35, pre = { 1238 } }, -- Horde_Dustwallow.route:31
-        { complete = 1202, title = "The Theramore Docks", text = "Collect Captain's Documents (Captain's Footlocker).", x = 71.5, y = 51.2 }, -- Horde_Dustwallow.route:32
-        { turnin = 1202, title = "The Theramore Docks", npc = "Nazeer Bloodpike", x = 35.2, y = 30.7 }, -- Horde_Dustwallow.route:33
+        { complete = 1202, title = "The Theramore Docks", text = "Collect Captain's Documents (Captain's Footlocker).", x = 71.5, y = 51.2, need = { 5882 } }, -- Horde_Dustwallow.route:32
+        { turnin = 1202, title = "The Theramore Docks", npc = "Nazeer Bloodpike", x = 35.2, y = 30.7, need = { 5882 } }, -- Horde_Dustwallow.route:33
         { turnin = 1239, title = "The Severed Head", npc = "Nazeer Bloodpike", x = 35.2, y = 30.7 }, -- Horde_Dustwallow.route:34
         { accept = 1240, title = "The Troll Witchdoctor", npc = "Nazeer Bloodpike", x = 35.2, y = 30.7, qlevel = 35, pre = { 1239 } }, -- Horde_Dustwallow.route:35
         { note = "Run to the Barrens." }, -- Horde_Dustwallow.route:38

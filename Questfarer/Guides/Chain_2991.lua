@@ -17,7 +17,7 @@ QF:RegisterGuide({
     ability = "Nekrum's Medallion",
     steps = {
         { accept = 2988, title = "Witherbark Cages", npc = "Gryphon Master Talonaxe", x = 9.8, y = 44.5, qlevel = 45 }, -- Chain_2991.route:10
-        { complete = 2988, title = "Witherbark Cages", text = "Check First Cage. Check Second Cage. Check Third Cage.", x = 23.2, y = 58.8, area = { 23.1, 58.8, 32, 57.3 } }, -- Chain_2991.route:11
+        { complete = 2988, title = "Witherbark Cages", text = "Check First Cage. Check Second Cage. Check Third Cage.", x = 23.2, y = 58.8, ospots = { { 23.3, 58.8 }, { 23.1, 58.8 }, { 32, 57.3 } }, area = { 23.1, 58.8, 32, 57.3 } }, -- Chain_2991.route:11
         { turnin = 2988, title = "Witherbark Cages", npc = "Gryphon Master Talonaxe", x = 9.8, y = 44.5 }, -- Chain_2991.route:12
         { accept = 2989, title = "The Altar of Zul", npc = "Gryphon Master Talonaxe", x = 9.8, y = 44.5, qlevel = 48, pre = { 2988 } }, -- Chain_2991.route:13
         { complete = 2989, title = "The Altar of Zul", text = "Search the Altar of Zul.", x = 49, y = 68.7, tip = "Elite nearby, well above you: Qiaga the Keeper (50), Morta'gya the Keeper (50). Keep an eye out. Careful: Mobs well above your level stand close to this spot: Vilebranch Witch Doctor (47). Come in from the quiet side and pull one at a time." }, -- Chain_2991.route:14

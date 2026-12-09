@@ -22,7 +22,7 @@ QF:RegisterGuide({
         { accept = 2622, title = "The Missing Orders", npc = "Dispatch Commander Ruag", x = 47.8, y = 54.9, qlevel = 50, pre = { 2621 } }, -- Horde_Swamp3.route:18
         { turnin = 2622, title = "The Missing Orders", npc = "Bengor", x = 45, y = 57.4 }, -- Horde_Swamp3.route:19
         { accept = 1428, title = "Continued Threat", npc = "Katar", x = 83.8, y = 80.4, qlevel = 45, pre = { 1427 } }, -- Horde_Swamp3.route:20
-        { complete = 1428, title = "Continued Threat", text = "Kill Marsh Inkspewer. Kill Marsh Flesheater. Kill Marsh Oracle.", x = 89.1, y = 78.1, targets = { "Marsh Inkspewer", "Marsh Flesheater", "Marsh Oracle" }, area = { 89, 78.5, 88.5, 76.4, 88.2, 80.2, 90.2, 80.1, 90.1, 75.5, 87.1, 82.7, 91, 71.2, 91.5, 69.7, 92.7, 69.3, 85.6, 87.2 } }, -- Horde_Swamp3.route:21
+        { complete = 1428, title = "Continued Threat", text = "Kill Marsh Inkspewer. Kill Marsh Flesheater. Kill Marsh Oracle.", x = 89.1, y = 78.1, ospots = { { 89.3, 78 }, { 62, 82.9 }, { 62.1, 86.7 } }, targets = { "Marsh Inkspewer", "Marsh Flesheater", "Marsh Oracle" }, area = { 89, 78.5, 88.5, 76.4, 88.2, 80.2, 90.2, 80.1, 90.1, 75.5, 87.1, 82.7, 91, 71.2, 91.5, 69.7, 92.7, 69.3, 85.6, 87.2 } }, -- Horde_Swamp3.route:21
         { turnin = 1428, title = "Continued Threat", npc = "Katar", x = 83.8, y = 80.4 }, -- Horde_Swamp3.route:22
         { fly = "Rog'mar", npc = "Breyk", x = 46.1, y = 54.8 }, -- Horde_Swamp3.route:25
     },

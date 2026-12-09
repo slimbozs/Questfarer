@@ -36,30 +36,30 @@ QF:RegisterGuide({
         { train = "Deathknell" }, -- Undead_Deathknell.route:23
         { accept = 3901, title = "Rattling the Rattlecages", npc = "Shadow Priest Sarvis", x = 30.8, y = 66.2, qlevel = 3, pre = { 364 } }, -- Undead_Deathknell.route:25
         { complete = 3901, title = "Rattling the Rattlecages", text = "Kill Rattlecage Skeleton.", x = 33.2, y = 62, targets = { "Rattlecage Skeleton" }, area = { 33.3, 61.7, 33.5, 62.5, 32.2, 61.7, 33.1, 59.6, 32.2, 59.2, 34.4, 65.1 } }, -- Undead_Deathknell.route:26
-        { complete = 376, title = "The Damned", text = "Collect Scavenger Paw (Young Scavenger, Ragged Scavenger). Collect Duskbat Wing (Duskbat, Mangy Duskbat).", x = 35.6, y = 59, area = { 35.1, 59, 34.6, 58.9, 35.1, 57.4, 36.6, 60.8, 37.6, 59.4, 34, 57.3, 34.9, 61.4, 37.7, 60.6, 37.6, 56, 34.6, 62.5 } }, -- Undead_Deathknell.route:27
+        { complete = 376, title = "The Damned", text = "Collect Scavenger Paw (Ragged Scavenger, Young Scavenger). Collect Duskbat Wing (Duskbat, Mangy Duskbat).", x = 35.6, y = 59, area = { 35.1, 59, 34.6, 58.9, 35.1, 57.4, 36.6, 60.8, 37.6, 59.4, 34, 57.3, 34.9, 61.4, 37.7, 60.6, 37.6, 56, 34.6, 62.5 }, need = { 3265, 3264 } }, -- Undead_Deathknell.route:27
         { accept = 8, title = "A Rogue's Deal", npc = "Calvin Montague", x = 38.2, y = 56.8, tip = "Calvin Montague stands by the road out of Deathknell.", qlevel = 5 }, -- Undead_Deathknell.route:28
-        { turnin = 376, title = "The Damned", npc = "Novice Elreth", x = 30.9, y = 66 }, -- Undead_Deathknell.route:29
+        { turnin = 376, title = "The Damned", npc = "Novice Elreth", x = 30.9, y = 66, need = { 3265, 3264 } }, -- Undead_Deathknell.route:29
         { turnin = 3901, title = "Rattling the Rattlecages", npc = "Shadow Priest Sarvis", x = 30.8, y = 66.2 }, -- Undead_Deathknell.route:30
         { accept = 6395, title = "Marla's Last Wish", npc = "Novice Elreth", x = 30.9, y = 66, qlevel = 5, pre = { 376 } }, -- Undead_Deathknell.route:31
         { accept = 98389, title = "A Light in the Darkness", npc = "Aramis Hammerhand", x = 31, y = 66.2, qlevel = 4, pre = { 376 } }, -- Undead_Deathknell.route:32
         { complete = 6395, title = "Marla's Last Wish", text = "Use Samuel's Remains Buried.", x = 31.2, y = 65.1, items = { 16333 } }, -- Undead_Deathknell.route:33
         { accept = 3902, title = "Scavenging Deathknell", npc = "Deathguard Saltain", x = 31.6, y = 65.6, qlevel = 3, pre = { 376 } }, -- Undead_Deathknell.route:34
         { accept = 380, title = "Night Web's Hollow", npc = "Executor Arren", x = 32.1, y = 66, qlevel = 4, pre = { 376 } }, -- Undead_Deathknell.route:35
-        { complete = 3902, title = "Scavenging Deathknell", text = "Collect Scavenged Goods (Equipment Boxes).", x = 32.9, y = 64.1, area = { 32.5, 64.3, 32.4, 64.3, 33, 65.4, 31.4, 62.4, 32.8, 61.3 } }, -- Undead_Deathknell.route:36
-        { complete = 380, title = "Night Web's Hollow", text = "Kill Young Night Web Spider. Kill Night Web Spider.", x = 27.6, y = 58.3, tip = "On the way you pass objectives of \"A Light in the Darkness\" - do them as you go.", targets = { "Young Night Web Spider", "Night Web Spider" }, area = { 27.4, 58, 27.5, 58.9, 28.3, 57.4, 27.1, 56.6, 27.9, 60.5, 26.2, 60.2, 25, 59.2, 24.8, 60.3, 30.6, 56.5 } }, -- Undead_Deathknell.route:37
+        { complete = 3902, title = "Scavenging Deathknell", text = "Collect Scavenged Goods (Equipment Boxes).", x = 32.9, y = 64.1, area = { 32.5, 64.3, 32.4, 64.3, 33, 65.4, 31.4, 62.4, 32.8, 61.3 }, need = { 11127 } }, -- Undead_Deathknell.route:36
+        { complete = 380, title = "Night Web's Hollow", text = "Kill Young Night Web Spider. Kill Night Web Spider.", x = 27.6, y = 58.3, tip = "On the way: \"A Light in the Darkness\".", ospots = { { 28.5, 57.7 }, { 24.7, 59.7 } }, targets = { "Young Night Web Spider", "Night Web Spider" }, area = { 27.4, 58, 27.5, 58.9, 28.3, 57.4, 27.1, 56.6, 27.9, 60.5, 26.2, 60.2, 25, 59.2, 24.8, 60.3, 30.6, 56.5 } }, -- Undead_Deathknell.route:37
         { complete = 98389, title = "A Light in the Darkness", x = 25, y = 59.6, targets = { "Webbed Forsaken", "Forsaken Adventurer" }, area = { 25.1, 59.4, 24.6, 59.5, 24.8, 60.3, 26.2, 60.3, 27.9, 59.4 } }, -- Undead_Deathknell.route:38
         { turnin = 6395, title = "Marla's Last Wish", npc = "Novice Elreth", x = 30.9, y = 66 }, -- Undead_Deathknell.route:39
         { turnin = 98389, title = "A Light in the Darkness", npc = "Aramis Hammerhand", x = 31, y = 66.2 }, -- Undead_Deathknell.route:40
         { turnin = 380, title = "Night Web's Hollow", npc = "Executor Arren", x = 32.1, y = 66 }, -- Undead_Deathknell.route:41
         { accept = 381, title = "The Scarlet Crusade", npc = "Executor Arren", x = 32.1, y = 66, qlevel = 4, pre = { 380 } }, -- Undead_Deathknell.route:42
-        { complete = 381, title = "The Scarlet Crusade", text = "Collect Scarlet Armband (Scarlet Convert, Scarlet Initiate).", x = 37.5, y = 67.7, targets = { "Scarlet Convert", "Scarlet Initiate", "Meven Korgal" }, area = { 37.4, 67.8, 37.6, 67.5, 37.6, 68, 37, 67.3, 37.8, 70, 37, 70.9, 36.9, 63 } }, -- Undead_Deathknell.route:43
-        { turnin = 381, title = "The Scarlet Crusade", npc = "Executor Arren", x = 32.1, y = 66 }, -- Undead_Deathknell.route:44
+        { complete = 381, title = "The Scarlet Crusade", text = "Collect Scarlet Armband (Scarlet Convert, Scarlet Initiate).", x = 37.5, y = 67.7, targets = { "Scarlet Convert", "Scarlet Initiate", "Meven Korgal" }, area = { 37.4, 67.8, 37.6, 67.5, 37.6, 68, 37, 67.3, 37.8, 70, 37, 70.9, 36.9, 63 }, need = { 3266 } }, -- Undead_Deathknell.route:43
+        { turnin = 381, title = "The Scarlet Crusade", npc = "Executor Arren", x = 32.1, y = 66, need = { 3266 } }, -- Undead_Deathknell.route:44
         { accept = 382, title = "The Red Messenger", npc = "Executor Arren", x = 32.1, y = 66, qlevel = 5, pre = { 381 } }, -- Undead_Deathknell.route:45
-        { complete = 382, title = "The Red Messenger", text = "Collect Scarlet Crusade Documents (Meven Korgal).", x = 36.6, y = 68.5, targets = { "Meven Korgal" } }, -- Undead_Deathknell.route:46
-        { turnin = 382, title = "The Red Messenger", npc = "Executor Arren", x = 32.1, y = 66 }, -- Undead_Deathknell.route:47
+        { complete = 382, title = "The Red Messenger", text = "Collect Scarlet Crusade Documents (Meven Korgal).", x = 36.6, y = 68.5, targets = { "Meven Korgal" }, need = { 2885 } }, -- Undead_Deathknell.route:46
+        { turnin = 382, title = "The Red Messenger", npc = "Executor Arren", x = 32.1, y = 66, need = { 2885 } }, -- Undead_Deathknell.route:47
         { accept = 96656, title = "The Adventurer", npc = "Executor Arren", x = 32.1, y = 66, qlevel = 6, pre = { 382 } }, -- Undead_Deathknell.route:48
         { train = "Deathknell" }, -- Undead_Deathknell.route:51
         { accept = 383, title = "Vital Intelligence", npc = "Executor Arren", x = 32.1, y = 66, qlevel = 5, pre = { 382 } }, -- Undead_Deathknell.route:52
-        { turnin = 3902, title = "Scavenging Deathknell", npc = "Deathguard Saltain", x = 31.6, y = 65.6 }, -- Undead_Deathknell.route:53
+        { turnin = 3902, title = "Scavenging Deathknell", npc = "Deathguard Saltain", x = 31.6, y = 65.6, need = { 11127 } }, -- Undead_Deathknell.route:53
     },
 })

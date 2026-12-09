@@ -1,4 +1,5 @@
--- Sells grays and repairs at vendors (Shift skips), warns when bags or quest log are nearly full.
+-- Sells grays and repairs at vendors (Shift skips), warns when bags or quest log are nearly full,
+-- and marks the items your quests still need.
 
 local _, ns = ...
 local QF = ns.QF
@@ -12,6 +13,76 @@ local SELL_DELAY = 0.2  -- seconds, so the server keeps up
 local QUEST_ITEM_CLASS = 12
 
 local getItemInfo = (C_Item and C_Item.GetItemInfo) or GetItemInfo
+local getItemCount = (C_Item and C_Item.GetItemCount) or GetItemCount
+
+-- Items the route still needs: item objectives in the quest log, and what the guide's next steps collect
+
+local NEED_CACHE = 1 -- seconds
+local needs, needsAt = nil, -10
+
+local function objectiveItem(o)
+    if o.type ~= "item" or not o.text then return nil end
+    return o.text:match("^(.-):%s*%d+%s*/%s*%d+$") or o.text:match("^%d+%s*/%s*%d+%s+(.+)$")
+end
+
+function V:Needs()
+    if needs and GetTime() - needsAt < NEED_CACHE then return needs end
+    needs, needsAt = { ids = {}, names = {} }, GetTime()
+    for i = 1, C_QuestLog.GetNumQuestLogEntries() do
+        local info = C_QuestLog.GetInfo(i)
+        if info and not info.isHeader and info.questID and C_QuestLog.GetQuestObjectives then
+            for _, o in ipairs(C_QuestLog.GetQuestObjectives(info.questID) or {}) do
+                local name = objectiveItem(o)
+                if name and not needs.names[name] then
+                    needs.names[name] = { quest = info.title, count = o.numRequired }
+                end
+            end
+        end
+    end
+    local steps = QF.steps or {}
+    for i = (QF.char and QF.char.step) or 1, #steps do
+        local s = steps[i]
+        for _, id in ipairs(s.need or {}) do
+            needs.ids[id] = needs.ids[id] or { quest = s.title }
+        end
+    end
+    return needs
+end
+
+-- nil, or { quest = title or nil, count = n or nil }
+function V:NeededFor(id)
+    if not id then return nil end
+    local n = self:Needs()
+    local name = getItemInfo(id)
+    return (name and n.names[name]) or n.ids[id]
+end
+
+local function needText(need)
+    local count = need.count and need.count > 1 and (need.count .. " ") or ""
+    return "Questfarer: " .. count .. "needed for " .. (need.quest or "your guide")
+end
+
+local function addNeedLine(tip, id)
+    if tip ~= GameTooltip and tip ~= ItemRefTooltip then return end
+    local need = V:NeededFor(id)
+    if need then
+        local c = QF.W.colors.accent
+        tip:AddLine(needText(need), c[1], c[2], c[3])
+    end
+end
+
+if TooltipDataProcessor and Enum and Enum.TooltipDataType then
+    TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Item, function(tip, data)
+        addNeedLine(tip, data and data.id)
+    end)
+else
+    for _, tip in ipairs({ GameTooltip, ItemRefTooltip }) do
+        tip:HookScript("OnTooltipSetItem", function(self)
+            local _, link = self:GetItem()
+            addNeedLine(self, link and tonumber(link:match("item:(%d+)")))
+        end)
+    end
+end
 
 local function junkInBags()
     local list, total = {}, 0
@@ -21,7 +92,7 @@ local function junkInBags()
             if info and info.quality == 0 and not info.hasNoValue and not info.isLocked then
                 local price = select(11, getItemInfo(info.itemID))
                 local classID = select(12, getItemInfo(info.itemID))
-                if price and price > 0 and classID ~= QUEST_ITEM_CLASS then
+                if price and price > 0 and classID ~= QUEST_ITEM_CLASS and not V:NeededFor(info.itemID) then
                     table.insert(list, { bag = bag, slot = slot, id = info.itemID })
                     total = total + price * (info.stackCount or 1)
                 end
@@ -77,7 +148,56 @@ QF:On("MERCHANT_SHOW", function(self)
     if self.db.autoSell then V:SellJunk(repair) else repair() end
 end)
 
-QF:On("MERCHANT_CLOSED", function() V.selling = false end)
+QF:On("MERCHANT_CLOSED", function()
+    V.selling = false
+    StaticPopup_Hide("QUESTFARER_SOLD")
+end)
+
+-- A sale can't be stopped, but it can be undone: a sold item the route needs offers a buyback
+
+StaticPopupDialogs.QUESTFARER_SOLD = {
+    text = "You sold %s, which you need for %s.\n\nBuy it back?",
+    button1 = "Buy back",
+    button2 = "Keep it sold",
+    OnAccept = function(_, link)
+        if not (MerchantFrame and MerchantFrame:IsShown()) then return end
+        for i = GetNumBuybackItems(), 1, -1 do
+            if GetBuybackItemLink(i) == link then
+                BuybackItem(i)
+                return
+            end
+        end
+    end,
+    timeout = 0,
+    whileDead = true,
+    hideOnEscape = true,
+}
+
+local seenCount, seenLink = 0, nil
+
+local function lastBuyback()
+    local n = GetNumBuybackItems and GetNumBuybackItems() or 0
+    return n, n > 0 and GetBuybackItemLink(n) or nil
+end
+
+QF:On("MERCHANT_SHOW", function() seenCount, seenLink = lastBuyback() end)
+
+QF:On("MERCHANT_UPDATE", function()
+    local n, link = lastBuyback()
+    -- a new sale adds to the end; a buyback only shortens the list
+    local sold = link and (n > seenCount or (n == seenCount and link ~= seenLink))
+    seenCount, seenLink = n, link
+    if not sold then return end
+    local id = tonumber(link:match("item:(%d+)"))
+    local need = V:NeededFor(id)
+    if not need then return end
+    C_Timer.After(0.3, function()
+        if need.count and getItemCount(id) >= need.count then return end -- only extras were sold
+        if MerchantFrame and MerchantFrame:IsShown() then
+            StaticPopup_Show("QUESTFARER_SOLD", link, need.quest or "your guide", link)
+        end
+    end)
+end)
 
 local function freeBagSlots()
     local free = 0

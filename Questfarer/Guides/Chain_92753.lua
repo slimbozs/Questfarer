@@ -17,22 +17,22 @@ QF:RegisterGuide({
     ability = "Destruction in Deadmines",
     steps = {
         { accept = 92742, title = "Testing the Wells", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 12 }, -- Chain_92753.route:10
-        { complete = 92742, title = "Testing the Wells", text = "Collect Jansen Stead Water Sample (Jansen Stead Water Well). Collect Molsen Farm Water Sample (Molsen Farm Water Well).", x = 46.1, y = 38.1, tip = "Use the Well Water Sample Kit to collect samples from the wells at the Jansen Stead and the Molsen Farm.", items = { 254545 } }, -- Chain_92753.route:11
-        { turnin = 92742, title = "Testing the Wells", npc = "Alba Fairmoon", x = 52.5, y = 53 }, -- Chain_92753.route:12
+        { complete = 92742, title = "Testing the Wells", text = "Collect Jansen Stead Water Sample (Jansen Stead Water Well). Collect Molsen Farm Water Sample (Molsen Farm Water Well).", x = 46.1, y = 38.1, tip = "Use the Well Water Sample Kit to collect samples from the wells at the Jansen Stead and the Molsen Farm.", ospots = { { 56.6, 18.7 }, { 46.1, 38.1 } }, items = { 254545 }, need = { 254546, 254547 } }, -- Chain_92753.route:11
+        { turnin = 92742, title = "Testing the Wells", npc = "Alba Fairmoon", x = 52.5, y = 53, need = { 254546, 254547 } }, -- Chain_92753.route:12
         { accept = 92744, title = "Murloc Gills", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 12 }, -- Chain_92753.route:13
-        { complete = 92744, title = "Murloc Gills", text = "Collect 7 Longshore Murloc Gills (Murloc Coastrunner, Murloc Tidehunter).", x = 34.1, y = 17.2, targets = { "Murloc Warrior", "Murloc Hunter", "Murloc Netter" }, area = { 34.1, 17.2, 33.5, 17.6, 35, 16.9, 34.8, 20.4, 35.6, 20.8, 38.1, 16.3, 38.5, 14.3, 34.5, 22.7, 32.2, 25.4, 32.5, 26.2 } }, -- Chain_92753.route:14
-        { turnin = 92744, title = "Murloc Gills", npc = "Alba Fairmoon", x = 52.5, y = 53 }, -- Chain_92753.route:15
+        { complete = 92744, title = "Murloc Gills", text = "Collect 7 Longshore Murloc Gills (Murloc Coastrunner, Murloc Tidehunter).", x = 34.1, y = 17.2, targets = { "Murloc Netter", "Murloc Minor Oracle", "Murloc Warrior" }, area = { 34.1, 17.2, 33.5, 17.6, 35, 16.9, 34.8, 20.4, 35.6, 20.8, 38.1, 16.3, 38.5, 14.3, 34.5, 22.7, 32.2, 25.4, 32.5, 26.2 }, need = { 254548 } }, -- Chain_92753.route:14
+        { turnin = 92744, title = "Murloc Gills", npc = "Alba Fairmoon", x = 52.5, y = 53, need = { 254548 } }, -- Chain_92753.route:15
         { accept = 92745, title = "The State of the Mines", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 14, preall = { 92742, 92744 } }, -- Chain_92753.route:16
-        { complete = 92745, title = "The State of the Mines", text = "Kill 4 Kobold Diggers and 6 Riverpaw Miners.", x = 30, y = 47.3, targets = { "Kobold Digger", "Riverpaw Miner" }, area = { 30.3, 47.5, 30.8, 46.2, 29.3, 46.1, 28.9, 48.7, 29.6, 50.6 } }, -- Chain_92753.route:17
+        { complete = 92745, title = "The State of the Mines", text = "Kill 4 Kobold Diggers and 6 Riverpaw Miners.", x = 30, y = 47.3, ospots = { { 45.3, 20 }, { 30, 47.3 } }, targets = { "Kobold Digger", "Riverpaw Miner" }, area = { 30.3, 47.5, 30.8, 46.2, 29.3, 46.1, 28.9, 48.7, 29.6, 50.6 } }, -- Chain_92753.route:17
         { turnin = 92745, title = "The State of the Mines", npc = "Alba Fairmoon", x = 52.5, y = 53 }, -- Chain_92753.route:18
         { accept = 92747, title = "Moonbrook Espionage", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 15, pre = { 92745 } }, -- Chain_92753.route:19
-        { complete = 92747, title = "Moonbrook Espionage", text = "Collect 8 Suspicious Industrial Supplies (Suspicious Crate).", x = 43.2, y = 68.6, area = { 43.4, 68.2, 42.4, 68.8, 43.5, 67, 41.8, 67.3, 44.6, 70.8, 42, 71, 45.4, 70.2 } }, -- Chain_92753.route:20
-        { turnin = 92747, title = "Moonbrook Espionage", npc = "Alba Fairmoon", x = 52.5, y = 53 }, -- Chain_92753.route:21
+        { complete = 92747, title = "Moonbrook Espionage", text = "Collect 8 Suspicious Industrial Supplies (Suspicious Crate).", x = 43.2, y = 68.6, area = { 43.4, 68.2, 42.4, 68.8, 43.5, 67, 41.8, 67.3, 44.6, 70.8, 42, 71, 45.4, 70.2 }, need = { 254676 } }, -- Chain_92753.route:20
+        { turnin = 92747, title = "Moonbrook Espionage", npc = "Alba Fairmoon", x = 52.5, y = 53, need = { 254676 } }, -- Chain_92753.route:21
         { accept = 92748, title = "Explosive Consultation", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 16, pre = { 92747 } }, -- Chain_92753.route:22
         { turnin = 92748, title = "Explosive Consultation", npc = "Sprite Jumpsprocket", map = 1453, x = 61.9, y = 30.6 }, -- Chain_92753.route:23
         { accept = 92749, title = "A Dynamite Plan", npc = "Sprite Jumpsprocket", map = 1453, x = 61.9, y = 30.6, qlevel = 16, pre = { 92748 } }, -- Chain_92753.route:24
-        { complete = 92749, title = "A Dynamite Plan", text = "Collect 10 Rough Dynamite." }, -- Chain_92753.route:25
-        { turnin = 92749, title = "A Dynamite Plan", npc = "Sprite Jumpsprocket", map = 1453, x = 61.9, y = 30.6 }, -- Chain_92753.route:26
+        { complete = 92749, title = "A Dynamite Plan", text = "Collect 10 Rough Dynamite.", need = { 4358 } }, -- Chain_92753.route:25
+        { turnin = 92749, title = "A Dynamite Plan", npc = "Sprite Jumpsprocket", map = 1453, x = 61.9, y = 30.6, need = { 4358 } }, -- Chain_92753.route:26
         { accept = 92750, title = "Detonation at a Distance", npc = "Sprite Jumpsprocket", map = 1453, x = 61.9, y = 30.6, qlevel = 16, pre = { 92748 } }, -- Chain_92753.route:27
         { turnin = 92750, title = "Detonation at a Distance", npc = "Jasper Fel", map = 1453, x = 80.3, y = 70.1 }, -- Chain_92753.route:28
         { accept = 92751, title = "Detonation at a Distance", npc = "Jasper Fel", map = 1453, x = 80.3, y = 70.1, qlevel = 16, pre = { 92750 } }, -- Chain_92753.route:29

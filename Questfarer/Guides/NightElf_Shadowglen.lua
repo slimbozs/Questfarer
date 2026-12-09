@@ -31,15 +31,15 @@ QF:RegisterGuide({
         { turnin = 458, title = "The Woodland Protector", npc = "Tarindrella", x = 57.8, y = 45.2 }, -- NightElf_Shadowglen.route:23
         { accept = 97977, title = "Nature's Call", npc = "Tarindrella", x = 57.8, y = 45.2, qlevel = 3, pre = { 458 } }, -- NightElf_Shadowglen.route:24
         { accept = 459, title = "The Woodland Protector", npc = "Tarindrella", x = 57.8, y = 45.2, qlevel = 3, pre = { 458 } }, -- NightElf_Shadowglen.route:25
-        { complete = 459, title = "The Woodland Protector", text = "Collect 8 Fel Moss (Grell, Grellkin).", x = 55.3, y = 44.8, area = { 55.9, 45.1, 54.8, 44.3, 55.8, 41.5, 54.9, 39.8, 56.2, 38.5, 64.2, 42.2, 56.3, 34.6, 59.6, 35, 62.3, 35.7 } }, -- NightElf_Shadowglen.route:26
+        { complete = 459, title = "The Woodland Protector", text = "Collect 8 Fel Moss (Grellkin, Grell).", x = 55.3, y = 44.8, area = { 55.9, 45.1, 54.8, 44.3, 55.8, 41.5, 54.9, 39.8, 56.2, 38.5, 64.2, 42.2, 56.3, 34.6, 59.6, 35, 62.3, 35.7 }, need = { 3297 } }, -- NightElf_Shadowglen.route:26
         { accept = 916, title = "Webwood Venom", npc = "Gilshalan Windwalker", x = 57.8, y = 41.6, qlevel = 4 }, -- NightElf_Shadowglen.route:27
         { complete = 457, title = "The Balance of Nature", text = "Kill 7 Mangy Nightsabers and 7 Thistle Boars.", x = 60.9, y = 35.9, targets = { "Mangy Nightsaber", "Thistle Boar" }, area = { 60.8, 35.7, 61, 34.7, 59.5, 35.8, 59.4, 34.6, 59.8, 37.6, 62.9, 36.5, 62.6, 34.4, 62.3, 38, 62.7, 37.9, 57.2, 35.7 } }, -- NightElf_Shadowglen.route:28
-        { accept = 97236, title = "Fang of Githyiss", text = "Loot the Fang of Githyiss (Githyiss the Vile) and use it to start the quest", x = 56.6, y = 26.3, tip = "On the way you pass objectives of \"Webwood Venom\" (Webwood Venom Sac) - do them as you go.", qlevel = 5, items = { 277190 } }, -- NightElf_Shadowglen.route:29
-        { complete = 916, title = "Webwood Venom", text = "Collect 10 Webwood Venom Sacs (Webwood Spider).", x = 56.6, y = 27.7, targets = { "Webwood Spider" }, area = { 56.9, 27.8, 57.2, 27.5, 57.7, 27.4, 57.8, 28, 56.4, 30.2, 56.3, 24.9, 56.2, 32.5, 57.8, 32.5 } }, -- NightElf_Shadowglen.route:30
+        { accept = 97236, title = "Fang of Githyiss", text = "Loot the Fang of Githyiss (Githyiss the Vile) and use it to start the quest", x = 56.6, y = 26.3, tip = "On the way: \"Webwood Venom\" (Webwood Venom Sac).", qlevel = 5, items = { 277190 } }, -- NightElf_Shadowglen.route:29
+        { complete = 916, title = "Webwood Venom", text = "Collect 10 Webwood Venom Sacs (Webwood Spider).", x = 56.6, y = 27.7, targets = { "Webwood Spider" }, area = { 56.9, 27.8, 57.2, 27.5, 57.7, 27.4, 57.8, 28, 56.4, 30.2, 56.3, 24.9, 56.2, 32.5, 57.8, 32.5 }, need = { 5166 } }, -- NightElf_Shadowglen.route:30
         { turnin = 4495, title = "A Good Friend", npc = "Iverron", x = 54.6, y = 33 }, -- NightElf_Shadowglen.route:31
         { accept = 3519, title = "A Friend in Need", npc = "Iverron", x = 54.6, y = 33, qlevel = 4, pre = { 4495 } }, -- NightElf_Shadowglen.route:32
-        { complete = 97977, title = "Nature's Call", text = "Collect 4 Gnarlpine Totems.", x = 54.9, y = 38.9, area = { 54.3, 39.4, 55.1, 39.7, 55.6, 37.4, 54.5, 43.7, 55.8, 44.3, 55.6, 45.3 } }, -- NightElf_Shadowglen.route:33
-        { turnin = 916, title = "Webwood Venom", npc = "Gilshalan Windwalker", x = 57.8, y = 41.6 }, -- NightElf_Shadowglen.route:34
+        { complete = 97977, title = "Nature's Call", text = "Collect 4 Gnarlpine Totems.", x = 54.9, y = 38.9, area = { 54.3, 39.4, 55.1, 39.7, 55.6, 37.4, 54.5, 43.7, 55.8, 44.3, 55.6, 45.3 }, need = { 279082 } }, -- NightElf_Shadowglen.route:33
+        { turnin = 916, title = "Webwood Venom", npc = "Gilshalan Windwalker", x = 57.8, y = 41.6, need = { 5166 } }, -- NightElf_Shadowglen.route:34
         { accept = 917, title = "Webwood Egg", npc = "Gilshalan Windwalker", x = 57.8, y = 41.6, qlevel = 5, pre = { 916 } }, -- NightElf_Shadowglen.route:35
         { turnin = 97236, title = "Fang of Githyiss", npc = "Gilshalan Windwalker", x = 57.8, y = 41.6 }, -- NightElf_Shadowglen.route:36
         { turnin = 3519, title = "A Friend in Need", npc = "Dirania Silvershine", x = 60.9, y = 42 }, -- NightElf_Shadowglen.route:37
@@ -51,24 +51,24 @@ QF:RegisterGuide({
         { turnin = 3119, title = "Hallowed Sigil", npc = "Shanda", x = 59.2, y = 40.4, class = "PRIEST", tip = "The trainers are up in Aldrassil, the great tree." }, -- NightElf_Shadowglen.route:42
         { turnin = 3120, title = "Verdant Sigil", npc = "Mardant Strongoak", x = 58.6, y = 40.3, class = "DRUID", tip = "The trainers are up in Aldrassil, the great tree." }, -- NightElf_Shadowglen.route:42
         { accept = 5622, title = "In Favor of Elune", npc = "Shanda", x = 59.2, y = 40.4, class = "PRIEST", qlevel = 4 }, -- NightElf_Shadowglen.route:43
-        { complete = 917, title = "Webwood Egg", text = "Collect Webwood Egg (Webwood Eggs).", x = 56.8, y = 26.5, tip = "On the way you pass objectives of \"Iverron's Antidote\" (Hyacinth Mushroom, Webwood Ichor, Moonpetal Lily) - do them as you go." }, -- NightElf_Shadowglen.route:44
-        { complete = 3521, title = "Iverron's Antidote", text = "Collect 7 Hyacinth Mushrooms (Grell, Grellkin). Collect 4 Moonpetal Lilies. Collect Webwood Ichor (Webwood Spider).", x = 56.8, y = 29.9, targets = { "Webwood Spider" }, area = { 57.2, 29.6, 56.4, 30.2, 57.5, 29.1, 57.2, 27.5, 57.7, 27.4, 56.2, 32.5, 57.8, 32.5, 60.9, 30.2, 56.3, 24.9, 57.2, 35.1 } }, -- NightElf_Shadowglen.route:45
-        { turnin = 917, title = "Webwood Egg", npc = "Gilshalan Windwalker", x = 57.8, y = 41.6 }, -- NightElf_Shadowglen.route:46
+        { complete = 917, title = "Webwood Egg", text = "Collect Webwood Egg (Webwood Eggs).", x = 56.8, y = 26.5, tip = "On the way: \"Iverron's Antidote\" (Hyacinth Mushroom, Webwood Ichor, Moonpetal Lily).", need = { 5167 } }, -- NightElf_Shadowglen.route:44
+        { complete = 3521, title = "Iverron's Antidote", text = "Collect 7 Hyacinth Mushrooms (Grell, Grellkin). Collect 4 Moonpetal Lilies. Collect Webwood Ichor (Webwood Spider).", x = 56.8, y = 29.9, ospots = { { 54.5, 41.5 }, { 57.8, 37.5 }, { 56.7, 28.1 } }, targets = { "Webwood Spider" }, area = { 57.2, 29.6, 56.4, 30.2, 57.5, 29.1, 57.2, 27.5, 57.7, 27.4, 56.2, 32.5, 57.8, 32.5, 60.9, 30.2, 56.3, 24.9, 57.2, 35.1 }, need = { 10639, 10641, 10640 } }, -- NightElf_Shadowglen.route:45
+        { turnin = 917, title = "Webwood Egg", npc = "Gilshalan Windwalker", x = 57.8, y = 41.6, need = { 5167 } }, -- NightElf_Shadowglen.route:46
         { accept = 920, title = "Tenaron's Summons", npc = "Gilshalan Windwalker", x = 57.8, y = 41.6, qlevel = 5, pre = { 917 } }, -- NightElf_Shadowglen.route:47
         { turnin = 920, title = "Tenaron's Summons", npc = "Tenaron Stormgrip", x = 59.1, y = 39.5 }, -- NightElf_Shadowglen.route:48
         { accept = 921, title = "Crown of the Earth", npc = "Tenaron Stormgrip", x = 59.1, y = 39.5, qlevel = 5, pre = { 920 } }, -- NightElf_Shadowglen.route:49
-        { turnin = 3521, title = "Iverron's Antidote", npc = "Dirania Silvershine", x = 60.9, y = 42 }, -- NightElf_Shadowglen.route:50
+        { turnin = 3521, title = "Iverron's Antidote", npc = "Dirania Silvershine", x = 60.9, y = 42, need = { 10639, 10641, 10640 } }, -- NightElf_Shadowglen.route:50
         { accept = 3522, title = "Iverron's Antidote", npc = "Dirania Silvershine", x = 60.9, y = 42, qlevel = 4, pre = { 3521 } }, -- NightElf_Shadowglen.route:51
-        { complete = 921, title = "Crown of the Earth", text = "Collect Filled Crystal Phial (Shadowglen Moonwell).", x = 60, y = 33, items = { 5185 } }, -- NightElf_Shadowglen.route:52
+        { complete = 921, title = "Crown of the Earth", text = "Collect Filled Crystal Phial (Shadowglen Moonwell).", x = 60, y = 33, items = { 5185 }, need = { 5184 } }, -- NightElf_Shadowglen.route:52
         { turnin = 3522, title = "Iverron's Antidote", npc = "Iverron", x = 54.6, y = 33 }, -- NightElf_Shadowglen.route:53
-        { turnin = 921, title = "Crown of the Earth", npc = "Tenaron Stormgrip", x = 59.1, y = 39.5 }, -- NightElf_Shadowglen.route:54
+        { turnin = 921, title = "Crown of the Earth", npc = "Tenaron Stormgrip", x = 59.1, y = 39.5, need = { 5184 } }, -- NightElf_Shadowglen.route:54
         { accept = 96630, title = "The Adventurer", npc = "Lost Journal", x = 59.1, y = 39.5, qlevel = 6, pre = { 921 } }, -- NightElf_Shadowglen.route:55
         { turnin = 457, title = "The Balance of Nature", npc = "Conservator Ilthalaine", x = 58.7, y = 44.3 }, -- NightElf_Shadowglen.route:56
-        { turnin = 459, title = "The Woodland Protector", npc = "Tarindrella", x = 57.8, y = 45.2 }, -- NightElf_Shadowglen.route:57
-        { turnin = 97977, title = "Nature's Call", npc = "Tarindrella", x = 57.8, y = 45.2 }, -- NightElf_Shadowglen.route:58
+        { turnin = 459, title = "The Woodland Protector", npc = "Tarindrella", x = 57.8, y = 45.2, need = { 3297 } }, -- NightElf_Shadowglen.route:57
+        { turnin = 97977, title = "Nature's Call", npc = "Tarindrella", x = 57.8, y = 45.2, need = { 279082 } }, -- NightElf_Shadowglen.route:58
         { accept = 2159, title = "Dolanaar Delivery", npc = "Porthannius", x = 61.2, y = 47.6, qlevel = 5 }, -- NightElf_Shadowglen.route:59
-        { complete = 2438, title = "The Emerald Dreamcatcher", text = "Collect Emerald Dreamcatcher (Tallonkai's Dresser).", x = 68, y = 59.6 }, -- NightElf_Shadowglen.route:60
+        { complete = 2438, title = "The Emerald Dreamcatcher", text = "Collect Emerald Dreamcatcher (Tallonkai's Dresser).", x = 68, y = 59.6, need = { 8048 } }, -- NightElf_Shadowglen.route:60
         { turnin = 96630, title = "The Adventurer", npc = "Lyreena Duskblade", x = 57.6, y = 56.6 }, -- NightElf_Shadowglen.route:61
-        { turnin = 2438, title = "The Emerald Dreamcatcher", npc = "Tallonkai Swiftroot", x = 55.6, y = 57 }, -- NightElf_Shadowglen.route:62
+        { turnin = 2438, title = "The Emerald Dreamcatcher", npc = "Tallonkai Swiftroot", x = 55.6, y = 57, need = { 8048 } }, -- NightElf_Shadowglen.route:62
     },
 })

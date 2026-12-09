@@ -20,8 +20,8 @@ QF:RegisterGuide({
         { accept = 94427, title = "A Lesson in Divinity", npc = "Danitha Morr", x = 22.1, y = 44.7, class = "PALADIN", qlevel = 12 }, -- Class_Paladin_Redemption_Undead.route:11
         { turnin = 94427, title = "A Lesson in Divinity", npc = "Tanis Alderwood", map = 1458, x = 65.5, y = 37.5, class = "PALADIN" }, -- Class_Paladin_Redemption_Undead.route:12
         { accept = 94434, title = "A Lesson in Divinity", npc = "Tanis Alderwood", map = 1458, x = 65.5, y = 37.5, class = "PALADIN", qlevel = 12, pre = { 94427 } }, -- Class_Paladin_Redemption_Undead.route:13
-        { complete = 94434, title = "A Lesson in Divinity", text = "Collect 10 Linen Cloth (humanoids drop it).", map = 1458, x = 65.5, y = 37.5, class = "PALADIN" }, -- Class_Paladin_Redemption_Undead.route:14
-        { turnin = 94434, title = "A Lesson in Divinity", npc = "Tanis Alderwood", map = 1458, x = 65.5, y = 37.5, class = "PALADIN" }, -- Class_Paladin_Redemption_Undead.route:15
+        { complete = 94434, title = "A Lesson in Divinity", text = "Collect 10 Linen Cloth (humanoids drop it).", map = 1458, x = 65.5, y = 37.5, class = "PALADIN", need = { 2589 } }, -- Class_Paladin_Redemption_Undead.route:14
+        { turnin = 94434, title = "A Lesson in Divinity", npc = "Tanis Alderwood", map = 1458, x = 65.5, y = 37.5, class = "PALADIN", need = { 2589 } }, -- Class_Paladin_Redemption_Undead.route:15
         { accept = 94435, title = "A Lesson in Divinity", npc = "Tanis Alderwood", map = 1458, x = 65.5, y = 37.5, class = "PALADIN", qlevel = 12, pre = { 94434 } }, -- Class_Paladin_Redemption_Undead.route:16
         { turnin = 94435, title = "A Lesson in Divinity", npc = "Danitha Morr", x = 22.1, y = 44.7, class = "PALADIN" }, -- Class_Paladin_Redemption_Undead.route:17
         { accept = 94436, title = "A Lesson in Divinity", npc = "Danitha Morr", x = 22.1, y = 44.7, class = "PALADIN", qlevel = 12, pre = { 94435 } }, -- Class_Paladin_Redemption_Undead.route:18
@@ -29,8 +29,8 @@ QF:RegisterGuide({
         { accept = 94438, title = "A Lesson in Divinity", npc = "Deathguard Billmuth", x = 21.9, y = 44.5, class = "PALADIN", qlevel = 12, pre = { 94436 } }, -- Class_Paladin_Redemption_Undead.route:20
         { turnin = 94438, title = "A Lesson in Divinity", npc = "Deathguard Falgan", text = "Use the Symbol of Life on Deathguard Falgan to resurrect him.", x = 86.7, y = 47.7, class = "PALADIN" }, -- Class_Paladin_Redemption_Undead.route:21
         { accept = 94440, title = "A Lesson in Divinity", npc = "Deathguard Falgan", x = 86.7, y = 47.7, class = "PALADIN", qlevel = 12, pre = { 94438 } }, -- Class_Paladin_Redemption_Undead.route:22
-        { complete = 94440, title = "A Lesson in Divinity", text = "Collect Scarlet Crusade Attack Plans (Scarlet Zealot, Scarlet Friar).", x = 86.9, y = 43.1, class = "PALADIN", targets = { "Scarlet Zealot", "Scarlet Friar" }, area = { 86.8, 43.1, 86.9, 42.3, 87.8, 43.9, 78.9, 36.1, 81.6, 53.1, 80.7, 55.1 } }, -- Class_Paladin_Redemption_Undead.route:23
-        { turnin = 94440, title = "A Lesson in Divinity", npc = "Deathguard Billmuth", x = 21.9, y = 44.5, class = "PALADIN" }, -- Class_Paladin_Redemption_Undead.route:24
+        { complete = 94440, title = "A Lesson in Divinity", text = "Collect Scarlet Crusade Attack Plans (Scarlet Zealot, Scarlet Friar).", x = 86.9, y = 43.1, class = "PALADIN", targets = { "Scarlet Zealot", "Scarlet Friar" }, area = { 86.8, 43.1, 86.9, 42.3, 87.8, 43.9, 78.9, 36.1, 81.6, 53.1, 80.7, 55.1 }, need = { 264693 } }, -- Class_Paladin_Redemption_Undead.route:23
+        { turnin = 94440, title = "A Lesson in Divinity", npc = "Deathguard Billmuth", x = 21.9, y = 44.5, class = "PALADIN", need = { 264693 } }, -- Class_Paladin_Redemption_Undead.route:24
         { accept = 94441, title = "A Lesson in Divinity", npc = "Deathguard Billmuth", x = 21.9, y = 44.5, class = "PALADIN", qlevel = 12, pre = { 94440 } }, -- Class_Paladin_Redemption_Undead.route:25
         { turnin = 94441, title = "A Lesson in Divinity", npc = "Danitha Morr", x = 22.1, y = 44.7, class = "PALADIN" }, -- Class_Paladin_Redemption_Undead.route:26
     },

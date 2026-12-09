@@ -18,34 +18,34 @@ QF:RegisterGuide({
         { accept = 3844, title = "It's a Secret to Everybody", npc = "A Wrecked Raft", x = 63, y = 68.6, qlevel = 52 }, -- Alliance_UnGoro.route:13
         { turnin = 3844, title = "It's a Secret to Everybody", npc = "A Small Pack", x = 63.1, y = 69.1 }, -- Alliance_UnGoro.route:14
         { accept = 3845, title = "It's a Secret to Everybody", npc = "A Small Pack", x = 63.1, y = 69.1, qlevel = 52, pre = { 3844 } }, -- Alliance_UnGoro.route:15
-        { complete = 3845, title = "It's a Secret to Everybody", text = "Open A Small Pack in your bags and take the three items out of it.", x = 63.1, y = 69.1, items = { 11107 } }, -- Alliance_UnGoro.route:16
-        { complete = 4290, title = "The Fare of Lar'korwi", text = "Collect Piece of Threshadon Carcass (Fresh Threshadon Carcass).", x = 68.7, y = 56.7 }, -- Alliance_UnGoro.route:17
-        { turnin = 4290, title = "The Fare of Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Alliance_UnGoro.route:18
+        { complete = 3845, title = "It's a Secret to Everybody", text = "Open A Small Pack in your bags and take the three items out of it.", x = 63.1, y = 69.1, items = { 11107 }, need = { 11104, 11105, 11106 } }, -- Alliance_UnGoro.route:16
+        { complete = 4290, title = "The Fare of Lar'korwi", text = "Collect Piece of Threshadon Carcass (Fresh Threshadon Carcass).", x = 68.7, y = 56.7, need = { 11504 } }, -- Alliance_UnGoro.route:17
+        { turnin = 4290, title = "The Fare of Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76, need = { 11504 } }, -- Alliance_UnGoro.route:18
         { accept = 3884, title = "Williden's Journal", text = "Loot the A Mangled Journal (Devilsaur, Ironhide Devilsaur) and use it to start the quest", x = 47.2, y = 84.2, tip = "Careful: Mobs well above your level stand close to this spot: Gorishi Reaver (53). Come in from the quiet side and pull one at a time.", qlevel = 50, items = { 11116 } }, -- Alliance_UnGoro.route:19
-        { turnin = 3845, title = "It's a Secret to Everybody", npc = "Linken", x = 44.7, y = 8.1 }, -- Alliance_UnGoro.route:20
+        { turnin = 3845, title = "It's a Secret to Everybody", npc = "Linken", x = 44.7, y = 8.1, need = { 11104, 11105, 11106 } }, -- Alliance_UnGoro.route:20
         { accept = 3908, title = "It's a Secret to Everybody", npc = "Linken", x = 44.7, y = 8.1, qlevel = 52, pre = { 3845 } }, -- Alliance_UnGoro.route:21
         { getfp = "Marshal's Refuge", npc = "Gryfe", x = 45.2, y = 5.8 }, -- Alliance_UnGoro.route:22
         { accept = 3881, title = "Expedition Salvation", npc = "Williden Marshal", x = 44, y = 7.1, qlevel = 53 }, -- Alliance_UnGoro.route:23
         { turnin = 3884, title = "Williden's Journal", npc = "Williden Marshal", x = 44, y = 7.1 }, -- Alliance_UnGoro.route:24
         { accept = 4284, title = "Crystals of Power", npc = "J.D. Collie", x = 41.9, y = 2.7, qlevel = 53 }, -- Alliance_UnGoro.route:25
-        { complete = 4284, title = "Crystals of Power", text = "Collect Red Power Crystal. Collect Yellow Power Crystal. Collect Green Power Crystal. Collect Blue Power Crystal.", x = 57.1, y = 10.3, area = { 57.3, 10.1, 58.3, 10.7, 58.1, 8.8, 55.8, 7.9, 61, 15.1, 51.6, 13.6, 56.1, 18.4, 54.1, 18.1, 62.6, 16.7, 49.9, 15.7 } }, -- Alliance_UnGoro.route:26
-        { turnin = 4284, title = "Crystals of Power", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Alliance_UnGoro.route:27
+        { complete = 4284, title = "Crystals of Power", text = "Collect Red Power Crystal. Collect Yellow Power Crystal. Collect Green Power Crystal. Collect Blue Power Crystal.", x = 57.1, y = 10.3, area = { 57.3, 10.1, 58.3, 10.7, 58.1, 8.8, 55.8, 7.9, 61, 15.1, 51.6, 13.6, 56.1, 18.4, 54.1, 18.1, 62.6, 16.7, 49.9, 15.7 }, need = { 11186, 11188, 11185, 11184 } }, -- Alliance_UnGoro.route:26
+        { turnin = 4284, title = "Crystals of Power", npc = "J.D. Collie", x = 41.9, y = 2.7, need = { 11186, 11188, 11185, 11184 } }, -- Alliance_UnGoro.route:27
         { accept = 4287, title = "The Eastern Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7, qlevel = 53, pre = { 4284 } }, -- Alliance_UnGoro.route:28
-        { complete = 3881, title = "Expedition Salvation", text = "Collect Crate of Foodstuffs. Collect Research Equipment.", x = 68.5, y = 36.5 }, -- Alliance_UnGoro.route:29
+        { complete = 3881, title = "Expedition Salvation", text = "Collect Crate of Foodstuffs. Collect Research Equipment.", x = 68.5, y = 36.5, ospots = { { 68.5, 36.5 }, { 38.5, 66.1 } }, need = { 11113, 11112 } }, -- Alliance_UnGoro.route:29
         { complete = 4287, title = "The Eastern Pylon", text = "Use Eastern Crystal Pylon.", x = 77.2, y = 50 }, -- Alliance_UnGoro.route:30
-        { turnin = 3881, title = "Expedition Salvation", npc = "Williden Marshal", x = 44, y = 7.1 }, -- Alliance_UnGoro.route:31
+        { turnin = 3881, title = "Expedition Salvation", npc = "Williden Marshal", x = 44, y = 7.1, need = { 11113, 11112 } }, -- Alliance_UnGoro.route:31
         { turnin = 4287, title = "The Eastern Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Alliance_UnGoro.route:32
         { level = 49, text = "Kill Muculent Ooze and Young Diemetradon here until level 49 (the next quests need it).", x = 69, y = 26.4, tip = "Rather not grind? A dungeon run with a group, like Uldaman or Zul'Farrak, gets you there too." }, -- Alliance_UnGoro.route:33
         { accept = 3882, title = "Roll the Bones", npc = "Spark Nilminer", x = 43.5, y = 7.4, qlevel = 51 }, -- Alliance_UnGoro.route:34
         { accept = 3883, title = "Alien Ecology", npc = "Hol'anyee Marshal", x = 43.9, y = 7.2, qlevel = 52 }, -- Alliance_UnGoro.route:35
         { accept = 4503, title = "Shizzle's Flyer", npc = "Shizzle", x = 44.2, y = 11.6, qlevel = 51 }, -- Alliance_UnGoro.route:36
         { accept = 4243, title = "Chasing A-Me 01", npc = "Karna Remtravel", x = 46.4, y = 13.4, qlevel = 53 }, -- Alliance_UnGoro.route:37
-        { turnin = 4243, title = "Chasing A-Me 01", npc = "A-Me 01", x = 67.7, y = 16.8, tip = "On the way you pass objectives of \"Shizzle's Flyer\" (Webbed Pterrordax Scale) - do them as you go." }, -- Alliance_UnGoro.route:38
-        { complete = { 3882, 4503 }, titles = { "Roll the Bones", "Shizzle's Flyer" }, text = "Collect 8 Dinosaur Bones (Young Diemetradon, Diemetradon). Collect 8 Webbed Diemetradon Scales (Young Diemetradon, Diemetradon). Collect 8 Webbed Pterrordax Scales (Fledgling Pterrordax, Pterrordax).", x = 35.8, y = 72.8, tip = "Elite nearby, well above you: Thunderstomp Stegodon (55). Keep an eye out.", spots = { { 34.9, 71.9 }, { 22.5, 59.9 } }, targets = { "Elder Diemetradon", "Diemetradon", "Stegodon" }, area = { 36.5, 72.3, 34.7, 72.4, 37.2, 72.7, 38, 71.3, 35.6, 75.8, 32.7, 73.5, 35.6, 69.3, 34.9, 69.1, 32.3, 74.7, 34.8, 76.8 } }, -- Alliance_UnGoro.route:39
-        { complete = 3883, title = "Alien Ecology", text = "Collect Hive Wall Sample (Gorishi Hive Hatchery).", x = 48.7, y = 85.3, tip = "Use the Scraping Vial to collect a Hive Wall Sample from one of the Gorishi hive hatcheries in Un'Goro Crater. Careful: The straight way here passes mobs well above your level near 40,76: Elder Diemetradon (55). Go around them.", items = { 11132 } }, -- Alliance_UnGoro.route:40
-        { turnin = 4503, title = "Shizzle's Flyer", npc = "Shizzle", x = 44.2, y = 11.6 }, -- Alliance_UnGoro.route:41
-        { turnin = 3882, title = "Roll the Bones", npc = "Spark Nilminer", x = 43.5, y = 7.4 }, -- Alliance_UnGoro.route:42
-        { turnin = 3883, title = "Alien Ecology", npc = "Hol'anyee Marshal", x = 43.9, y = 7.2 }, -- Alliance_UnGoro.route:43
+        { turnin = 4243, title = "Chasing A-Me 01", npc = "A-Me 01", x = 67.7, y = 16.8, tip = "On the way: \"Shizzle's Flyer\" (Webbed Pterrordax Scale)." }, -- Alliance_UnGoro.route:38
+        { complete = { 3882, 4503 }, titles = { "Roll the Bones", "Shizzle's Flyer" }, text = "Collect 8 Dinosaur Bones (Elder Diemetradon, Diemetradon). Collect 8 Webbed Diemetradon Scales (Elder Diemetradon, Diemetradon). Collect 8 Webbed Pterrordax Scales (Frenzied Pterrordax, Fledgling Pterrordax).", x = 35.8, y = 72.8, tip = "Elite nearby, well above you: Thunderstomp Stegodon (55). Keep an eye out.", spots = { { 34.9, 71.9 }, { 22.5, 59.9 } }, targets = { "Elder Diemetradon", "Stegodon", "Diemetradon" }, area = { 36.5, 72.3, 34.7, 72.4, 37.2, 72.7, 38, 71.3, 35.6, 75.8, 32.7, 73.5, 35.6, 69.3, 34.9, 69.1, 32.3, 74.7, 34.8, 76.8 }, need = { 11114, 11830, 11831 } }, -- Alliance_UnGoro.route:39
+        { complete = 3883, title = "Alien Ecology", text = "Collect Hive Wall Sample (Gorishi Hive Hatchery).", x = 48.7, y = 85.3, tip = "Use the Scraping Vial to collect a Hive Wall Sample from one of the Gorishi hive hatcheries in Un'Goro Crater. Careful: The straight way here passes mobs well above your level near 40,76: Elder Diemetradon (55). Go around them.", items = { 11132 }, need = { 11131 } }, -- Alliance_UnGoro.route:40
+        { turnin = 4503, title = "Shizzle's Flyer", npc = "Shizzle", x = 44.2, y = 11.6, need = { 11830, 11831 } }, -- Alliance_UnGoro.route:41
+        { turnin = 3882, title = "Roll the Bones", npc = "Spark Nilminer", x = 43.5, y = 7.4, need = { 11114 } }, -- Alliance_UnGoro.route:42
+        { turnin = 3883, title = "Alien Ecology", npc = "Hol'anyee Marshal", x = 43.9, y = 7.2, need = { 11131 } }, -- Alliance_UnGoro.route:43
         { fly = "Thalanaar", npc = "Gryfe", x = 45.2, y = 5.8 }, -- Alliance_UnGoro.route:46
     },
 })

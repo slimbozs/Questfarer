@@ -17,8 +17,8 @@ QF:RegisterGuide({
     ability = "Gaining Acceptance",
     steps = {
         { accept = 7722, title = "What the Flux?", npc = "Master Smith Burninate", x = 38.8, y = 28.5, qlevel = 50 }, -- Chain_7737.route:10
-        { complete = 7722, title = "What the Flux?", text = "Collect Secret Plans: Fiery Flux.", x = 40.5, y = 35.7, tip = "Elite nearby, well above you: Overseer Maltorius (50), Dark Iron Sentry (48). Keep an eye out." }, -- Chain_7737.route:11
-        { turnin = 7722, title = "What the Flux?", npc = "Master Smith Burninate", x = 38.8, y = 28.5 }, -- Chain_7737.route:12
+        { complete = 7722, title = "What the Flux?", text = "Collect Secret Plans: Fiery Flux.", x = 40.5, y = 35.7, tip = "Elite nearby, well above you: Overseer Maltorius (50), Dark Iron Sentry (48). Keep an eye out.", need = { 18922 } }, -- Chain_7737.route:11
+        { turnin = 7722, title = "What the Flux?", npc = "Master Smith Burninate", x = 38.8, y = 28.5, need = { 18922 } }, -- Chain_7737.route:12
         { accept = 7737, title = "Gaining Acceptance", npc = "Master Smith Burninate", x = 38.8, y = 28.5, qlevel = 60, pre = { 7722 } }, -- Chain_7737.route:13
     },
 })

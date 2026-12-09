@@ -20,8 +20,8 @@ QF:RegisterGuide({
         { accept = 1716, title = "Devourer of Souls", npc = "Gakin the Darkbinder", x = 39.2, y = 85.2, class = "WARLOCK", tip = "The Barrens: the boat from Menethil Harbor to Theramore, then west to the Barrens." }, -- Class_Warlock_Succubus.route:11
         { turnin = 1716, title = "Devourer of Souls", npc = "Takar the Seer", map = 1413, x = 49.3, y = 57.1, class = "WARLOCK" }, -- Class_Warlock_Succubus.route:12
         { accept = 1738, title = "Heartswood", npc = "Takar the Seer", map = 1413, x = 49.3, y = 57.1, class = "WARLOCK", qlevel = 20, pre = { 1716 } }, -- Class_Warlock_Succubus.route:13
-        { complete = 1738, title = "Heartswood", text = "Collect Heartswood.", map = 1440, x = 31.6, y = 31.6, class = "WARLOCK" }, -- Class_Warlock_Succubus.route:14
-        { turnin = 1738, title = "Heartswood", npc = "Gakin the Darkbinder", x = 39.2, y = 85.2, class = "WARLOCK" }, -- Class_Warlock_Succubus.route:15
+        { complete = 1738, title = "Heartswood", text = "Collect Heartswood.", map = 1440, x = 31.6, y = 31.6, class = "WARLOCK", need = { 6912 } }, -- Class_Warlock_Succubus.route:14
+        { turnin = 1738, title = "Heartswood", npc = "Gakin the Darkbinder", x = 39.2, y = 85.2, class = "WARLOCK", need = { 6912 } }, -- Class_Warlock_Succubus.route:15
         { accept = 1739, title = "The Binding", npc = "Gakin the Darkbinder", x = 39.2, y = 85.2, class = "WARLOCK", qlevel = 20, pre = { 1738 } }, -- Class_Warlock_Succubus.route:16
         { complete = 1739, title = "The Binding", text = "Go down to the summoning circle in the cellar of the Slaughtered Lamb, use the Heartswood Core and defeat the succubus.", x = 39.1, y = 84.4, class = "WARLOCK", items = { 6913 }, targets = { "Summoned Succubus" } }, -- Class_Warlock_Succubus.route:17
         { turnin = 1739, title = "The Binding", npc = "Gakin the Darkbinder", x = 39.2, y = 85.2, class = "WARLOCK" }, -- Class_Warlock_Succubus.route:18

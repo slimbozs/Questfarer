@@ -123,14 +123,37 @@ local function greetingOffered()
     return offered
 end
 
-QF:On("GOSSIP_SHOW", function(self)
-    self.talkedTo = UnitGUID("npc")
-    self:CheckOffered(gossipOffered())
-    if paused() then return end
+-- A giver with more than one quest shows a list first. Picking from it inside the show event could leave
+-- the window half closed and the NPC deaf until /reload, so the pick waits a moment and reads the list again.
+local PICK_DELAY = 0.15
+local pickToken = 0
+local picked = {} -- quest key -> GetTime() of the last pick, so one window never picks the same quest twice
 
+local function pickLater(fn)
+    pickToken = pickToken + 1
+    local token = pickToken
+    C_Timer.After(PICK_DELAY, function()
+        if token == pickToken then fn() end
+    end)
+end
+
+local function cancelPick()
+    pickToken = pickToken + 1
+end
+
+local function fresh(id, title)
+    local key = (id and id ~= 0) and id or title
+    if not key then return true end
+    local t = picked[key]
+    if t and GetTime() - t < 3 then return false end
+    picked[key] = GetTime()
+    return true
+end
+
+local function gossipPick(self)
     if self.db.autoTurnin and C_GossipInfo.GetActiveQuests then
         for _, q in ipairs(C_GossipInfo.GetActiveQuests() or {}) do
-            if q.isComplete and self:WantsTurnin(q.questID, q.title) then
+            if q.isComplete and self:WantsTurnin(q.questID, q.title) and fresh(q.questID, q.title) then
                 self:Debug("Gossip: turning in", q.questID, q.title)
                 C_GossipInfo.SelectActiveQuest(q.questID)
                 return
@@ -140,7 +163,7 @@ QF:On("GOSSIP_SHOW", function(self)
 
     if self.db.autoAccept and C_GossipInfo.GetAvailableQuests then
         for _, q in ipairs(C_GossipInfo.GetAvailableQuests() or {}) do
-            if self:WantsAccept(q.questID, q.title) then
+            if self:WantsAccept(q.questID, q.title) and fresh(q.questID, q.title) then
                 self:Debug("Gossip: accepting", q.questID, q.title)
                 C_GossipInfo.SelectAvailableQuest(q.questID)
                 return
@@ -156,19 +179,23 @@ QF:On("GOSSIP_SHOW", function(self)
     elseif step.type == "train" then
         selectGossipOptionByIcon(TRAINER_ICON, "train")
     end
+end
+
+QF:On("GOSSIP_SHOW", function(self)
+    self.talkedTo = UnitGUID("npc")
+    self:CheckOffered(gossipOffered())
+    if paused() then return end
+    pickLater(function() gossipPick(self) end)
 end)
 
 -- Quest greeting (older NPC window with a quest list)
 
-QF:On("QUEST_GREETING", function(self)
-    self.talkedTo = UnitGUID("npc")
-    self:CheckOffered(greetingOffered())
-    if paused() then return end
+local function greetingPick(self)
     if self.db.autoTurnin then
         for i = 1, GetNumActiveQuests() do
             local title, isComplete = GetActiveTitle(i)
             local id = GetActiveQuestID and GetActiveQuestID(i)
-            if isComplete and self:WantsTurnin(id, title) then
+            if isComplete and self:WantsTurnin(id, title) and fresh(id, title) then
                 SelectActiveQuest(i)
                 return
             end
@@ -181,13 +208,24 @@ QF:On("QUEST_GREETING", function(self)
             if GetAvailableQuestInfo then
                 id = select(5, GetAvailableQuestInfo(i))
             end
-            if self:WantsAccept(id, title) then
+            if self:WantsAccept(id, title) and fresh(id, title) then
                 SelectAvailableQuest(i)
                 return
             end
         end
     end
+end
+
+QF:On("QUEST_GREETING", function(self)
+    self.talkedTo = UnitGUID("npc")
+    self:CheckOffered(greetingOffered())
+    if paused() then return end
+    pickLater(function() greetingPick(self) end)
 end)
+
+-- the window closed before the pick: nothing to pick from
+QF:On("GOSSIP_CLOSED", function() cancelPick() end)
+QF:On("QUEST_FINISHED", function() cancelPick() end)
 
 -- Quest window
 

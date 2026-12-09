@@ -17,10 +17,10 @@ QF:RegisterGuide({
     steps = {
         { accept = 752, title = "A Humble Task", npc = "Chief Hawkwind", x = 43.9, y = 76.7, qlevel = 2 }, -- Tauren_CampNarache.route:12
         { accept = 747, title = "The Hunt Begins", npc = "Grull Hawkwind", x = 44.5, y = 77.5, qlevel = 2 }, -- Tauren_CampNarache.route:13
-        { accept = 753, title = "A Humble Task", npc = "Greatmother Hawkwind", x = 48.8, y = 80.9, tip = "On the way you pass objectives of \"The Hunt Begins\" (Plainstrider Meat, Plainstrider Feather) - do them as you go.", qlevel = 3 }, -- Tauren_CampNarache.route:14
+        { accept = 753, title = "A Humble Task", npc = "Greatmother Hawkwind", x = 48.8, y = 80.9, tip = "On the way: \"The Hunt Begins\" (Plainstrider Meat, Plainstrider Feather).", qlevel = 3 }, -- Tauren_CampNarache.route:14
         { turnin = 752, title = "A Humble Task", npc = "Greatmother Hawkwind", x = 48.8, y = 80.9 }, -- Tauren_CampNarache.route:15
-        { complete = { 753, 747 }, titles = { "A Humble Task", "The Hunt Begins" }, text = "Collect Water Pitcher. Collect Plainstrider Meat (Plainstrider). Collect Plainstrider Feather (Plainstrider).", x = 49, y = 81.2, area = { 49, 81.3, 50.4, 81.5, 49.7, 82.5, 47.2, 81.5, 50.3, 82.5, 50.3, 79.8, 49.3, 79.2, 46.9, 83.4, 46.7, 79.2, 49.3, 77.5 } }, -- Tauren_CampNarache.route:16
-        { turnin = 747, title = "The Hunt Begins", npc = "Grull Hawkwind", x = 44.5, y = 77.5 }, -- Tauren_CampNarache.route:17
+        { complete = { 753, 747 }, titles = { "A Humble Task", "The Hunt Begins" }, text = "Collect Water Pitcher. Collect Plainstrider Meat (Plainstrider). Collect Plainstrider Feather (Plainstrider).", x = 49, y = 81.2, area = { 49, 81.3, 50.4, 81.5, 49.7, 82.5, 47.2, 81.5, 50.3, 82.5, 50.3, 79.8, 49.3, 79.2, 46.9, 83.4, 46.7, 79.2, 49.3, 77.5 }, need = { 4755, 4739, 4740 } }, -- Tauren_CampNarache.route:16
+        { turnin = 747, title = "The Hunt Begins", npc = "Grull Hawkwind", x = 44.5, y = 77.5, need = { 4739, 4740 } }, -- Tauren_CampNarache.route:17
         { accept = 3091, title = "Simple Note", npc = "Grull Hawkwind", x = 44.5, y = 77.5, class = "WARRIOR", qlevel = 1, pre = { 747 } }, -- Tauren_CampNarache.route:20
         { accept = 3092, title = "Etched Note", npc = "Grull Hawkwind", x = 44.5, y = 77.5, class = "HUNTER", qlevel = 1, pre = { 747 } }, -- Tauren_CampNarache.route:20
         { accept = 3093, title = "Rune-Inscribed Note", npc = "Grull Hawkwind", x = 44.5, y = 77.5, class = "SHAMAN", qlevel = 1, pre = { 747 } }, -- Tauren_CampNarache.route:20
@@ -32,23 +32,23 @@ QF:RegisterGuide({
         { train = "CampNarache" }, -- Tauren_CampNarache.route:22
         { accept = 750, title = "The Hunt Continues", npc = "Grull Hawkwind", x = 44.5, y = 77.5, qlevel = 3, pre = { 747 } }, -- Tauren_CampNarache.route:24
         { accept = 3376, title = "Break Sharptusk!", npc = "Brave Windfeather", x = 44.2, y = 77, qlevel = 5 }, -- Tauren_CampNarache.route:25
-        { turnin = 753, title = "A Humble Task", npc = "Chief Hawkwind", x = 43.9, y = 76.7 }, -- Tauren_CampNarache.route:26
+        { turnin = 753, title = "A Humble Task", npc = "Chief Hawkwind", x = 43.9, y = 76.7, need = { 4755 } }, -- Tauren_CampNarache.route:26
         { accept = 755, title = "Rites of the Earthmother", npc = "Chief Hawkwind", x = 43.9, y = 76.7, qlevel = 3, pre = { 753 } }, -- Tauren_CampNarache.route:27
         { accept = 1656, title = "A Task Unfinished", npc = "Antur Fallow", x = 39.2, y = 81.2, tip = "Antur Fallow is at the small camp just west of Camp Narache.", qlevel = 5 }, -- Tauren_CampNarache.route:28
-        { complete = 750, title = "The Hunt Continues", text = "Collect Mountain Cougar Pelt (Mountain Cougar).", x = 41.8, y = 85, area = { 42.4, 84.9, 41.8, 86.1, 42.7, 86.3, 42.7, 83, 41.1, 81.7, 43.2, 88.2, 41.7, 88.9, 45.2, 88, 43.5, 90.1, 47.7, 87.5 } }, -- Tauren_CampNarache.route:29
+        { complete = 750, title = "The Hunt Continues", text = "Collect Mountain Cougar Pelt (Mountain Cougar).", x = 41.8, y = 85, area = { 42.4, 84.9, 41.8, 86.1, 42.7, 86.3, 42.7, 83, 41.1, 81.7, 43.2, 88.2, 41.7, 88.9, 45.2, 88, 43.5, 90.1, 47.7, 87.5 }, need = { 4742 } }, -- Tauren_CampNarache.route:29
         { turnin = 755, title = "Rites of the Earthmother", npc = "Seer Graytongue", x = 42.5, y = 90.1 }, -- Tauren_CampNarache.route:30
         { accept = 757, title = "Rite of Strength", npc = "Seer Graytongue", x = 42.5, y = 90.1, qlevel = 4, pre = { 755 } }, -- Tauren_CampNarache.route:31
         { accept = 95805, title = "Grace of An'she and Mu'sha", npc = "Seer Graytongue", x = 42.5, y = 90.1, qlevel = 4, pre = { 755 } }, -- Tauren_CampNarache.route:32
-        { turnin = 750, title = "The Hunt Continues", npc = "Grull Hawkwind", x = 44.5, y = 77.5 }, -- Tauren_CampNarache.route:33
+        { turnin = 750, title = "The Hunt Continues", npc = "Grull Hawkwind", x = 44.5, y = 77.5, need = { 4742 } }, -- Tauren_CampNarache.route:33
         { accept = 780, title = "The Battleboars", npc = "Grull Hawkwind", x = 44.5, y = 77.5, qlevel = 4, pre = { 750 } }, -- Tauren_CampNarache.route:34
-        { complete = 780, title = "The Battleboars", text = "Collect Battleboar Snout (Bristleback Battleboar, Battleboar). Collect Battleboar Flank (Bristleback Battleboar, Battleboar).", x = 52, y = 77, targets = { "Battleboar", "Bristleback Battleboar" }, area = { 52.1, 77.4, 52.9, 77.6, 51.3, 78, 53, 76, 52.5, 80, 50.9, 80.1, 56.2, 77.6, 52.5, 83.3, 58.3, 76.4, 58, 80.5 } }, -- Tauren_CampNarache.route:35
-        { complete = 757, title = "Rite of Strength", text = "Collect Bristleback Belt (Bristleback Quilboar, Bristleback Shaman).", x = 57.7, y = 78.9, targets = { "Bristleback Quilboar", "Bristleback Shaman" }, area = { 58.4, 78.9, 57.2, 78.4, 57.7, 77.3, 56.8, 77.4, 57.2, 80.7, 58.4, 80.9, 60.3, 79.8, 60.2, 77.4, 60.3, 80.8, 58.7, 83 } }, -- Tauren_CampNarache.route:36
-        { complete = 3376, title = "Break Sharptusk!", text = "Collect Chief Sharptusk Thornmantle's Head (Chief Sharptusk Thornmantle).", x = 61, y = 78, targets = { "Chief Sharptusk Thornmantle" } }, -- Tauren_CampNarache.route:37
+        { complete = 780, title = "The Battleboars", text = "Collect Battleboar Snout (Battleboar, Bristleback Battleboar). Collect Battleboar Flank (Battleboar, Bristleback Battleboar).", x = 52, y = 77, targets = { "Battleboar", "Bristleback Battleboar" }, area = { 52.1, 77.4, 52.9, 77.6, 51.3, 78, 53, 76, 52.5, 80, 50.9, 80.1, 56.2, 77.6, 52.5, 83.3, 58.3, 76.4, 58, 80.5 }, need = { 4848, 4849 } }, -- Tauren_CampNarache.route:35
+        { complete = 757, title = "Rite of Strength", text = "Collect Bristleback Belt (Bristleback Quilboar, Bristleback Shaman).", x = 57.7, y = 78.9, targets = { "Bristleback Quilboar", "Bristleback Shaman" }, area = { 58.4, 78.9, 57.2, 78.4, 57.7, 77.3, 56.8, 77.4, 57.2, 80.7, 58.4, 80.9, 60.3, 79.8, 60.2, 77.4, 60.3, 80.8, 58.7, 83 }, need = { 4770 } }, -- Tauren_CampNarache.route:36
+        { complete = 3376, title = "Break Sharptusk!", text = "Collect Chief Sharptusk Thornmantle's Head (Chief Sharptusk Thornmantle).", x = 61, y = 78, targets = { "Chief Sharptusk Thornmantle" }, need = { 10459 } }, -- Tauren_CampNarache.route:37
         { accept = 781, title = "Attack on Camp Narache", text = "Loot the Dirt-stained Map and use it to start the quest", x = 59.8, y = 82.2, qlevel = 4, items = { 4851 } }, -- Tauren_CampNarache.route:38
         { turnin = 95805, title = "Grace of An'she and Mu'sha", npc = "Ritual Fire", x = 56.6, y = 88.7 }, -- Tauren_CampNarache.route:39
-        { turnin = 780, title = "The Battleboars", npc = "Grull Hawkwind", x = 44.5, y = 77.5 }, -- Tauren_CampNarache.route:40
-        { turnin = 3376, title = "Break Sharptusk!", npc = "Brave Windfeather", x = 44.2, y = 77 }, -- Tauren_CampNarache.route:41
-        { turnin = 757, title = "Rite of Strength", npc = "Chief Hawkwind", x = 43.9, y = 76.7 }, -- Tauren_CampNarache.route:42
+        { turnin = 780, title = "The Battleboars", npc = "Grull Hawkwind", x = 44.5, y = 77.5, need = { 4848, 4849 } }, -- Tauren_CampNarache.route:40
+        { turnin = 3376, title = "Break Sharptusk!", npc = "Brave Windfeather", x = 44.2, y = 77, need = { 10459 } }, -- Tauren_CampNarache.route:41
+        { turnin = 757, title = "Rite of Strength", npc = "Chief Hawkwind", x = 43.9, y = 76.7, need = { 4770 } }, -- Tauren_CampNarache.route:42
         { turnin = 781, title = "Attack on Camp Narache", npc = "Chief Hawkwind", x = 43.9, y = 76.7 }, -- Tauren_CampNarache.route:43
         { train = "CampNarache" }, -- Tauren_CampNarache.route:46
         { accept = 763, title = "Rites of the Earthmother", npc = "Chief Hawkwind", x = 43.9, y = 76.7, qlevel = 5, pre = { 757 } }, -- Tauren_CampNarache.route:47

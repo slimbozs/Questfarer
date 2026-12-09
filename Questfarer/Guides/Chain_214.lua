@@ -25,8 +25,8 @@ QF:RegisterGuide({
         { accept = 141, title = "The Defias Brotherhood", npc = "Master Mathias Shaw", map = 1453, x = 78.3, y = 70.7, qlevel = 18, pre = { 135 } }, -- Chain_214.route:16
         { turnin = 141, title = "The Defias Brotherhood", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Chain_214.route:17
         { accept = 142, title = "The Defias Brotherhood", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5, qlevel = 18, pre = { 141 } }, -- Chain_214.route:18
-        { complete = 142, title = "The Defias Brotherhood", text = "Collect A Mysterious Message (Defias Messenger).", x = 45.1, y = 69.3, targets = { "Defias Messenger" } }, -- Chain_214.route:19
-        { turnin = 142, title = "The Defias Brotherhood", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Chain_214.route:20
+        { complete = 142, title = "The Defias Brotherhood", text = "Collect A Mysterious Message (Defias Messenger).", x = 45.1, y = 69.3, targets = { "Defias Messenger" }, need = { 1381 } }, -- Chain_214.route:19
+        { turnin = 142, title = "The Defias Brotherhood", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5, need = { 1381 } }, -- Chain_214.route:20
         { accept = 155, title = "The Defias Brotherhood", npc = "The Defias Traitor", x = 55.7, y = 47.5, qlevel = 18, pre = { 142 } }, -- Chain_214.route:21
         { complete = 155, title = "The Defias Brotherhood", text = "Escort The Defias Traitor to discover where VanCleef is hiding.", x = 42.5, y = 71.5 }, -- Chain_214.route:22
         { turnin = 155, title = "The Defias Brotherhood", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Chain_214.route:23

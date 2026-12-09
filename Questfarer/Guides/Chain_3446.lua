@@ -19,8 +19,8 @@ QF:RegisterGuide({
         { accept = 3445, title = "The Sunken Temple", npc = "Angelas Moonbreeze", x = 31.8, y = 45.6, qlevel = 51 }, -- Chain_3446.route:10
         { turnin = 3445, title = "The Sunken Temple", npc = "Marvon Rivetseeker", map = 1446, x = 52.7, y = 45.9 }, -- Chain_3446.route:11
         { accept = 3444, title = "The Stone Circle", npc = "Marvon Rivetseeker", map = 1446, x = 52.7, y = 45.9, qlevel = 51, pre = { 3380, 3445 } }, -- Chain_3446.route:12
-        { complete = 3444, title = "The Stone Circle", text = "Collect Stone Circle (Marvon's Chest).", map = 1413, x = 62.5, y = 38.5 }, -- Chain_3446.route:13
-        { turnin = 3444, title = "The Stone Circle", npc = "Marvon Rivetseeker", map = 1446, x = 52.7, y = 45.9 }, -- Chain_3446.route:14
+        { complete = 3444, title = "The Stone Circle", text = "Collect Stone Circle (Marvon's Chest).", map = 1413, x = 62.5, y = 38.5, need = { 10556 } }, -- Chain_3446.route:13
+        { turnin = 3444, title = "The Stone Circle", npc = "Marvon Rivetseeker", map = 1446, x = 52.7, y = 45.9, need = { 10556 } }, -- Chain_3446.route:14
         { accept = 3446, title = "Into the Depths", npc = "Marvon Rivetseeker", map = 1446, x = 52.7, y = 45.9, qlevel = 51, pre = { 3444 } }, -- Chain_3446.route:15
     },
 })

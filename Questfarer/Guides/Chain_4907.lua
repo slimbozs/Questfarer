@@ -17,13 +17,13 @@ QF:RegisterGuide({
     ability = "Tinkee Steamboil",
     steps = {
         { accept = 4726, title = "Broodling Essence", npc = "Tinkee Steamboil", x = 65.2, y = 24, qlevel = 52 }, -- Chain_4907.route:10
-        { complete = 4726, title = "Broodling Essence", text = "Collect 8 Broodling Essence.", x = 59.3, y = 31.7, items = { 12284 }, area = { 59.2, 32.3, 61.1, 31.2, 52.7, 26, 72.4, 28.2 } }, -- Chain_4907.route:11
-        { turnin = 4726, title = "Broodling Essence", npc = "Tinkee Steamboil", x = 65.2, y = 24 }, -- Chain_4907.route:12
+        { complete = 4726, title = "Broodling Essence", text = "Collect 8 Broodling Essence.", x = 59.3, y = 31.7, items = { 12284 }, area = { 59.2, 32.3, 61.1, 31.2, 52.7, 26, 72.4, 28.2 }, need = { 12283 } }, -- Chain_4907.route:11
+        { turnin = 4726, title = "Broodling Essence", npc = "Tinkee Steamboil", x = 65.2, y = 24, need = { 12283 } }, -- Chain_4907.route:12
         { accept = 4808, title = "Felnok Steelspring", npc = "Tinkee Steamboil", x = 65.2, y = 24, qlevel = 54, pre = { 4726 } }, -- Chain_4907.route:13
         { turnin = 4808, title = "Felnok Steelspring", npc = "Felnok Steelspring", map = 1452, x = 61.6, y = 38.6 }, -- Chain_4907.route:14
         { accept = 4809, title = "Chillwind Horns", npc = "Felnok Steelspring", map = 1452, x = 61.6, y = 38.6, qlevel = 54, pre = { 4808 } }, -- Chain_4907.route:15
-        { complete = 4809, title = "Chillwind Horns", text = "Collect 8 Uncracked Chillwind Horns (Fledgling Chillwind, Chillwind Chimaera).", map = 1452, x = 58.2, y = 23, targets = { "Chillwind Ravager", "Chillwind Chimaera", "Fledgling Chillwind" }, area = { 58, 23, 57.2, 22.8, 58.6, 21.5, 60.1, 23.4, 60, 21.4, 58.5, 25.5, 57.1, 20.6, 56.5, 25.6, 58.2, 19.9, 54.4, 21.8 } }, -- Chain_4907.route:16
-        { turnin = 4809, title = "Chillwind Horns", npc = "Felnok Steelspring", map = 1452, x = 61.6, y = 38.6 }, -- Chain_4907.route:17
+        { complete = 4809, title = "Chillwind Horns", text = "Collect 8 Uncracked Chillwind Horns (Fledgling Chillwind, Chillwind Chimaera).", map = 1452, x = 58.2, y = 23, targets = { "Chillwind Ravager", "Chillwind Chimaera", "Fledgling Chillwind" }, area = { 58, 23, 57.2, 22.8, 58.6, 21.5, 60.1, 23.4, 60, 21.4, 58.5, 25.5, 57.1, 20.6, 56.5, 25.6, 58.2, 19.9, 54.4, 21.8 }, need = { 12444 } }, -- Chain_4907.route:16
+        { turnin = 4809, title = "Chillwind Horns", npc = "Felnok Steelspring", map = 1452, x = 61.6, y = 38.6, need = { 12444 } }, -- Chain_4907.route:17
         { accept = 4810, title = "Return to Tinkee", npc = "Felnok Steelspring", map = 1452, x = 61.6, y = 38.6, qlevel = 54, pre = { 4809 } }, -- Chain_4907.route:18
         { turnin = 4810, title = "Return to Tinkee", npc = "Tinkee Steamboil", x = 65.2, y = 24 }, -- Chain_4907.route:19
         { accept = 4907, title = "Tinkee Steamboil", npc = "Felnok Steelspring", map = 1452, x = 61.6, y = 38.6, qlevel = 60, pre = { 4810 } }, -- Chain_4907.route:20

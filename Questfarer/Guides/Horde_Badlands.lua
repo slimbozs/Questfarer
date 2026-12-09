@@ -18,17 +18,17 @@ QF:RegisterGuide({
         { accept = 2418, title = "Power Stones", npc = "Rigglefuzz", x = 42.4, y = 52.9, qlevel = 36 }, -- Horde_Badlands.route:13
         { accept = 705, title = "Pearl Diving", npc = "Rigglefuzz", x = 42.4, y = 52.9, qlevel = 37 }, -- Horde_Badlands.route:14
         { accept = 709, title = "Solution to Doom", npc = "Theldurin the Lost", x = 51.4, y = 76.9, qlevel = 40 }, -- Horde_Badlands.route:15
-        { complete = 709, title = "Solution to Doom", text = "Collect Tablet of Ryun'eh (Ancient Chest).", x = 39.3, y = 18.8, tip = "Elite nearby, well above you: Magregan Deepshadow (38). Keep an eye out." }, -- Horde_Badlands.route:16
-        { complete = 2418, title = "Power Stones", text = "Collect Dentrium Power Stone (Shadowforge Surveyor, Shadowforge Ruffian). Collect An'Alleum Power Stone (Shadowforge Surveyor, Shadowforge Ruffian).", x = 46.6, y = 11.2, targets = { "Shadowforge Digger", "Shadowforge Surveyor", "Shadowforge Ruffian" }, area = { 46.6, 11, 46.4, 12.6, 48, 10.8, 47.4, 9.8, 47.6, 12.6, 44.8, 11.2, 47.8, 9.6, 44.6, 9.6, 50.2, 11.8, 50, 9.8 } }, -- Horde_Badlands.route:17
-        { turnin = 2418, title = "Power Stones", npc = "Rigglefuzz", x = 42.4, y = 52.9 }, -- Horde_Badlands.route:18
-        { turnin = 709, title = "Solution to Doom", npc = "Theldurin the Lost", x = 51.4, y = 76.9 }, -- Horde_Badlands.route:19
+        { complete = 709, title = "Solution to Doom", text = "Collect Tablet of Ryun'eh (Ancient Chest).", x = 39.3, y = 18.8, tip = "Elite nearby, well above you: Magregan Deepshadow (38). Keep an eye out.", need = { 4631 } }, -- Horde_Badlands.route:16
+        { complete = 2418, title = "Power Stones", text = "Collect Dentrium Power Stone (Shadowforge Digger, Shadowforge Surveyor). Collect An'Alleum Power Stone (Shadowforge Digger, Shadowforge Surveyor).", x = 46.6, y = 11.2, targets = { "Shadowforge Digger", "Shadowforge Surveyor", "Shadowforge Ruffian" }, area = { 46.6, 11, 46.4, 12.6, 48, 10.8, 47.4, 9.8, 47.6, 12.6, 44.8, 11.2, 47.8, 9.6, 44.6, 9.6, 50.2, 11.8, 50, 9.8 }, need = { 8009, 8052 } }, -- Horde_Badlands.route:17
+        { turnin = 2418, title = "Power Stones", npc = "Rigglefuzz", x = 42.4, y = 52.9, need = { 8009, 8052 } }, -- Horde_Badlands.route:18
+        { turnin = 709, title = "Solution to Doom", npc = "Theldurin the Lost", x = 51.4, y = 76.9, need = { 4631 } }, -- Horde_Badlands.route:19
         { level = 35, text = "Kill Crag Coyote here until level 35 (the next quests need it).", x = 53.2, y = 52, tip = "Rather not grind? A dungeon run with a group, like Razorfen Kraul or Scarlet Monastery, gets you there too." }, -- Horde_Badlands.route:20
         { accept = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9, qlevel = 37 }, -- Horde_Badlands.route:21
-        { getfp = "Kargath", npc = "Gorrik", x = 4, y = 44.8, tip = "On the way you pass objectives of \"Study of the Elements: Rock\" (Small Stone Shard) - do them as you go." }, -- Horde_Badlands.route:22
+        { getfp = "Kargath", npc = "Gorrik", x = 4, y = 44.8, tip = "On the way: \"Study of the Elements: Rock\" (Small Stone Shard)." }, -- Horde_Badlands.route:22
         { accept = 1420, title = "Report to Helgrum", npc = "Neeka Bloodscar", x = 6.5, y = 47.2, qlevel = 40 }, -- Horde_Badlands.route:23
         { sethearth = "Kargath", npc = "Innkeeper Shul'kar", x = 2.8, y = 45.9, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Horde_Badlands.route:24
-        { complete = 710, title = "Study of the Elements: Rock", text = "Collect Small Stone Shard (Lesser Rock Elemental).", x = 21.4, y = 45.7, targets = { "Lesser Rock Elemental" }, area = { 21.2, 45.9, 21.3, 44.1, 23.5, 45.5, 21.6, 47.9, 19.1, 45.8, 23.1, 47.8, 18.8, 43, 19.3, 41.2, 16.8, 42.7, 14.7, 41.8 } }, -- Horde_Badlands.route:25
-        { turnin = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9 }, -- Horde_Badlands.route:26
+        { complete = 710, title = "Study of the Elements: Rock", text = "Collect Small Stone Shard (Lesser Rock Elemental).", x = 21.4, y = 45.7, targets = { "Lesser Rock Elemental" }, area = { 21.2, 45.9, 21.3, 44.1, 23.5, 45.5, 21.6, 47.9, 19.1, 45.8, 23.1, 47.8, 18.8, 43, 19.3, 41.2, 16.8, 42.7, 14.7, 41.8 }, need = { 4626 } }, -- Horde_Badlands.route:25
+        { turnin = 710, title = "Study of the Elements: Rock", npc = "Lotwil Veriatus", x = 25.9, y = 44.9, need = { 4626 } }, -- Horde_Badlands.route:26
         { hearth = "Kargath" }, -- Horde_Badlands.route:29
         { fly = "Booty Bay", npc = "Gorrik", x = 4, y = 44.8 }, -- Horde_Badlands.route:30
     },

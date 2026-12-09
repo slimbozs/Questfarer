@@ -18,8 +18,8 @@ QF:RegisterGuide({
     ability = "Summon Voidwalker",
     steps = {
         { accept = 1688, title = "Surena Caledon", npc = "Gakin the Darkbinder", x = 39.2, y = 85.2, class = "WARLOCK", tip = "Stormwind: Deeprun Tram from Ironforge, or the boat from Rut'theran Village (Darnassus).", qlevel = 10 }, -- Class_Warlock_Voidwalker.route:11
-        { complete = 1688, title = "Surena Caledon", text = "Collect Surena's Choker (Surena Caledon).", map = 1429, x = 71, y = 80.8, class = "WARLOCK", targets = { "Surena Caledon" } }, -- Class_Warlock_Voidwalker.route:12
-        { turnin = 1688, title = "Surena Caledon", npc = "Gakin the Darkbinder", x = 39.2, y = 85.2, class = "WARLOCK" }, -- Class_Warlock_Voidwalker.route:13
+        { complete = 1688, title = "Surena Caledon", text = "Collect Surena's Choker (Surena Caledon).", map = 1429, x = 71, y = 80.8, class = "WARLOCK", targets = { "Surena Caledon" }, need = { 6810 } }, -- Class_Warlock_Voidwalker.route:12
+        { turnin = 1688, title = "Surena Caledon", npc = "Gakin the Darkbinder", x = 39.2, y = 85.2, class = "WARLOCK", need = { 6810 } }, -- Class_Warlock_Voidwalker.route:13
         { accept = 1689, title = "The Binding", npc = "Gakin the Darkbinder", x = 39.2, y = 85.2, class = "WARLOCK", qlevel = 10, pre = { 1688 } }, -- Class_Warlock_Voidwalker.route:14
         { complete = 1689, title = "The Binding", text = "Go down to the summoning circle in the cellar of the Slaughtered Lamb, use the Bloodstone Choker and defeat the voidwalker.", x = 39.1, y = 84.4, class = "WARLOCK", items = { 6928 }, targets = { "Summoned Voidwalker" } }, -- Class_Warlock_Voidwalker.route:15
         { turnin = 1689, title = "The Binding", npc = "Gakin the Darkbinder", x = 39.2, y = 85.2, class = "WARLOCK" }, -- Class_Warlock_Voidwalker.route:16

@@ -15,11 +15,11 @@ QF:RegisterGuide({
     next = "Horde 37 Swamp of Sorrows",
     steps = {
         { accept = 2258, title = "Badlands Reagent Run", npc = "Jarkal Mossmeld", x = 2.4, y = 46.1, qlevel = 39 }, -- Horde_Badlands2.route:12
-        { complete = 2258, title = "Badlands Reagent Run", text = "Collect Buzzard Gizzard (Starving Buzzard, Buzzard). Collect Crag Coyote Fang (Crag Coyote, Feral Crag Coyote). Collect Rock Elemental Shard (Rock Elemental, Lesser Rock Elemental).", x = 20.4, y = 47.4, targets = { "Giant Buzzard", "Buzzard", "Starving Buzzard" }, area = { 20.1, 47.9, 21.2, 45.9, 19.1, 45.8, 23.1, 47.8, 17.5, 49.1, 21.3, 44.1, 23.5, 45.5, 18.8, 43, 23.3, 51.6, 26, 45.8 } }, -- Horde_Badlands2.route:13
-        { turnin = 2258, title = "Badlands Reagent Run", npc = "Jarkal Mossmeld", x = 2.4, y = 46.1 }, -- Horde_Badlands2.route:14
+        { complete = 2258, title = "Badlands Reagent Run", text = "Collect Buzzard Gizzard (Giant Buzzard, Starving Buzzard). Collect Crag Coyote Fang (Elder Crag Coyote, Crag Coyote). Collect Rock Elemental Shard (Lesser Rock Elemental, Rock Elemental).", x = 20.4, y = 47.4, ospots = { { 16.2, 60.1 }, { 49.8, 40.1 }, { 21.4, 45.7 } }, targets = { "Giant Buzzard", "Buzzard", "Starving Buzzard" }, area = { 20.1, 47.9, 21.2, 45.9, 19.1, 45.8, 23.1, 47.8, 17.5, 49.1, 21.3, 44.1, 23.5, 45.5, 18.8, 43, 23.3, 51.6, 26, 45.8 }, need = { 7847, 7846, 7848 } }, -- Horde_Badlands2.route:13
+        { turnin = 2258, title = "Badlands Reagent Run", npc = "Jarkal Mossmeld", x = 2.4, y = 46.1, need = { 7847, 7846, 7848 } }, -- Horde_Badlands2.route:14
         { accept = 2202, title = "Uldaman Reagent Run", npc = "Jarkal Mossmeld", x = 2.4, y = 46.1, qlevel = 42, pre = { 2258 } }, -- Horde_Badlands2.route:15
-        { complete = 2202, title = "Uldaman Reagent Run", text = "Collect Magenta Fungus Cap (Magenta Cap Clusters, Magenta Cap Clusters).", x = 38.2, y = 11.1, area = { 37.8, 10.4, 36.2, 12.5, 40.7, 10.5, 37.6, 15.3, 41, 15, 33.5, 13.8, 34, 24.4 } }, -- Horde_Badlands2.route:16
-        { turnin = 2202, title = "Uldaman Reagent Run", npc = "Jarkal Mossmeld", x = 2.4, y = 46.1 }, -- Horde_Badlands2.route:17
+        { complete = 2202, title = "Uldaman Reagent Run", text = "Collect Magenta Fungus Cap (Magenta Cap Clusters, Magenta Cap Clusters).", x = 38.2, y = 11.1, area = { 37.8, 10.4, 36.2, 12.5, 40.7, 10.5, 37.6, 15.3, 41, 15, 33.5, 13.8, 34, 24.4 }, need = { 8047 } }, -- Horde_Badlands2.route:16
+        { turnin = 2202, title = "Uldaman Reagent Run", npc = "Jarkal Mossmeld", x = 2.4, y = 46.1, need = { 8047 } }, -- Horde_Badlands2.route:17
         { fly = "Rog'mar", npc = "Gorrik", x = 4, y = 44.8 }, -- Horde_Badlands2.route:20
         { note = "Run to Swamp of Sorrows." }, -- Horde_Badlands2.route:21
     },

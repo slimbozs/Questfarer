@@ -16,7 +16,7 @@ QF:RegisterGuide({
     steps = {
         { accept = 6143, title = "Other Fish to Fry", npc = "Drulzegar Skraghook", x = 23.3, y = 72.9, qlevel = 36 }, -- Horde_Desolace2.route:13
         { accept = 6161, title = "Claim Rackmore's Treasure!", npc = "Rackmore's Log", x = 36.1, y = 30.4, qlevel = 36 }, -- Horde_Desolace2.route:14
-        { complete = { 6143, 6161 }, titles = { "Other Fish to Fry", "Claim Rackmore's Treasure!" }, text = "Kill Slitherblade Myrmidon. Kill Slitherblade Naga. Kill Slitherblade Sorceress. Collect Rackmore's Silver Key (Drysnap Crawler, Drysnap Pincer). Collect Rackmore's Golden Key (Slitherblade Naga, Slitherblade Sorceress).", x = 34.2, y = 22, targets = { "Slitherblade Myrmidon", "Slitherblade Naga", "Slitherblade Sorceress" }, area = { 34.6, 22.4, 35.4, 22, 34.5, 23.2, 32.1, 21.5, 36.2, 23.1, 32.2, 23.4, 32.2, 19.9, 34.5, 25.6, 38.1, 21.2, 34.6, 17.6 } }, -- Horde_Desolace2.route:15
+        { complete = { 6143, 6161 }, titles = { "Other Fish to Fry", "Claim Rackmore's Treasure!" }, text = "Kill Slitherblade Myrmidon. Kill Slitherblade Naga. Kill Slitherblade Sorceress. Collect Rackmore's Silver Key (Drysnap Pincer, Drysnap Crawler). Collect Rackmore's Golden Key (Slitherblade Naga, Slitherblade Myrmidon).", x = 34.2, y = 22, targets = { "Slitherblade Myrmidon", "Slitherblade Naga", "Slitherblade Sorceress" }, area = { 34.6, 22.4, 35.4, 22, 34.5, 23.2, 32.1, 21.5, 36.2, 23.1, 32.2, 23.4, 32.2, 19.9, 34.5, 25.6, 38.1, 21.2, 34.6, 17.6 }, need = { 15878, 15881 } }, -- Horde_Desolace2.route:15
         { accept = 5386, title = "Catch of the Day", npc = "Nataka Longhorn", x = 55.4, y = 55.8, qlevel = 37 }, -- Horde_Desolace2.route:16
         { accept = 1433, title = "Alliance Relations", npc = "Takata Steelblade", x = 52.6, y = 54.4, qlevel = 33, pre = { 1432 } }, -- Horde_Desolace2.route:17
         { accept = 1434, title = "Befouled by Satyr", npc = "Takata Steelblade", x = 52.6, y = 54.4, qlevel = 33, pre = { 1432 } }, -- Horde_Desolace2.route:18
@@ -24,15 +24,15 @@ QF:RegisterGuide({
         { accept = 1435, title = "The Burning of Spirits", npc = "Maurin Bonesplitter", x = 52.2, y = 53.4, qlevel = 33, pre = { 1433 } }, -- Horde_Desolace2.route:20
         { turnin = 6143, title = "Other Fish to Fry", npc = "Drulzegar Skraghook", x = 23.3, y = 72.9 }, -- Horde_Desolace2.route:21
         { accept = 94895, title = "Lost Shipping Crate", npc = "Lost Shipping Crate", x = 23.4, y = 72.6, qlevel = 38 }, -- Horde_Desolace2.route:22
-        { complete = 5386, title = "Catch of the Day", text = "Collect Bloodbelly Fish (Jinar'Zillen).", x = 22.4, y = 73.1 }, -- Horde_Desolace2.route:23
+        { complete = 5386, title = "Catch of the Day", text = "Collect Bloodbelly Fish (Jinar'Zillen).", x = 22.4, y = 73.1, need = { 13546 } }, -- Horde_Desolace2.route:23
         { accept = 5381, title = "Hand of Iruxos", npc = "Taiga Wisemane", x = 25.8, y = 68.2, qlevel = 38 }, -- Horde_Desolace2.route:24
         { accept = 6027, title = "Book of the Ancients", npc = "Azore Aldamort", x = 38.9, y = 27.2, qlevel = 38, pre = { 5741 } }, -- Horde_Desolace2.route:25
-        { complete = 5381, title = "Hand of Iruxos", text = "Collect Demon Box (Demon Spirit).", x = 55, y = 26.6, items = { 14523 }, targets = { "Demon Spirit" } }, -- Horde_Desolace2.route:26
-        { turnin = 5386, title = "Catch of the Day", npc = "Nataka Longhorn", x = 55.4, y = 55.8 }, -- Horde_Desolace2.route:27
-        { turnin = 5381, title = "Hand of Iruxos", npc = "Taiga Wisemane", x = 25.8, y = 68.2 }, -- Horde_Desolace2.route:28
-        { complete = 6027, title = "Book of the Ancients", text = "Collect Book of the Ancients (Lord Kragaru).", x = 28.2, y = 6.7, items = { 15766 }, targets = { "Lord Kragaru" } }, -- Horde_Desolace2.route:29
-        { turnin = 6161, title = "Claim Rackmore's Treasure!", npc = "Rackmore's Chest", x = 30, y = 8.7 }, -- Horde_Desolace2.route:30
-        { turnin = 6027, title = "Book of the Ancients", npc = "Azore Aldamort", x = 38.9, y = 27.2 }, -- Horde_Desolace2.route:31
+        { complete = 5381, title = "Hand of Iruxos", text = "Collect Demon Box (Demon Spirit).", x = 55, y = 26.6, items = { 14523 }, targets = { "Demon Spirit" }, need = { 13542 } }, -- Horde_Desolace2.route:26
+        { turnin = 5386, title = "Catch of the Day", npc = "Nataka Longhorn", x = 55.4, y = 55.8, need = { 13546 } }, -- Horde_Desolace2.route:27
+        { turnin = 5381, title = "Hand of Iruxos", npc = "Taiga Wisemane", x = 25.8, y = 68.2, need = { 13542 } }, -- Horde_Desolace2.route:28
+        { complete = 6027, title = "Book of the Ancients", text = "Collect Book of the Ancients (Lord Kragaru).", x = 28.2, y = 6.7, items = { 15766 }, targets = { "Lord Kragaru" }, need = { 15803 } }, -- Horde_Desolace2.route:29
+        { turnin = 6161, title = "Claim Rackmore's Treasure!", npc = "Rackmore's Chest", x = 30, y = 8.7, need = { 15878, 15881 } }, -- Horde_Desolace2.route:30
+        { turnin = 6027, title = "Book of the Ancients", npc = "Azore Aldamort", x = 38.9, y = 27.2, need = { 15803 } }, -- Horde_Desolace2.route:31
         { hearth = "Booty Bay" }, -- Horde_Desolace2.route:34
     },
 })

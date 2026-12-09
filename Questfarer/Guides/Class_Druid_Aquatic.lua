@@ -23,8 +23,8 @@ QF:RegisterGuide({
         { complete = 29, title = "Trial of the Lake", text = "Find a Shrine Bauble in Lake Elune'ara, use it at the Shrine of Remulos, then talk to Tajarri.", map = 1450, x = 36, y = 41.4, class = "DRUID", items = { 15877 } }, -- Class_Druid_Aquatic.route:14
         { turnin = 29, title = "Trial of the Lake", npc = "Tajarri", map = 1450, x = 36.5, y = 40.1, class = "DRUID" }, -- Class_Druid_Aquatic.route:15
         { accept = 272, title = "Trial of the Sea Lion", npc = "Tajarri", map = 1450, x = 36.5, y = 40.1, class = "DRUID", qlevel = 16, pre = { 29 } }, -- Class_Druid_Aquatic.route:16
-        { complete = 272, title = "Trial of the Sea Lion", text = "Open the Strange Lockbox off the north coast of Darkshore (here) and the one off the coast of Westfall (17.9, 33.2), then join the two halves at the Shrine of Remulos.", map = 1439, x = 48.9, y = 11.3, class = "DRUID", items = { 15883, 15882 } }, -- Class_Druid_Aquatic.route:17
-        { turnin = 272, title = "Trial of the Sea Lion", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, class = "DRUID" }, -- Class_Druid_Aquatic.route:18
+        { complete = 272, title = "Trial of the Sea Lion", text = "Open the Strange Lockbox off the north coast of Darkshore (here) and the one off the coast of Westfall (17.9, 33.2), then join the two halves at the Shrine of Remulos.", map = 1439, x = 48.9, y = 11.3, class = "DRUID", items = { 15883, 15882 }, need = { 15885 } }, -- Class_Druid_Aquatic.route:17
+        { turnin = 272, title = "Trial of the Sea Lion", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, class = "DRUID", need = { 15885 } }, -- Class_Druid_Aquatic.route:18
         { accept = 5061, title = "Aquatic Form", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, class = "DRUID", qlevel = 16, pre = { 272 } }, -- Class_Druid_Aquatic.route:19
         { turnin = 5061, title = "Aquatic Form", npc = "Mathrengyl Bearwalker", x = 35.4, y = 8.4, class = "DRUID" }, -- Class_Druid_Aquatic.route:20
     },

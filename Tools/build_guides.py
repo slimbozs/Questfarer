@@ -665,7 +665,11 @@ class Compiler:
             pts += self.d.points("object", o)
         return pts
 
-    def objectives(self, q, mp=None):
+    def near_count(self, n, at):
+        return sum(1 for p in self.d.points("npc", n)
+                   if p[0] == at[0] and math.hypot(p[1] - at[1], p[2] - at[2]) <= AREA_RADIUS)
+
+    def objectives(self, q, mp=None, at=None):
         """(points, text parts) for a quest's objectives. mp: name the droppers found on this map."""
         pts, parts = [], []
         ob = slots(q.get("objectives"))
@@ -693,6 +697,8 @@ class Compiler:
                 plain = [n for n in here if not (self.d.npcs.get(str(n)) or {}).get("rank")
                          and int(n) not in LONE_MOBS]
                 drops = plain or here or drops
+            if at:  # the mobs at the step's spot first, not the zone's most common ones
+                drops = sorted(drops, key=lambda n: -self.near_count(n, at))
             srcs = [self.d.name("npc", n) for n in drops[:2]]
             srcs += [self.d.name("object", o) for o in as_list(it.get("objectDrops"))[:2]]
             iname = self.d.name("item", iid)
@@ -714,7 +720,28 @@ class Compiler:
                         pts.append((ui, float(p[0]), float(p[1]), ("t", q.get("name"))))
         return pts, parts
 
-    def objective_text(self, q, mp):
+    def objective_spots(self, q, out):
+        """One spot per objective in quest log order, or None when they share a place or one can't be placed."""
+        ob = slots(q.get("objectives"))
+        if ob.get(5) or q.get("triggerEnd"):
+            return None
+        groups = [self.d.points("npc", c[0] if isinstance(c, list) else c) for c in as_list(ob.get(1))]
+        groups += [self.d.points("object", o[0] if isinstance(o, list) else o) for o in as_list(ob.get(2))]
+        groups += [self.item_points(i[0] if isinstance(i, list) else i) for i in as_list(ob.get(3))]
+        if len(groups) < 2:
+            return None
+        here = (out["map"], out["x"], out["y"])
+        spots = []
+        for g in groups:
+            bp = best_point(g, out["map"], here)
+            if not bp or bp[0] != out["map"]:
+                return None
+            spots.append([bp[1], bp[2]])
+        if all(math.hypot(x - spots[0][0], y - spots[0][1]) < SPOT_APART for x, y in spots):
+            return None
+        return spots
+
+    def objective_text(self, q, mp, at=None):
         """Step text for a quest's objectives, with the counts from the quest text: "Kill 6 Ice Claw Bears and
         8 Snow Leopards. Talk to Gremlock Pilsnor." None when there is nothing to say."""
         said = " ".join(str(t) for t in as_list(q.get("objectivesText")))
@@ -797,7 +824,7 @@ class Compiler:
                 parts.append(label)
             else:
                 parts.append("Use " + label)
-        _, old = self.objectives(q, mp)
+        _, old = self.objectives(q, mp, at)
         for p in old:
             if p.startswith("Collect "):
                 name, _, who = p[len("Collect "):].partition(" (")
@@ -911,6 +938,14 @@ class Compiler:
 
     def add_helpers(self, r, guide):
         """Adds items, targets and area (flat x, y list) for the addon's buttons and map dots."""
+        need = []
+        for verb in ("complete", "turnin"):
+            v = r.get(verb)
+            for qid in (v if isinstance(v, list) else [v] if isinstance(v, int) else []):
+                ob = slots((self.d.quest(qid) or {}).get("objectives"))
+                need += [i[0] if isinstance(i, list) else i for i in as_list(ob.get(3))]
+        if need:
+            r["need"] = sorted(set(need), key=need.index)  # items the addon keeps you from selling
         if isinstance(r.get("accept"), int):
             _, _, starters = self.d.givers((self.d.quest(r["accept"]) or {}).get("startedBy"))
             if starters:
@@ -942,7 +977,8 @@ class Compiler:
                 it = self.d.items.get(str(iid)) or {}
                 drops = [n for n in as_list(it.get("npcDrops")) if any(p[0] == mp for p in self.d.points("npc", n))]
                 drops = [n for n in drops if not (self.d.npcs.get(str(n)) or {}).get("friendlyToFaction")]
-                drops.sort(key=lambda n: -len(self.d.points("npc", n)))
+                spot = (mp, r["x"], r["y"]) if "x" in r else None
+                drops.sort(key=lambda n: (-self.near_count(n, spot) if spot else 0, -len(self.d.points("npc", n))))
                 targets += drops[:3]
                 if it.get("vendors") and not it.get("npcDrops") and not it.get("objectDrops"):
                     sellers = [self.d.name("npc", v) for v in as_list(it["vendors"])
@@ -1023,10 +1059,12 @@ class Compiler:
                         nm = self.d.name(kind, t[1]) if kind else None
                         if nm and nm not in names:
                             names.append(nm)
+                if len(quests) >= 3:
+                    tip = "You pass objectives of %d of your quests on the way. Do them as you go." % len(quests)
+                elif quests:
+                    what = (" (" + ", ".join(names[:3]) + ")") if names else ""
+                    tip = "On the way: %s%s." % (" and ".join('"%s"' % n for n in quests), what)
                 if quests:
-                    what = (" (" + ", ".join(names) + ")") if names else ""
-                    tip = "On the way you pass objectives of %s%s - do them as you go." % (
-                        ", ".join('"%s"' % n for n in quests), what)
                     s["tip"] = (s["tip"] + " " + tip) if s.get("tip") else tip
             for q in ids(s.get("accept", [])):
                 accepted.add(q)
@@ -1358,7 +1396,9 @@ class Compiler:
             if not self.has(self.accepted, qid, c):
                 self.err(st["where"], "complete %d %s before it is accepted" % (qid, q.get("name")))
             self.check_solo(q, qid, c, st["where"])
-            p, t = self.objectives(q, (st["coord"] and st["coord"][0]) or guide["map"])
+            mp = (st["coord"] and st["coord"][0]) or guide["map"]
+            at = (mp, st["coord"][1], st["coord"][2]) if st["coord"] else None
+            p, t = self.objectives(q, mp, at)
             pts += p
             per.append(p)
             parts += t
@@ -1375,8 +1415,7 @@ class Compiler:
         if st["text"] or guide["faction"] != "Alliance" or guide.get("side"):
             out["text"] = st["text"] or (". ".join(parts) + "." if parts else None)
         else:
-            texts = [self.objective_text(self.d.quest(q), (st["coord"] and st["coord"][0]) or guide["map"])
-                     for q in qids]
+            texts = [self.objective_text(self.d.quest(q), mp, at) for q in qids]
             out["text"] = " ".join(t for t in texts if t) or None
         if not out["text"]:
             del out["text"]
@@ -1396,6 +1435,10 @@ class Compiler:
                 spots.append([round(bp[1], 1), round(bp[2], 1)] if on_map else [out["x"], out["y"]])
             if any(math.hypot(x - out["x"], y - out["y"]) >= SPOT_APART for x, y in spots):
                 out["spots"] = spots
+        elif "x" in out:
+            spots = self.objective_spots(self.d.quest(qids[0]), out)
+            if spots:
+                out["ospots"] = spots  # the arrow moves on as each objective is done
         res = self.common(st, out, classes, races)
         tips = [t for t in (self.use_item_tip(self.d.quest(q)) for q in qids) if t and t != res.get("text")
                 and not st["text"]]  # hand-written step text already says what to do
@@ -1459,7 +1502,7 @@ def lua_val(v):
 
 KEY_ORDER = ["accept", "turnin", "complete", "buy", "train", "getfp", "fly", "sethearth", "hearth", "level", "go", "note",
              "title", "titles", "npc", "quest", "counts", "text", "map", "x", "y", "radius", "class", "race", "notclass", "ifknown", "ifunknown", "tip",
-             "qlevel", "pre", "preall", "optional", "shared", "elite", "rare", "via", "spots", "items", "targets", "area", "patrol"]
+             "qlevel", "pre", "preall", "optional", "shared", "elite", "rare", "via", "spots", "ospots", "items", "targets", "area", "patrol", "need"]
 
 
 def write_guide(guide, fname, route_name):

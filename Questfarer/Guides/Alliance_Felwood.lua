@@ -25,8 +25,8 @@ QF:RegisterGuide({
         { accept = 86611, title = "Stag Lord's Bauble", npc = "Statue of Malorne", x = 42, y = 47.4, qlevel = 55 }, -- Alliance_Felwood.route:21
         { accept = 5202, title = "A Strange Red Key", text = "Loot the Blood Red Key (Jaedenar Enforcer, Jaedenar Darkweaver) and use it to start the quest", x = 38.5, y = 47.9, qlevel = 55, items = { 13140 } }, -- Alliance_Felwood.route:22
         { turnin = 5202, title = "A Strange Red Key", npc = "Captured Arko'narin", x = 36.2, y = 55.5 }, -- Alliance_Felwood.route:23
-        { complete = 5157, title = "Collection of the Corrupt Water", text = "Collect Corrupt Moonwell Water (Corrupt Jaedenar Moonwell).", x = 35.2, y = 59.8, items = { 12922 } }, -- Alliance_Felwood.route:24
-        { turnin = 5157, title = "Collection of the Corrupt Water", npc = "Greta Mosshoof", x = 51.2, y = 82.1 }, -- Alliance_Felwood.route:25
+        { complete = 5157, title = "Collection of the Corrupt Water", text = "Collect Corrupt Moonwell Water (Corrupt Jaedenar Moonwell).", x = 35.2, y = 59.8, items = { 12922 }, need = { 12907 } }, -- Alliance_Felwood.route:24
+        { turnin = 5157, title = "Collection of the Corrupt Water", npc = "Greta Mosshoof", x = 51.2, y = 82.1, need = { 12907 } }, -- Alliance_Felwood.route:25
         { turnin = 86611, title = "Stag Lord's Bauble", npc = "Golhine the Hooded", x = 61.9, y = 24.5 }, -- Alliance_Felwood.route:26
         { getfp = "Talonbranch Glade", npc = "Mishellena", x = 62.5, y = 24.2 }, -- Alliance_Felwood.route:27
         { hearth = "Gadgetzan" }, -- Alliance_Felwood.route:30

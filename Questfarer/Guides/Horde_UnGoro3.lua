@@ -16,7 +16,7 @@ QF:RegisterGuide({
     steps = {
         { accept = 4501, title = "Beware of Pterrordax", npc = "Beware of Pterrordax", x = 43.5, y = 8.4, qlevel = 55 }, -- Horde_UnGoro3.route:12
         { accept = 4288, title = "The Western Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7, qlevel = 53, pre = { 4284 } }, -- Horde_UnGoro3.route:13
-        { complete = 4501, title = "Beware of Pterrordax", text = "Kill Pterrordax. Kill Frenzied Pterrordax.", x = 57, y = 10.2, targets = { "Pterrordax", "Frenzied Pterrordax" }, area = { 57.2, 10.2, 57.6, 9.6, 56, 9.8, 57.2, 12.6, 57.6, 12.8, 57.2, 7.2, 50.6, 10, 50.4, 12.6 } }, -- Horde_UnGoro3.route:14
+        { complete = 4501, title = "Beware of Pterrordax", text = "Kill Pterrordax. Kill Frenzied Pterrordax.", x = 57, y = 10.2, ospots = { { 57, 10.2 }, { 25.3, 39.4 } }, targets = { "Pterrordax", "Frenzied Pterrordax" }, area = { 57.2, 10.2, 57.6, 9.6, 56, 9.8, 57.2, 12.6, 57.6, 12.8, 57.2, 7.2, 50.6, 10, 50.4, 12.6 } }, -- Horde_UnGoro3.route:14
         { turnin = 4501, title = "Beware of Pterrordax", npc = "Spraggle Frock", x = 43.6, y = 8.5 }, -- Horde_UnGoro3.route:15
         { accept = 974, title = "Finding the Source", npc = "Krakle", x = 30.9, y = 50.4, qlevel = 55 }, -- Horde_UnGoro3.route:16
         { complete = 4288, title = "The Western Pylon", text = "Use Western Crystal Pylon.", x = 23.9, y = 59.2 }, -- Horde_UnGoro3.route:17
@@ -28,14 +28,14 @@ QF:RegisterGuide({
         { turnin = 4321, title = "Making Sense of It", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Horde_UnGoro3.route:23
         { accept = 4289, title = "The Apes of Un'Goro", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 55 }, -- Horde_UnGoro3.route:24
         { accept = 4291, title = "The Scent of Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 53, pre = { 4290 } }, -- Horde_UnGoro3.route:25
-        { complete = 4291, title = "The Scent of Lar'korwi", text = "Collect Ravasaur Pheromone Gland (Lar'korwi Mate).", x = 67.7, y = 60.7, targets = { "Lar'korwi Mate" }, area = { 67, 60, 70, 60, 71, 59, 66, 66, 62, 65, 67, 73, 60, 72 } }, -- Horde_UnGoro3.route:26
-        { complete = 4289, title = "The Apes of Un'Goro", text = "Collect Un'Goro Gorilla Pelt (Un'Goro Gorilla). Collect Un'Goro Stomper Pelt (Un'Goro Stomper). Collect Un'Goro Thunderer Pelt (Un'Goro Thunderer).", x = 67.5, y = 15.5, targets = { "Un'Goro Gorilla", "Un'Goro Stomper", "Un'Goro Thunderer" }, area = { 67.4, 15.1, 68.1, 15.9, 68.5, 14.4, 66.4, 14.3, 69, 17.6, 64.9, 16.8, 63.3, 18.1, 62.4, 17.3, 61.6, 18.1 } }, -- Horde_UnGoro3.route:27
-        { turnin = 4244, title = "Chasing A-Me 01", npc = "A-Me 01", x = 67.7, y = 16.8 }, -- Horde_UnGoro3.route:28
-        { turnin = 4289, title = "The Apes of Un'Goro", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Horde_UnGoro3.route:29
-        { turnin = 4291, title = "The Scent of Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Horde_UnGoro3.route:30
+        { complete = 4291, title = "The Scent of Lar'korwi", text = "Collect Ravasaur Pheromone Gland (Lar'korwi Mate).", x = 67.7, y = 60.7, targets = { "Lar'korwi Mate" }, area = { 67, 60, 70, 60, 71, 59, 66, 66, 62, 65, 67, 73, 60, 72 }, need = { 11509 } }, -- Horde_UnGoro3.route:26
+        { complete = 4289, title = "The Apes of Un'Goro", text = "Collect Un'Goro Gorilla Pelt (Un'Goro Gorilla). Collect Un'Goro Stomper Pelt (Un'Goro Stomper). Collect Un'Goro Thunderer Pelt (Un'Goro Thunderer).", x = 67.5, y = 15.5, targets = { "Un'Goro Gorilla", "Un'Goro Stomper", "Un'Goro Thunderer" }, area = { 67.4, 15.1, 68.1, 15.9, 68.5, 14.4, 66.4, 14.3, 69, 17.6, 64.9, 16.8, 63.3, 18.1, 62.4, 17.3, 61.6, 18.1 }, need = { 11478, 11479, 11480 } }, -- Horde_UnGoro3.route:27
+        { turnin = 4244, title = "Chasing A-Me 01", npc = "A-Me 01", x = 67.7, y = 16.8, need = { 10561 } }, -- Horde_UnGoro3.route:28
+        { turnin = 4289, title = "The Apes of Un'Goro", npc = "Torwa Pathfinder", x = 71.6, y = 76, need = { 11478, 11479, 11480 } }, -- Horde_UnGoro3.route:29
+        { turnin = 4291, title = "The Scent of Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76, need = { 11509 } }, -- Horde_UnGoro3.route:30
         { accept = 4301, title = "The Mighty U'cha", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 55, pre = { 4289 } }, -- Horde_UnGoro3.route:31
-        { complete = 4301, title = "The Mighty U'cha", text = "Collect U'cha's Pelt (U'cha).", x = 68.1, y = 12.6, targets = { "U'cha" } }, -- Horde_UnGoro3.route:32
-        { turnin = 4301, title = "The Mighty U'cha", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Horde_UnGoro3.route:33
+        { complete = 4301, title = "The Mighty U'cha", text = "Collect U'cha's Pelt (U'cha).", x = 68.1, y = 12.6, targets = { "U'cha" }, need = { 11476 } }, -- Horde_UnGoro3.route:32
+        { turnin = 4301, title = "The Mighty U'cha", npc = "Torwa Pathfinder", x = 71.6, y = 76, need = { 11476 } }, -- Horde_UnGoro3.route:33
         { hearth = "Booty Bay" }, -- Horde_UnGoro3.route:36
         { fly = "Revantusk Village", npc = "Gringer", map = 1434, x = 26.9, y = 77.1 }, -- Horde_UnGoro3.route:37
     },

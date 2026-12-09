@@ -23,8 +23,8 @@ QF:RegisterGuide({
         { complete = 28, title = "Trial of the Lake", text = "Find a Shrine Bauble in Lake Elune'ara, use it at the Shrine of Remulos, then talk to Tajarri.", map = 1450, x = 36, y = 41.4, class = "DRUID", items = { 15877 } }, -- Class_Druid_Aquatic_Tauren.route:14
         { turnin = 28, title = "Trial of the Lake", npc = "Tajarri", map = 1450, x = 36.5, y = 40.1, class = "DRUID" }, -- Class_Druid_Aquatic_Tauren.route:15
         { accept = 30, title = "Trial of the Sea Lion", npc = "Tajarri", map = 1450, x = 36.5, y = 40.1, class = "DRUID", qlevel = 16, pre = { 28 } }, -- Class_Druid_Aquatic_Tauren.route:16
-        { complete = 30, title = "Trial of the Sea Lion", text = "Open the Strange Lockbox in the northern Barrens (here) and the one in Silverpine Forest (29.6, 29.2), then join the two halves at the Shrine of Remulos.", map = 1413, x = 56.7, y = 8.3, class = "DRUID", items = { 15883, 15882 } }, -- Class_Druid_Aquatic_Tauren.route:17
-        { turnin = 30, title = "Trial of the Sea Lion", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, class = "DRUID" }, -- Class_Druid_Aquatic_Tauren.route:18
+        { complete = 30, title = "Trial of the Sea Lion", text = "Open the Strange Lockbox in the northern Barrens (here) and the one in Silverpine Forest (29.6, 29.2), then join the two halves at the Shrine of Remulos.", map = 1413, x = 56.7, y = 8.3, class = "DRUID", items = { 15883, 15882 }, need = { 15885 } }, -- Class_Druid_Aquatic_Tauren.route:17
+        { turnin = 30, title = "Trial of the Sea Lion", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, class = "DRUID", need = { 15885 } }, -- Class_Druid_Aquatic_Tauren.route:18
         { accept = 31, title = "Aquatic Form", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, class = "DRUID", qlevel = 16, pre = { 30 } }, -- Class_Druid_Aquatic_Tauren.route:19
         { turnin = 31, title = "Aquatic Form", npc = "Turak Runetotem", x = 76.5, y = 27.2, class = "DRUID" }, -- Class_Druid_Aquatic_Tauren.route:20
     },

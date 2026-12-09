@@ -21,9 +21,9 @@ QF:RegisterGuide({
         { accept = 93430, title = "Taking the Bait Back", npc = "Pelluk", x = 26.5, y = 30.4, qlevel = 35 }, -- Horde_Swamp.route:16
         { turnin = 1392, title = "Noboru the Cudgel", npc = "Magtoor", x = 26, y = 31.4 }, -- Horde_Swamp.route:17
         { accept = 1389, title = "Draenethyst Crystals", npc = "Magtoor", x = 26, y = 31.4, qlevel = 35 }, -- Horde_Swamp.route:18
-        { complete = { 1389, 93430 }, titles = { "Draenethyst Crystals", "Taking the Bait Back" }, text = "Collect Draenethyst Crystal (Draenethyst Crystals). Collect Lucky Lure (Lost One Fisherman).", x = 58.8, y = 26.5, spots = { { 62.9, 22.8 }, { 55, 30.4 } }, targets = { "Lost One Fisherman" }, area = { 60, 28.2, 57.4, 24.9, 56.8, 27.3, 55.7, 28.9, 60.2, 22.2, 62.3, 23.6, 56.6, 30.7, 54.8, 30, 53.7, 30.6, 64.8, 22.7 } }, -- Horde_Swamp.route:19
-        { turnin = 93430, title = "Taking the Bait Back", npc = "Pelluk", x = 26.5, y = 30.4 }, -- Horde_Swamp.route:20
-        { turnin = 1389, title = "Draenethyst Crystals", npc = "Magtoor", x = 26, y = 31.4 }, -- Horde_Swamp.route:21
+        { complete = { 1389, 93430 }, titles = { "Draenethyst Crystals", "Taking the Bait Back" }, text = "Collect Draenethyst Crystal (Draenethyst Crystals). Collect Lucky Lure (Lost One Fisherman).", x = 58.8, y = 26.5, spots = { { 62.9, 22.8 }, { 55, 30.4 } }, targets = { "Lost One Fisherman" }, area = { 60, 28.2, 57.4, 24.9, 56.8, 27.3, 55.7, 28.9, 60.2, 22.2, 62.3, 23.6, 56.6, 30.7, 54.8, 30, 53.7, 30.6, 64.8, 22.7 }, need = { 6071, 258530 } }, -- Horde_Swamp.route:19
+        { turnin = 93430, title = "Taking the Bait Back", npc = "Pelluk", x = 26.5, y = 30.4, need = { 258530 } }, -- Horde_Swamp.route:20
+        { turnin = 1389, title = "Draenethyst Crystals", npc = "Magtoor", x = 26, y = 31.4, need = { 6071 } }, -- Horde_Swamp.route:21
         { hearth = "Booty Bay" }, -- Horde_Swamp.route:24
         { note = "Take the boat from Booty Bay to Ratchet." }, -- Horde_Swamp.route:25
         { fly = "Shadowprey Village", npc = "Bragok", map = 1413, x = 63.1, y = 37.2 }, -- Horde_Swamp.route:26

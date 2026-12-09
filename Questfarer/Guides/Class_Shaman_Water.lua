@@ -22,19 +22,19 @@ QF:RegisterGuide({
         { accept = 94495, title = "Call of Water", npc = "Norric Lochthane", map = 1432, x = 41.8, y = 19.1, class = "SHAMAN", qlevel = 22, pre = { 94494 } }, -- Class_Shaman_Water.route:13
         { turnin = 94495, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN" }, -- Class_Shaman_Water.route:14
         { accept = 94497, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN", qlevel = 22, pre = { 94495 } }, -- Class_Shaman_Water.route:15
-        { complete = 94497, title = "Call of Water", text = "Fill the Unfilled Brown Waterskin at the bottom of the waterfalls below Hervdana's cave.", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN", items = { 265732 } }, -- Class_Shaman_Water.route:16
-        { turnin = 94497, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN" }, -- Class_Shaman_Water.route:17
+        { complete = 94497, title = "Call of Water", text = "Fill the Unfilled Brown Waterskin at the bottom of the waterfalls below Hervdana's cave.", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN", items = { 265732 }, need = { 265734 } }, -- Class_Shaman_Water.route:16
+        { turnin = 94497, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN", need = { 265734 } }, -- Class_Shaman_Water.route:17
         { accept = 94499, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN", qlevel = 22, pre = { 94497 } }, -- Class_Shaman_Water.route:18
-        { complete = 94499, title = "Call of Water", text = "Fill the Unfilled Red Waterskin at Stonewatch Falls, near the Nightcrawler murlocs.", map = 1433, x = 75.7, y = 58.5, class = "SHAMAN", items = { 265747 } }, -- Class_Shaman_Water.route:19
-        { turnin = 94499, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN" }, -- Class_Shaman_Water.route:20
+        { complete = 94499, title = "Call of Water", text = "Fill the Unfilled Red Waterskin at Stonewatch Falls, near the Nightcrawler murlocs.", map = 1433, x = 75.7, y = 58.5, class = "SHAMAN", items = { 265747 }, need = { 265748 } }, -- Class_Shaman_Water.route:19
+        { turnin = 94499, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN", need = { 265748 } }, -- Class_Shaman_Water.route:20
         { accept = 94500, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN", qlevel = 23, pre = { 94499 } }, -- Class_Shaman_Water.route:21
-        { complete = 94500, title = "Call of Water", text = "Fill the Unfilled Blue Waterskin in the waters of Astranaar.", map = 1440, x = 37, y = 49.2, class = "SHAMAN", items = { 265772 } }, -- Class_Shaman_Water.route:22
-        { turnin = 94500, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN" }, -- Class_Shaman_Water.route:23
+        { complete = 94500, title = "Call of Water", text = "Fill the Unfilled Blue Waterskin in the waters of Astranaar.", map = 1440, x = 37, y = 49.2, class = "SHAMAN", items = { 265772 }, need = { 265773 } }, -- Class_Shaman_Water.route:22
+        { turnin = 94500, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN", need = { 265773 } }, -- Class_Shaman_Water.route:23
         { accept = 94501, title = "Call of Water", npc = "Hervdana Saegrund", map = 1437, x = 65.8, y = 76.5, class = "SHAMAN", qlevel = 23, pre = { 94500 } }, -- Class_Shaman_Water.route:24
         { turnin = 94501, title = "Call of Water", npc = "Norric Lochthane", map = 1432, x = 41.8, y = 19.1, class = "SHAMAN" }, -- Class_Shaman_Water.route:25
         { accept = 94502, title = "Call of Water", npc = "Norric Lochthane", map = 1432, x = 41.8, y = 19.1, class = "SHAMAN", qlevel = 23, pre = { 94501 } }, -- Class_Shaman_Water.route:26
-        { complete = 94502, title = "Call of Water", text = "Drink the Water Sapta and cleanse the corruption at Stendel's Pond.", map = 1436, x = 45.6, y = 59.9, class = "SHAMAN", items = { 7811 } }, -- Class_Shaman_Water.route:27
-        { turnin = 94502, title = "Call of Water", npc = "Forgotten Shrine", map = 1436, x = 45.6, y = 59.9, class = "SHAMAN" }, -- Class_Shaman_Water.route:28
+        { complete = 94502, title = "Call of Water", text = "Drink the Water Sapta and cleanse the corruption at Stendel's Pond.", map = 1436, x = 45.6, y = 59.9, class = "SHAMAN", items = { 7811 }, need = { 7812 } }, -- Class_Shaman_Water.route:27
+        { turnin = 94502, title = "Call of Water", npc = "Forgotten Shrine", map = 1436, x = 45.6, y = 59.9, class = "SHAMAN", need = { 7812 } }, -- Class_Shaman_Water.route:28
         { accept = 94503, title = "Call of Water", npc = "Forgotten Shrine", map = 1436, x = 45.6, y = 59.9, class = "SHAMAN", qlevel = 23, pre = { 94502 } }, -- Class_Shaman_Water.route:29
         { turnin = 94503, title = "Call of Water", npc = "Minor Manifestation of Water", map = 1436, x = 45.6, y = 59.9, class = "SHAMAN" }, -- Class_Shaman_Water.route:30
         { accept = 94505, title = "Call of Water", npc = "Minor Manifestation of Water", map = 1436, x = 45.6, y = 59.9, class = "SHAMAN", qlevel = 23, pre = { 94503 } }, -- Class_Shaman_Water.route:31

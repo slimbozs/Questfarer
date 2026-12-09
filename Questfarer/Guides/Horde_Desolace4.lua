@@ -18,8 +18,8 @@ QF:RegisterGuide({
         { accept = 1488, title = "The Corrupter", npc = "Takata Steelblade", x = 52.6, y = 54.4, qlevel = 40, pre = { 1484 }, optional = { 1488 }, elite = true }, -- Horde_Desolace4.route:14
         { complete = 1488, title = "The Corrupter", text = "Kill Lord Azrethoc. Kill Jugkar Grim'rod.", x = 56.4, y = 76.8, optional = { 1488 }, elite = true, targets = { "Lord Azrethoc", "Jugkar Grim'rod" }, area = { 55.9, 77.8, 57, 75.7 } }, -- Horde_Desolace4.route:15
         { turnin = 1488, title = "The Corrupter", npc = "Takata Steelblade", x = 52.6, y = 54.4, optional = { 1488 } }, -- Horde_Desolace4.route:16
-        { complete = 96222, title = "Khan Hratha", text = "Collect Maraudine Key Fragment (Khan Hratha).", x = 29.6, y = 52, optional = { 96222 }, elite = true, targets = { "Khan Hratha" } }, -- Horde_Desolace4.route:17
-        { turnin = 96222, title = "Khan Hratha", npc = "Umarak", x = 43.5, y = 79, optional = { 96222 } }, -- Horde_Desolace4.route:18
+        { complete = 96222, title = "Khan Hratha", text = "Collect Maraudine Key Fragment (Khan Hratha).", x = 29.6, y = 52, optional = { 96222 }, elite = true, targets = { "Khan Hratha" }, need = { 6077 } }, -- Horde_Desolace4.route:17
+        { turnin = 96222, title = "Khan Hratha", npc = "Umarak", x = 43.5, y = 79, optional = { 96222 }, need = { 6077 } }, -- Horde_Desolace4.route:18
         { fly = "Orgrimmar", npc = "Thalon", x = 21.6, y = 74.1 }, -- Horde_Desolace4.route:21
         { train = "Orgrimmar" }, -- Horde_Desolace4.route:22
         { note = "Run to Durotar." }, -- Horde_Desolace4.route:23

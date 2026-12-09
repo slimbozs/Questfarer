@@ -20,7 +20,7 @@ QF:RegisterGuide({
         { accept = 1505, title = "Veteran Uzzek", npc = "Torm Ragetotem", x = 57.2, y = 87.4, class = "WARRIOR", qlevel = 10 }, -- Class_Warrior_Defensive_OrcTaurenTroll.route:11
         { turnin = 1505, title = "Veteran Uzzek", npc = "Uzzek", map = 1413, x = 61.4, y = 21.1, class = "WARRIOR" }, -- Class_Warrior_Defensive_OrcTaurenTroll.route:12
         { accept = 1498, title = "Path of Defense", npc = "Uzzek", map = 1413, x = 61.4, y = 21.1, class = "WARRIOR", qlevel = 10 }, -- Class_Warrior_Defensive_OrcTaurenTroll.route:13
-        { complete = 1498, title = "Path of Defense", text = "Collect Singed Scale (Thunder Lizard, Lightning Hide).", map = 1411, x = 41.1, y = 24.5, class = "WARRIOR", targets = { "Thunder Lizard", "Lightning Hide" }, area = { 41.4, 24.3, 39.4, 24.9, 42.9, 23.7, 38.9, 25.3, 40.2, 28.1, 39.6, 28.1, 40.6, 30.1, 39.1, 30.1 } }, -- Class_Warrior_Defensive_OrcTaurenTroll.route:14
-        { turnin = 1498, title = "Path of Defense", npc = "Uzzek", map = 1413, x = 61.4, y = 21.1, class = "WARRIOR" }, -- Class_Warrior_Defensive_OrcTaurenTroll.route:15
+        { complete = 1498, title = "Path of Defense", text = "Collect Singed Scale (Thunder Lizard, Lightning Hide).", map = 1411, x = 41.1, y = 24.5, class = "WARRIOR", targets = { "Thunder Lizard", "Lightning Hide" }, area = { 41.4, 24.3, 39.4, 24.9, 42.9, 23.7, 38.9, 25.3, 40.2, 28.1, 39.6, 28.1, 40.6, 30.1, 39.1, 30.1 }, need = { 6486 } }, -- Class_Warrior_Defensive_OrcTaurenTroll.route:14
+        { turnin = 1498, title = "Path of Defense", npc = "Uzzek", map = 1413, x = 61.4, y = 21.1, class = "WARRIOR", need = { 6486 } }, -- Class_Warrior_Defensive_OrcTaurenTroll.route:15
     },
 })

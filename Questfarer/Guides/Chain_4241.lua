@@ -17,7 +17,7 @@ QF:RegisterGuide({
     ability = "Marshal Windsor",
     steps = {
         { accept = 4182, title = "Dragonkin Menace", npc = "Helendis Riverhorn", x = 85.8, y = 69, qlevel = 54, optional = { 4182 }, elite = true }, -- Chain_4241.route:10
-        { complete = 4182, title = "Dragonkin Menace", text = "Kill 15 Black Broodlings, 10 Black Dragonspawn, Black Drake and 4 Black Wyrmkin.", x = 91.8, y = 55.2, optional = { 4182 }, elite = true, targets = { "Black Broodling", "Black Dragonspawn", "Black Drake" }, area = { 92.2, 54.6, 91.4, 55.9, 92.8, 53.8, 93.9, 55.4, 92.8, 57.5, 89.5, 57, 90.5, 52.3, 90.6, 47.4, 84.6, 62.1, 89.9, 43.9 } }, -- Chain_4241.route:11
+        { complete = 4182, title = "Dragonkin Menace", text = "Kill 15 Black Broodlings, 10 Black Dragonspawn, Black Drake and 4 Black Wyrmkin.", x = 91.8, y = 55.2, optional = { 4182 }, elite = true, ospots = { { 90.2, 45.5 }, { 92, 54.8 }, { 89.5, 57 }, { 91.9, 53.3 } }, targets = { "Black Broodling", "Black Dragonspawn", "Black Drake" }, area = { 92.2, 54.6, 91.4, 55.9, 92.8, 53.8, 93.9, 55.4, 92.8, 57.5, 89.5, 57, 90.5, 52.3, 90.6, 47.4, 84.6, 62.1, 89.9, 43.9 } }, -- Chain_4241.route:11
         { turnin = 4182, title = "Dragonkin Menace", npc = "Helendis Riverhorn", x = 85.8, y = 69, optional = { 4182 } }, -- Chain_4241.route:12
         { accept = 4183, title = "The True Masters", npc = "Helendis Riverhorn", x = 85.8, y = 69, qlevel = 54, pre = { 4182 }, optional = { 4183 } }, -- Chain_4241.route:13
         { turnin = 4183, title = "The True Masters", npc = "Magistrate Solomon", map = 1433, x = 24.9, y = 44.5, optional = { 4183 } }, -- Chain_4241.route:14

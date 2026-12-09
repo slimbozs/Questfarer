@@ -15,8 +15,8 @@ QF:RegisterGuide({
     next = "Horde 58 Azshara (part 3)",
     steps = {
         { accept = 92859, title = "Shroud of the Winter Wilds", npc = "Evie Whirlbrew", x = 60.8, y = 37.8, qlevel = 60 }, -- Horde_Winterspring3.route:12
-        { complete = 92859, title = "Shroud of the Winter Wilds", text = "Collect Chillwind Chimaera Fur (Fledgling Chillwind, Chillwind Chimaera). Collect Winterspring Owl Feather (Winterspring Owl, Winterspring Screecher).", x = 66.2, y = 29.8, targets = { "Chillwind Ravager", "Chillwind Chimaera", "Fledgling Chillwind" }, area = { 65.8, 29.8, 65.6, 30.7, 64.5, 29, 68.2, 30.3, 65.5, 27, 63.5, 31.5, 64.9, 33, 63.3, 27.2, 62, 29.9, 64.9, 24.6 } }, -- Horde_Winterspring3.route:13
-        { turnin = 92859, title = "Shroud of the Winter Wilds", npc = "Evie Whirlbrew", x = 60.8, y = 37.8 }, -- Horde_Winterspring3.route:14
+        { complete = 92859, title = "Shroud of the Winter Wilds", text = "Collect Chillwind Chimaera Fur (Chillwind Ravager, Chillwind Chimaera). Collect Winterspring Owl Feather (Winterspring Owl, Winterspring Screecher).", x = 66.2, y = 29.8, ospots = { { 58.2, 23 }, { 64.4, 28.5 } }, targets = { "Chillwind Ravager", "Chillwind Chimaera", "Fledgling Chillwind" }, area = { 65.8, 29.8, 65.6, 30.7, 64.5, 29, 68.2, 30.3, 65.5, 27, 63.5, 31.5, 64.9, 33, 63.3, 27.2, 62, 29.9, 64.9, 24.6 }, need = { 281241, 281242 } }, -- Horde_Winterspring3.route:13
+        { turnin = 92859, title = "Shroud of the Winter Wilds", npc = "Evie Whirlbrew", x = 60.8, y = 37.8, need = { 281241, 281242 } }, -- Horde_Winterspring3.route:14
         { fly = "Valormok", npc = "Yugrek", x = 60.5, y = 36.3 }, -- Horde_Winterspring3.route:17
     },
 })

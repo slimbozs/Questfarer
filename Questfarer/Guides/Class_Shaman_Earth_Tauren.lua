@@ -18,8 +18,8 @@ QF:RegisterGuide({
     ability = "Earth totems",
     steps = {
         { accept = 1519, title = "Call of Earth", npc = "Seer Ravenfeather", x = 44.4, y = 76.8, class = "SHAMAN", qlevel = 4 }, -- Class_Shaman_Earth_Tauren.route:11
-        { complete = 1519, title = "Call of Earth", text = "Collect Ritual Salve (Bristleback Shaman).", x = 60.1, y = 77.7, class = "SHAMAN", targets = { "Bristleback Shaman" }, area = { 60.1, 76.8, 61, 78.2, 58.5, 76.5, 57.2, 76.6, 60.3, 80.8, 56.6, 78.3, 59.8, 82.3 } }, -- Class_Shaman_Earth_Tauren.route:12
-        { turnin = 1519, title = "Call of Earth", npc = "Seer Ravenfeather", x = 44.4, y = 76.8, class = "SHAMAN" }, -- Class_Shaman_Earth_Tauren.route:13
+        { complete = 1519, title = "Call of Earth", text = "Collect Ritual Salve (Bristleback Shaman).", x = 60.1, y = 77.7, class = "SHAMAN", targets = { "Bristleback Shaman" }, area = { 60.1, 76.8, 61, 78.2, 58.5, 76.5, 57.2, 76.6, 60.3, 80.8, 56.6, 78.3, 59.8, 82.3 }, need = { 6634 } }, -- Class_Shaman_Earth_Tauren.route:12
+        { turnin = 1519, title = "Call of Earth", npc = "Seer Ravenfeather", x = 44.4, y = 76.8, class = "SHAMAN", need = { 6634 } }, -- Class_Shaman_Earth_Tauren.route:13
         { accept = 1520, title = "Call of Earth", npc = "Seer Ravenfeather", x = 44.4, y = 76.8, class = "SHAMAN", qlevel = 4, pre = { 1516, 1519 } }, -- Class_Shaman_Earth_Tauren.route:14
         { turnin = 1520, title = "Call of Earth", npc = "Minor Manifestation of Earth", x = 52, y = 80.4, class = "SHAMAN" }, -- Class_Shaman_Earth_Tauren.route:15
         { accept = 1521, title = "Call of Earth", npc = "Minor Manifestation of Earth", x = 52, y = 80.4, class = "SHAMAN", qlevel = 4, pre = { 1520 } }, -- Class_Shaman_Earth_Tauren.route:16

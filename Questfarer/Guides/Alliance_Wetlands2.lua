@@ -16,8 +16,8 @@ QF:RegisterGuide({
     steps = {
         { accept = 471, title = "Apprentice's Duties", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 26, pre = { 484 } }, -- Alliance_Wetlands2.route:13
         { sethearth = "Menethil Harbor", npc = "Innkeeper Helbrek", x = 10.7, y = 61, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Wetlands2.route:14
-        { complete = 471, title = "Apprentice's Duties", text = "Collect 6 Giant Crocolisk Skins (Giant Wetlands Crocolisk).", x = 18.4, y = 25, targets = { "Giant Wetlands Crocolisk" }, area = { 19, 24.8, 17.5, 23.5, 18.4, 27, 20.6, 24.2, 17, 26.9, 17.6, 29.1, 15.2, 29.2, 22.4, 20.9, 26.1, 22.6, 27, 19.4 } }, -- Alliance_Wetlands2.route:15
-        { turnin = 471, title = "Apprentice's Duties", npc = "James Halloran", x = 8.6, y = 55.7 }, -- Alliance_Wetlands2.route:16
+        { complete = 471, title = "Apprentice's Duties", text = "Collect 6 Giant Crocolisk Skins (Giant Wetlands Crocolisk).", x = 18.4, y = 25, targets = { "Giant Wetlands Crocolisk" }, area = { 19, 24.8, 17.5, 23.5, 18.4, 27, 20.6, 24.2, 17, 26.9, 17.6, 29.1, 15.2, 29.2, 22.4, 20.9, 26.1, 22.6, 27, 19.4 }, need = { 3348 } }, -- Alliance_Wetlands2.route:15
+        { turnin = 471, title = "Apprentice's Duties", npc = "James Halloran", x = 8.6, y = 55.7, need = { 3348 } }, -- Alliance_Wetlands2.route:16
         { accept = 98072, title = "Crocs of the Sky", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 27, pre = { 471 } }, -- Alliance_Wetlands2.route:17
         { accept = 472, title = "Fall of Dun Modr", npc = "Harlo Barnaby", x = 10.8, y = 55.9, qlevel = 25 }, -- Alliance_Wetlands2.route:18
         { accept = 295, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, qlevel = 27, pre = { 294 }, via = { { 34.4, 41.4 }, { 37.2, 43 } } }, -- Alliance_Wetlands2.route:19
@@ -26,16 +26,16 @@ QF:RegisterGuide({
         { accept = 296, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, qlevel = 29, pre = { 295 }, via = { { 34.4, 41.4 }, { 37.2, 43 } } }, -- Alliance_Wetlands2.route:22
         { accept = 98245, title = "Razormaw Needling", npc = "Howin Kindfeather", x = 49.4, y = 42.1, qlevel = 29 }, -- Alliance_Wetlands2.route:23
         { accept = 275, title = "Blisters on The Land", npc = "Rethiel the Greenwarden", x = 56.4, y = 40.4, qlevel = 26, pre = { 277 } }, -- Alliance_Wetlands2.route:24
-        { complete = 98072, title = "Crocs of the Sky", text = "Collect 8 Pristine Crimson Scales (Red Whelp, Lost Whelp).", x = 62, y = 33.1, tip = "Elite nearby, well above you: Balgaras the Foul (34). Keep an eye out.", targets = { "Crimson Whelp", "Lost Whelp", "Red Whelp" }, area = { 62, 33.1, 62.8, 34.1, 59.5, 32.7, 64.2, 31.8, 63.7, 35.3, 61, 36.8, 61.3, 38.3, 64.2, 37.9, 59.5, 39.2, 61.8, 40.1 } }, -- Alliance_Wetlands2.route:25
-        { complete = 98245, title = "Razormaw Needling", text = "Collect 10 Razormaw Incisors (Highland Razormaw, Elder Razormaw).", x = 68.3, y = 31, targets = { "Highland Razormaw", "Elder Razormaw" }, area = { 68.7, 31.3, 67.1, 30.9, 69.3, 29.8, 67.3, 29.5, 68.1, 32.9, 70.2, 31.8, 70.3, 30, 66.8, 32.9, 69.3, 35.1, 67.3, 36.3 } }, -- Alliance_Wetlands2.route:26
+        { complete = 98072, title = "Crocs of the Sky", text = "Collect 8 Pristine Crimson Scales (Crimson Whelp, Lost Whelp).", x = 62, y = 33.1, tip = "Elite nearby, well above you: Balgaras the Foul (34). Keep an eye out.", targets = { "Crimson Whelp", "Lost Whelp", "Flamesnorting Whelp" }, area = { 62, 33.1, 62.8, 34.1, 59.5, 32.7, 64.2, 31.8, 63.7, 35.3, 61, 36.8, 61.3, 38.3, 64.2, 37.9, 59.5, 39.2, 61.8, 40.1 }, need = { 279385 } }, -- Alliance_Wetlands2.route:25
+        { complete = 98245, title = "Razormaw Needling", text = "Collect 10 Razormaw Incisors (Highland Razormaw, Elder Razormaw).", x = 68.3, y = 31, targets = { "Highland Razormaw", "Elder Razormaw" }, area = { 68.7, 31.3, 67.1, 30.9, 69.3, 29.8, 67.3, 29.5, 68.1, 32.9, 70.2, 31.8, 70.3, 30, 66.8, 32.9, 69.3, 35.1, 67.3, 36.3 }, need = { 280103 } }, -- Alliance_Wetlands2.route:26
         { accept = 98223, title = "Old Habits", npc = "Tattered Spellbook", x = 53.5, y = 54.6, qlevel = 31 }, -- Alliance_Wetlands2.route:27
         { complete = 275, title = "Blisters on The Land", text = "Kill 12 Fen Creepers.", x = 26.6, y = 37.3, targets = { "Fen Creeper" }, area = { 27.4, 37.1, 27.1, 39.1, 25.9, 31.9, 23.6, 32, 22.5, 30, 35.6, 33.5, 20.8, 28.4, 18.5, 27.7, 33, 25.7 } }, -- Alliance_Wetlands2.route:28
-        { turnin = 98072, title = "Crocs of the Sky", npc = "James Halloran", x = 8.6, y = 55.7 }, -- Alliance_Wetlands2.route:29
+        { turnin = 98072, title = "Crocs of the Sky", npc = "James Halloran", x = 8.6, y = 55.7, need = { 279385 } }, -- Alliance_Wetlands2.route:29
         { accept = 98240, title = "Crimson Crate Delivery", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 29, pre = { 98072 } }, -- Alliance_Wetlands2.route:30
         { turnin = 98223, title = "Old Habits", npc = "Captain Stoutfist", x = 9.9, y = 57.5 }, -- Alliance_Wetlands2.route:31
-        { complete = 296, title = "Ormer's Revenge", text = "Collect Sarltooth's Talon (Sarltooth).", x = 33.3, y = 51.5, targets = { "Sarltooth" } }, -- Alliance_Wetlands2.route:32
-        { turnin = 296, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, via = { { 34.4, 41.4 }, { 37.2, 43 } } }, -- Alliance_Wetlands2.route:33
-        { turnin = 98245, title = "Razormaw Needling", npc = "Howin Kindfeather", x = 49.4, y = 42.1 }, -- Alliance_Wetlands2.route:34
+        { complete = 296, title = "Ormer's Revenge", text = "Collect Sarltooth's Talon (Sarltooth).", x = 33.3, y = 51.5, targets = { "Sarltooth" }, need = { 3638 } }, -- Alliance_Wetlands2.route:32
+        { turnin = 296, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, via = { { 34.4, 41.4 }, { 37.2, 43 } }, need = { 3638 } }, -- Alliance_Wetlands2.route:33
+        { turnin = 98245, title = "Razormaw Needling", npc = "Howin Kindfeather", x = 49.4, y = 42.1, need = { 280103 } }, -- Alliance_Wetlands2.route:34
         { turnin = 98240, title = "Crimson Crate Delivery", npc = "Howin Kindfeather", x = 49.4, y = 42.1 }, -- Alliance_Wetlands2.route:35
         { turnin = 275, title = "Blisters on The Land", npc = "Rethiel the Greenwarden", x = 56.4, y = 40.4 }, -- Alliance_Wetlands2.route:36
         { accept = 631, title = "The Thandol Span", npc = "Rhag Garmason", x = 49.9, y = 18.2, qlevel = 31 }, -- Alliance_Wetlands2.route:37

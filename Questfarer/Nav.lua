@@ -268,6 +268,9 @@ function Nav:Next()
     local journey = self:Read()
     if not journey then return nil end
     local leg = journey.legs and journey.legs[1]
+    -- a Hearthstone or teleport is cast where you stand: until you cast it the arrow keeps to the way on foot,
+    -- and the step card still offers the ride
+    if leg and leg.mode == "teleport" then return nil end
     local label = leg and journey.legs[2] and plainText(leg.text) or nil
     local point
     if leg and leg.mode ~= "walk" then

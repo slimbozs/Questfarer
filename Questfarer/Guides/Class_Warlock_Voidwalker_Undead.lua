@@ -18,8 +18,8 @@ QF:RegisterGuide({
     ability = "Summon Voidwalker",
     steps = {
         { accept = 1473, title = "Creature of the Void", npc = "Carendin Halgar", x = 85.1, y = 26, class = "WARLOCK", qlevel = 10 }, -- Class_Warlock_Voidwalker_Undead.route:11
-        { complete = 1473, title = "Creature of the Void", text = "Collect Egalin's Grimoire (Perrine's Chest).", map = 1420, x = 51.1, y = 67.6, class = "WARLOCK" }, -- Class_Warlock_Voidwalker_Undead.route:12
-        { turnin = 1473, title = "Creature of the Void", npc = "Carendin Halgar", x = 85.1, y = 26, class = "WARLOCK" }, -- Class_Warlock_Voidwalker_Undead.route:13
+        { complete = 1473, title = "Creature of the Void", text = "Collect Egalin's Grimoire (Perrine's Chest).", map = 1420, x = 51.1, y = 67.6, class = "WARLOCK", need = { 6285 } }, -- Class_Warlock_Voidwalker_Undead.route:12
+        { turnin = 1473, title = "Creature of the Void", npc = "Carendin Halgar", x = 85.1, y = 26, class = "WARLOCK", need = { 6285 } }, -- Class_Warlock_Voidwalker_Undead.route:13
         { accept = 1471, title = "The Binding", npc = "Carendin Halgar", x = 85.1, y = 26, class = "WARLOCK", qlevel = 10, pre = { 1473 } }, -- Class_Warlock_Voidwalker_Undead.route:14
         { complete = 1471, title = "The Binding", text = "At the summoning circle next to Carendin Halgar, use the Runes of Summoning and defeat the voidwalker.", x = 86.6, y = 27.1, class = "WARLOCK", items = { 6284 }, targets = { "Summoned Voidwalker" } }, -- Class_Warlock_Voidwalker_Undead.route:15
         { turnin = 1471, title = "The Binding", npc = "Carendin Halgar", x = 85.1, y = 26, class = "WARLOCK" }, -- Class_Warlock_Voidwalker_Undead.route:16

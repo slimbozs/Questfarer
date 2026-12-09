@@ -163,6 +163,7 @@ end
 
 -- a step for quests in different places points at the next one left once another is done
 function QF:AimStep(step)
+    if step.ospots then return self:AimObjectives(step) end
     if not step.spots then return false end
     step.home = step.home or { step.x, step.y }
     local left = {}
@@ -175,6 +176,32 @@ function QF:AimStep(step)
     local spot = step.home
     if #left > 0 and #left < #step.quests then
         spot = step.spots[left[1]] or spot
+    end
+    if step.x == spot[1] and step.y == spot[2] then return false end
+    step.x, step.y = spot[1], spot[2]
+    return true
+end
+
+-- one quest with objectives in different places: stay on the step's spot until its objective is done,
+-- then point at the nearest one left
+function QF:AimObjectives(step)
+    step.home = step.home or { step.x, step.y }
+    local q = step.quests and step.quests[1]
+    local id = q and self:FindInLog(q.id, q.title)
+    local objs = id and C_QuestLog.GetQuestObjectives and C_QuestLog.GetQuestObjectives(id)
+    local spot = step.home
+    if objs and #objs == #step.ospots then
+        local best, bestD, left = nil, nil, 0
+        for i, o in ipairs(objs) do
+            local s = step.ospots[i]
+            if not self:ObjectiveDone(o) then
+                left = left + 1
+                local d = (s[1] - step.home[1]) ^ 2 + (s[2] - step.home[2]) ^ 2
+                if not bestD or d < bestD then best, bestD = s, d end
+            end
+        end
+        -- nothing done yet, or the step's own spot still has work: stay
+        if left > 0 and left < #objs and bestD > 9 then spot = best end
     end
     if step.x == spot[1] and step.y == spot[2] then return false end
     step.x, step.y = spot[1], spot[2]
@@ -248,6 +275,31 @@ function QF:StepBody(step)
     return (text:gsub("^%l", string.upper))
 end
 
+-- "Flasks of Oil" and "Flask of Oil" read the same
+local function plainName(s)
+    return (s:lower():gsub("%a+", function(w)
+        if w:find("ies$") then return w:sub(1, -4) .. "y" end
+        if w:find("[sxz]es$") or w:find("[cs]hes$") then return w:sub(1, -3) end
+        if w:find("[^s]s$") then return w:sub(1, -2) end
+        return w
+    end))
+end
+
+-- drops the "Collect ..." sentences of items you already have, so only what is left to kill shows
+local function trimCollected(text, done)
+    if not next(done) then return text end
+    local parts = {}
+    for s in (text .. " "):gmatch("(.-%.)%s") do table.insert(parts, s) end
+    if table.concat(parts, " ") ~= text then return text end
+    local kept = {}
+    for _, s in ipairs(parts) do
+        local name = s:match("^Collect %d* ?(.-) %(") or s:match("^Collect %d* ?(.-)%.$")
+        local gone = name and (done[plainName(name)] or done[(name:lower():gsub("s$", ""))])
+        if not gone then table.insert(kept, s) end
+    end
+    return #kept > 0 and table.concat(kept, " ") or nil
+end
+
 -- list of { text, done, indent }, done is nil for lines that aren't objectives
 function QF:StepRows(step)
     local rows = {}
@@ -258,7 +310,8 @@ function QF:StepRows(step)
     local skipped = self.SkippedLine and self:SkippedLine(step)
     if skipped then add((skipped:gsub("^(|c%x%x%x%x%x%x%x%x)%s+", "%1"))) end
     if t == "complete" then
-        if step.text then add(step.text) end
+        local textAt = #rows + 1
+        local collected = {}
         for _, q in ipairs(step.quests) do
             local id = self:FindInLog(q.id, q.title)
             if id and self:QuestFailed(id) then
@@ -272,13 +325,23 @@ function QF:StepRows(step)
                 local objs = C_QuestLog.GetQuestObjectives(id)
                 if objs then
                     for _, o in ipairs(objs) do
-                        if o.text and o.text ~= "" then add(o.text, self:ObjectiveDone(o)) end
+                        if o.text and o.text ~= "" then
+                            local done = self:ObjectiveDone(o)
+                            local name = o.type == "item" and (o.text:match("^(.-):%s*%d+%s*/%s*%d+$") or o.text:match("^%d+%s*/%s*%d+%s+(.+)$"))
+                            if done and name then
+                                collected[plainName(name)] = true
+                                collected[name:lower()] = true
+                            end
+                            add(o.text, done)
+                        end
                     end
                 end
             elseif not skipped and not self:IsTurnedIn(q.id, q.title) and not self:PassedOptional(step, q.id, q.title) then
                 add("|cffff6666Quest is not in your quest log - accept it first (or click Next).|r")
             end
         end
+        local text = step.text and trimCollected(step.text, collected)
+        if text then table.insert(rows, textAt, { text = text, indent = 0 }) end
     elseif t == "buy" then
         if step.text then add(step.text) end
         for i, id in ipairs(step.buy) do

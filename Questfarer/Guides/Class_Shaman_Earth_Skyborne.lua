@@ -18,8 +18,8 @@ QF:RegisterGuide({
     ability = "Earth totems",
     steps = {
         { accept = 92466, title = "Call of Earth", npc = "Windshaper Boro", x = 42.8, y = 23.6, class = "SHAMAN", qlevel = 4 }, -- Class_Shaman_Earth_Skyborne.route:11
-        { complete = 92466, title = "Call of Earth", text = "Collect Signet of Akir (Al'Aketh Brute, Al'Aketh Convert).", x = 37.2, y = 32.7, class = "SHAMAN", area = { 37.1, 32.7, 37.5, 32.5, 36.9, 32.1, 37.9, 32.1, 37.9, 35.1, 36.1, 35.1, 37, 29.7, 38.9, 30, 43.8, 24.1 } }, -- Class_Shaman_Earth_Skyborne.route:12
-        { turnin = 92466, title = "Call of Earth", npc = "Windshaper Boro", x = 42.8, y = 23.6, class = "SHAMAN" }, -- Class_Shaman_Earth_Skyborne.route:13
+        { complete = 92466, title = "Call of Earth", text = "Collect Signet of Akir (Al'Aketh Brute, Al'Aketh Convert).", x = 37.2, y = 32.7, class = "SHAMAN", area = { 37.1, 32.7, 37.5, 32.5, 36.9, 32.1, 37.9, 32.1, 37.9, 35.1, 36.1, 35.1, 37, 29.7, 38.9, 30, 43.8, 24.1 }, need = { 251924 } }, -- Class_Shaman_Earth_Skyborne.route:12
+        { turnin = 92466, title = "Call of Earth", npc = "Windshaper Boro", x = 42.8, y = 23.6, class = "SHAMAN", need = { 251924 } }, -- Class_Shaman_Earth_Skyborne.route:13
         { accept = 92467, title = "Call of Earth", npc = "Windshaper Boro", x = 42.8, y = 23.6, class = "SHAMAN", qlevel = 4, pre = { 1516, 1519, 92466 } }, -- Class_Shaman_Earth_Skyborne.route:14
         { turnin = 92467, title = "Call of Earth", npc = "Minor Manifestation of Earth", x = 49.7, y = 23.8, class = "SHAMAN" }, -- Class_Shaman_Earth_Skyborne.route:15
         { accept = 92468, title = "Call of Earth", npc = "Minor Manifestation of Earth", x = 49.7, y = 23.8, class = "SHAMAN", qlevel = 4, pre = { 92467 } }, -- Class_Shaman_Earth_Skyborne.route:16

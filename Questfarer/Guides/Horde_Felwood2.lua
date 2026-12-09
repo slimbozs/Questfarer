@@ -18,8 +18,8 @@ QF:RegisterGuide({
         { complete = 5155, title = "Forces of Jaedenar", text = "Kill Jaedenar Hound. Kill Jaedenar Guardian. Kill Jaedenar Adept. Kill Jaedenar Cultist.", x = 37.1, y = 61, targets = { "Jaedenar Hound", "Jaedenar Guardian", "Jaedenar Adept" }, area = { 36.9, 61.3, 37.5, 61.4, 38.3, 59.4, 34.9, 60.3, 35.5, 58.9, 35, 59.4 } }, -- Horde_Felwood2.route:14
         { turnin = 5155, title = "Forces of Jaedenar", npc = "Greta Mosshoof", x = 51.2, y = 82.1 }, -- Horde_Felwood2.route:15
         { accept = 5157, title = "Collection of the Corrupt Water", npc = "Greta Mosshoof", x = 51.2, y = 82.1, qlevel = 52, pre = { 5155 } }, -- Horde_Felwood2.route:16
-        { complete = 5157, title = "Collection of the Corrupt Water", text = "Collect Corrupt Moonwell Water (Corrupt Jaedenar Moonwell).", x = 35.2, y = 59.8, items = { 12922 } }, -- Horde_Felwood2.route:17
-        { turnin = 5157, title = "Collection of the Corrupt Water", npc = "Greta Mosshoof", x = 51.2, y = 82.1 }, -- Horde_Felwood2.route:18
+        { complete = 5157, title = "Collection of the Corrupt Water", text = "Collect Corrupt Moonwell Water (Corrupt Jaedenar Moonwell).", x = 35.2, y = 59.8, items = { 12922 }, need = { 12907 } }, -- Horde_Felwood2.route:17
+        { turnin = 5157, title = "Collection of the Corrupt Water", npc = "Greta Mosshoof", x = 51.2, y = 82.1, need = { 12907 } }, -- Horde_Felwood2.route:18
         { hearth = "Booty Bay" }, -- Horde_Felwood2.route:21
         { fly = "Thorium Point", npc = "Gringer", map = 1434, x = 26.9, y = 77.1 }, -- Horde_Felwood2.route:22
     },

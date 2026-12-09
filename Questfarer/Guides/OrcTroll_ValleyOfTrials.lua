@@ -19,8 +19,8 @@ QF:RegisterGuide({
         { accept = 788, title = "Cutting Teeth", npc = "Gornek", x = 42.1, y = 68.3, qlevel = 2 }, -- OrcTroll_ValleyOfTrials.route:16
         { turnin = 4641, title = "Your Place In The World", npc = "Gornek", x = 42.1, y = 68.3 }, -- OrcTroll_ValleyOfTrials.route:17
         { accept = 97279, title = "Wayward Weapons", npc = "Gornek", x = 42.1, y = 68.3, qlevel = 2 }, -- OrcTroll_ValleyOfTrials.route:18
-        { complete = 788, title = "Cutting Teeth", text = "Kill Mottled Boar.", x = 44.3, y = 63.3, tip = "On the way you pass objectives of \"Wayward Weapons\" (Abandoned Training Weapon) - do them as you go.", targets = { "Mottled Boar" }, area = { 44.6, 63.2, 45, 63.1, 43.9, 62.4, 45.2, 62.2, 44.5, 65.1, 45.2, 65.2, 42.1, 63.1, 42, 62.1, 41.3, 65.1, 44.6, 59.3 } }, -- OrcTroll_ValleyOfTrials.route:19
-        { complete = 97279, title = "Wayward Weapons", text = "Collect Abandoned Training Weapon.", x = 44.5, y = 63.4, area = { 45, 63.4, 43.6, 63.3, 44.5, 62, 44.9, 65.4, 45.8, 61.6, 42.2, 63.1, 45.2, 66.2, 41.2, 62.4, 45.4, 59.3, 44.1, 70.3 } }, -- OrcTroll_ValleyOfTrials.route:20
+        { complete = 788, title = "Cutting Teeth", text = "Kill Mottled Boar.", x = 44.3, y = 63.3, tip = "On the way: \"Wayward Weapons\" (Abandoned Training Weapon).", targets = { "Mottled Boar" }, area = { 44.6, 63.2, 45, 63.1, 43.9, 62.4, 45.2, 62.2, 44.5, 65.1, 45.2, 65.2, 42.1, 63.1, 42, 62.1, 41.3, 65.1, 44.6, 59.3 } }, -- OrcTroll_ValleyOfTrials.route:19
+        { complete = 97279, title = "Wayward Weapons", text = "Collect Abandoned Training Weapon.", x = 44.5, y = 63.4, area = { 45, 63.4, 43.6, 63.3, 44.5, 62, 44.9, 65.4, 45.8, 61.6, 42.2, 63.1, 45.2, 66.2, 41.2, 62.4, 45.4, 59.3, 44.1, 70.3 }, need = { 277653 } }, -- OrcTroll_ValleyOfTrials.route:20
         { turnin = 788, title = "Cutting Teeth", npc = "Gornek", x = 42.1, y = 68.3 }, -- OrcTroll_ValleyOfTrials.route:21
         { accept = 789, title = "Sting of the Scorpid", npc = "Gornek", x = 42.1, y = 68.3, qlevel = 3, pre = { 788 } }, -- OrcTroll_ValleyOfTrials.route:23
         { accept = 4402, title = "Galgar's Cactus Apple Surprise", npc = "Galgar", x = 42.7, y = 67.2, qlevel = 3, pre = { 788 } }, -- OrcTroll_ValleyOfTrials.route:24
@@ -51,17 +51,17 @@ QF:RegisterGuide({
         { turnin = 3090, title = "Tainted Parchment", npc = "Nartok", x = 40.6, y = 68.5, class = "WARLOCK", race = "Orc", tip = "The trainers are in and around the den behind Gornek." }, -- OrcTroll_ValleyOfTrials.route:28
         { turnin = 98576, title = "Glyphic Parchment", npc = "Mai'ah", x = 42.5, y = 69, class = "MAGE", race = "Orc", tip = "The trainers are in and around the den behind Gornek." }, -- OrcTroll_ValleyOfTrials.route:28
         { train = "ValleyOfTrials" }, -- OrcTroll_ValleyOfTrials.route:29
-        { complete = 4402, title = "Galgar's Cactus Apple Surprise", text = "Collect Cactus Apple.", x = 43.9, y = 64.4, area = { 44, 65.1, 44.7, 64.8, 45.7, 64.6, 42, 63.4, 42.1, 66, 44.9, 61.6, 47.3, 65.2, 46, 60.7, 39.7, 62.9, 44.8, 59.8 } }, -- OrcTroll_ValleyOfTrials.route:30
+        { complete = 4402, title = "Galgar's Cactus Apple Surprise", text = "Collect Cactus Apple.", x = 43.9, y = 64.4, area = { 44, 65.1, 44.7, 64.8, 45.7, 64.6, 42, 63.4, 42.1, 66, 44.9, 61.6, 47.3, 65.2, 46, 60.7, 39.7, 62.9, 44.8, 59.8 }, need = { 11583 } }, -- OrcTroll_ValleyOfTrials.route:30
         { accept = 790, title = "Sarkoth", npc = "Hana'zua", x = 40.6, y = 62.6, qlevel = 5 }, -- OrcTroll_ValleyOfTrials.route:31
-        { complete = 789, title = "Sting of the Scorpid", text = "Collect Scorpid Worker Tail (Scorpid Worker, Sarkoth).", x = 40.6, y = 63.8, targets = { "Sarkoth" }, area = { 40.8, 64, 39.6, 63.1, 40.2, 62.1, 39.5, 62.3, 40.8, 65.8, 40, 66, 40.7, 67.7, 42.6, 59.2, 42, 58.4, 45.8, 60.1 } }, -- OrcTroll_ValleyOfTrials.route:32
-        { turnin = 789, title = "Sting of the Scorpid", npc = "Gornek", x = 42.1, y = 68.3 }, -- OrcTroll_ValleyOfTrials.route:33
-        { turnin = 4402, title = "Galgar's Cactus Apple Surprise", npc = "Galgar", x = 42.7, y = 67.2 }, -- OrcTroll_ValleyOfTrials.route:34
+        { complete = 789, title = "Sting of the Scorpid", text = "Collect Scorpid Worker Tail (Scorpid Worker, Sarkoth).", x = 40.6, y = 63.8, targets = { "Sarkoth" }, area = { 40.8, 64, 39.6, 63.1, 40.2, 62.1, 39.5, 62.3, 40.8, 65.8, 40, 66, 40.7, 67.7, 42.6, 59.2, 42, 58.4, 45.8, 60.1 }, need = { 4862 } }, -- OrcTroll_ValleyOfTrials.route:32
+        { turnin = 789, title = "Sting of the Scorpid", npc = "Gornek", x = 42.1, y = 68.3, need = { 4862 } }, -- OrcTroll_ValleyOfTrials.route:33
+        { turnin = 4402, title = "Galgar's Cactus Apple Surprise", npc = "Galgar", x = 42.7, y = 67.2, need = { 11583 } }, -- OrcTroll_ValleyOfTrials.route:34
         { accept = 792, title = "Vile Familiars", npc = "Zureetha Fargaze", x = 42.9, y = 69.2, class = { "WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "DRUID" }, qlevel = 4 }, -- OrcTroll_ValleyOfTrials.route:35
         { accept = 5441, title = "Lazy Peons", npc = "Foreman Thazz'ril", x = 44.6, y = 68.7, qlevel = 4 }, -- OrcTroll_ValleyOfTrials.route:36
         { complete = 5441, title = "Lazy Peons", text = "Kill Lazy Peon.", x = 42.8, y = 72.9, tip = "Use the Foreman's Blackjack on Lazy Peons when they're sleeping.", items = { 16114 }, targets = { "Lazy Peon" }, area = { 42.3, 73.2, 44.7, 72.8, 45, 69.1, 47.6, 69.3, 45.6, 65.7, 38.8, 61.8, 40.9, 60.4, 46.7, 60.7 } }, -- OrcTroll_ValleyOfTrials.route:37
-        { turnin = 97279, title = "Wayward Weapons", npc = "Kzan Thornslash", x = 40.5, y = 68, tip = "Kzan Thornslash is at the back of the Den." }, -- OrcTroll_ValleyOfTrials.route:38
-        { complete = 790, title = "Sarkoth", text = "Collect Sarkoth's Mangled Claw (Sarkoth).", x = 40.5, y = 66.8, targets = { "Sarkoth" } }, -- OrcTroll_ValleyOfTrials.route:39
-        { turnin = 790, title = "Sarkoth", npc = "Hana'zua", x = 40.6, y = 62.6 }, -- OrcTroll_ValleyOfTrials.route:40
+        { turnin = 97279, title = "Wayward Weapons", npc = "Kzan Thornslash", x = 40.5, y = 68, tip = "Kzan Thornslash is at the back of the Den.", need = { 277653 } }, -- OrcTroll_ValleyOfTrials.route:38
+        { complete = 790, title = "Sarkoth", text = "Collect Sarkoth's Mangled Claw (Sarkoth).", x = 40.5, y = 66.8, targets = { "Sarkoth" }, need = { 4905 } }, -- OrcTroll_ValleyOfTrials.route:39
+        { turnin = 790, title = "Sarkoth", npc = "Hana'zua", x = 40.6, y = 62.6, need = { 4905 } }, -- OrcTroll_ValleyOfTrials.route:40
         { accept = 804, title = "Sarkoth", npc = "Hana'zua", x = 40.6, y = 62.6, qlevel = 5, pre = { 790 } }, -- OrcTroll_ValleyOfTrials.route:41
         { complete = 792, title = "Vile Familiars", text = "Kill Vile Familiar.", x = 44.6, y = 55.9, class = { "WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "DRUID" }, targets = { "Vile Familiar" }, area = { 44.6, 56, 45.3, 55.9, 43.9, 54.3, 45, 58.2, 43.8, 58.3 } }, -- OrcTroll_ValleyOfTrials.route:42
         { turnin = 792, title = "Vile Familiars", npc = "Zureetha Fargaze", x = 42.9, y = 69.2, class = { "WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "DRUID" } }, -- OrcTroll_ValleyOfTrials.route:43
@@ -70,11 +70,11 @@ QF:RegisterGuide({
         { accept = 794, title = "Burning Blade Medallion", npc = "Zureetha Fargaze", x = 42.9, y = 69.2, qlevel = 5, pre = { 792, 1499 } }, -- OrcTroll_ValleyOfTrials.route:48
         { turnin = 5441, title = "Lazy Peons", npc = "Foreman Thazz'ril", x = 44.6, y = 68.7 }, -- OrcTroll_ValleyOfTrials.route:49
         { accept = 6394, title = "Thazz'ril's Pick", npc = "Foreman Thazz'ril", x = 44.6, y = 68.7, qlevel = 4, pre = { 5441 } }, -- OrcTroll_ValleyOfTrials.route:50
-        { complete = 794, title = "Burning Blade Medallion", text = "Collect Burning Blade Medallion (Yarrog Baneshadow).", x = 42.7, y = 53, targets = { "Yarrog Baneshadow" } }, -- OrcTroll_ValleyOfTrials.route:51
-        { complete = 6394, title = "Thazz'ril's Pick", text = "Collect Thazz'ril's Pick.", x = 43.7, y = 53.8 }, -- OrcTroll_ValleyOfTrials.route:52
-        { turnin = 794, title = "Burning Blade Medallion", npc = "Zureetha Fargaze", x = 42.9, y = 69.2 }, -- OrcTroll_ValleyOfTrials.route:53
+        { complete = 794, title = "Burning Blade Medallion", text = "Collect Burning Blade Medallion (Yarrog Baneshadow).", x = 42.7, y = 53, targets = { "Yarrog Baneshadow" }, need = { 4859 } }, -- OrcTroll_ValleyOfTrials.route:51
+        { complete = 6394, title = "Thazz'ril's Pick", text = "Collect Thazz'ril's Pick.", x = 43.7, y = 53.8, need = { 16332 } }, -- OrcTroll_ValleyOfTrials.route:52
+        { turnin = 794, title = "Burning Blade Medallion", npc = "Zureetha Fargaze", x = 42.9, y = 69.2, need = { 4859 } }, -- OrcTroll_ValleyOfTrials.route:53
         { accept = 96652, title = "The Adventurer", npc = "Lost Journal", x = 42.8, y = 69.1, tip = "The Lost Journal lies in the Den.", qlevel = 6, pre = { 794 } }, -- OrcTroll_ValleyOfTrials.route:54
         { accept = 805, title = "Report to Sen'jin Village", npc = "Zureetha Fargaze", x = 42.9, y = 69.2, qlevel = 5, pre = { 794 } }, -- OrcTroll_ValleyOfTrials.route:55
-        { turnin = 6394, title = "Thazz'ril's Pick", npc = "Foreman Thazz'ril", x = 44.6, y = 68.7 }, -- OrcTroll_ValleyOfTrials.route:56
+        { turnin = 6394, title = "Thazz'ril's Pick", npc = "Foreman Thazz'ril", x = 44.6, y = 68.7, need = { 16332 } }, -- OrcTroll_ValleyOfTrials.route:56
     },
 })

@@ -17,9 +17,9 @@ QF:RegisterGuide({
         { accept = 96998, title = "Tribal Colors", npc = "Troll Remains", x = 61.6, y = 41.5, qlevel = 58 }, -- Horde_Hyjal.route:13
         { turnin = 92020, title = "Hol'anyee's Big Book of Big Lizards", npc = "Tiala Whitemane", x = 68.8, y = 50.6 }, -- Horde_Hyjal.route:14
         { accept = 92594, title = "Kindling, Kinda", npc = "Kaylaena Springwhisper", x = 60.1, y = 61.2, qlevel = 56 }, -- Horde_Hyjal.route:15
-        { accept = 91755, title = "Leaves to Ligatures", npc = "Hyacinth", x = 54, y = 84.4, tip = "On the way you pass objectives of \"Kindling, Kinda\" (Tainted Shrubbery) - do them as you go.", qlevel = 56 }, -- Horde_Hyjal.route:16
-        { complete = { 91755, 92594 }, titles = { "Leaves to Ligatures", "Kindling, Kinda" }, text = "Collect Verdant Leaves (Tainted Shrubbery). Kill Tainted Shrubbery.", x = 61.5, y = 67.9, targets = { "Tainted Shrubbery" }, area = { 61.8, 68, 61.3, 67.5, 62.5, 68.4, 62.7, 67, 59.7, 69.6, 61, 70.3, 59.9, 65.5, 59.4, 70.1, 64.1, 70.1, 60, 64.5 } }, -- Horde_Hyjal.route:17
-        { turnin = 91755, title = "Leaves to Ligatures", npc = "Hyacinth", x = 54, y = 84.4 }, -- Horde_Hyjal.route:18
+        { accept = 91755, title = "Leaves to Ligatures", npc = "Hyacinth", x = 54, y = 84.4, tip = "On the way: \"Kindling, Kinda\" (Tainted Shrubbery).", qlevel = 56 }, -- Horde_Hyjal.route:16
+        { complete = { 91755, 92594 }, titles = { "Leaves to Ligatures", "Kindling, Kinda" }, text = "Collect Verdant Leaves (Tainted Shrubbery). Kill Tainted Shrubbery.", x = 61.5, y = 67.9, targets = { "Tainted Shrubbery" }, area = { 61.8, 68, 61.3, 67.5, 62.5, 68.4, 62.7, 67, 59.7, 69.6, 61, 70.3, 59.9, 65.5, 59.4, 70.1, 64.1, 70.1, 60, 64.5 }, need = { 247892 } }, -- Horde_Hyjal.route:17
+        { turnin = 91755, title = "Leaves to Ligatures", npc = "Hyacinth", x = 54, y = 84.4, need = { 247892 } }, -- Horde_Hyjal.route:18
         { accept = 94479, title = "One Person's Trash", npc = "Loose Cog", x = 75.3, y = 77.4, qlevel = 56 }, -- Horde_Hyjal.route:19
         { turnin = 94479, title = "One Person's Trash", npc = "Ketharas", x = 73.3, y = 81.9 }, -- Horde_Hyjal.route:20
         { accept = 96796, title = "Woods Workshop", npc = "Ketharas", x = 73.3, y = 81.9, qlevel = 56, pre = { 94479 } }, -- Horde_Hyjal.route:21
@@ -31,8 +31,8 @@ QF:RegisterGuide({
         { turnin = 96998, title = "Tribal Colors", npc = "Zet'gan", x = 13.8, y = 54.8 }, -- Horde_Hyjal.route:27
         { turnin = 96830, title = "Farsight Guided", npc = "Ortak Lomgok", x = 12.9, y = 52.9 }, -- Horde_Hyjal.route:28
         { turnin = 92100, title = "Anywhere But Here", npc = "Embroidered Scabbard", x = 8.8, y = 46.5 }, -- Horde_Hyjal.route:29
-        { complete = 92609, title = "Feathers in Flight", text = "Collect Hyjal Owl Feather (Hyjal Owl, Tainted Hyjal Owl).", x = 30, y = 78.5, targets = { "Hyjal Owl", "Tainted Hyjal Owl" }, area = { 30.1, 78.4, 29.6, 78.8, 30.3, 80.3, 29.6, 80.3, 31.5, 77.1, 28.1, 77.4, 27.3, 77.8, 32.8, 77.1, 33, 77.8, 26.9, 77.4 } }, -- Horde_Hyjal.route:30
-        { turnin = 92609, title = "Feathers in Flight", npc = "Zet'gan", x = 13.8, y = 54.8 }, -- Horde_Hyjal.route:31
+        { complete = 92609, title = "Feathers in Flight", text = "Collect Hyjal Owl Feather (Hyjal Owl, Tainted Hyjal Owl).", x = 30, y = 78.5, targets = { "Hyjal Owl", "Tainted Hyjal Owl" }, area = { 30.1, 78.4, 29.6, 78.8, 30.3, 80.3, 29.6, 80.3, 31.5, 77.1, 28.1, 77.4, 27.3, 77.8, 32.8, 77.1, 33, 77.8, 26.9, 77.4 }, need = { 253341 } }, -- Horde_Hyjal.route:30
+        { turnin = 92609, title = "Feathers in Flight", npc = "Zet'gan", x = 13.8, y = 54.8, need = { 253341 } }, -- Horde_Hyjal.route:31
         { note = "Run to Winterspring." }, -- Horde_Hyjal.route:34
     },
 })

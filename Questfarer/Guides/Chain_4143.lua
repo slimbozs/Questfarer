@@ -17,8 +17,8 @@ QF:RegisterGuide({
     ability = "Haze of Evil",
     steps = {
         { accept = 4141, title = "Muigin and Larion", npc = "Muigin", x = 42.9, y = 9.6, qlevel = 52 }, -- Chain_4143.route:10
-        { complete = 4141, title = "Muigin and Larion", text = "Collect 15 Bloodpetals (Bloodpetal Lasher, Bloodpetal Flayer).", x = 66.9, y = 30.1, area = { 67, 30.1, 68.5, 30.1, 68.9, 29.7, 64.7, 29.3, 64.5, 30.7, 65.5, 27.8, 66, 33.5, 67.8, 33.6, 67, 26.2, 70.5, 28.4 } }, -- Chain_4143.route:11
-        { turnin = 4141, title = "Muigin and Larion", npc = "Muigin", x = 42.9, y = 9.6 }, -- Chain_4143.route:12
+        { complete = 4141, title = "Muigin and Larion", text = "Collect 15 Bloodpetals (Bloodpetal Lasher, Bloodpetal Flayer).", x = 66.9, y = 30.1, area = { 67, 30.1, 68.5, 30.1, 68.9, 29.7, 64.7, 29.3, 64.5, 30.7, 65.5, 27.8, 66, 33.5, 67.8, 33.6, 67, 26.2, 70.5, 28.4 }, need = { 11316 } }, -- Chain_4143.route:11
+        { turnin = 4141, title = "Muigin and Larion", npc = "Muigin", x = 42.9, y = 9.6, need = { 11316 } }, -- Chain_4143.route:12
         { accept = 4142, title = "A Visit to Gregan", npc = "Muigin", x = 42.9, y = 9.6, qlevel = 52, pre = { 4141 } }, -- Chain_4143.route:13
         { turnin = 4142, title = "A Visit to Gregan", npc = "Gregan Brewspewer", map = 1444, x = 45.1, y = 25.6 }, -- Chain_4143.route:14
         { accept = 4143, title = "Haze of Evil", npc = "Gregan Brewspewer", map = 1444, x = 45.1, y = 25.6, qlevel = 52, pre = { 4142 }, optional = { 4143 }, elite = true }, -- Chain_4143.route:15

@@ -18,8 +18,8 @@ QF:RegisterGuide({
     ability = "Summon Voidwalker",
     steps = {
         { accept = 1501, title = "Creature of the Void", npc = "Gan'rul Bloodeye", x = 48.2, y = 45.3, class = "WARLOCK", qlevel = 11 }, -- Class_Warlock_Voidwalker_Orc.route:11
-        { complete = 1501, title = "Creature of the Void", text = "Collect Tablet of Verga (Burning Blade Stash).", map = 1411, x = 51.6, y = 9.8, class = "WARLOCK" }, -- Class_Warlock_Voidwalker_Orc.route:12
-        { turnin = 1501, title = "Creature of the Void", npc = "Gan'rul Bloodeye", x = 48.2, y = 45.3, class = "WARLOCK" }, -- Class_Warlock_Voidwalker_Orc.route:13
+        { complete = 1501, title = "Creature of the Void", text = "Collect Tablet of Verga (Burning Blade Stash).", map = 1411, x = 51.6, y = 9.8, class = "WARLOCK", need = { 6535 } }, -- Class_Warlock_Voidwalker_Orc.route:12
+        { turnin = 1501, title = "Creature of the Void", npc = "Gan'rul Bloodeye", x = 48.2, y = 45.3, class = "WARLOCK", need = { 6535 } }, -- Class_Warlock_Voidwalker_Orc.route:13
         { accept = 1504, title = "The Binding", npc = "Gan'rul Bloodeye", x = 48.2, y = 45.3, class = "WARLOCK", qlevel = 11, pre = { 1501 } }, -- Class_Warlock_Voidwalker_Orc.route:14
         { complete = 1504, title = "The Binding", text = "Go to the summoning circle in the Cleft of Shadow, use the Glyphs of Summoning and defeat the voidwalker.", x = 49.4, y = 50, class = "WARLOCK", items = { 7464 }, targets = { "Summoned Voidwalker" } }, -- Class_Warlock_Voidwalker_Orc.route:15
         { turnin = 1504, title = "The Binding", npc = "Gan'rul Bloodeye", x = 48.2, y = 45.3, class = "WARLOCK" }, -- Class_Warlock_Voidwalker_Orc.route:16

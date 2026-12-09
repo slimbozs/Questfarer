@@ -19,18 +19,18 @@ QF:RegisterGuide({
         { accept = 4492, title = "Lost!", npc = "Spraggle Frock", x = 43.6, y = 8.5, qlevel = 55 }, -- Alliance_UnGoro2.route:14
         { complete = 4492, title = "Lost!", text = "Escort Ringo to Spraggle Frock at Marshal's Refuge.", x = 43.7, y = 8.3, items = { 15722 } }, -- Alliance_UnGoro2.route:15
         { accept = 4141, title = "Muigin and Larion", npc = "Muigin", x = 42.9, y = 9.6, qlevel = 52 }, -- Alliance_UnGoro2.route:16
-        { turnin = 4492, title = "Lost!", npc = "Ringo", x = 51.9, y = 49.9, tip = "On the way you pass objectives of \"Muigin and Larion\" (Bloodpetal) - do them as you go." }, -- Alliance_UnGoro2.route:17
+        { turnin = 4492, title = "Lost!", npc = "Ringo", x = 51.9, y = 49.9, tip = "On the way: \"Muigin and Larion\" (Bloodpetal)." }, -- Alliance_UnGoro2.route:17
         { accept = 4491, title = "A Little Help From My Friends", npc = "Ringo", x = 51.9, y = 49.9, qlevel = 55, pre = { 4492 } }, -- Alliance_UnGoro2.route:18
-        { accept = 4291, title = "The Scent of Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76, tip = "On the way you pass objectives of \"Muigin and Larion\" (Bloodpetal) - do them as you go.", qlevel = 53, pre = { 4290 } }, -- Alliance_UnGoro2.route:19
+        { accept = 4291, title = "The Scent of Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76, tip = "On the way: \"Muigin and Larion\" (Bloodpetal).", qlevel = 53, pre = { 4290 } }, -- Alliance_UnGoro2.route:19
         { accept = 87492, title = "Uncanny Crystal", npc = "Torwa Pathfinder", x = 71.6, y = 76, qlevel = 55 }, -- Alliance_UnGoro2.route:20
-        { complete = 4291, title = "The Scent of Lar'korwi", text = "Collect 2 Ravasaur Pheromone Glands (Lar'korwi Mate).", x = 67.7, y = 60.7, targets = { "Lar'korwi Mate" }, area = { 67, 60, 70, 60, 71, 59, 66, 66, 62, 65, 67, 73, 60, 72 } }, -- Alliance_UnGoro2.route:21
-        { complete = 87492, title = "Uncanny Crystal", text = "Collect Damaged Blue Crystal.", x = 66.3, y = 75.2 }, -- Alliance_UnGoro2.route:22
-        { turnin = 87492, title = "Uncanny Crystal", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Alliance_UnGoro2.route:23
-        { turnin = 4291, title = "The Scent of Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76 }, -- Alliance_UnGoro2.route:24
-        { complete = 4141, title = "Muigin and Larion", text = "Collect 15 Bloodpetals (Bloodpetal Lasher, Bloodpetal Flayer).", x = 66.9, y = 30.1, area = { 67, 30.1, 68.5, 30.1, 68.9, 29.7, 64.7, 29.3, 64.5, 30.7, 65.5, 27.8, 66, 33.5, 67.8, 33.6, 67, 26.2, 70.5, 28.4 } }, -- Alliance_UnGoro2.route:25
+        { complete = 4291, title = "The Scent of Lar'korwi", text = "Collect 2 Ravasaur Pheromone Glands (Lar'korwi Mate).", x = 67.7, y = 60.7, targets = { "Lar'korwi Mate" }, area = { 67, 60, 70, 60, 71, 59, 66, 66, 62, 65, 67, 73, 60, 72 }, need = { 11509 } }, -- Alliance_UnGoro2.route:21
+        { complete = 87492, title = "Uncanny Crystal", text = "Collect Damaged Blue Crystal.", x = 66.3, y = 75.2, need = { 280417 } }, -- Alliance_UnGoro2.route:22
+        { turnin = 87492, title = "Uncanny Crystal", npc = "Torwa Pathfinder", x = 71.6, y = 76, need = { 280417 } }, -- Alliance_UnGoro2.route:23
+        { turnin = 4291, title = "The Scent of Lar'korwi", npc = "Torwa Pathfinder", x = 71.6, y = 76, need = { 11509 } }, -- Alliance_UnGoro2.route:24
+        { complete = 4141, title = "Muigin and Larion", text = "Collect 15 Bloodpetals (Bloodpetal Thresher, Bloodpetal Lasher).", x = 66.9, y = 30.1, area = { 67, 30.1, 68.5, 30.1, 68.9, 29.7, 64.7, 29.3, 64.5, 30.7, 65.5, 27.8, 66, 33.5, 67.8, 33.6, 67, 26.2, 70.5, 28.4 }, need = { 11316 } }, -- Alliance_UnGoro2.route:25
         { accept = 4244, title = "Chasing A-Me 01", npc = "A-Me 01", x = 67.7, y = 16.8, qlevel = 53, pre = { 4243 } }, -- Alliance_UnGoro2.route:26
         { complete = 4285, title = "The Northern Pylon", text = "Use Northern Crystal Pylon.", x = 56.5, y = 12.5 }, -- Alliance_UnGoro2.route:27
-        { turnin = 4141, title = "Muigin and Larion", npc = "Muigin", x = 42.9, y = 9.6 }, -- Alliance_UnGoro2.route:28
+        { turnin = 4141, title = "Muigin and Larion", npc = "Muigin", x = 42.9, y = 9.6, need = { 11316 } }, -- Alliance_UnGoro2.route:28
         { complete = 4491, title = "A Little Help From My Friends", text = "Escort Ringo to Spraggle Frock at Marshal's Refuge.", x = 43.7, y = 8.3, tip = "If Ringo faints, use Spraggle's Canteen to revive him.", items = { 11804 } }, -- Alliance_UnGoro2.route:29
         { turnin = 4491, title = "A Little Help From My Friends", npc = "Spraggle Frock", x = 43.6, y = 8.5 }, -- Alliance_UnGoro2.route:30
         { turnin = 4285, title = "The Northern Pylon", npc = "J.D. Collie", x = 41.9, y = 2.7 }, -- Alliance_UnGoro2.route:31

@@ -58,7 +58,7 @@ turnin 320
 turnin   400
 accept   96408
 turnin   311
-complete 412 @25.3,42.4
+complete 412 @25.3,42.4 || Careful: the Leper Gnomes (level 8-10) stand in twos and threes. Pull from the edge of the camp, one at a time.
 turnin   412
 train Kharanos
 accept   99160
@@ -75,15 +75,14 @@ accept   95213 @69.1,58.8
 turnin   432
 turnin   95213
 accept   95214
-accept   96391 @77.6,61.3
-complete 95212 @78.4,57.3
+accept   96391 @76.6,59.4
+complete 95212, 433 @78.4,57.3
 turnin   413
 accept   419
 turnin   419
 accept   417
 complete 417 @78.3,37.8
 turnin   417
-complete 433 @71.4,52.5
 complete 95214 @72.5,53.7
 turnin   95214
 turnin   433

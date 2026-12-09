@@ -22,8 +22,8 @@ QF:RegisterGuide({
         { accept = 98394, title = "The Great Cat Spirit", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, class = "DRUID", qlevel = 20, pre = { 98340, 98393 } }, -- Class_Druid_Cat.route:13
         { turnin = 98394, title = "The Great Cat Spirit", npc = "Great Cat Spirit", map = 1450, x = 58.4, y = 73.5, class = "DRUID" }, -- Class_Druid_Cat.route:14
         { accept = 98396, title = "The Great Cat Spirit", npc = "Great Cat Spirit", map = 1450, x = 58.4, y = 73.5, class = "DRUID", qlevel = 20, pre = { 98394 } }, -- Class_Druid_Cat.route:15
-        { complete = 98396, title = "The Great Cat Spirit", text = "Collect Relic of the Fang. Collect Relic of the Claw. Collect Relic of the Silent Shadow.", map = 1450, x = 74, y = 65.8, class = "DRUID", area = { 74.4, 65.5, 72.4, 66, 75.2, 67.2 } }, -- Class_Druid_Cat.route:16
-        { turnin = 98396, title = "The Great Cat Spirit", npc = "Great Cat Spirit", map = 1450, x = 58.4, y = 73.5, class = "DRUID" }, -- Class_Druid_Cat.route:17
+        { complete = 98396, title = "The Great Cat Spirit", text = "Collect Relic of the Fang. Collect Relic of the Claw. Collect Relic of the Silent Shadow.", map = 1450, x = 74, y = 65.8, class = "DRUID", area = { 74.4, 65.5, 72.4, 66, 75.2, 67.2 }, need = { 280502, 280679, 280680 } }, -- Class_Druid_Cat.route:16
+        { turnin = 98396, title = "The Great Cat Spirit", npc = "Great Cat Spirit", map = 1450, x = 58.4, y = 73.5, class = "DRUID", need = { 280502, 280679, 280680 } }, -- Class_Druid_Cat.route:17
         { accept = 98731, title = "Blessings of the Great Cat Spirit", npc = "Great Cat Spirit", map = 1450, x = 58.4, y = 73.5, class = "DRUID", qlevel = 20, pre = { 98396 } }, -- Class_Druid_Cat.route:18
         { turnin = 98731, title = "Blessings of the Great Cat Spirit", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, class = "DRUID" }, -- Class_Druid_Cat.route:19
         { accept = 98397, title = "To Darnassus", npc = "Dendrite Starblaze", map = 1450, x = 56.2, y = 30.6, class = "DRUID", qlevel = 20, pre = { 98731, 98738, 98739 } }, -- Class_Druid_Cat.route:20

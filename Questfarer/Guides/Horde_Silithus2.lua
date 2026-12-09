@@ -20,11 +20,11 @@ QF:RegisterGuide({
         { turnin = 8281, title = "Stepping Up Security", npc = "Windcaller Proudhorn", x = 51.1, y = 38.3 }, -- Horde_Silithus2.route:16
         { level = 57, text = "Kill Dredge Striker and Stonelash Scorpid here until level 57 (the next quests need it).", x = 51.4, y = 32, tip = "Rather not grind? A dungeon run with a group, like the Sunken Temple or Blackrock Depths, gets you there too." }, -- Horde_Silithus2.route:17
         { accept = 8278, title = "Noggle's Last Hope", npc = "Beetix Ficklespragg", x = 51.6, y = 38.6, qlevel = 57, pre = { 8277 } }, -- Horde_Silithus2.route:18
-        { complete = 8278, title = "Noggle's Last Hope", text = "Collect Stonelash Flayer Stinger (Stonelash Flayer). Collect Stonelash Pincer Stinger (Stonelash Pincer). Collect Rock Stalker Fang (Rock Stalker).", x = 50, y = 62.8, targets = { "Stonelash Flayer", "Stonelash Pincer", "Rock Stalker" }, area = { 49.5, 62.8, 51.4, 62.3, 50.7, 64.4, 49.6, 65.7, 49.3, 59.9, 48.3, 60.4, 47.1, 60.3, 45.8, 63.3, 51.4, 58.6, 45.7, 65.8 } }, -- Horde_Silithus2.route:19
-        { turnin = 8278, title = "Noggle's Last Hope", npc = "Beetix Ficklespragg", x = 51.6, y = 38.6 }, -- Horde_Silithus2.route:20
+        { complete = 8278, title = "Noggle's Last Hope", text = "Collect Stonelash Flayer Stinger (Stonelash Flayer). Collect Stonelash Pincer Stinger (Stonelash Pincer). Collect Rock Stalker Fang (Rock Stalker).", x = 50, y = 62.8, ospots = { { 32.7, 73.2 }, { 50, 62.8 }, { 39.9, 67.7 } }, targets = { "Stonelash Flayer", "Stonelash Pincer", "Rock Stalker" }, area = { 49.5, 62.8, 51.4, 62.3, 50.7, 64.4, 49.6, 65.7, 49.3, 59.9, 48.3, 60.4, 47.1, 60.3, 45.8, 63.3, 51.4, 58.6, 45.7, 65.8 }, need = { 20375, 20374, 20377 } }, -- Horde_Silithus2.route:19
+        { turnin = 8278, title = "Noggle's Last Hope", npc = "Beetix Ficklespragg", x = 51.6, y = 38.6, need = { 20375, 20374, 20377 } }, -- Horde_Silithus2.route:20
         { accept = 8282, title = "Noggle's Lost Satchel", npc = "Noggle Ficklespragg", x = 51.6, y = 38.5, qlevel = 58, pre = { 8278 } }, -- Horde_Silithus2.route:21
-        { complete = 8282, title = "Noggle's Lost Satchel", text = "Collect Noggle's Satchel.", x = 44.6, y = 91.4 }, -- Horde_Silithus2.route:22
-        { turnin = 8282, title = "Noggle's Lost Satchel", npc = "Noggle Ficklespragg", x = 51.6, y = 38.5 }, -- Horde_Silithus2.route:23
+        { complete = 8282, title = "Noggle's Lost Satchel", text = "Collect Noggle's Satchel.", x = 44.6, y = 91.4, need = { 20379 } }, -- Horde_Silithus2.route:22
+        { turnin = 8282, title = "Noggle's Lost Satchel", npc = "Noggle Ficklespragg", x = 51.6, y = 38.5, need = { 20379 } }, -- Horde_Silithus2.route:23
         { fly = "Everlook", npc = "Runk Windtamer", x = 48.7, y = 36.7 }, -- Horde_Silithus2.route:26
         { note = "Run to Mount Hyjal." }, -- Horde_Silithus2.route:27
     },

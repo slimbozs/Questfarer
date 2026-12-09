@@ -20,7 +20,7 @@ QF:RegisterGuide({
         { accept = 1679, title = "Muren Stormpike", npc = "Granis Swiftaxe", x = 47.4, y = 52.6, class = "WARRIOR", qlevel = 10 }, -- Class_Warrior_Defensive_DwarfGnome.route:11
         { turnin = 1679, title = "Muren Stormpike", npc = "Muren Stormpike", map = 1455, x = 70.8, y = 90.3, class = "WARRIOR" }, -- Class_Warrior_Defensive_DwarfGnome.route:12
         { accept = 1678, title = "Vejrek", npc = "Muren Stormpike", map = 1455, x = 70.8, y = 90.3, class = "WARRIOR", qlevel = 11 }, -- Class_Warrior_Defensive_DwarfGnome.route:13
-        { complete = 1678, title = "Vejrek", text = "Collect Vejrek's Head (Vejrek).", x = 27.8, y = 58, class = "WARRIOR", targets = { "Vejrek" } }, -- Class_Warrior_Defensive_DwarfGnome.route:14
-        { turnin = 1678, title = "Vejrek", npc = "Muren Stormpike", map = 1455, x = 70.8, y = 90.3, class = "WARRIOR" }, -- Class_Warrior_Defensive_DwarfGnome.route:15
+        { complete = 1678, title = "Vejrek", text = "Collect Vejrek's Head (Vejrek).", x = 27.8, y = 58, class = "WARRIOR", targets = { "Vejrek" }, need = { 6799 } }, -- Class_Warrior_Defensive_DwarfGnome.route:14
+        { turnin = 1678, title = "Vejrek", npc = "Muren Stormpike", map = 1455, x = 70.8, y = 90.3, class = "WARRIOR", need = { 6799 } }, -- Class_Warrior_Defensive_DwarfGnome.route:15
     },
 })

@@ -29,14 +29,14 @@ QF:RegisterGuide({
         { accept = 3130, title = "Against the Hatecrest", npc = "Shandris Feathermoon", x = 30.3, y = 46.2, qlevel = 43, pre = { 2867 } }, -- Alliance_Feralas.route:24
         { turnin = 3130, title = "Against the Hatecrest", npc = "Latronicus Moonspear", x = 30.4, y = 46.2 }, -- Alliance_Feralas.route:25
         { accept = 2869, title = "Against the Hatecrest", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, qlevel = 43, pre = { 3130 } }, -- Alliance_Feralas.route:26
-        { complete = 2869, title = "Against the Hatecrest", text = "Collect 10 Hatecrest Naga Scales (Hatecrest Warrior, Hatecrest Wave Rider).", x = 27.7, y = 54.3, targets = { "Hatecrest Sorceress", "Hatecrest Serpent Guard", "Hatecrest Screamer" }, area = { 27.8, 54.5, 27.1, 54, 27.8, 55, 26.3, 55.1, 28, 52, 26.7, 52.1, 30.3, 54.3, 30.1, 56.7, 29.7, 57.5, 32.5, 55.9 } }, -- Alliance_Feralas.route:27
-        { turnin = 2869, title = "Against the Hatecrest", npc = "Latronicus Moonspear", x = 30.4, y = 46.2 }, -- Alliance_Feralas.route:28
+        { complete = 2869, title = "Against the Hatecrest", text = "Collect 10 Hatecrest Naga Scales (Hatecrest Screamer, Hatecrest Warrior).", x = 27.7, y = 54.3, targets = { "Hatecrest Screamer", "Hatecrest Warrior", "Hatecrest Sorceress" }, area = { 27.8, 54.5, 27.1, 54, 27.8, 55, 26.3, 55.1, 28, 52, 26.7, 52.1, 30.3, 54.3, 30.1, 56.7, 29.7, 57.5, 32.5, 55.9 }, need = { 9247 } }, -- Alliance_Feralas.route:27
+        { turnin = 2869, title = "Against the Hatecrest", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, need = { 9247 } }, -- Alliance_Feralas.route:28
         { accept = 2870, title = "Against Lord Shalzaru", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, qlevel = 45, pre = { 2869 } }, -- Alliance_Feralas.route:29
-        { complete = { 2821, 2982 }, titles = { "The Mark of Quality", "The High Wilderness" }, text = "Collect 10 Thick Yeti Hides (Feral Scar Yeti, Hulking Feral Scar). Kill 8 Gordunni Warlocks, 8 Gordunni Shaman and 8 Gordunni Brutes.", x = 57.9, y = 58.4, spots = { { 52.3, 58.2 }, { 60.7, 56.6 } }, targets = { "Feral Scar Yeti", "Hulking Feral Scar", "Enraged Feral Scar" }, area = { 59.3, 57.5, 55.9, 58.8, 59.5, 57, 56, 57.2, 60.4, 58.2, 60.4, 57.1, 54.6, 56.2, 60.4, 54.5, 59.7, 62.8, 53.1, 60 } }, -- Alliance_Feralas.route:30
+        { complete = { 2821, 2982 }, titles = { "The Mark of Quality", "The High Wilderness" }, text = "Collect 10 Thick Yeti Hides (Feral Scar Yeti, Hulking Feral Scar). Kill 8 Gordunni Warlocks, 8 Gordunni Shaman and 8 Gordunni Brutes.", x = 57.9, y = 58.4, spots = { { 52.3, 58.2 }, { 60.7, 56.6 } }, targets = { "Feral Scar Yeti", "Hulking Feral Scar", "Enraged Feral Scar" }, area = { 59.3, 57.5, 55.9, 58.8, 59.5, 57, 56, 57.2, 60.4, 58.2, 60.4, 57.1, 54.6, 56.2, 60.4, 54.5, 59.7, 62.8, 53.1, 60 }, need = { 8973 } }, -- Alliance_Feralas.route:30
         { turnin = 2982, title = "The High Wilderness", npc = "Angelas Moonbreeze", x = 31.8, y = 45.6 }, -- Alliance_Feralas.route:31
-        { turnin = 2821, title = "The Mark of Quality", npc = "Pratt McGrubben", x = 30.6, y = 42.7 }, -- Alliance_Feralas.route:32
+        { turnin = 2821, title = "The Mark of Quality", npc = "Pratt McGrubben", x = 30.6, y = 42.7, need = { 8973 } }, -- Alliance_Feralas.route:32
         { level = 45, text = "Kill Longtooth Runner here until level 45 (the next quests need it).", x = 28.7, y = 44.9, tip = "Rather not grind? A dungeon run with a group, like Razorfen Downs or Uldaman, gets you there too." }, -- Alliance_Feralas.route:33
-        { complete = 2870, title = "Against Lord Shalzaru", text = "Collect Mysterious Relic (Lord Shalzaru).", x = 28.5, y = 70.5, tip = "Elite nearby, well above you: Lord Lakmaeran (62). Keep an eye out.", targets = { "Lord Shalzaru" } }, -- Alliance_Feralas.route:34
+        { complete = 2870, title = "Against Lord Shalzaru", text = "Collect Mysterious Relic (Lord Shalzaru).", x = 28.5, y = 70.5, tip = "Elite nearby, well above you: Lord Lakmaeran (62). Keep an eye out.", targets = { "Lord Shalzaru" }, need = { 9248 } }, -- Alliance_Feralas.route:34
         { turnin = 4125, title = "The Missing Courier", npc = "Wrecked Row Boat", x = 45.4, y = 65 }, -- Alliance_Feralas.route:35
         { accept = 4127, title = "Boat Wreckage", npc = "Wrecked Row Boat", x = 45.4, y = 65, qlevel = 44, pre = { 4125 } }, -- Alliance_Feralas.route:36
         { turnin = 4127, title = "Boat Wreckage", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:37
@@ -55,7 +55,7 @@ QF:RegisterGuide({
         { getfp = "Thalanaar", npc = "Thyssiana", x = 89.5, y = 45.9 }, -- Alliance_Feralas.route:50
         { turnin = 4265, title = "Freed from the Hive", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1 }, -- Alliance_Feralas.route:51
         { accept = 4266, title = "A Hero's Welcome", npc = "Ginro Hearthkindle", x = 31.9, y = 45.1, qlevel = 46, pre = { 4265 } }, -- Alliance_Feralas.route:52
-        { turnin = 2870, title = "Against Lord Shalzaru", npc = "Latronicus Moonspear", x = 30.4, y = 46.2 }, -- Alliance_Feralas.route:53
+        { turnin = 2870, title = "Against Lord Shalzaru", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, need = { 9248 } }, -- Alliance_Feralas.route:53
         { accept = 2871, title = "Delivering the Relic", npc = "Latronicus Moonspear", x = 30.4, y = 46.2, qlevel = 45, pre = { 2870 } }, -- Alliance_Feralas.route:54
         { turnin = 4266, title = "A Hero's Welcome", npc = "Shandris Feathermoon", x = 30.3, y = 46.2 }, -- Alliance_Feralas.route:55
         { turnin = 2871, title = "Delivering the Relic", npc = "Vestia Moonspear", x = 30.1, y = 45.1 }, -- Alliance_Feralas.route:56
