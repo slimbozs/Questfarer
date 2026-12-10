@@ -25,7 +25,6 @@ turnin   4761
 accept   4762
 accept   1003
 accept   966
-accept   98028 @59.6,22.5
 accept   2098
 complete 4762, 2098 @54.8,16.4
 turnin   2098
@@ -40,7 +39,6 @@ turnin   1138
 turnin   87760
 complete 963 @41.8,60.7
 accept   944
-turnin   98028
 complete 986, 1003, 4740 @40.5,81.3
 turnin   1003
 turnin   729

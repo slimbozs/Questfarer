@@ -47,10 +47,10 @@ QF:RegisterGuide({
         { turnin = 571, title = "Mok'thardin's Enchantment", npc = "Far Seer Mok'thardin", x = 32.1, y = 29.2, need = { 3862 } }, -- Horde_STV5.route:43
         { level = 40, text = "Kill Carnivorous Weed and Saltwater Crocolisk here until level 40 (the next quests need it).", x = 32.7, y = 29, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Horde_STV5.route:44
         { accept = 598, title = "Split Bone Necklace", npc = "Kin'weelay", x = 32.3, y = 27.7, qlevel = 42, preall = { 596, 629 } }, -- Horde_STV5.route:45
-        { accept = 8552, title = "The Monogrammed Sash", text = "Loot the Monogrammed Sash (Mok'rash) and use it to start the quest", x = 23.2, y = 72.1, qlevel = 50, items = { 3985 } }, -- Horde_STV5.route:46
-        { turnin = 8552, title = "The Monogrammed Sash", npc = "Captain Hecklebury Smotts", x = 26.7, y = 73.6 }, -- Horde_STV5.route:47
-        { accept = 8553, title = "The Captain's Cutlass", npc = "Captain Hecklebury Smotts", x = 26.7, y = 73.6, qlevel = 50, pre = { 8552 } }, -- Horde_STV5.route:48
-        { turnin = 8553, title = "The Captain's Cutlass", npc = "Sprogger", x = 26.7, y = 73.6 }, -- Horde_STV5.route:49
+        { accept = 8552, title = "The Monogrammed Sash", text = "Loot the Monogrammed Sash (Mok'rash) and use it to start the quest", x = 23.2, y = 72.1, qlevel = 50, optional = { 8552 }, elite = true, items = { 3985 }, targets = { "Mok'rash" } }, -- Horde_STV5.route:46
+        { turnin = 8552, title = "The Monogrammed Sash", npc = "Captain Hecklebury Smotts", x = 26.7, y = 73.6, optional = { 8552 } }, -- Horde_STV5.route:47
+        { accept = 8553, title = "The Captain's Cutlass", npc = "Captain Hecklebury Smotts", x = 26.7, y = 73.6, qlevel = 50, pre = { 8552 }, optional = { 8553 } }, -- Horde_STV5.route:48
+        { turnin = 8553, title = "The Captain's Cutlass", npc = "Sprogger", x = 26.7, y = 73.6, optional = { 8553 } }, -- Horde_STV5.route:49
         { accept = 209, title = "Skullsplitter Tusks", npc = "Kebok", x = 27, y = 77.1, qlevel = 42, pre = { 189 } }, -- Horde_STV5.route:50
         { accept = 580, title = "Whiskey Slim's Lost Grog", npc = "Whiskey Slim", x = 27.1, y = 77.5, qlevel = 50 }, -- Horde_STV5.route:51
         { accept = 2872, title = "Stoley's Debt", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 45 }, -- Horde_STV5.route:52

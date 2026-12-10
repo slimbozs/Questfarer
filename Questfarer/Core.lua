@@ -803,6 +803,7 @@ local COMMANDS = {
     { "/qf help", "list all commands" },
     { "/qf skip | back", "next / previous step" },
     { "/qf fix", "go back to a skipped step the current step needs" },
+    { "/qf unstick", "free an NPC that stopped answering (instead of /reload)" },
     { "/qf class [nr|stop]", "class quests: list, start one, or go back to the route" },
     { "/qf cp", "skip the arrow's current checkpoint" },
     { "/qf time", "how long your levels have taken" },
@@ -926,6 +927,8 @@ SlashCmdList.QUESTFARER = function(msg)
         QF:Back()
     elseif cmd == "fix" then
         QF:FixSkipped()
+    elseif cmd == "unstick" or cmd == "stuck" then
+        QF:Unstick()
     elseif cmd == "cp" then
         if QF.Paths then QF.Paths:SkipCheckpoint() end
     elseif cmd == "time" then
@@ -978,3 +981,14 @@ SlashCmdList.QUESTFARER = function(msg)
         QF:PrintHelp()
     end
 end
+
+-- The game names the blocked function but not who to tell, so say it once per function for bug reports
+local blockedSeen = {}
+local function blocked(_, event, addon, func)
+    if addon ~= ADDON or blockedSeen[func or "?"] then return end
+    blockedSeen[func or "?"] = true
+    QF:Print(("the game blocked %s (%s). Please report this with what you were doing: it helps us fix it.")
+        :format(tostring(func or "an action"), event == "ADDON_ACTION_FORBIDDEN" and "forbidden" or "blocked"))
+end
+QF:On("ADDON_ACTION_FORBIDDEN", blocked)
+QF:On("ADDON_ACTION_BLOCKED", blocked)

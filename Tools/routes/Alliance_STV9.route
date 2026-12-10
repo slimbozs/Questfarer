@@ -11,14 +11,11 @@ map 1434
 next Alliance 56 Western Plaguelands (part 5)
 
 accept   8551
-accept   8554
-complete 8554 @32.5,81.6
 accept   630
 complete 630 @41.0,83.9
 turnin   630
 complete 8551 @37.0,69.7
 turnin   8551
-turnin   8554
 turnin   8857 {via=crosszone}
 
 # On to Western Plaguelands (the best zone from here)

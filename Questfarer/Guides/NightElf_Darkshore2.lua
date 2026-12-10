@@ -40,30 +40,28 @@ QF:RegisterGuide({
         { accept = 1003, title = "Buzzbox 525", npc = "Buzzbox 323", x = 51.3, y = 24.6, qlevel = 16, pre = { 1002 } }, -- NightElf_Darkshore2.route:36
         { accept = 966, title = "The Tower of Althalaxx", npc = "Balthule Shadowstrike", x = 55, y = 24.9, tip = "Careful: Mobs well above your level stand close to this spot: Dark Strand Voidcaller (29). Come in from the quiet side and pull one at a time.", qlevel = 18, pre = { 965 } }, -- NightElf_Darkshore2.route:37
         { complete = 951, title = "Mathystra Relics", text = "Collect 6 Mathystra Relics.", x = 59.9, y = 21.2, tip = "On the way: \"The Tower of Althalaxx\" (Worn Parchment).", area = { 60.3, 21.7, 58.3, 21.9, 61.3, 19.7, 59.8, 19, 60.8, 23.2, 60, 24, 56.7, 22.5, 58.5, 25, 59, 17.1 }, need = { 5273 } }, -- NightElf_Darkshore2.route:38
-        { accept = 98028, title = "Baron Marinous", text = "Loot the Clouded Water Globe (Baron Marinous) and use it to start the quest", x = 59.6, y = 22.5, qlevel = 21, items = { 279275 } }, -- NightElf_Darkshore2.route:39
-        { complete = 966, title = "The Tower of Althalaxx", text = "Collect 4 Worn Parchments (Dark Strand Fanatic).", x = 56.3, y = 26.7, tip = "Careful: Mobs well above your level stand close to this spot: Dark Strand Voidcaller (29). Come in from the quiet side and pull one at a time.", targets = { "Dark Strand Fanatic" }, area = { 56.5, 26.9, 56.8, 27.6, 55, 27.7, 57.8, 25.8 }, need = { 5348 } }, -- NightElf_Darkshore2.route:40
-        { turnin = 966, title = "The Tower of Althalaxx", npc = "Balthule Shadowstrike", x = 55, y = 24.9, tip = "Careful: Mobs well above your level stand close to this spot: Dark Strand Voidcaller (29). Come in from the quiet side and pull one at a time.", need = { 5348 } }, -- NightElf_Darkshore2.route:41
-        { complete = 4763, title = "The Blackwood Corrupted", text = "Collect Talisman of Corruption (Xabraxxis' Demon Bag).", x = 52.5, y = 33.4, items = { 12346, 12341, 12342, 12343, 12347 }, need = { 12355 } }, -- NightElf_Darkshore2.route:42
-        { turnin = 4763, title = "The Blackwood Corrupted", npc = "Thundris Windweaver", x = 37.4, y = 40.1, need = { 12355 } }, -- NightElf_Darkshore2.route:43
-        { accept = 729, title = "The Absent Minded Prospector", npc = "Archaeologist Hollee", x = 37.4, y = 41.8, qlevel = 20 }, -- NightElf_Darkshore2.route:44
-        { accept = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", x = 38.3, y = 43, qlevel = 24 }, -- NightElf_Darkshore2.route:45
-        { turnin = 2138, title = "Cleansing of the Infected", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- NightElf_Darkshore2.route:46
-        { accept = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 18, pre = { 2138 } }, -- NightElf_Darkshore2.route:47
-        { complete = 2139, title = "Tharnariun's Hope", text = "Kill Den Mother.", x = 51.5, y = 38.3, targets = { "Den Mother" } }, -- NightElf_Darkshore2.route:48
-        { turnin = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3, need = { 5273 } }, -- NightElf_Darkshore2.route:49
-        { turnin = 98028, title = "Baron Marinous", npc = "Onu", x = 43.5, y = 76.3 }, -- NightElf_Darkshore2.route:50
-        { complete = 1003, title = "Buzzbox 525", text = "Collect 4 Grizzled Scalps (Grizzled Thistle Bear, Den Mother).", x = 39.2, y = 81, targets = { "Grizzled Thistle Bear", "Den Mother" }, area = { 39.3, 81.4, 40.4, 81.1, 40.1, 79.8, 37.7, 79.8, 43, 82.5, 39.1, 76.3, 40.3, 75.9, 45, 81.4, 38.2, 71.1, 39.1, 70 }, need = { 5414 } }, -- NightElf_Darkshore2.route:51
-        { turnin = 1003, title = "Buzzbox 525", npc = "Buzzbox 525", x = 41.4, y = 80.6, need = { 5414 } }, -- NightElf_Darkshore2.route:52
-        { complete = 1275, title = "Researching the Corruption", text = "Collect 8 Corrupted Brain Stems (Blackfathom Oracle, Fallenroot Rogue).", x = 32.3, y = 92.9, tip = "Elite nearby, well above you: Fallenroot Rogue (22), Fallenroot Satyr (21). Keep an eye out.", targets = { "Blackfathom Oracle", "Fallenroot Rogue", "Fallenroot Satyr" }, area = { 32.1, 93.1, 31.8, 92.4, 32.8, 93.9 }, need = { 5952 } }, -- NightElf_Darkshore2.route:53
-        { turnin = 729, title = "The Absent Minded Prospector", npc = "Prospector Remtravel", x = 35.7, y = 83.7, tip = "Careful: The straight way here passes mobs well above your level near 33,92: Blackfathom Oracle (22, elite). Go around them." }, -- NightElf_Darkshore2.route:54
-        { complete = 4740, title = "WANTED: Murkdeep!", text = "Kill Murkdeep.", x = 36.4, y = 76.5, targets = { "Murkdeep" } }, -- NightElf_Darkshore2.route:55
-        { turnin = 4740, title = "WANTED: Murkdeep!", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- NightElf_Darkshore2.route:56
-        { turnin = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", x = 38.3, y = 43, need = { 5952 } }, -- NightElf_Darkshore2.route:57
-        { turnin = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- NightElf_Darkshore2.route:58
-        { hearth = "Auberdine" }, -- NightElf_Darkshore2.route:61
-        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- NightElf_Darkshore2.route:62
-        { train = "Stormwind" }, -- NightElf_Darkshore2.route:63
-        { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- NightElf_Darkshore2.route:64
-        { note = "Run to Westfall, through Elwynn Forest." }, -- NightElf_Darkshore2.route:65
+        { complete = 966, title = "The Tower of Althalaxx", text = "Collect 4 Worn Parchments (Dark Strand Fanatic).", x = 56.3, y = 26.7, tip = "Careful: Mobs well above your level stand close to this spot: Dark Strand Voidcaller (29). Come in from the quiet side and pull one at a time.", targets = { "Dark Strand Fanatic" }, area = { 56.5, 26.9, 56.8, 27.6, 55, 27.7, 57.8, 25.8 }, need = { 5348 } }, -- NightElf_Darkshore2.route:39
+        { turnin = 966, title = "The Tower of Althalaxx", npc = "Balthule Shadowstrike", x = 55, y = 24.9, tip = "Careful: Mobs well above your level stand close to this spot: Dark Strand Voidcaller (29). Come in from the quiet side and pull one at a time.", need = { 5348 } }, -- NightElf_Darkshore2.route:40
+        { complete = 4763, title = "The Blackwood Corrupted", text = "Collect Talisman of Corruption (Xabraxxis' Demon Bag).", x = 52.5, y = 33.4, items = { 12346, 12341, 12342, 12343, 12347 }, need = { 12355 } }, -- NightElf_Darkshore2.route:41
+        { turnin = 4763, title = "The Blackwood Corrupted", npc = "Thundris Windweaver", x = 37.4, y = 40.1, need = { 12355 } }, -- NightElf_Darkshore2.route:42
+        { accept = 729, title = "The Absent Minded Prospector", npc = "Archaeologist Hollee", x = 37.4, y = 41.8, qlevel = 20 }, -- NightElf_Darkshore2.route:43
+        { accept = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", x = 38.3, y = 43, qlevel = 24 }, -- NightElf_Darkshore2.route:44
+        { turnin = 2138, title = "Cleansing of the Infected", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- NightElf_Darkshore2.route:45
+        { accept = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 18, pre = { 2138 } }, -- NightElf_Darkshore2.route:46
+        { complete = 2139, title = "Tharnariun's Hope", text = "Kill Den Mother.", x = 51.5, y = 38.3, targets = { "Den Mother" } }, -- NightElf_Darkshore2.route:47
+        { turnin = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3, need = { 5273 } }, -- NightElf_Darkshore2.route:48
+        { complete = 1003, title = "Buzzbox 525", text = "Collect 4 Grizzled Scalps (Grizzled Thistle Bear, Den Mother).", x = 39.2, y = 81, targets = { "Grizzled Thistle Bear", "Den Mother" }, area = { 39.3, 81.4, 40.4, 81.1, 40.1, 79.8, 37.7, 79.8, 43, 82.5, 39.1, 76.3, 40.3, 75.9, 45, 81.4, 38.2, 71.1, 39.1, 70 }, need = { 5414 } }, -- NightElf_Darkshore2.route:49
+        { turnin = 1003, title = "Buzzbox 525", npc = "Buzzbox 525", x = 41.4, y = 80.6, need = { 5414 } }, -- NightElf_Darkshore2.route:50
+        { complete = 1275, title = "Researching the Corruption", text = "Collect 8 Corrupted Brain Stems (Blackfathom Oracle, Fallenroot Rogue).", x = 32.3, y = 92.9, tip = "Elite nearby, well above you: Fallenroot Rogue (22), Fallenroot Satyr (21). Keep an eye out.", targets = { "Blackfathom Oracle", "Fallenroot Rogue", "Fallenroot Satyr" }, area = { 32.1, 93.1, 31.8, 92.4, 32.8, 93.9 }, need = { 5952 } }, -- NightElf_Darkshore2.route:51
+        { turnin = 729, title = "The Absent Minded Prospector", npc = "Prospector Remtravel", x = 35.7, y = 83.7, tip = "Careful: The straight way here passes mobs well above your level near 33,92: Blackfathom Oracle (22, elite). Go around them." }, -- NightElf_Darkshore2.route:52
+        { complete = 4740, title = "WANTED: Murkdeep!", text = "Kill Murkdeep.", x = 36.4, y = 76.5, targets = { "Murkdeep" } }, -- NightElf_Darkshore2.route:53
+        { turnin = 4740, title = "WANTED: Murkdeep!", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- NightElf_Darkshore2.route:54
+        { turnin = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", x = 38.3, y = 43, need = { 5952 } }, -- NightElf_Darkshore2.route:55
+        { turnin = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- NightElf_Darkshore2.route:56
+        { hearth = "Auberdine" }, -- NightElf_Darkshore2.route:59
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- NightElf_Darkshore2.route:60
+        { train = "Stormwind" }, -- NightElf_Darkshore2.route:61
+        { getfp = "Stormwind", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- NightElf_Darkshore2.route:62
+        { note = "Run to Westfall, through Elwynn Forest." }, -- NightElf_Darkshore2.route:63
     },
 })

@@ -355,6 +355,12 @@ def elite_level(data, q, ranks=(1, 2, 3, 4)):
         drops = [data.npcs.get(str(n)) or {} for n in as_list(it.get("npcDrops"))]
         if drops and all(n.get("rank") in ranks for n in drops):
             lv = max(lv, min(top(n) for n in drops))
+    # started by an item only an elite drops (a rare's drop is a {rare} hunt step instead)
+    for i in as_list(slots(q.get("startedBy")).get(3)):
+        it = data.items.get(str(i[0] if isinstance(i, list) else i)) or {}
+        drops = [data.npcs.get(str(n)) or {} for n in as_list(it.get("npcDrops"))]
+        if not it.get("objectDrops") and drops and all(n.get("rank") in ranks and n.get("rank") != 4 for n in drops):
+            lv = max(lv, min(top(n) for n in drops))
     return lv
 
 

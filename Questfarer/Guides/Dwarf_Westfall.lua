@@ -15,61 +15,64 @@ QF:RegisterGuide({
     map = 1436,
     next = "Dwarf & Gnome 17-20 Darkshore",
     steps = {
-        { accept = 36, title = "Westfall Stew", npc = "Verna Furlbrow", x = 59.9, y = 19.4, qlevel = 10 }, -- Dwarf_Westfall.route:14
-        { accept = 151, title = "Poor Old Blanchy", npc = "Verna Furlbrow", x = 59.9, y = 19.4, qlevel = 14 }, -- Dwarf_Westfall.route:15
-        { accept = 64, title = "The Forgotten Heirloom", npc = "Farmer Furlbrow", x = 60, y = 19.4, qlevel = 12 }, -- Dwarf_Westfall.route:16
-        { accept = 109, title = "Report to Gryan Stoutmantle", npc = "Farmer Furlbrow", x = 60, y = 19.4, qlevel = 10 }, -- Dwarf_Westfall.route:17
-        { accept = 9, title = "The Killing Fields", npc = "Farmer Saldean", x = 56, y = 31.2, tip = "On the way: \"Poor Old Blanchy\" (Handful of Oats).", qlevel = 15 }, -- Dwarf_Westfall.route:18
-        { accept = 22, title = "Goretusk Liver Pie", npc = "Salma Saldean", x = 56.4, y = 30.5, qlevel = 12 }, -- Dwarf_Westfall.route:19
-        { turnin = 36, title = "Westfall Stew", npc = "Salma Saldean", x = 56.4, y = 30.5 }, -- Dwarf_Westfall.route:20
-        { accept = 38, title = "Westfall Stew", npc = "Salma Saldean", x = 56.4, y = 30.5, qlevel = 13, pre = { 36 } }, -- Dwarf_Westfall.route:21
-        { accept = 92909, title = "Harvesting the Harvesters", npc = "Ozwin Ironsprocket", x = 51.5, y = 32.3, qlevel = 15 }, -- Dwarf_Westfall.route:22
-        { accept = 102, title = "Patrolling Westfall", npc = "Captain Danuvin", x = 56.4, y = 47.6, tip = "You pass objectives of 5 of your quests on the way. Do them as you go.", qlevel = 14 }, -- Dwarf_Westfall.route:23
-        { accept = 12, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5, qlevel = 12 }, -- Dwarf_Westfall.route:24
-        { turnin = 109, title = "Report to Gryan Stoutmantle", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Dwarf_Westfall.route:25
-        { accept = 153, title = "Red Leather Bandanas", npc = "Scout Galiaan", x = 54, y = 53, qlevel = 15 }, -- Dwarf_Westfall.route:26
-        { accept = 92744, title = "Murloc Gills", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 12 }, -- Dwarf_Westfall.route:27
-        { accept = 92742, title = "Testing the Wells", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 12 }, -- Dwarf_Westfall.route:28
-        { getfp = "Sentinel Hill", npc = "Thor", x = 56.5, y = 52.6 }, -- Dwarf_Westfall.route:29
-        { sethearth = "Sentinel Hill", npc = "Innkeeper Heather", x = 52.9, y = 53.7, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Dwarf_Westfall.route:30
-        { accept = 103, title = "Keeper of the Flame", npc = "Captain Grayson", x = 30, y = 86, tip = "You pass objectives of 7 of your quests on the way. Do them as you go.", qlevel = 16 }, -- Dwarf_Westfall.route:31
-        { complete = 102, title = "Patrolling Westfall", text = "Collect 8 Gnoll Paws (Riverpaw Mongrel, Riverpaw Herbalist).", x = 30.4, y = 50, tip = "You pass objectives of 4 of your quests on the way. Do them as you go.", targets = { "Riverpaw Mongrel", "Riverpaw Herbalist", "Riverpaw Miner" }, area = { 30.2, 49.9, 30.5, 50.7, 29.6, 50.6, 29.5, 49.7, 31.3, 52.6, 30.8, 46.2, 29.3, 46.1, 30, 56.6, 30.2, 57.5, 29.9, 59.6 }, need = { 725 } }, -- Dwarf_Westfall.route:32
-        { complete = { 22, 38, 103 }, titles = { "Goretusk Liver Pie", "Westfall Stew", "Keeper of the Flame" }, text = "Collect 8 Goretusk Livers (Young Goretusk, Goretusk). Collect 3 Stringy Vulture Meat (Fleshripper, Young Fleshripper). Collect 3 Murloc Eyes (Murloc Warrior, Murloc Hunter). Collect 3 Goretusk Snouts (Young Goretusk, Goretusk). Collect 3 Okra (Harvest Golem, Harvest Watcher). Collect 5 Flasks of Oil (Harvest Golem, Harvest Watcher).", x = 39.3, y = 35.1, tip = "You pass objectives of 3 of your quests on the way. Do them as you go.", spots = { { 34.6, 35.7 }, { 34, 36.3 }, { 44.9, 35.2 } }, targets = { "Fleshripper", "Young Fleshripper", "Vultros" }, area = { 38.2, 34.5, 41.2, 33.2, 36.2, 35, 38.1, 32.1, 42.6, 35.5, 39.5, 38.5, 43, 33.8, 35.4, 36.6, 36.2, 38, 41.9, 38.8 }, need = { 723, 729, 730, 731, 732, 814 } }, -- Dwarf_Westfall.route:33
-        { complete = { 12, 153, 92744 }, titles = { "The People's Militia", "Red Leather Bandanas", "Murloc Gills" }, text = "Kill 15 Defias Trappers and 15 Defias Smugglers. Collect 15 Red Leather Bandanas (Defias Smuggler, Defias Trapper). Collect 7 Longshore Murloc Gills (Murloc Netter, Murloc Minor Oracle).", x = 46.3, y = 22.4, tip = "On the way: \"Poor Old Blanchy\" (Handful of Oats).", spots = { { 44.7, 24.5 }, { 44.7, 24.5 }, { 34.1, 17.2 } }, targets = { "Defias Trapper", "Defias Smuggler", "Defias Footpad" }, area = { 45.5, 21.7, 44.8, 22.4, 44.7, 24, 46.6, 19.6, 48.7, 20.9, 44.9, 25.2, 45.9, 25.6, 48.4, 19.9, 50.1, 18.4, 38.8, 16.2 }, need = { 829, 254548 } }, -- Dwarf_Westfall.route:34
-        { complete = 64, title = "The Forgotten Heirloom", text = "Collect Furlbrow's Pocket Watch (Furlbrow's Wardrobe).", x = 49.3, y = 19.3, need = { 841 } }, -- Dwarf_Westfall.route:35
-        { complete = { 151, 92909, 9 }, titles = { "Poor Old Blanchy", "Harvesting the Harvesters", "The Killing Fields" }, text = "Collect 8 Handfuls of Oats (Sack of Oats, Noggle's Satchel). Collect 14 Golem Isosprings (Rusty Harvest Golem, Harvest Watcher). Collect 5 Harvester Gyrostabilizers (Harvest Watcher, Harvest Golem). Kill 20 Harvest Watchers.", x = 53.9, y = 20.2, spots = { { 57.3, 18.6 }, { 52.5, 23.8 }, { 51.3, 22.5 } }, targets = { "Rusty Harvest Golem", "Harvest Watcher", "Harvest Golem" }, area = { 51.8, 19.2, 56.2, 19.2, 51.7, 21.7, 56.6, 21, 53, 23.1, 52, 23.4, 49.9, 21.3, 49.7, 19, 58.2, 19, 57.4, 17.3 }, need = { 1528, 255007, 255010 } }, -- Dwarf_Westfall.route:36
-        { accept = 136, title = "Captain Sander's Hidden Treasure", text = "Loot the Captain Sander's Treasure Map (Murloc Coastrunner, Murloc Tidehunter) and use it to start the quest", x = 54.4, y = 9.4, qlevel = 16, items = { 1357 } }, -- Dwarf_Westfall.route:37
-        { complete = 92742, title = "Testing the Wells", text = "Collect Jansen Stead Water Sample (Jansen Stead Water Well). Collect Molsen Farm Water Sample (Molsen Farm Water Well).", x = 56.6, y = 18.7, tip = "Use the Well Water Sample Kit to collect samples from the wells at the Jansen Stead and the Molsen Farm.", ospots = { { 56.6, 18.7 }, { 46.1, 38.1 } }, items = { 254545 }, need = { 254546, 254547 } }, -- Dwarf_Westfall.route:38
-        { turnin = 151, title = "Poor Old Blanchy", npc = "Verna Furlbrow", x = 59.9, y = 19.4, need = { 1528 } }, -- Dwarf_Westfall.route:39
-        { turnin = 64, title = "The Forgotten Heirloom", npc = "Farmer Furlbrow", x = 60, y = 19.4, need = { 841 } }, -- Dwarf_Westfall.route:40
-        { turnin = 22, title = "Goretusk Liver Pie", npc = "Salma Saldean", x = 56.4, y = 30.5, need = { 723 } }, -- Dwarf_Westfall.route:41
-        { turnin = 38, title = "Westfall Stew", npc = "Salma Saldean", x = 56.4, y = 30.5, need = { 729, 730, 731, 732 } }, -- Dwarf_Westfall.route:42
-        { turnin = 12, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Dwarf_Westfall.route:43
-        { turnin = 102, title = "Patrolling Westfall", npc = "Captain Danuvin", x = 56.4, y = 47.6, need = { 725 } }, -- Dwarf_Westfall.route:44
-        { accept = 13, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5, qlevel = 14, pre = { 12 } }, -- Dwarf_Westfall.route:45
-        { turnin = 153, title = "Red Leather Bandanas", npc = "Scout Galiaan", x = 54, y = 53, need = { 829 } }, -- Dwarf_Westfall.route:46
-        { turnin = 92742, title = "Testing the Wells", npc = "Alba Fairmoon", x = 52.5, y = 53, need = { 254546, 254547 } }, -- Dwarf_Westfall.route:47
-        { turnin = 92744, title = "Murloc Gills", npc = "Alba Fairmoon", x = 52.5, y = 53, need = { 254548 } }, -- Dwarf_Westfall.route:48
-        { accept = 92745, title = "The State of the Mines", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 14, preall = { 92742, 92744 } }, -- Dwarf_Westfall.route:49
-        { complete = 13, title = "The People's Militia", text = "Kill 15 Defias Pillagers and 15 Defias Looters.", x = 43.8, y = 68.9, targets = { "Defias Pillager", "Defias Looter" }, area = { 43.7, 69.3, 43.1, 70.1, 42.3, 69.5, 44.4, 67.3, 45.6, 69.4, 45.4, 70.3, 42.2, 70.5, 46.3, 67.3, 38.8, 69.6, 38.6, 58.1 } }, -- Dwarf_Westfall.route:50
-        { turnin = 103, title = "Keeper of the Flame", npc = "Captain Grayson", x = 30, y = 86, need = { 814 } }, -- Dwarf_Westfall.route:51
-        { turnin = 136, title = "Captain Sander's Hidden Treasure", npc = "Captain's Footlocker", x = 25.9, y = 47.8 }, -- Dwarf_Westfall.route:52
-        { accept = 138, title = "Captain Sander's Hidden Treasure", npc = "Captain's Footlocker", x = 25.9, y = 47.8, qlevel = 16, pre = { 136 } }, -- Dwarf_Westfall.route:53
-        { complete = 92745, title = "The State of the Mines", text = "Kill 4 Kobold Diggers and 6 Riverpaw Miners.", x = 29.6, y = 48.9, ospots = { { 45.3, 20 }, { 29.6, 48.9 } }, targets = { "Kobold Digger", "Riverpaw Miner" }, area = { 28.9, 48.7, 30.3, 49.6, 29.6, 50.6, 29.3, 46.1, 30.8, 46.2 } }, -- Dwarf_Westfall.route:54
-        { turnin = 138, title = "Captain Sander's Hidden Treasure", npc = "Broken Barrel", x = 40.5, y = 47.8 }, -- Dwarf_Westfall.route:55
-        { accept = 139, title = "Captain Sander's Hidden Treasure", npc = "Broken Barrel", x = 40.5, y = 47.8, qlevel = 16, pre = { 138 } }, -- Dwarf_Westfall.route:56
-        { turnin = 92745, title = "The State of the Mines", npc = "Alba Fairmoon", x = 52.5, y = 53 }, -- Dwarf_Westfall.route:57
-        { turnin = 13, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Dwarf_Westfall.route:58
-        { accept = 14, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5, qlevel = 17, pre = { 13 } }, -- Dwarf_Westfall.route:59
-        { turnin = 92909, title = "Harvesting the Harvesters", npc = "Ozwin Ironsprocket", x = 51.5, y = 32.3, need = { 255007, 255010 } }, -- Dwarf_Westfall.route:60
-        { turnin = 9, title = "The Killing Fields", npc = "Farmer Saldean", x = 56, y = 31.2 }, -- Dwarf_Westfall.route:61
-        { turnin = 139, title = "Captain Sander's Hidden Treasure", npc = "Old Jug", x = 40.6, y = 17 }, -- Dwarf_Westfall.route:62
-        { accept = 140, title = "Captain Sander's Hidden Treasure", npc = "Old Jug", x = 40.6, y = 17, qlevel = 16, pre = { 139 } }, -- Dwarf_Westfall.route:63
-        { turnin = 140, title = "Captain Sander's Hidden Treasure", npc = "Locked Chest", x = 26, y = 16.9 }, -- Dwarf_Westfall.route:64
-        { complete = 14, title = "The People's Militia", text = "Kill 15 Defias Highwaymen, 5 Defias Pathstalkers and 5 Defias Knuckledusters.", x = 51.2, y = 77.7, targets = { "Defias Highwayman", "Defias Pathstalker", "Defias Knuckleduster" }, area = { 51.6, 78.2, 51.7, 77.2, 52.7, 78.4, 49.3, 77.3, 49.5, 78.9, 52.5, 73.8, 46.4, 78.3, 52.1, 72.9, 46.9, 81.1, 43.3, 79.7 } }, -- Dwarf_Westfall.route:65
-        { turnin = 14, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Dwarf_Westfall.route:66
-        { fly = "Stormwind", npc = "Thor", x = 56.5, y = 52.6 }, -- Dwarf_Westfall.route:69
-        { train = "Stormwind" }, -- Dwarf_Westfall.route:70
-        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Dwarf_Westfall.route:71
+        { accept = 36, title = "Westfall Stew", npc = "Verna Furlbrow", x = 59.9, y = 19.4, qlevel = 10 }, -- Dwarf_Westfall.route:15
+        { accept = 151, title = "Poor Old Blanchy", npc = "Verna Furlbrow", x = 59.9, y = 19.4, qlevel = 14 }, -- Dwarf_Westfall.route:16
+        { accept = 64, title = "The Forgotten Heirloom", npc = "Farmer Furlbrow", x = 60, y = 19.4, qlevel = 12 }, -- Dwarf_Westfall.route:17
+        { accept = 109, title = "Report to Gryan Stoutmantle", npc = "Farmer Furlbrow", x = 60, y = 19.4, qlevel = 10 }, -- Dwarf_Westfall.route:18
+        { accept = 9, title = "The Killing Fields", npc = "Farmer Saldean", x = 56, y = 31.2, tip = "On the way: \"Poor Old Blanchy\" (Handful of Oats).", qlevel = 15 }, -- Dwarf_Westfall.route:19
+        { accept = 22, title = "Goretusk Liver Pie", npc = "Salma Saldean", x = 56.4, y = 30.5, qlevel = 12 }, -- Dwarf_Westfall.route:20
+        { turnin = 36, title = "Westfall Stew", npc = "Salma Saldean", x = 56.4, y = 30.5 }, -- Dwarf_Westfall.route:21
+        { accept = 38, title = "Westfall Stew", npc = "Salma Saldean", x = 56.4, y = 30.5, qlevel = 13, pre = { 36 } }, -- Dwarf_Westfall.route:22
+        { accept = 92909, title = "Harvesting the Harvesters", npc = "Ozwin Ironsprocket", x = 51.5, y = 32.3, qlevel = 15 }, -- Dwarf_Westfall.route:23
+        { accept = 102, title = "Patrolling Westfall", npc = "Captain Danuvin", x = 56.4, y = 47.6, tip = "You pass objectives of 5 of your quests on the way. Do them as you go.", qlevel = 14 }, -- Dwarf_Westfall.route:24
+        { accept = 12, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5, qlevel = 12 }, -- Dwarf_Westfall.route:25
+        { turnin = 109, title = "Report to Gryan Stoutmantle", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Dwarf_Westfall.route:26
+        { accept = 153, title = "Red Leather Bandanas", npc = "Scout Galiaan", x = 54, y = 53, qlevel = 15 }, -- Dwarf_Westfall.route:27
+        { accept = 92744, title = "Murloc Gills", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 12 }, -- Dwarf_Westfall.route:28
+        { accept = 92742, title = "Testing the Wells", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 12 }, -- Dwarf_Westfall.route:29
+        { getfp = "Sentinel Hill", npc = "Thor", x = 56.5, y = 52.6 }, -- Dwarf_Westfall.route:30
+        { sethearth = "Sentinel Hill", npc = "Innkeeper Heather", x = 52.9, y = 53.7, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Dwarf_Westfall.route:31
+        { accept = 103, title = "Keeper of the Flame", npc = "Captain Grayson", x = 30, y = 86, tip = "You pass objectives of 7 of your quests on the way. Do them as you go.", qlevel = 16 }, -- Dwarf_Westfall.route:32
+        { complete = 102, title = "Patrolling Westfall", text = "Collect 8 Gnoll Paws (Riverpaw Mongrel, Riverpaw Herbalist).", x = 30.4, y = 50, tip = "You pass objectives of 4 of your quests on the way. Do them as you go.", targets = { "Riverpaw Mongrel", "Riverpaw Herbalist", "Riverpaw Miner" }, area = { 30.2, 49.9, 30.5, 50.7, 29.6, 50.6, 29.5, 49.7, 31.3, 52.6, 30.8, 46.2, 29.3, 46.1, 30, 56.6, 30.2, 57.5, 29.9, 59.6 }, need = { 725 } }, -- Dwarf_Westfall.route:33
+        { complete = { 22, 38, 103 }, titles = { "Goretusk Liver Pie", "Westfall Stew", "Keeper of the Flame" }, text = "Collect 8 Goretusk Livers (Young Goretusk, Goretusk). Collect 3 Stringy Vulture Meat (Fleshripper, Young Fleshripper). Collect 3 Murloc Eyes (Murloc Warrior, Murloc Hunter). Collect 3 Goretusk Snouts (Young Goretusk, Goretusk). Collect 3 Okra (Harvest Golem, Harvest Watcher). Collect 5 Flasks of Oil (Harvest Golem, Harvest Watcher).", x = 39.3, y = 35.1, tip = "You pass objectives of 3 of your quests on the way. Do them as you go.", spots = { { 34.6, 35.7 }, { 34, 36.3 }, { 44.9, 35.2 } }, targets = { "Fleshripper", "Young Fleshripper", "Vultros" }, area = { 38.2, 34.5, 41.2, 33.2, 36.2, 35, 38.1, 32.1, 42.6, 35.5, 39.5, 38.5, 43, 33.8, 35.4, 36.6, 36.2, 38, 41.9, 38.8 }, need = { 723, 729, 730, 731, 732, 814 } }, -- Dwarf_Westfall.route:34
+        { complete = { 12, 153, 92744 }, titles = { "The People's Militia", "Red Leather Bandanas", "Murloc Gills" }, text = "Kill 15 Defias Trappers and 15 Defias Smugglers. Collect 15 Red Leather Bandanas (Defias Smuggler, Defias Trapper). Collect 7 Longshore Murloc Gills (Murloc Netter, Murloc Minor Oracle).", x = 46.3, y = 22.4, tip = "On the way: \"Poor Old Blanchy\" (Handful of Oats).", spots = { { 44.7, 24.5 }, { 44.7, 24.5 }, { 34.1, 17.2 } }, targets = { "Defias Trapper", "Defias Smuggler", "Defias Footpad" }, area = { 45.5, 21.7, 44.8, 22.4, 44.7, 24, 46.6, 19.6, 48.7, 20.9, 44.9, 25.2, 45.9, 25.6, 48.4, 19.9, 50.1, 18.4, 38.8, 16.2 }, need = { 829, 254548 } }, -- Dwarf_Westfall.route:35
+        { complete = 64, title = "The Forgotten Heirloom", text = "Collect Furlbrow's Pocket Watch (Furlbrow's Wardrobe).", x = 49.3, y = 19.3, need = { 841 } }, -- Dwarf_Westfall.route:36
+        { complete = { 151, 92909, 9 }, titles = { "Poor Old Blanchy", "Harvesting the Harvesters", "The Killing Fields" }, text = "Collect 8 Handfuls of Oats (Sack of Oats, Noggle's Satchel). Collect 14 Golem Isosprings (Rusty Harvest Golem, Harvest Watcher). Collect 5 Harvester Gyrostabilizers (Harvest Watcher, Harvest Golem). Kill 20 Harvest Watchers.", x = 53.9, y = 20.2, spots = { { 57.3, 18.6 }, { 52.5, 23.8 }, { 51.3, 22.5 } }, targets = { "Rusty Harvest Golem", "Harvest Watcher", "Harvest Golem" }, area = { 51.8, 19.2, 56.2, 19.2, 51.7, 21.7, 56.6, 21, 53, 23.1, 52, 23.4, 49.9, 21.3, 49.7, 19, 58.2, 19, 57.4, 17.3 }, need = { 1528, 255007, 255010 } }, -- Dwarf_Westfall.route:37
+        { accept = 136, title = "Captain Sander's Hidden Treasure", text = "Loot the Captain Sander's Treasure Map (Murloc Coastrunner, Murloc Tidehunter) and use it to start the quest", x = 54.4, y = 9.4, qlevel = 16, items = { 1357 } }, -- Dwarf_Westfall.route:38
+        { complete = 92742, title = "Testing the Wells", text = "Collect Jansen Stead Water Sample (Jansen Stead Water Well). Collect Molsen Farm Water Sample (Molsen Farm Water Well).", x = 56.6, y = 18.7, tip = "Use the Well Water Sample Kit to collect samples from the wells at the Jansen Stead and the Molsen Farm.", ospots = { { 56.6, 18.7 }, { 46.1, 38.1 } }, items = { 254545 }, need = { 254546, 254547 } }, -- Dwarf_Westfall.route:39
+        { turnin = 151, title = "Poor Old Blanchy", npc = "Verna Furlbrow", x = 59.9, y = 19.4, need = { 1528 } }, -- Dwarf_Westfall.route:40
+        { turnin = 64, title = "The Forgotten Heirloom", npc = "Farmer Furlbrow", x = 60, y = 19.4, need = { 841 } }, -- Dwarf_Westfall.route:41
+        { turnin = 22, title = "Goretusk Liver Pie", npc = "Salma Saldean", x = 56.4, y = 30.5, need = { 723 } }, -- Dwarf_Westfall.route:42
+        { turnin = 38, title = "Westfall Stew", npc = "Salma Saldean", x = 56.4, y = 30.5, need = { 729, 730, 731, 732 } }, -- Dwarf_Westfall.route:43
+        { turnin = 12, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Dwarf_Westfall.route:44
+        { turnin = 102, title = "Patrolling Westfall", npc = "Captain Danuvin", x = 56.4, y = 47.6, need = { 725 } }, -- Dwarf_Westfall.route:45
+        { accept = 13, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5, qlevel = 14, pre = { 12 } }, -- Dwarf_Westfall.route:46
+        { turnin = 153, title = "Red Leather Bandanas", npc = "Scout Galiaan", x = 54, y = 53, need = { 829 } }, -- Dwarf_Westfall.route:47
+        { turnin = 92742, title = "Testing the Wells", npc = "Alba Fairmoon", x = 52.5, y = 53, need = { 254546, 254547 } }, -- Dwarf_Westfall.route:48
+        { turnin = 92744, title = "Murloc Gills", npc = "Alba Fairmoon", x = 52.5, y = 53, need = { 254548 } }, -- Dwarf_Westfall.route:49
+        { accept = 92745, title = "The State of the Mines", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 14, preall = { 92742, 92744 } }, -- Dwarf_Westfall.route:50
+        { complete = 13, title = "The People's Militia", text = "Kill 15 Defias Pillagers and 15 Defias Looters.", x = 43.8, y = 68.9, targets = { "Defias Pillager", "Defias Looter" }, area = { 43.7, 69.3, 43.1, 70.1, 42.3, 69.5, 44.4, 67.3, 45.6, 69.4, 45.4, 70.3, 42.2, 70.5, 46.3, 67.3, 38.8, 69.6, 38.6, 58.1 } }, -- Dwarf_Westfall.route:51
+        { turnin = 103, title = "Keeper of the Flame", npc = "Captain Grayson", x = 30, y = 86, need = { 814 } }, -- Dwarf_Westfall.route:52
+        { turnin = 136, title = "Captain Sander's Hidden Treasure", npc = "Captain's Footlocker", x = 25.9, y = 47.8 }, -- Dwarf_Westfall.route:53
+        { accept = 138, title = "Captain Sander's Hidden Treasure", npc = "Captain's Footlocker", x = 25.9, y = 47.8, qlevel = 16, pre = { 136 } }, -- Dwarf_Westfall.route:54
+        { complete = 92745, title = "The State of the Mines", text = "Kill 4 Kobold Diggers and 6 Riverpaw Miners.", x = 29.6, y = 48.9, ospots = { { 45.3, 20 }, { 29.6, 48.9 } }, targets = { "Kobold Digger", "Riverpaw Miner" }, area = { 28.9, 48.7, 30.3, 49.6, 29.6, 50.6, 29.3, 46.1, 30.8, 46.2 } }, -- Dwarf_Westfall.route:55
+        { turnin = 138, title = "Captain Sander's Hidden Treasure", npc = "Broken Barrel", x = 40.5, y = 47.8 }, -- Dwarf_Westfall.route:56
+        { accept = 139, title = "Captain Sander's Hidden Treasure", npc = "Broken Barrel", x = 40.5, y = 47.8, qlevel = 16, pre = { 138 } }, -- Dwarf_Westfall.route:57
+        { turnin = 92745, title = "The State of the Mines", npc = "Alba Fairmoon", x = 52.5, y = 53 }, -- Dwarf_Westfall.route:58
+        { accept = 92747, title = "Moonbrook Espionage", npc = "Alba Fairmoon", x = 52.5, y = 53, qlevel = 15, pre = { 92745 } }, -- Dwarf_Westfall.route:59
+        { turnin = 13, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Dwarf_Westfall.route:60
+        { accept = 14, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5, qlevel = 17, pre = { 13 } }, -- Dwarf_Westfall.route:61
+        { turnin = 92909, title = "Harvesting the Harvesters", npc = "Ozwin Ironsprocket", x = 51.5, y = 32.3, need = { 255007, 255010 } }, -- Dwarf_Westfall.route:62
+        { turnin = 9, title = "The Killing Fields", npc = "Farmer Saldean", x = 56, y = 31.2 }, -- Dwarf_Westfall.route:63
+        { turnin = 139, title = "Captain Sander's Hidden Treasure", npc = "Old Jug", x = 40.6, y = 17 }, -- Dwarf_Westfall.route:64
+        { accept = 140, title = "Captain Sander's Hidden Treasure", npc = "Old Jug", x = 40.6, y = 17, qlevel = 16, pre = { 139 } }, -- Dwarf_Westfall.route:65
+        { turnin = 140, title = "Captain Sander's Hidden Treasure", npc = "Locked Chest", x = 26, y = 16.9 }, -- Dwarf_Westfall.route:66
+        { complete = 92747, title = "Moonbrook Espionage", text = "Collect 8 Suspicious Industrial Supplies (Suspicious Crate).", x = 44.4, y = 69.6, area = { 45.4, 70.2, 44.6, 70.8, 44.4, 68.1, 42.3, 69.6, 43.5, 67, 42, 71, 41.8, 67.3 }, need = { 254676 } }, -- Dwarf_Westfall.route:67
+        { complete = 14, title = "The People's Militia", text = "Kill 15 Defias Highwaymen, 5 Defias Pathstalkers and 5 Defias Knuckledusters.", x = 51.2, y = 77.7, targets = { "Defias Highwayman", "Defias Pathstalker", "Defias Knuckleduster" }, area = { 51.6, 78.2, 51.7, 77.2, 52.7, 78.4, 49.3, 77.3, 49.5, 78.9, 52.5, 73.8, 46.4, 78.3, 52.1, 72.9, 46.9, 81.1, 43.3, 79.7 } }, -- Dwarf_Westfall.route:68
+        { turnin = 92747, title = "Moonbrook Espionage", npc = "Alba Fairmoon", x = 52.5, y = 53, need = { 254676 } }, -- Dwarf_Westfall.route:69
+        { turnin = 14, title = "The People's Militia", npc = "Gryan Stoutmantle", x = 56.3, y = 47.5 }, -- Dwarf_Westfall.route:70
+        { fly = "Stormwind", npc = "Thor", x = 56.5, y = 52.6 }, -- Dwarf_Westfall.route:73
+        { train = "Stormwind" }, -- Dwarf_Westfall.route:74
+        { note = "Take the boat from Stormwind Harbor to Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Dwarf_Westfall.route:75
     },
 })

@@ -4,6 +4,7 @@ local _, ns = ...
 local QF = ns.QF
 
 local TAXI_ICON, TRAINER_ICON = 132057, 132058
+local GUARD_MENU = 4 -- more options than a trainer or flight master has
 
 -- quests whose event only starts when you click Accept yourself
 local MANUAL_ACCEPT = {
@@ -14,6 +15,72 @@ local function paused()
     return IsShiftKeyDown()
 end
 
+-- A short record of NPC windows, kept in the saved variables so an NPC that stops answering can be looked into
+-- after the /reload that frees it
+local TRACE_MAX = 40
+
+local function npcName(unit)
+    local name = UnitName(unit or "npc")
+    if name == nil or (issecretvalue and issecretvalue(name)) then return "-" end
+    return name
+end
+
+local function trace(what)
+    local db = QF.db
+    if not db then return end
+    db.dialogTrace = db.dialogTrace or {}
+    local t = db.dialogTrace
+    table.insert(t, ("%s %.2f %s [%s]%s"):format(date("%H:%M:%S"), GetTime(), what, npcName(),
+        IsShiftKeyDown() and " shift" or ""))
+    while #t > TRACE_MAX do table.remove(t, 1) end
+end
+
+for _, event in ipairs({ "GOSSIP_SHOW", "GOSSIP_CLOSED", "QUEST_GREETING", "QUEST_PROGRESS", "QUEST_FINISHED" }) do
+    QF:On(event, function() trace(event) end)
+end
+QF:On("QUEST_DETAIL", function() trace("QUEST_DETAIL " .. tostring(GetQuestID())) end)
+QF:On("QUEST_COMPLETE", function()
+    trace(("QUEST_COMPLETE %s choices=%d"):format(tostring(GetQuestID()), GetNumQuestChoices() or 0))
+end)
+QF:On("QUEST_ACCEPTED", function(_, _, id) trace("QUEST_ACCEPTED " .. tostring(id)) end)
+QF:On("QUEST_TURNED_IN", function(_, _, id) trace("QUEST_TURNED_IN " .. tostring(id)) end)
+QF:On("PLAYER_INTERACTION_MANAGER_FRAME_SHOW", function(_, _, kind) trace("interaction show " .. tostring(kind)) end)
+QF:On("PLAYER_INTERACTION_MANAGER_FRAME_HIDE", function(_, _, kind) trace("interaction hide " .. tostring(kind)) end)
+-- clicking an NPC targets it, so a click that opens nothing still shows up
+QF:On("PLAYER_TARGET_CHANGED", function()
+    if UnitExists("target") and not UnitIsPlayer("target") and not UnitCanAttack("player", "target") then
+        trace("target " .. npcName("target"))
+    end
+end)
+
+local function frameState(f)
+    if not f then return "none" end
+    return ("%s,%s,%.2f"):format(f:IsShown() and "shown" or "hidden", f:IsVisible() and "visible" or "unseen",
+        f.GetEffectiveAlpha and f:GetEffectiveAlpha() or 1)
+end
+
+local function interacting(kind)
+    local pim, types = C_PlayerInteractionManager, Enum and Enum.PlayerInteractionType
+    if not (pim and pim.IsInteractingWithNpcOfType and types and types[kind]) then return "?" end
+    return tostring(pim.IsInteractingWithNpcOfType(types[kind]))
+end
+
+-- /qf unstick: closes whatever NPC window the game still thinks is open, which /reload otherwise does
+function QF:Unstick()
+    trace(("state npc=%s exists=%s quest=%s gossip=%s questID=%s talking gossip=%s quest=%s"):format(
+        npcName(), tostring(UnitExists("npc")), frameState(QuestFrame), frameState(GossipFrame),
+        tostring(GetQuestID and GetQuestID()), interacting("Gossip"), interacting("QuestGiver")))
+    local copy = {}
+    for i, line in ipairs(self.db.dialogTrace or {}) do copy[i] = line end
+    self.db.stuckReports = self.db.stuckReports or {}
+    table.insert(self.db.stuckReports, { when = date("%Y-%m-%d %H:%M:%S"), lines = copy })
+    while #self.db.stuckReports > 5 do table.remove(self.db.stuckReports, 1) end
+    CloseQuest()
+    if C_GossipInfo and C_GossipInfo.CloseGossip then C_GossipInfo.CloseGossip() elseif CloseGossip then CloseGossip() end
+    self:Print("Closed the NPC window the game still had open. Talk to the NPC again. If this keeps happening, "
+        .. "please report it: what happened is saved at your next /reload.")
+end
+
 -- Gossip
 
 local function selectGossipOptionByIcon(icon, pattern)
@@ -22,6 +89,7 @@ local function selectGossipOptionByIcon(icon, pattern)
     for i, opt in ipairs(options) do
         local name = (opt.name or ""):lower()
         if opt.icon == icon or (pattern and name:find(pattern)) then
+            trace("picks option " .. tostring(opt.gossipOptionID or opt.orderIndex))
             if opt.gossipOptionID then
                 C_GossipInfo.SelectOption(opt.gossipOptionID, "", true)
             elseif opt.orderIndex and C_GossipInfo.SelectOptionByIndex then
@@ -155,6 +223,7 @@ local function gossipPick(self)
         for _, q in ipairs(C_GossipInfo.GetActiveQuests() or {}) do
             if q.isComplete and self:WantsTurnin(q.questID, q.title) and fresh(q.questID, q.title) then
                 self:Debug("Gossip: turning in", q.questID, q.title)
+                trace("picks turn-in " .. tostring(q.questID))
                 C_GossipInfo.SelectActiveQuest(q.questID)
                 return
             end
@@ -165,6 +234,7 @@ local function gossipPick(self)
         for _, q in ipairs(C_GossipInfo.GetAvailableQuests() or {}) do
             if self:WantsAccept(q.questID, q.title) and fresh(q.questID, q.title) then
                 self:Debug("Gossip: accepting", q.questID, q.title)
+                trace("picks quest " .. tostring(q.questID))
                 C_GossipInfo.SelectAvailableQuest(q.questID)
                 return
             end
@@ -174,6 +244,10 @@ local function gossipPick(self)
     if not self.db.autoGossip then return end
     local step = self:CurrentStep()
     if not step then return end
+    -- a city guard's directions ("Class Trainer", "Flight Master") are a long list: only the step's own NPC
+    -- or a short trainer or flight master menu is picked from
+    local options = C_GossipInfo.GetOptions and C_GossipInfo.GetOptions() or {}
+    if not (step.npc and UnitName("npc") == step.npc) and #options > GUARD_MENU then return end
     if step.type == "fly" or step.type == "getfp" then
         selectGossipOptionByIcon(TAXI_ICON, "fly")
     elseif step.type == "train" then
@@ -196,6 +270,7 @@ local function greetingPick(self)
             local title, isComplete = GetActiveTitle(i)
             local id = GetActiveQuestID and GetActiveQuestID(i)
             if isComplete and self:WantsTurnin(id, title) and fresh(id, title) then
+                trace("picks turn-in " .. tostring(id or title))
                 SelectActiveQuest(i)
                 return
             end
@@ -209,6 +284,7 @@ local function greetingPick(self)
                 id = select(5, GetAvailableQuestInfo(i))
             end
             if self:WantsAccept(id, title) and fresh(id, title) then
+                trace("picks quest " .. tostring(id or title))
                 SelectAvailableQuest(i)
                 return
             end
@@ -242,6 +318,7 @@ QF:On("QUEST_DETAIL", function(self)
     end
     if paused() or not self.db.autoAccept or MANUAL_ACCEPT[id] then return end
     if self:WantsAccept(id, title) then
+        trace("AcceptQuest")
         AcceptQuest()
     end
 end)
@@ -250,6 +327,7 @@ QF:On("QUEST_ACCEPT_CONFIRM", function(self, _, _, questTitle)
     -- escort quests started by someone else
     if paused() or not self.db.autoAccept then return end
     if self:WantsAccept(nil, questTitle) then
+        trace("ConfirmAcceptQuest")
         ConfirmAcceptQuest()
     end
 end)
@@ -258,6 +336,7 @@ QF:On("QUEST_PROGRESS", function(self)
     if paused() or not self.db.autoTurnin then return end
     local id, title = GetQuestID(), GetTitleText()
     if self:WantsTurnin(id, title) and IsQuestCompletable() then
+        trace("CompleteQuest")
         CompleteQuest()
     end
 end)
@@ -270,6 +349,7 @@ QF:On("QUEST_COMPLETE", function(self)
     if not self:WantsTurnin(id, title) then return end
     local choices = GetNumQuestChoices()
     if choices <= 1 then
+        trace("GetQuestReward")
         GetQuestReward(1)
     else
         self:Print("|cffffff00Choose your reward|r for |cffffd100" .. tostring(title) .. "|r (" .. choices .. " choices).")

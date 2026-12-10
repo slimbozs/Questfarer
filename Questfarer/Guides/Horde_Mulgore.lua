@@ -18,11 +18,11 @@ QF:RegisterGuide({
         { accept = 96241, title = "Talkin' bout Toxins, Mon", npc = "Mazu'kon", x = 32.5, y = 20.7, qlevel = 29 }, -- Horde_Mulgore.route:13
         { accept = 96260, title = "Stronger than Steel", npc = "Yorn Grimtotem", x = 32.5, y = 20, qlevel = 29 }, -- Horde_Mulgore.route:14
         { complete = { 96259, 96241, 96260 }, titles = { "Defending the Dead", "Talkin' bout Toxins, Mon", "Stronger than Steel" }, text = "Kill Gloomrise Hatchling. Kill Gloomrise Soldier. Collect Gloomrise Toxin Sample (Gnawed Corpse). Collect Crystalline Silk (Gloomrise Spinner).", x = 34, y = 11.6, tip = "Use the Toxin Extractor to gather 5 Gloomrise Toxin Samples from the Gnawed Corpses at Gloomrise.", items = { 273015 }, targets = { "Gloomrise Hatchling", "Gloomrise Soldier", "Gnawed Corpse" }, area = { 33.9, 11.7, 33.8, 12.5, 35, 11.6, 32.4, 11.5, 35.4, 12.5, 33.2, 9.9, 35.1, 9.9, 32.4, 9.9, 32.3, 13.6, 33.4, 15.1 }, need = { 273001, 273181 } }, -- Horde_Mulgore.route:15
-        { accept = 96294, title = "A Darker Truth", text = "Loot the Bloody Parchment (Broodmother Valraxx) and use it to start the quest", x = 33.7, y = 6.8, qlevel = 30, items = { 273658 } }, -- Horde_Mulgore.route:16
+        { accept = 96294, title = "A Darker Truth", text = "Loot the Bloody Parchment (Broodmother Valraxx) and use it to start the quest", x = 33.7, y = 6.8, qlevel = 30, optional = { 96294 }, elite = true, items = { 273658 }, targets = { "Broodmother Valraxx" } }, -- Horde_Mulgore.route:16
         { turnin = 96260, title = "Stronger than Steel", npc = "Yorn Grimtotem", x = 32.5, y = 20, need = { 273181 } }, -- Horde_Mulgore.route:17
         { turnin = 96241, title = "Talkin' bout Toxins, Mon", npc = "Mazu'kon", x = 32.5, y = 20.7, need = { 273001 } }, -- Horde_Mulgore.route:18
         { turnin = 96259, title = "Defending the Dead", npc = "Muln Earthfury", x = 33.4, y = 22.6 }, -- Horde_Mulgore.route:19
-        { turnin = 96294, title = "A Darker Truth", npc = "Muln Earthfury", x = 33.4, y = 22.6 }, -- Horde_Mulgore.route:20
+        { turnin = 96294, title = "A Darker Truth", npc = "Muln Earthfury", x = 33.4, y = 22.6, optional = { 96294 } }, -- Horde_Mulgore.route:20
         { getfp = "Thunder Bluff", npc = "Tal", map = 1456, x = 47, y = 49.8 }, -- Horde_Mulgore.route:23
         { fly = "Freewind Post", npc = "Tal", map = 1456, x = 47, y = 49.8 }, -- Horde_Mulgore.route:24
     },

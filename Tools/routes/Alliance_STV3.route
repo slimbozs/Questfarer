@@ -52,10 +52,6 @@ accept   607
 turnin   607
 turnin   587
 level 40 @28.1,70.3 | Kill Bloodsail Mage and Bloodsail Raider here until level 40 (the next quests need it).
-accept   8552 @23.2,72.1
-turnin   8552
-accept   8553
-turnin   8553
 accept   209
 accept   2864 {via=crosszone}
 

@@ -96,8 +96,6 @@ turnin   91723
 accept   91724
 complete 88, 147 @69.7,79.2 || Brackwell Pumpkin Patch. Kill the guards around Princess one at a time.
 complete 91733
-accept 91740 @77.0,84.6
-turnin 91740
 complete 52 @80.0,80.6 | Kill 8 Prowlers and 5 Young Forest Bears.
 turnin   91733
 turnin 37 || The body lies by the river to the north.
@@ -105,7 +103,6 @@ accept 45
 complete 83 @74.0,52.0
 complete 91724
 complete 91725
-accept 91746 @74.9,39.0
 turnin 45 || In the murloc village - clear around you first.
 accept 71
 complete 5545 @81.3,61.3 | Loot Bundles of Wood by the logs north of Eastvale.
@@ -123,7 +120,6 @@ turnin   91777
 turnin   61
 
 # Goldshire
-turnin 91746
 turnin 112
 accept 114
 turnin 147

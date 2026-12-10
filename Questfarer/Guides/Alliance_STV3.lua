@@ -57,19 +57,15 @@ QF:RegisterGuide({
         { turnin = 607, title = "Return to MacKinley", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1 }, -- Alliance_STV3.route:52
         { turnin = 587, title = "Up to Snuff", npc = "Deeg", x = 26.9, y = 77.3, need = { 3910 } }, -- Alliance_STV3.route:53
         { level = 40, text = "Kill Bloodsail Mage and Bloodsail Raider here until level 40 (the next quests need it).", x = 28.1, y = 70.3, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_STV3.route:54
-        { accept = 8552, title = "The Monogrammed Sash", text = "Loot the Monogrammed Sash (Mok'rash) and use it to start the quest", x = 23.2, y = 72.1, qlevel = 50, items = { 3985 } }, -- Alliance_STV3.route:55
-        { turnin = 8552, title = "The Monogrammed Sash", npc = "Captain Hecklebury Smotts", x = 26.7, y = 73.6 }, -- Alliance_STV3.route:56
-        { accept = 8553, title = "The Captain's Cutlass", npc = "Captain Hecklebury Smotts", x = 26.7, y = 73.6, qlevel = 50, pre = { 8552 } }, -- Alliance_STV3.route:57
-        { turnin = 8553, title = "The Captain's Cutlass", npc = "Sprogger", x = 26.7, y = 73.6 }, -- Alliance_STV3.route:58
-        { accept = 209, title = "Skullsplitter Tusks", npc = "Kebok", x = 27, y = 77.1, qlevel = 42, pre = { 189 } }, -- Alliance_STV3.route:59
-        { accept = 2864, title = "Tran'rek", npc = "Krazek", x = 26.9, y = 77.2, qlevel = 45 }, -- Alliance_STV3.route:60
-        { accept = 2872, title = "Stoley's Debt", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 45 }, -- Alliance_STV3.route:63
-        { accept = 576, title = "Keep An Eye Out", npc = "Dizzy One-Eye", x = 28.6, y = 75.9, qlevel = 42, pre = { 597 } }, -- Alliance_STV3.route:64
-        { complete = 209, title = "Skullsplitter Tusks", text = "Collect 18 Skullsplitter Tusks (Skullsplitter Warrior, Skullsplitter Axe Thrower).", x = 46.4, y = 40.3, targets = { "Skullsplitter Warrior", "Skullsplitter Axe Thrower", "Skullsplitter Mystic" }, area = { 46.6, 40.4, 46.9, 39.7, 47.8, 40.1, 47.5, 39.3, 45, 41.6, 44.3, 39.7, 46.2, 42.6, 47.7, 42.5, 44.4, 42.7, 48.8, 37.5 }, need = { 1524 } }, -- Alliance_STV3.route:65
-        { complete = 576, title = "Keep An Eye Out", text = "Collect Dizzy's Eye (Bloodsail Deckhand, Bloodsail Warlock).", x = 30.9, y = 89, tip = "Careful: Mobs well above your level stand close to this spot: Bloodsail Sea Dog (45). Come in from the quiet side and pull one at a time.", targets = { "Bloodsail Deckhand", "Bloodsail Warlock", "Bloodsail Swashbuckler" }, area = { 30.7, 89.5, 30.7, 90, 30, 88, 29.7, 87.5, 32.9, 88.3, 33.5, 86.5, 26.9, 83.8, 28.2, 82.4, 27.6, 82.5, 27.3, 82.5 }, need = { 3897 } }, -- Alliance_STV3.route:66
-        { turnin = 576, title = "Keep An Eye Out", npc = "Dizzy One-Eye", x = 28.6, y = 75.9, need = { 3897 } }, -- Alliance_STV3.route:67
-        { turnin = 209, title = "Skullsplitter Tusks", npc = "Kebok", x = 27, y = 77.1, need = { 1524 } }, -- Alliance_STV3.route:68
-        { fly = "Farholde Keep", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV3.route:69
-        { note = "Run to Badlands." }, -- Alliance_STV3.route:70
+        { accept = 209, title = "Skullsplitter Tusks", npc = "Kebok", x = 27, y = 77.1, qlevel = 42, pre = { 189 } }, -- Alliance_STV3.route:55
+        { accept = 2864, title = "Tran'rek", npc = "Krazek", x = 26.9, y = 77.2, qlevel = 45 }, -- Alliance_STV3.route:56
+        { accept = 2872, title = "Stoley's Debt", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 45 }, -- Alliance_STV3.route:59
+        { accept = 576, title = "Keep An Eye Out", npc = "Dizzy One-Eye", x = 28.6, y = 75.9, qlevel = 42, pre = { 597 } }, -- Alliance_STV3.route:60
+        { complete = 209, title = "Skullsplitter Tusks", text = "Collect 18 Skullsplitter Tusks (Skullsplitter Warrior, Skullsplitter Axe Thrower).", x = 46.4, y = 40.3, targets = { "Skullsplitter Warrior", "Skullsplitter Axe Thrower", "Skullsplitter Mystic" }, area = { 46.6, 40.4, 46.9, 39.7, 47.8, 40.1, 47.5, 39.3, 45, 41.6, 44.3, 39.7, 46.2, 42.6, 47.7, 42.5, 44.4, 42.7, 48.8, 37.5 }, need = { 1524 } }, -- Alliance_STV3.route:61
+        { complete = 576, title = "Keep An Eye Out", text = "Collect Dizzy's Eye (Bloodsail Deckhand, Bloodsail Warlock).", x = 30.9, y = 89, tip = "Careful: Mobs well above your level stand close to this spot: Bloodsail Sea Dog (45). Come in from the quiet side and pull one at a time.", targets = { "Bloodsail Deckhand", "Bloodsail Warlock", "Bloodsail Swashbuckler" }, area = { 30.7, 89.5, 30.7, 90, 30, 88, 29.7, 87.5, 32.9, 88.3, 33.5, 86.5, 26.9, 83.8, 28.2, 82.4, 27.6, 82.5, 27.3, 82.5 }, need = { 3897 } }, -- Alliance_STV3.route:62
+        { turnin = 576, title = "Keep An Eye Out", npc = "Dizzy One-Eye", x = 28.6, y = 75.9, need = { 3897 } }, -- Alliance_STV3.route:63
+        { turnin = 209, title = "Skullsplitter Tusks", npc = "Kebok", x = 27, y = 77.1, need = { 1524 } }, -- Alliance_STV3.route:64
+        { fly = "Farholde Keep", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV3.route:65
+        { note = "Run to Badlands." }, -- Alliance_STV3.route:66
     },
 })

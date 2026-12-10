@@ -92,45 +92,41 @@ QF:RegisterGuide({
         { accept = 91724, title = "Delicate Instruments", npc = "Hamish Bergwort", x = 65.1, y = 69.8, qlevel = 10, pre = { 91723 } }, -- Human_Elwynn.route:96
         { complete = { 88, 147 }, titles = { "Princess Must Die!", "Manhunt" }, text = "Collect Brass Collar (Princess). Collect The Collector's Ring (Morgan the Collector).", x = 69.7, y = 79.2, tip = "Brackwell Pumpkin Patch. Kill the guards around Princess one at a time. On the way: \"Red Linen Goods\" (Red Linen Bandana).", targets = { "Morgan the Collector" }, area = { 69.7, 79.2, 71.1, 80.7 }, need = { 1006, 2239 } }, -- Human_Elwynn.route:97
         { complete = 91733, title = "Downstream", text = "Collect Waterlogged Axe. Collect Waterlogged Saw. Collect Waterlogged Toolbox.", x = 76.7, y = 82.5, tip = "On the way: \"Protect the Frontier\" and \"Red Linen Goods\" (Prowler, Young Forest Bear, Red Linen Bandana).", ospots = { { 76.7, 82.5 }, { 74.3, 76.4 }, { 77.4, 86.8 } }, area = { 76.7, 82.5, 76.7, 82.4, 77.3, 86.7, 77.5, 86.8, 74.5, 76.4 }, need = { 247817, 247813, 247818 } }, -- Human_Elwynn.route:98
-        { accept = 91740, title = "Croaky's Head", text = "Loot the Croaky's Head (Croaky) and use it to start the quest", x = 77, y = 84.6, qlevel = 11, items = { 247826 } }, -- Human_Elwynn.route:99
-        { turnin = 91740, title = "Croaky's Head", npc = "Merell Ross", x = 84.8, y = 79.3, tip = "On the way: \"Protect the Frontier\" (Prowler, Young Forest Bear)." }, -- Human_Elwynn.route:100
-        { complete = 52, title = "Protect the Frontier", text = "Kill 8 Prowlers and 5 Young Forest Bears.", x = 80, y = 80.6, ospots = { { 80.3, 80.7 }, { 62.7, 77.9 } }, targets = { "Prowler", "Young Forest Bear" }, area = { 80.5, 80.7, 79.3, 79.7, 80.6, 78.8, 79.6, 82.8, 81.3, 82.5, 81.2, 77.2, 82.8, 84, 79, 76.2, 76.2, 77.9, 77.3, 76.5 } }, -- Human_Elwynn.route:101
-        { turnin = 91733, title = "Downstream", npc = "Ormin Pelford", x = 76.5, y = 71.9, need = { 247817, 247813, 247818 } }, -- Human_Elwynn.route:102
-        { turnin = 37, title = "Find the Lost Guards", npc = "A half-eaten body", x = 72.7, y = 60.3, tip = "The body lies by the river to the north." }, -- Human_Elwynn.route:103
-        { accept = 45, title = "Discover Rolf's Fate", npc = "A half-eaten body", x = 72.7, y = 60.3, qlevel = 10, pre = { 37 } }, -- Human_Elwynn.route:104
-        { complete = 83, title = "Red Linen Goods", text = "Collect 6 Red Linen Bandanas (Defias Rogue Wizard, Defias Bandit).", x = 74, y = 52, targets = { "Defias Rogue Wizard", "Defias Bandit", "Defias Dockworker" }, area = { 74.1, 51.8, 74.5, 54, 71.7, 52, 73.4, 49.8, 76.6, 53.4, 77.2, 51.7, 71.7, 49.7, 72.3, 55, 74, 55.6, 76.8, 48.6 }, need = { 1019 } }, -- Human_Elwynn.route:105
-        { complete = 91724, title = "Delicate Instruments", text = "Kill 8 Defias Rogue Wizards.", x = 74, y = 52, targets = { "Defias Rogue Wizard" }, area = { 74.1, 51.8, 74.5, 54, 71.7, 52, 73.4, 49.8, 76.6, 53.4, 77.2, 51.7, 71.7, 49.7, 72.3, 55, 74, 55.6, 76.8, 48.6 } }, -- Human_Elwynn.route:106
-        { complete = 91725, title = "Stolen Enchanting Supplies", text = "Collect 5 Stolen Enchanting Supplies.", x = 66.7, y = 41, area = { 66.1, 40.7, 68, 41.6, 68.1, 39.9, 67.4, 42.7, 67.5, 42.7, 66.3, 39, 64.6, 40.4, 67.8, 45.2, 67.9, 49.3, 68.8, 51.1 }, need = { 247805 } }, -- Human_Elwynn.route:107
-        { accept = 91746, title = "Elmpaw's Head", text = "Loot the Elmpaw's Head (Elmpaw) and use it to start the quest", x = 74.9, y = 39, qlevel = 12, items = { 247862 } }, -- Human_Elwynn.route:108
-        { turnin = 45, title = "Discover Rolf's Fate", npc = "Rolf's corpse", x = 79.8, y = 55.5, tip = "In the murloc village - clear around you first. On the way: \"A Bundle of Trouble\" (Bundle of Wood)." }, -- Human_Elwynn.route:109
-        { accept = 71, title = "Report to Thomas", npc = "Rolf's corpse", x = 79.8, y = 55.5, qlevel = 10, pre = { 45 } }, -- Human_Elwynn.route:110
-        { complete = 5545, title = "A Bundle of Trouble", text = "Loot Bundles of Wood by the logs north of Eastvale.", x = 81.3, y = 61.3, area = { 81.3, 61.6, 81.6, 62.6, 82.8, 60.1, 81.8, 59.2, 78.9, 61.1, 79, 59.6, 79.3, 63.4, 83.5, 59.2, 85.2, 61, 77.2, 60.5 }, need = { 13872 } }, -- Human_Elwynn.route:111
-        { turnin = 91732, title = "Good Steel", npc = "Hagar Lowe", x = 82.5, y = 63.8, need = { 247816 } }, -- Human_Elwynn.route:112
-        { turnin = 5545, title = "A Bundle of Trouble", npc = "Supervisor Raelen", x = 81.4, y = 66.1, need = { 13872 } }, -- Human_Elwynn.route:113
-        { turnin = 83, title = "Red Linen Goods", npc = "Sara Timberlain", x = 79.5, y = 68.8, need = { 1019 } }, -- Human_Elwynn.route:114
-        { turnin = 52, title = "Protect the Frontier", npc = "Guard Thomas", x = 74, y = 72.2 }, -- Human_Elwynn.route:115
-        { turnin = 71, title = "Report to Thomas", npc = "Guard Thomas", x = 74, y = 72.2 }, -- Human_Elwynn.route:116
-        { accept = 39, title = "Deliver Thomas' Report", npc = "Guard Thomas", x = 74, y = 72.2, qlevel = 10, pre = { 71 } }, -- Human_Elwynn.route:117
-        { turnin = 91724, title = "Delicate Instruments", npc = "Hamish Bergwort", x = 65.1, y = 69.8 }, -- Human_Elwynn.route:118
-        { turnin = 91725, title = "Stolen Enchanting Supplies", npc = "Blixie Fitzwink", x = 63.2, y = 72.6, need = { 247805 } }, -- Human_Elwynn.route:119
-        { turnin = 91777, title = "Rare Books", npc = "Brother Paxton", x = 49.6, y = 40.4, optional = { 91777 }, need = { 248003, 248004 } }, -- Human_Elwynn.route:122
-        { turnin = 61, title = "Shipment to Stormwind", npc = "Morgan Pestle", map = 1453, x = 63.2, y = 74.4 }, -- Human_Elwynn.route:123
-        { turnin = 91746, title = "Elmpaw's Head", npc = "Helene Peltskinner", x = 46.2, y = 62.2 }, -- Human_Elwynn.route:126
-        { turnin = 112, title = "Collecting Kelp", npc = "William Pestle", x = 43.3, y = 65.7, need = { 1256 } }, -- Human_Elwynn.route:127
-        { accept = 114, title = "The Escape", npc = "William Pestle", x = 43.3, y = 65.7, qlevel = 7, pre = { 112 } }, -- Human_Elwynn.route:128
-        { turnin = 147, title = "Manhunt", npc = "Marshal Dughan", x = 42.1, y = 65.9, need = { 2239 } }, -- Human_Elwynn.route:129
-        { turnin = 76, title = "The Jasperlode Mine", npc = "Marshal Dughan", x = 42.1, y = 65.9 }, -- Human_Elwynn.route:130
-        { accept = 239, title = "Westbrook Garrison Needs Help!", npc = "Marshal Dughan", x = 42.1, y = 65.9, qlevel = 10, pre = { 76 } }, -- Human_Elwynn.route:131
-        { turnin = 39, title = "Deliver Thomas' Report", npc = "Marshal Dughan", x = 42.1, y = 65.9 }, -- Human_Elwynn.route:132
-        { train = "Goldshire" }, -- Human_Elwynn.route:133
-        { turnin = 114, title = "The Escape", npc = "Maybell Maclure", x = 43.1, y = 89.6 }, -- Human_Elwynn.route:136
-        { turnin = 87, title = "Goldtooth", npc = "\"Auntie\" Bernice Stonefield", x = 34.5, y = 84.2, need = { 981 } }, -- Human_Elwynn.route:137
-        { turnin = 88, title = "Princess Must Die!", npc = "Ma Stonefield", x = 34.7, y = 84.5, need = { 1006 } }, -- Human_Elwynn.route:138
-        { accept = 11, title = "Riverpaw Gnoll Bounty", npc = "Deputy Rainer", x = 24.2, y = 74.5, qlevel = 10, pre = { 76 } }, -- Human_Elwynn.route:139
-        { turnin = 239, title = "Westbrook Garrison Needs Help!", npc = "Deputy Rainer", x = 24.2, y = 74.5 }, -- Human_Elwynn.route:140
-        { complete = 11, title = "Riverpaw Gnoll Bounty", text = "Collect 8 Painted Gnoll Armbands (Riverpaw Runt, Riverpaw Outrunner).", x = 26.8, y = 88, targets = { "Riverpaw Outrunner", "Riverpaw Runt" }, area = { 27.7, 88.3, 26.5, 86.8, 25.4, 88.6, 27.7, 86.6, 26.7, 90.2, 26.3, 85, 30.9, 89.1, 26, 92.7, 24.8, 92.9, 28.6, 93 }, need = { 782 } }, -- Human_Elwynn.route:141
-        { turnin = 11, title = "Riverpaw Gnoll Bounty", npc = "Deputy Rainer", x = 24.2, y = 74.5, need = { 782 } }, -- Human_Elwynn.route:142
-        { turnin = 109, title = "Report to Gryan Stoutmantle", npc = "Gryan Stoutmantle", map = 1436, x = 56.3, y = 47.5, tip = "Follow the road west to Sentinel Hill in Westfall." }, -- Human_Elwynn.route:143
-        { getfp = "Sentinel Hill", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- Human_Elwynn.route:144
+        { complete = 52, title = "Protect the Frontier", text = "Kill 8 Prowlers and 5 Young Forest Bears.", x = 80, y = 80.6, ospots = { { 80.3, 80.7 }, { 62.7, 77.9 } }, targets = { "Prowler", "Young Forest Bear" }, area = { 80.5, 80.7, 79.3, 79.7, 80.6, 78.8, 79.6, 82.8, 81.3, 82.5, 81.2, 77.2, 82.8, 84, 79, 76.2, 76.2, 77.9, 77.3, 76.5 } }, -- Human_Elwynn.route:99
+        { turnin = 91733, title = "Downstream", npc = "Ormin Pelford", x = 76.5, y = 71.9, need = { 247817, 247813, 247818 } }, -- Human_Elwynn.route:100
+        { turnin = 37, title = "Find the Lost Guards", npc = "A half-eaten body", x = 72.7, y = 60.3, tip = "The body lies by the river to the north." }, -- Human_Elwynn.route:101
+        { accept = 45, title = "Discover Rolf's Fate", npc = "A half-eaten body", x = 72.7, y = 60.3, qlevel = 10, pre = { 37 } }, -- Human_Elwynn.route:102
+        { complete = 83, title = "Red Linen Goods", text = "Collect 6 Red Linen Bandanas (Defias Rogue Wizard, Defias Bandit).", x = 74, y = 52, targets = { "Defias Rogue Wizard", "Defias Bandit", "Defias Dockworker" }, area = { 74.1, 51.8, 74.5, 54, 71.7, 52, 73.4, 49.8, 76.6, 53.4, 77.2, 51.7, 71.7, 49.7, 72.3, 55, 74, 55.6, 76.8, 48.6 }, need = { 1019 } }, -- Human_Elwynn.route:103
+        { complete = 91724, title = "Delicate Instruments", text = "Kill 8 Defias Rogue Wizards.", x = 74, y = 52, targets = { "Defias Rogue Wizard" }, area = { 74.1, 51.8, 74.5, 54, 71.7, 52, 73.4, 49.8, 76.6, 53.4, 77.2, 51.7, 71.7, 49.7, 72.3, 55, 74, 55.6, 76.8, 48.6 } }, -- Human_Elwynn.route:104
+        { complete = 91725, title = "Stolen Enchanting Supplies", text = "Collect 5 Stolen Enchanting Supplies.", x = 66.7, y = 41, area = { 66.1, 40.7, 68, 41.6, 68.1, 39.9, 67.4, 42.7, 67.5, 42.7, 66.3, 39, 64.6, 40.4, 67.8, 45.2, 67.9, 49.3, 68.8, 51.1 }, need = { 247805 } }, -- Human_Elwynn.route:105
+        { turnin = 45, title = "Discover Rolf's Fate", npc = "Rolf's corpse", x = 79.8, y = 55.5, tip = "In the murloc village - clear around you first. On the way: \"A Bundle of Trouble\" (Bundle of Wood)." }, -- Human_Elwynn.route:106
+        { accept = 71, title = "Report to Thomas", npc = "Rolf's corpse", x = 79.8, y = 55.5, qlevel = 10, pre = { 45 } }, -- Human_Elwynn.route:107
+        { complete = 5545, title = "A Bundle of Trouble", text = "Loot Bundles of Wood by the logs north of Eastvale.", x = 81.3, y = 61.3, area = { 81.3, 61.6, 81.6, 62.6, 82.8, 60.1, 81.8, 59.2, 78.9, 61.1, 79, 59.6, 79.3, 63.4, 83.5, 59.2, 85.2, 61, 77.2, 60.5 }, need = { 13872 } }, -- Human_Elwynn.route:108
+        { turnin = 91732, title = "Good Steel", npc = "Hagar Lowe", x = 82.5, y = 63.8, need = { 247816 } }, -- Human_Elwynn.route:109
+        { turnin = 5545, title = "A Bundle of Trouble", npc = "Supervisor Raelen", x = 81.4, y = 66.1, need = { 13872 } }, -- Human_Elwynn.route:110
+        { turnin = 83, title = "Red Linen Goods", npc = "Sara Timberlain", x = 79.5, y = 68.8, need = { 1019 } }, -- Human_Elwynn.route:111
+        { turnin = 52, title = "Protect the Frontier", npc = "Guard Thomas", x = 74, y = 72.2 }, -- Human_Elwynn.route:112
+        { turnin = 71, title = "Report to Thomas", npc = "Guard Thomas", x = 74, y = 72.2 }, -- Human_Elwynn.route:113
+        { accept = 39, title = "Deliver Thomas' Report", npc = "Guard Thomas", x = 74, y = 72.2, qlevel = 10, pre = { 71 } }, -- Human_Elwynn.route:114
+        { turnin = 91724, title = "Delicate Instruments", npc = "Hamish Bergwort", x = 65.1, y = 69.8 }, -- Human_Elwynn.route:115
+        { turnin = 91725, title = "Stolen Enchanting Supplies", npc = "Blixie Fitzwink", x = 63.2, y = 72.6, need = { 247805 } }, -- Human_Elwynn.route:116
+        { turnin = 91777, title = "Rare Books", npc = "Brother Paxton", x = 49.6, y = 40.4, optional = { 91777 }, need = { 248003, 248004 } }, -- Human_Elwynn.route:119
+        { turnin = 61, title = "Shipment to Stormwind", npc = "Morgan Pestle", map = 1453, x = 63.2, y = 74.4 }, -- Human_Elwynn.route:120
+        { turnin = 112, title = "Collecting Kelp", npc = "William Pestle", x = 43.3, y = 65.7, need = { 1256 } }, -- Human_Elwynn.route:123
+        { accept = 114, title = "The Escape", npc = "William Pestle", x = 43.3, y = 65.7, qlevel = 7, pre = { 112 } }, -- Human_Elwynn.route:124
+        { turnin = 147, title = "Manhunt", npc = "Marshal Dughan", x = 42.1, y = 65.9, need = { 2239 } }, -- Human_Elwynn.route:125
+        { turnin = 76, title = "The Jasperlode Mine", npc = "Marshal Dughan", x = 42.1, y = 65.9 }, -- Human_Elwynn.route:126
+        { accept = 239, title = "Westbrook Garrison Needs Help!", npc = "Marshal Dughan", x = 42.1, y = 65.9, qlevel = 10, pre = { 76 } }, -- Human_Elwynn.route:127
+        { turnin = 39, title = "Deliver Thomas' Report", npc = "Marshal Dughan", x = 42.1, y = 65.9 }, -- Human_Elwynn.route:128
+        { train = "Goldshire" }, -- Human_Elwynn.route:129
+        { turnin = 114, title = "The Escape", npc = "Maybell Maclure", x = 43.1, y = 89.6 }, -- Human_Elwynn.route:132
+        { turnin = 87, title = "Goldtooth", npc = "\"Auntie\" Bernice Stonefield", x = 34.5, y = 84.2, need = { 981 } }, -- Human_Elwynn.route:133
+        { turnin = 88, title = "Princess Must Die!", npc = "Ma Stonefield", x = 34.7, y = 84.5, need = { 1006 } }, -- Human_Elwynn.route:134
+        { accept = 11, title = "Riverpaw Gnoll Bounty", npc = "Deputy Rainer", x = 24.2, y = 74.5, qlevel = 10, pre = { 76 } }, -- Human_Elwynn.route:135
+        { turnin = 239, title = "Westbrook Garrison Needs Help!", npc = "Deputy Rainer", x = 24.2, y = 74.5 }, -- Human_Elwynn.route:136
+        { complete = 11, title = "Riverpaw Gnoll Bounty", text = "Collect 8 Painted Gnoll Armbands (Riverpaw Runt, Riverpaw Outrunner).", x = 26.8, y = 88, targets = { "Riverpaw Outrunner", "Riverpaw Runt" }, area = { 27.7, 88.3, 26.5, 86.8, 25.4, 88.6, 27.7, 86.6, 26.7, 90.2, 26.3, 85, 30.9, 89.1, 26, 92.7, 24.8, 92.9, 28.6, 93 }, need = { 782 } }, -- Human_Elwynn.route:137
+        { turnin = 11, title = "Riverpaw Gnoll Bounty", npc = "Deputy Rainer", x = 24.2, y = 74.5, need = { 782 } }, -- Human_Elwynn.route:138
+        { turnin = 109, title = "Report to Gryan Stoutmantle", npc = "Gryan Stoutmantle", map = 1436, x = 56.3, y = 47.5, tip = "Follow the road west to Sentinel Hill in Westfall." }, -- Human_Elwynn.route:139
+        { getfp = "Sentinel Hill", npc = "Thor", map = 1436, x = 56.5, y = 52.6 }, -- Human_Elwynn.route:140
     },
 })

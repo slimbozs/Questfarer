@@ -59,14 +59,10 @@ turnin   3783
 accept   977
 turnin   4809
 accept   4810
-accept   5123
 complete 977 @70.3,40.0
 getfp Everlook @62.3,36.6 {npc=Maethrya}
 turnin   977
 turnin   92859
-turnin   5123
-accept   5128
-turnin   5128
 
 # On to Silithus (the best zone from here)
 hearth Everlook

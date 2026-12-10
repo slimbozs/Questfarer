@@ -30,10 +30,10 @@ accept   22
 accept   92909
 complete 12 @49.1,46.5
 accept   103
+level 13 @31.7,70.2 | Kill Riverpaw gnolls here until level 13 (Patrolling Westfall needs it).
 complete 102 @31.7,70.2
 complete 38 @28.6,34.8 {race=Human,NightElf}
 complete 92744 @34.2,16.7
-level 12 @34.3,47.8 | Kill Harvest Golem and Coyote Packleader here until level 12 (the next quests need it).
 complete 103 @38.4,50.9
 turnin   92742
 turnin   92744
@@ -48,11 +48,12 @@ accept   9
 turnin   22
 turnin   38 {race=Human,NightElf}
 complete 9 @51.3,22.5
-complete 92745, 153 @45.3,20.0
+complete 153 @45.3,20.0
 turnin   9
 complete 92909 @55.8,34.5
 turnin   92909
 level 14 @53.7,43.9 | Kill Defias Smuggler and Coyote here until level 14 (the next quests need it).
+complete 92745 @29.6,48.9
 turnin   153
 turnin   92745
 accept   92747

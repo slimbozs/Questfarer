@@ -64,15 +64,11 @@ QF:RegisterGuide({
         { accept = 977, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6, qlevel = 58, pre = { 3783 } }, -- Alliance_Winterspring.route:59
         { turnin = 4809, title = "Chillwind Horns", npc = "Felnok Steelspring", x = 61.6, y = 38.6, need = { 12444 } }, -- Alliance_Winterspring.route:60
         { accept = 4810, title = "Return to Tinkee", npc = "Felnok Steelspring", x = 61.6, y = 38.6, qlevel = 54, pre = { 4809 } }, -- Alliance_Winterspring.route:61
-        { accept = 5123, title = "The Final Piece", text = "Loot the Crudely-written Log (High Chief Winterfall) and use it to start the quest", x = 69.6, y = 38.3, tip = "On the way: \"Are We There, Yeti?\" (Pristine Yeti Horn).", qlevel = 59, pre = { 5087 }, items = { 12842 } }, -- Alliance_Winterspring.route:62
-        { complete = 977, title = "Are We There, Yeti?", text = "Collect 2 Pristine Yeti Horns (Ice Thistle Matriarch, Ice Thistle Patriarch).", x = 70.3, y = 40, targets = { "Ice Thistle Matriarch", "Ice Thistle Patriarch" }, area = { 70, 39.8, 70.3, 40.6, 70.2, 38.8, 68.9, 41, 66.8, 41, 64.9, 40.4, 65.9, 43.6, 67.7, 46.3 }, need = { 12367 } }, -- Alliance_Winterspring.route:63
-        { getfp = "Everlook", npc = "Maethrya", x = 62.3, y = 36.6 }, -- Alliance_Winterspring.route:64
-        { turnin = 977, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6, need = { 12367 } }, -- Alliance_Winterspring.route:65
-        { turnin = 92859, title = "Shroud of the Winter Wilds", npc = "Evie Whirlbrew", x = 60.8, y = 37.8, need = { 281241, 281242 } }, -- Alliance_Winterspring.route:66
-        { turnin = 5123, title = "The Final Piece", npc = "Donova Snowden", x = 31.3, y = 45.2 }, -- Alliance_Winterspring.route:67
-        { accept = 5128, title = "Words of the High Chief", npc = "Donova Snowden", x = 31.3, y = 45.2, qlevel = 59, pre = { 5123 } }, -- Alliance_Winterspring.route:68
-        { turnin = 5128, title = "Words of the High Chief", npc = "Kelek Skykeeper", map = 1448, x = 51.1, y = 81.8 }, -- Alliance_Winterspring.route:69
-        { hearth = "Everlook" }, -- Alliance_Winterspring.route:72
-        { fly = "Cenarion Hold", npc = "Maethrya", x = 62.3, y = 36.6 }, -- Alliance_Winterspring.route:73
+        { complete = 977, title = "Are We There, Yeti?", text = "Collect 2 Pristine Yeti Horns (Ice Thistle Matriarch, Ice Thistle Patriarch).", x = 70.3, y = 40, targets = { "Ice Thistle Matriarch", "Ice Thistle Patriarch" }, area = { 70, 39.8, 70.3, 40.6, 70.2, 38.8, 68.9, 41, 66.8, 41, 64.9, 40.4, 65.9, 43.6, 67.7, 46.3 }, need = { 12367 } }, -- Alliance_Winterspring.route:62
+        { getfp = "Everlook", npc = "Maethrya", x = 62.3, y = 36.6 }, -- Alliance_Winterspring.route:63
+        { turnin = 977, title = "Are We There, Yeti?", npc = "Umi Rumplesnicker", x = 60.9, y = 37.6, need = { 12367 } }, -- Alliance_Winterspring.route:64
+        { turnin = 92859, title = "Shroud of the Winter Wilds", npc = "Evie Whirlbrew", x = 60.8, y = 37.8, need = { 281241, 281242 } }, -- Alliance_Winterspring.route:65
+        { hearth = "Everlook" }, -- Alliance_Winterspring.route:68
+        { fly = "Cenarion Hold", npc = "Maethrya", x = 62.3, y = 36.6 }, -- Alliance_Winterspring.route:69
     },
 })
