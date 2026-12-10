@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.10
+
+- New command: /qf unstick. If an NPC stops answering, it closes the NPC window the game still thinks is open,
+  so you no longer need /reload. It also saves a short record of what happened, for bug reports.
+- If the game blocks one of Questfarer's actions, chat says which one, so it can be reported.
+- City guards: the guide no longer picks from a guard's long list of directions.
+- Quests that start from an elite's drop are left out: Croaky's Head and Elmpaw's Head (Elwynn Forest), The
+  Monogrammed Sash and the rest of that chain (Stranglethorn Vale), The Final Piece and Words of the High Chief
+  (Winterspring), and Baron Marinous (Darkshore).
+- Westfall: a "reach level 13" step at the gnolls before Patrolling Westfall, skipped if you are already 13.
+  The State of the Mines has its own spot. Dwarf & Gnome also do Moonbrook Espionage.
+
 ## 1.5.9
 
 - The arrow follows a quest's objectives: when they are in different places (Testing the Wells), it moves on to
