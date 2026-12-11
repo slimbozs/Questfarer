@@ -16,7 +16,7 @@ accept   1138
 sethearth Auberdine @37.0,44.1 {npc=Innkeeper Shaussiy} || Talk to the innkeeper and choose "Make this inn your home".
 accept   983
 accept   98025
-accept   4740
+accept   4740 {optional=1} || Murkdeep comes after waves of murlocs and is hard solo. Alone? Click Onward and the quest is left out.
 accept   947
 accept   4811
 accept   729
@@ -96,7 +96,7 @@ accept   4732
 accept   4733
 turnin   729
 accept   731
-complete 1003, 4740 @39.5,79.4
+complete 1003, 4740 @39.5,79.4 || Murkdeep: murlocs come in waves first, then him. Too hard? Abandon WANTED: Murkdeep! and the guide moves on.
 turnin   948
 accept   944
 turnin   1003

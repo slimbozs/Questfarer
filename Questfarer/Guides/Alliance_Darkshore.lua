@@ -20,7 +20,7 @@ QF:RegisterGuide({
         { sethearth = "Auberdine", npc = "Innkeeper Shaussiy", x = 37, y = 44.1, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Darkshore.route:16
         { accept = 983, title = "Buzzbox 827", npc = "Wizbang Cranktoggle", x = 37, y = 44.1, qlevel = 10 }, -- Alliance_Darkshore.route:17
         { accept = 98025, title = "WANTED: Jai'vhanel", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, qlevel = 13 }, -- Alliance_Darkshore.route:18
-        { accept = 4740, title = "WANTED: Murkdeep!", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, qlevel = 18 }, -- Alliance_Darkshore.route:19
+        { accept = 4740, title = "WANTED: Murkdeep!", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, tip = "Murkdeep comes after waves of murlocs and is hard solo. Alone? Click Onward and the quest is left out.", qlevel = 18, optional = { 4740 } }, -- Alliance_Darkshore.route:19
         { accept = 947, title = "Cave Mushrooms", npc = "Barithras Moonshade", x = 37.3, y = 43.6, qlevel = 17 }, -- Alliance_Darkshore.route:20
         { accept = 4811, title = "The Red Crystal", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, qlevel = 14 }, -- Alliance_Darkshore.route:21
         { accept = 729, title = "The Absent Minded Prospector", npc = "Archaeologist Hollee", x = 37.4, y = 41.8, qlevel = 20 }, -- Alliance_Darkshore.route:22
@@ -99,7 +99,7 @@ QF:RegisterGuide({
         { accept = 4733, title = "Beached Sea Creature", npc = "Beached Sea Creature", x = 31.3, y = 87.4, qlevel = 19, pre = { 4681 } }, -- Alliance_Darkshore.route:96
         { turnin = 729, title = "The Absent Minded Prospector", npc = "Prospector Remtravel", x = 35.7, y = 83.7 }, -- Alliance_Darkshore.route:97
         { accept = 731, title = "The Absent Minded Prospector", npc = "Prospector Remtravel", x = 35.7, y = 83.7, qlevel = 20, pre = { 729 } }, -- Alliance_Darkshore.route:98
-        { complete = { 1003, 4740 }, titles = { "Buzzbox 525", "WANTED: Murkdeep!" }, text = "Collect 4 Grizzled Scalps (Grizzled Thistle Bear, Den Mother). Kill Murkdeep.", x = 39.5, y = 79.4, spots = { { 39.2, 81 }, { 36.4, 76.5 } }, targets = { "Grizzled Thistle Bear", "Den Mother", "Murkdeep" }, area = { 40.1, 79.8, 39.8, 80.8, 37.8, 78.6, 40.4, 81.1, 39.1, 76.3, 40.3, 75.9, 36.4, 76.5, 43, 82.5, 45, 81.4, 38.2, 71.1 }, need = { 5414 } }, -- Alliance_Darkshore.route:99
+        { complete = { 1003, 4740 }, titles = { "Buzzbox 525", "WANTED: Murkdeep!" }, text = "Collect 4 Grizzled Scalps (Grizzled Thistle Bear, Den Mother). Kill Murkdeep.", x = 39.5, y = 79.4, tip = "Murkdeep: murlocs come in waves first, then him. Too hard? Abandon WANTED: Murkdeep! and the guide moves on.", optional = { 4740 }, spots = { { 39.2, 81 }, { 36.4, 76.5 } }, targets = { "Grizzled Thistle Bear", "Den Mother", "Murkdeep" }, area = { 40.1, 79.8, 39.8, 80.8, 37.8, 78.6, 40.4, 81.1, 39.1, 76.3, 40.3, 75.9, 36.4, 76.5, 43, 82.5, 45, 81.4, 38.2, 71.1 }, need = { 5414 } }, -- Alliance_Darkshore.route:99
         { turnin = 948, title = "Onu", npc = "Onu", x = 43.5, y = 76.3 }, -- Alliance_Darkshore.route:100
         { accept = 944, title = "The Master's Glaive", npc = "Onu", x = 43.5, y = 76.3, qlevel = 17, pre = { 948 } }, -- Alliance_Darkshore.route:101
         { turnin = 1003, title = "Buzzbox 525", npc = "Buzzbox 525", x = 41.4, y = 80.6, need = { 5414 } }, -- Alliance_Darkshore.route:102
@@ -118,7 +118,7 @@ QF:RegisterGuide({
         { accept = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3, qlevel = 20, pre = { 950 } }, -- Alliance_Darkshore.route:115
         { turnin = 4812, title = "As Water Cascades", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7, need = { 14339 } }, -- Alliance_Darkshore.route:116
         { accept = 4813, title = "The Fragments Within", npc = "Mysterious Red Crystal", x = 47.3, y = 48.7, qlevel = 14, pre = { 4812 } }, -- Alliance_Darkshore.route:117
-        { turnin = 4740, title = "WANTED: Murkdeep!", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Alliance_Darkshore.route:118
+        { turnin = 4740, title = "WANTED: Murkdeep!", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, optional = { 4740 } }, -- Alliance_Darkshore.route:118
         { turnin = 4813, title = "The Fragments Within", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- Alliance_Darkshore.route:119
         { turnin = 4722, title = "Beached Sea Turtle", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:120
         { turnin = 4728, title = "Beached Sea Creature", npc = "Gwennyth Bly'Leggonde", x = 36.6, y = 45.6 }, -- Alliance_Darkshore.route:121

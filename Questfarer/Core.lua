@@ -709,6 +709,27 @@ function QF:SettingsChanged()
     self:RequestUpdate()
 end
 
+-- /qf quiet: only the recorder keeps going; the old settings come back on the next /qf quiet
+local QUIET_KEYS = { "shown", "arrow", "waypoint", "mapSteps", "mapAreas", "nav", "navLine", "itemButton", "targetButton" }
+
+function QF:ToggleQuiet()
+    local db = self.db
+    if db.quiet then
+        for k, v in pairs(db.quiet) do db[k] = v end
+        db.quiet = nil
+        self:Print("The guide is back on.")
+    else
+        db.quiet = {}
+        for _, k in ipairs(QUIET_KEYS) do
+            db.quiet[k] = db[k] and true or false
+            db[k] = false
+        end
+        db.record = true
+        self:Print("Quiet: the guide, arrow and map marks are off, the recorder keeps going. /qf quiet turns them back on.")
+    end
+    self:SettingsChanged()
+end
+
 -- which: "guide", "arrow", "buttons", or nil for all
 function QF:ResetPosition(which)
     if not which or which == "guide" then self.db.point = nil end
@@ -800,6 +821,7 @@ local TOGGLE_HELP = {
 local COMMANDS = {
     { "/qf", "show or hide the guide window" },
     { "/qf options", "open the settings window (also: gear icon on the guide window)" },
+    { "/qf quiet", "hide the guide, arrow and map marks but keep recording (again: turn them back on)" },
     { "/qf help", "list all commands" },
     { "/qf skip | back", "next / previous step" },
     { "/qf fix", "go back to a skipped step the current step needs" },
@@ -927,6 +949,8 @@ SlashCmdList.QUESTFARER = function(msg)
         QF:Back()
     elseif cmd == "fix" then
         QF:FixSkipped()
+    elseif cmd == "quiet" then
+        QF:ToggleQuiet()
     elseif cmd == "unstick" or cmd == "stuck" then
         QF:Unstick()
     elseif cmd == "cp" then

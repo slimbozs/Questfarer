@@ -18,21 +18,21 @@ QF:RegisterGuide({
         { accept = 1138, title = "Fruit of the Sea", npc = "Gubber Blump", x = 36.1, y = 44.9, qlevel = 17 }, -- NightElf_Darkshore2.route:13
         { accept = 963, title = "For Love Eternal", npc = "Cerellean Whiteclaw", x = 35.7, y = 43.7, qlevel = 16 }, -- NightElf_Darkshore2.route:15
         { sethearth = "Auberdine", npc = "Innkeeper Shaussiy", x = 37, y = 44.1, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- NightElf_Darkshore2.route:16
-        { accept = 4740, title = "WANTED: Murkdeep!", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, qlevel = 18 }, -- NightElf_Darkshore2.route:17
+        { accept = 4740, title = "WANTED: Murkdeep!", npc = "WANTED: Murkdeep!", x = 37.2, y = 44.2, tip = "Murkdeep comes after waves of murlocs and is hard solo. Alone? Click Onward and the quest is left out.", qlevel = 18, optional = { 4740 } }, -- NightElf_Darkshore2.route:17
         { accept = 2138, title = "Cleansing of the Infected", npc = "Tharnariun Treetender", x = 38.8, y = 43.4, qlevel = 16, pre = { 2118 } }, -- NightElf_Darkshore2.route:18
-        { complete = 2138, title = "Cleansing of the Infected", text = "Kill 20 Rabid Thistle Bears.", x = 38.9, y = 58.4, targets = { "Rabid Thistle Bear" }, area = { 38.7, 58.9, 40.1, 58.3, 38.1, 56.6, 38.5, 60.7, 38.6, 54.6, 39.3, 63.3, 41.4, 63.2, 39.2, 65.3, 41.7, 65.2, 44.6, 63 } }, -- NightElf_Darkshore2.route:19
-        { complete = 963, title = "For Love Eternal", text = "Collect Anaya's Pendant (Anaya Dawnrunner).", x = 41.8, y = 60.7, need = { 5382 } }, -- NightElf_Darkshore2.route:20
-        { accept = 944, title = "The Master's Glaive", npc = "Onu", x = 43.5, y = 76.3, qlevel = 17, pre = { 948 } }, -- NightElf_Darkshore2.route:21
-        { complete = 944, title = "The Master's Glaive", text = "Enter the Master's Glaive.", x = 38.5, y = 86.5, tip = "Gather information, then use the Phial of Scrying to create a Scrying Bowl.", items = { 5251 } }, -- NightElf_Darkshore2.route:22
-        { turnin = 944, title = "The Master's Glaive", npc = "Scrying Bowl", x = 38.6, y = 86.2 }, -- NightElf_Darkshore2.route:23
-        { accept = 949, title = "The Twilight Camp", npc = "Scrying Bowl", x = 38.6, y = 86.2, qlevel = 17, pre = { 944 } }, -- NightElf_Darkshore2.route:24
-        { turnin = 949, title = "The Twilight Camp", npc = "Twilight Tome", x = 38.5, y = 86 }, -- NightElf_Darkshore2.route:25
-        { accept = 950, title = "Return to Onu", npc = "Twilight Tome", x = 38.5, y = 86, qlevel = 17, pre = { 949 } }, -- NightElf_Darkshore2.route:26
-        { accept = 98042, title = "It's All Fun and Games Until...", npc = "Twilight Tome", x = 38.5, y = 86, qlevel = 17, pre = { 949 } }, -- NightElf_Darkshore2.route:27
-        { complete = 98042, title = "It's All Fun and Games Until...", text = "Collect Peerless Eye (Twilight Thug, Twilight Disciple).", x = 38.8, y = 86.6, targets = { "Twilight Thug", "Twilight Disciple" }, area = { 39.1, 86.6, 38.9, 87.8 }, need = { 279279 } }, -- NightElf_Darkshore2.route:28
-        { turnin = 950, title = "Return to Onu", npc = "Onu", x = 43.5, y = 76.3 }, -- NightElf_Darkshore2.route:29
-        { accept = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3, qlevel = 20, pre = { 950 } }, -- NightElf_Darkshore2.route:30
-        { complete = 1138, title = "Fruit of the Sea", text = "Collect 6 Fine Crab Chunks (Reef Crawler, Encrusted Tide Crawler).", x = 35.4, y = 72.8, area = { 35.8, 72.8, 35.2, 72.4, 34.9, 72.3, 36, 75.2, 35.5, 77.5, 32, 80.7, 32.7, 81.4, 33, 82.9, 32.3, 83.7 }, need = { 12237 } }, -- NightElf_Darkshore2.route:31
+        { complete = 963, title = "For Love Eternal", text = "Collect Anaya's Pendant (Anaya Dawnrunner).", x = 41.8, y = 60.7, need = { 5382 } }, -- NightElf_Darkshore2.route:19
+        { accept = 944, title = "The Master's Glaive", npc = "Onu", x = 43.5, y = 76.3, tip = "On the way: \"Cleansing of the Infected\" (Rabid Thistle Bear).", qlevel = 17, pre = { 948 } }, -- NightElf_Darkshore2.route:20
+        { complete = 944, title = "The Master's Glaive", text = "Enter the Master's Glaive.", x = 38.5, y = 86.5, tip = "Gather information, then use the Phial of Scrying to create a Scrying Bowl.", items = { 5251 } }, -- NightElf_Darkshore2.route:21
+        { turnin = 944, title = "The Master's Glaive", npc = "Scrying Bowl", x = 38.6, y = 86.2 }, -- NightElf_Darkshore2.route:22
+        { accept = 949, title = "The Twilight Camp", npc = "Scrying Bowl", x = 38.6, y = 86.2, qlevel = 17, pre = { 944 } }, -- NightElf_Darkshore2.route:23
+        { turnin = 949, title = "The Twilight Camp", npc = "Twilight Tome", x = 38.5, y = 86 }, -- NightElf_Darkshore2.route:24
+        { accept = 950, title = "Return to Onu", npc = "Twilight Tome", x = 38.5, y = 86, qlevel = 17, pre = { 949 } }, -- NightElf_Darkshore2.route:25
+        { accept = 98042, title = "It's All Fun and Games Until...", npc = "Twilight Tome", x = 38.5, y = 86, qlevel = 17, pre = { 949 } }, -- NightElf_Darkshore2.route:26
+        { complete = 98042, title = "It's All Fun and Games Until...", text = "Collect Peerless Eye (Twilight Thug, Twilight Disciple).", x = 38.8, y = 86.6, targets = { "Twilight Thug", "Twilight Disciple" }, area = { 39.1, 86.6, 38.9, 87.8 }, need = { 279279 } }, -- NightElf_Darkshore2.route:27
+        { turnin = 950, title = "Return to Onu", npc = "Onu", x = 43.5, y = 76.3 }, -- NightElf_Darkshore2.route:28
+        { accept = 951, title = "Mathystra Relics", npc = "Onu", x = 43.5, y = 76.3, qlevel = 20, pre = { 950 } }, -- NightElf_Darkshore2.route:29
+        { complete = 1138, title = "Fruit of the Sea", text = "Collect 6 Fine Crab Chunks (Reef Crawler, Encrusted Tide Crawler).", x = 35.4, y = 72.8, tip = "On the way: \"Cleansing of the Infected\" (Rabid Thistle Bear).", area = { 35.8, 72.8, 35.2, 72.4, 34.9, 72.3, 36, 75.2, 35.5, 77.5, 32, 80.7, 32.7, 81.4, 33, 82.9, 32.3, 83.7 }, need = { 12237 } }, -- NightElf_Darkshore2.route:30
+        { complete = 2138, title = "Cleansing of the Infected", text = "Kill 20 Rabid Thistle Bears.", x = 38.9, y = 58.4, targets = { "Rabid Thistle Bear" }, area = { 38.7, 58.9, 40.1, 58.3, 38.1, 56.6, 38.5, 60.7, 38.6, 54.6, 39.3, 63.3, 41.4, 63.2, 39.2, 65.3, 41.7, 65.2, 44.6, 63 } }, -- NightElf_Darkshore2.route:31
         { turnin = 1138, title = "Fruit of the Sea", npc = "Gubber Blump", x = 36.1, y = 44.9, need = { 12237 } }, -- NightElf_Darkshore2.route:32
         { turnin = 963, title = "For Love Eternal", npc = "Cerellean Whiteclaw", x = 35.7, y = 43.7, need = { 5382 } }, -- NightElf_Darkshore2.route:33
         { turnin = 98042, title = "It's All Fun and Games Until...", npc = "Thundris Windweaver", x = 37.4, y = 40.1, need = { 279279 } }, -- NightElf_Darkshore2.route:34
@@ -54,8 +54,8 @@ QF:RegisterGuide({
         { turnin = 1003, title = "Buzzbox 525", npc = "Buzzbox 525", x = 41.4, y = 80.6, need = { 5414 } }, -- NightElf_Darkshore2.route:50
         { complete = 1275, title = "Researching the Corruption", text = "Collect 8 Corrupted Brain Stems (Blackfathom Oracle, Fallenroot Rogue).", x = 32.3, y = 92.9, tip = "Elite nearby, well above you: Fallenroot Rogue (22), Fallenroot Satyr (21). Keep an eye out.", targets = { "Blackfathom Oracle", "Fallenroot Rogue", "Fallenroot Satyr" }, area = { 32.1, 93.1, 31.8, 92.4, 32.8, 93.9 }, need = { 5952 } }, -- NightElf_Darkshore2.route:51
         { turnin = 729, title = "The Absent Minded Prospector", npc = "Prospector Remtravel", x = 35.7, y = 83.7, tip = "Careful: The straight way here passes mobs well above your level near 33,92: Blackfathom Oracle (22, elite). Go around them." }, -- NightElf_Darkshore2.route:52
-        { complete = 4740, title = "WANTED: Murkdeep!", text = "Kill Murkdeep.", x = 36.4, y = 76.5, targets = { "Murkdeep" } }, -- NightElf_Darkshore2.route:53
-        { turnin = 4740, title = "WANTED: Murkdeep!", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4 }, -- NightElf_Darkshore2.route:54
+        { complete = 4740, title = "WANTED: Murkdeep!", text = "Kill Murkdeep.", x = 36.4, y = 76.5, tip = "Murkdeep: murlocs come in waves first, then him. Too hard? Abandon WANTED: Murkdeep! and the guide moves on.", optional = { 4740 }, targets = { "Murkdeep" } }, -- NightElf_Darkshore2.route:53
+        { turnin = 4740, title = "WANTED: Murkdeep!", npc = "Sentinel Glynda Nal'Shea", x = 37.7, y = 43.4, optional = { 4740 } }, -- NightElf_Darkshore2.route:54
         { turnin = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", x = 38.3, y = 43, need = { 5952 } }, -- NightElf_Darkshore2.route:55
         { turnin = 2139, title = "Tharnariun's Hope", npc = "Tharnariun Treetender", x = 38.8, y = 43.4 }, -- NightElf_Darkshore2.route:56
         { hearth = "Auberdine" }, -- NightElf_Darkshore2.route:59

@@ -15,7 +15,7 @@ sethearth Auberdine @37.0,44.1 {npc=Innkeeper Shaussiy} || Talk to the innkeeper
 accept   963
 accept   1138
 accept   87760
-accept   4740
+accept   4740 {optional=1} || Murkdeep comes after waves of murlocs and is hard solo. Alone? Click Onward and the quest is left out.
 accept   1275
 accept   2138
 accept   986
@@ -39,7 +39,7 @@ turnin   1138
 turnin   87760
 complete 963 @41.8,60.7
 accept   944
-complete 986, 1003, 4740 @40.5,81.3
+complete 986, 1003, 4740 @40.5,81.3 || Murkdeep: murlocs come in waves first, then him. Too hard? Abandon WANTED: Murkdeep! and the guide moves on.
 turnin   1003
 turnin   729
 accept   731
