@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.5.11
+
+- New command: /qf quiet. It hides the guide window, the arrow and the map marks and turns navigation off, while
+  the recorder keeps going. Type it again to get your old settings back.
+- Darkshore: WANTED: Murkdeep! is optional. Murkdeep comes after waves of murlocs and is hard solo. Click Onward
+  to leave it out, or abandon it later and the guide moves on.
+- Darkshore (Dwarf & Gnome, Night Elf): Cleansing of the Infected comes later, and until then the steps tell you
+  when you pass Rabid Thistle Bears, so you can kill them on the way.
+- Darkshore (Dwarf & Gnome): Deep Ocean, Vast Sea is in, and so are Thundris Windweaver, The Cliffspring River
+  and The Blackwood Corrupted.
+
 ## 1.5.10
 
 - New command: /qf unstick. If an NPC stops answering, it closes the NPC window the game still thinks is open,

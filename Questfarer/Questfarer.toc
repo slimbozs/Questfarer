@@ -3,7 +3,7 @@
 ## IconTexture: Interface\AddOns\Questfarer\Media\icon
 ## Notes: Step-by-step 1-60 leveling guide with auto-accept, auto-turn-in, flight paths and trainer reminders.
 ## Author: ORF Studio
-## Version: 1.5.10
+## Version: 1.5.11
 ## X-License: GPL-3.0
 ## X-Curse-Project-ID: 1829000
 ## X-Credits: Quest data from QuestieDB (GPLv3), spell lists from What's Training? (MIT), routes from Shortest Path Forever by cjber (GPLv3)
