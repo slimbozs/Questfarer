@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.12
+
+- Redridge Mountains: The Price of Shoes and Messenger to Stormwind are done in one trip to Goldshire and
+  Stormwind, so you no longer run out of Redridge twice.
+- Darkshore (Dwarf & Gnome): Tools of the Highborne is in.
+- Darkshore (Dwarf & Gnome): the escort quests are in as optional steps: Therylune's Escape, Escape Through
+  Stealth, The Absent Minded Prospector and The Sleeper Has Awakened. Don't want to escort? Click Onward and the
+  quest is left out.
+
 ## 1.5.11
 
 - New command: /qf quiet. It hides the guide window, the arrow and the map marks and turns navigation off, while
