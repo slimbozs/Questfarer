@@ -31,14 +31,13 @@ turnin   98407
 complete 3741 @21.0,54.0
 turnin   3741
 accept   118
+accept   120
 accept   125
 accept   98387
 accept   20
 complete 125, 127, 150 @36.4,54.7
 turnin   125
 accept   89
-turnin   118
-accept   119
 turnin   130
 accept   131
 turnin   92
@@ -47,11 +46,21 @@ turnin   131
 turnin   150
 turnin   127
 accept   91
+turnin   89
+accept   98386
+
+# One trip for The Price of Shoes (Goldshire) and Messenger to Stormwind
+fly Stormwind @25.5,59.4 {npc=Ariena Stormfeather}
+turnin   120
+accept   121
+turnin   118
+accept   119
+hearth Lakeshire
+turnin   121
 turnin   119
 accept   124
 accept   122
-turnin   89
-accept   98386
+
 complete 122 @29.7,67.0
 complete 124 @19.3,36.2
 complete 98386 @47.9,39.3
