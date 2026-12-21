@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.13
+
+- Wetlands: The Third Fleet, The Cursed Crew, Lifting the Curse, The Eye of Paleth, Cleansing the Eye, From the
+  Ashes and Trying Times are in. Captain Halyndor is level 30, so Lifting the Curse is a little hard right at 28.
+- Duskwood: Bloom of the Heavens is in, picked up in Wetlands and handed in at Auberdine.
+- Dungeon journal: Excavation Site, one of Forever's new dungeons, is in, with its quests, bosses and loot. The
+  entrance is in the middle of Wetlands.
+
 ## 1.5.12
 
 - Redridge Mountains: The Price of Shoes and Messenger to Stormwind are done in one trip to Goldshire and
