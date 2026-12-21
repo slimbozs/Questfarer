@@ -14,45 +14,65 @@ QF:RegisterGuide({
     map = 1437,
     next = "Alliance 29 Duskwood (part 2)",
     steps = {
-        { accept = 471, title = "Apprentice's Duties", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 26, pre = { 484 } }, -- Alliance_Wetlands2.route:13
-        { sethearth = "Menethil Harbor", npc = "Innkeeper Helbrek", x = 10.7, y = 61, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Wetlands2.route:14
-        { complete = 471, title = "Apprentice's Duties", text = "Collect 6 Giant Crocolisk Skins (Giant Wetlands Crocolisk).", x = 18.4, y = 25, targets = { "Giant Wetlands Crocolisk" }, area = { 19, 24.8, 17.5, 23.5, 18.4, 27, 20.6, 24.2, 17, 26.9, 17.6, 29.1, 15.2, 29.2, 22.4, 20.9, 26.1, 22.6, 27, 19.4 }, need = { 3348 } }, -- Alliance_Wetlands2.route:15
-        { turnin = 471, title = "Apprentice's Duties", npc = "James Halloran", x = 8.6, y = 55.7, need = { 3348 } }, -- Alliance_Wetlands2.route:16
-        { accept = 98072, title = "Crocs of the Sky", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 27, pre = { 471 } }, -- Alliance_Wetlands2.route:17
-        { accept = 472, title = "Fall of Dun Modr", npc = "Harlo Barnaby", x = 10.8, y = 55.9, qlevel = 25 }, -- Alliance_Wetlands2.route:18
-        { accept = 295, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, qlevel = 27, pre = { 294 }, via = { { 34.4, 41.4 }, { 37.2, 43 } } }, -- Alliance_Wetlands2.route:19
-        { complete = 295, title = "Ormer's Revenge", text = "Kill 10 Mottled Scytheclaws and 10 Mottled Razormaws.", x = 33.9, y = 48.5, targets = { "Mottled Scytheclaw", "Mottled Razormaw" }, area = { 33.9, 48.3, 34.7, 47.1, 32.2, 48.7, 35.3, 49.5, 34.4, 50.9, 35.2, 46.3, 31.8, 46.9, 35.1, 50.8, 33.6, 44.6, 35.7, 44.1 } }, -- Alliance_Wetlands2.route:20
-        { turnin = 295, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, via = { { 34.4, 41.4 }, { 37.2, 43 } } }, -- Alliance_Wetlands2.route:21
-        { accept = 296, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, qlevel = 29, pre = { 295 }, via = { { 34.4, 41.4 }, { 37.2, 43 } } }, -- Alliance_Wetlands2.route:22
-        { accept = 98245, title = "Razormaw Needling", npc = "Howin Kindfeather", x = 49.4, y = 42.1, qlevel = 29 }, -- Alliance_Wetlands2.route:23
-        { accept = 275, title = "Blisters on The Land", npc = "Rethiel the Greenwarden", x = 56.4, y = 40.4, qlevel = 26, pre = { 277 } }, -- Alliance_Wetlands2.route:24
-        { complete = 98072, title = "Crocs of the Sky", text = "Collect 8 Pristine Crimson Scales (Crimson Whelp, Lost Whelp).", x = 62, y = 33.1, tip = "Elite nearby, well above you: Balgaras the Foul (34). Keep an eye out.", targets = { "Crimson Whelp", "Lost Whelp", "Flamesnorting Whelp" }, area = { 62, 33.1, 62.8, 34.1, 59.5, 32.7, 64.2, 31.8, 63.7, 35.3, 61, 36.8, 61.3, 38.3, 64.2, 37.9, 59.5, 39.2, 61.8, 40.1 }, need = { 279385 } }, -- Alliance_Wetlands2.route:25
-        { complete = 98245, title = "Razormaw Needling", text = "Collect 10 Razormaw Incisors (Highland Razormaw, Elder Razormaw).", x = 68.3, y = 31, targets = { "Highland Razormaw", "Elder Razormaw" }, area = { 68.7, 31.3, 67.1, 30.9, 69.3, 29.8, 67.3, 29.5, 68.1, 32.9, 70.2, 31.8, 70.3, 30, 66.8, 32.9, 69.3, 35.1, 67.3, 36.3 }, need = { 280103 } }, -- Alliance_Wetlands2.route:26
-        { accept = 98223, title = "Old Habits", npc = "Tattered Spellbook", x = 53.5, y = 54.6, qlevel = 31 }, -- Alliance_Wetlands2.route:27
-        { complete = 275, title = "Blisters on The Land", text = "Kill 12 Fen Creepers.", x = 26.6, y = 37.3, targets = { "Fen Creeper" }, area = { 27.4, 37.1, 27.1, 39.1, 25.9, 31.9, 23.6, 32, 22.5, 30, 35.6, 33.5, 20.8, 28.4, 18.5, 27.7, 33, 25.7 } }, -- Alliance_Wetlands2.route:28
-        { turnin = 98072, title = "Crocs of the Sky", npc = "James Halloran", x = 8.6, y = 55.7, need = { 279385 } }, -- Alliance_Wetlands2.route:29
-        { accept = 98240, title = "Crimson Crate Delivery", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 29, pre = { 98072 } }, -- Alliance_Wetlands2.route:30
-        { turnin = 98223, title = "Old Habits", npc = "Captain Stoutfist", x = 9.9, y = 57.5 }, -- Alliance_Wetlands2.route:31
-        { complete = 296, title = "Ormer's Revenge", text = "Collect Sarltooth's Talon (Sarltooth).", x = 33.3, y = 51.5, targets = { "Sarltooth" }, need = { 3638 } }, -- Alliance_Wetlands2.route:32
-        { turnin = 296, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, via = { { 34.4, 41.4 }, { 37.2, 43 } }, need = { 3638 } }, -- Alliance_Wetlands2.route:33
-        { turnin = 98245, title = "Razormaw Needling", npc = "Howin Kindfeather", x = 49.4, y = 42.1, need = { 280103 } }, -- Alliance_Wetlands2.route:34
-        { turnin = 98240, title = "Crimson Crate Delivery", npc = "Howin Kindfeather", x = 49.4, y = 42.1 }, -- Alliance_Wetlands2.route:35
-        { turnin = 275, title = "Blisters on The Land", npc = "Rethiel the Greenwarden", x = 56.4, y = 40.4 }, -- Alliance_Wetlands2.route:36
-        { accept = 631, title = "The Thandol Span", npc = "Rhag Garmason", x = 49.9, y = 18.2, qlevel = 31 }, -- Alliance_Wetlands2.route:37
-        { turnin = 631, title = "The Thandol Span", npc = "Ebenezer Rustlocke's Corpse", x = 51.3, y = 8 }, -- Alliance_Wetlands2.route:38
-        { accept = 632, title = "The Thandol Span", npc = "Ebenezer Rustlocke's Corpse", x = 51.3, y = 8, qlevel = 31, pre = { 631 } }, -- Alliance_Wetlands2.route:39
-        { turnin = 632, title = "The Thandol Span", npc = "Rhag Garmason", x = 49.9, y = 18.2 }, -- Alliance_Wetlands2.route:40
-        { turnin = 472, title = "Fall of Dun Modr", npc = "Longbraid the Grim", x = 49.8, y = 18.3 }, -- Alliance_Wetlands2.route:41
-        { hearth = "Menethil Harbor" }, -- Alliance_Wetlands2.route:44
-        { fly = "Stormwind", npc = "Shellei Brondir", x = 9.5, y = 59.7 }, -- Alliance_Wetlands2.route:45
-        { accept = 1274, title = "The Missing Diplomat", npc = "Thomas", map = 1453, x = 51.3, y = 47.6, qlevel = 28 }, -- Alliance_Wetlands2.route:46
-        { turnin = 1274, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1 }, -- Alliance_Wetlands2.route:47
-        { accept = 1241, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1, qlevel = 28, pre = { 1274 } }, -- Alliance_Wetlands2.route:48
-        { turnin = 1241, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1 }, -- Alliance_Wetlands2.route:49
-        { accept = 1242, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1, qlevel = 28, pre = { 1241 } }, -- Alliance_Wetlands2.route:50
-        { turnin = 1242, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Wetlands2.route:51
-        { accept = 1243, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 28, pre = { 1242 } }, -- Alliance_Wetlands2.route:52
-        { train = "Stormwind" }, -- Alliance_Wetlands2.route:53
-        { fly = "Darkshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Wetlands2.route:54
+        { accept = 471, title = "Apprentice's Duties", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 26, pre = { 484 } }, -- Alliance_Wetlands2.route:14
+        { accept = 98221, title = "From the Ashes", npc = "Captain Stoutfist", x = 9.9, y = 57.5, qlevel = 28 }, -- Alliance_Wetlands2.route:15
+        { accept = 288, title = "The Third Fleet", npc = "First Mate Fitzsimmons", x = 10.9, y = 59.6, qlevel = 27 }, -- Alliance_Wetlands2.route:16
+        { buy = { 2594 }, title = "Flagon of Mead", npc = "Innkeeper Helbrek", quest = 288, text = "For The Third Fleet.", x = 10.7, y = 61 }, -- Alliance_Wetlands2.route:17
+        { sethearth = "Menethil Harbor", npc = "Innkeeper Helbrek", x = 10.7, y = 61, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Wetlands2.route:18
+        { turnin = 288, title = "The Third Fleet", npc = "First Mate Fitzsimmons", x = 10.9, y = 59.6, need = { 2594 } }, -- Alliance_Wetlands2.route:19
+        { accept = 289, title = "The Cursed Crew", npc = "First Mate Fitzsimmons", x = 10.9, y = 59.6, qlevel = 29, pre = { 288 } }, -- Alliance_Wetlands2.route:20
+        { complete = 289, title = "The Cursed Crew", text = "Kill 13 Cursed Sailors and 5 Cursed Marines. Collect Snellig's Snuffbox (First Mate Snellig).", x = 13.9, y = 29.5, ospots = { { 13.8, 30.1 }, { 14.7, 23.9 }, { 13.8, 30.2 } }, targets = { "Cursed Sailor", "Cursed Marine", "First Mate Snellig" }, area = { 13.9, 29.3, 14, 30.2, 14.1, 24.9, 15.5, 24.1 }, need = { 3619 } }, -- Alliance_Wetlands2.route:21
+        { complete = 471, title = "Apprentice's Duties", text = "Collect 6 Giant Crocolisk Skins (Giant Wetlands Crocolisk).", x = 18.4, y = 25, targets = { "Giant Wetlands Crocolisk" }, area = { 19, 24.8, 17.5, 23.5, 18.4, 27, 20.6, 24.2, 17, 26.9, 17.6, 29.1, 15.2, 29.2, 22.4, 20.9, 26.1, 22.6, 27, 19.4 }, need = { 3348 } }, -- Alliance_Wetlands2.route:22
+        { turnin = 471, title = "Apprentice's Duties", npc = "James Halloran", x = 8.6, y = 55.7, need = { 3348 } }, -- Alliance_Wetlands2.route:23
+        { accept = 98072, title = "Crocs of the Sky", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 27, pre = { 471 } }, -- Alliance_Wetlands2.route:24
+        { accept = 472, title = "Fall of Dun Modr", npc = "Harlo Barnaby", x = 10.8, y = 55.9, qlevel = 25 }, -- Alliance_Wetlands2.route:25
+        { turnin = 289, title = "The Cursed Crew", npc = "First Mate Fitzsimmons", x = 10.9, y = 59.6, need = { 3619 } }, -- Alliance_Wetlands2.route:26
+        { accept = 290, title = "Lifting the Curse", npc = "First Mate Fitzsimmons", x = 10.9, y = 59.6, qlevel = 30, pre = { 289 } }, -- Alliance_Wetlands2.route:27
+        { accept = 295, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, qlevel = 27, pre = { 294 }, via = { { 34.4, 41.4 }, { 37.2, 43 } } }, -- Alliance_Wetlands2.route:28
+        { complete = 295, title = "Ormer's Revenge", text = "Kill 10 Mottled Scytheclaws and 10 Mottled Razormaws.", x = 33.9, y = 48.5, targets = { "Mottled Scytheclaw", "Mottled Razormaw" }, area = { 33.9, 48.3, 34.7, 47.1, 32.2, 48.7, 35.3, 49.5, 34.4, 50.9, 35.2, 46.3, 31.8, 46.9, 35.1, 50.8, 33.6, 44.6, 35.7, 44.1 } }, -- Alliance_Wetlands2.route:29
+        { turnin = 295, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, via = { { 34.4, 41.4 }, { 37.2, 43 } } }, -- Alliance_Wetlands2.route:30
+        { accept = 296, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, qlevel = 29, pre = { 295 }, via = { { 34.4, 41.4 }, { 37.2, 43 } } }, -- Alliance_Wetlands2.route:31
+        { complete = 98221, title = "From the Ashes", text = "Destroy the 4 Attack Plans in the Angerfang Encampment.", x = 45.3, y = 45.7, tip = "They are at 38.5, 46.1 (Ironforge), 45.3, 45.7 (Southshore), 45.5, 42.5 (Menethil Harbor) and 49.5, 46.9 (Thelsamar)." }, -- Alliance_Wetlands2.route:32
+        { accept = 98245, title = "Razormaw Needling", npc = "Howin Kindfeather", x = 49.4, y = 42.1, qlevel = 29 }, -- Alliance_Wetlands2.route:33
+        { accept = 98246, title = "Trying Times", npc = "Howin Kindfeather", x = 49.4, y = 42.1, qlevel = 29 }, -- Alliance_Wetlands2.route:34
+        { accept = 275, title = "Blisters on The Land", npc = "Rethiel the Greenwarden", x = 56.4, y = 40.4, qlevel = 26, pre = { 277 } }, -- Alliance_Wetlands2.route:35
+        { complete = 98072, title = "Crocs of the Sky", text = "Collect 8 Pristine Crimson Scales (Crimson Whelp, Lost Whelp).", x = 62, y = 33.1, tip = "Elite nearby, well above you: Balgaras the Foul (34). Keep an eye out.", targets = { "Crimson Whelp", "Lost Whelp", "Flamesnorting Whelp" }, area = { 62, 33.1, 62.8, 34.1, 59.5, 32.7, 64.2, 31.8, 63.7, 35.3, 61, 36.8, 61.3, 38.3, 64.2, 37.9, 59.5, 39.2, 61.8, 40.1 }, need = { 279385 } }, -- Alliance_Wetlands2.route:36
+        { complete = { 98245, 98246 }, titles = { "Razormaw Needling", "Trying Times" }, text = "Collect 10 Razormaw Incisors (Highland Razormaw, Elder Razormaw). Collect 12 Perfect Razormaw Eggs.", x = 68.3, y = 31, targets = { "Highland Razormaw", "Elder Razormaw" }, area = { 68.7, 31.3, 67.1, 30.9, 69.3, 29.8, 67.3, 29.5, 68.1, 32.9, 70.2, 31.8, 70.3, 30, 66.8, 32.9, 69.3, 35.1, 67.3, 36.3 }, need = { 280103, 280132 } }, -- Alliance_Wetlands2.route:37
+        { accept = 98223, title = "Old Habits", npc = "Tattered Spellbook", x = 53.5, y = 54.6, qlevel = 31 }, -- Alliance_Wetlands2.route:38
+        { complete = 275, title = "Blisters on The Land", text = "Kill 12 Fen Creepers.", x = 26.6, y = 37.3, targets = { "Fen Creeper" }, area = { 27.4, 37.1, 27.1, 39.1, 25.9, 31.9, 23.6, 32, 22.5, 30, 35.6, 33.5, 20.8, 28.4, 18.5, 27.7, 33, 25.7 } }, -- Alliance_Wetlands2.route:39
+        { turnin = 98072, title = "Crocs of the Sky", npc = "James Halloran", x = 8.6, y = 55.7, need = { 279385 } }, -- Alliance_Wetlands2.route:40
+        { accept = 98240, title = "Crimson Crate Delivery", npc = "James Halloran", x = 8.6, y = 55.7, qlevel = 29, pre = { 98072 } }, -- Alliance_Wetlands2.route:41
+        { turnin = 98223, title = "Old Habits", npc = "Captain Stoutfist", x = 9.9, y = 57.5 }, -- Alliance_Wetlands2.route:42
+        { turnin = 98221, title = "From the Ashes", npc = "Captain Stoutfist", x = 9.9, y = 57.5 }, -- Alliance_Wetlands2.route:43
+        { accept = 465, title = "Nek'rosh's Gambit", npc = "Captain Stoutfist", x = 9.9, y = 57.5, qlevel = 31, preall = { 464, 98221 } }, -- Alliance_Wetlands2.route:44
+        { complete = 290, title = "Lifting the Curse", text = "Collect Intrepid Strongbox Key (Captain Halyndor).", x = 15.2, y = 23.8, tip = "Captain Halyndor is level 30 and on the northern wreck. The strongbox his key opens is on the same ship. Use the key to open the Intrepid's Locked Strongbox.", targets = { "Captain Halyndor" }, need = { 2629 } }, -- Alliance_Wetlands2.route:45
+        { turnin = 290, title = "Lifting the Curse", npc = "Intrepid's Locked Strongbox", x = 14.4, y = 24, need = { 2629 } }, -- Alliance_Wetlands2.route:46
+        { accept = 292, title = "The Eye of Paleth", npc = "Intrepid's Locked Strongbox", x = 14.4, y = 24, qlevel = 30, pre = { 290 } }, -- Alliance_Wetlands2.route:47
+        { complete = 296, title = "Ormer's Revenge", text = "Collect Sarltooth's Talon (Sarltooth).", x = 33.3, y = 51.5, targets = { "Sarltooth" }, need = { 3638 } }, -- Alliance_Wetlands2.route:48
+        { turnin = 296, title = "Ormer's Revenge", npc = "Ormer Ironbraid", x = 38.2, y = 50.9, via = { { 34.4, 41.4 }, { 37.2, 43 } }, need = { 3638 } }, -- Alliance_Wetlands2.route:49
+        { turnin = 465, title = "Nek'rosh's Gambit", npc = "Dragonmaw Catapult", x = 47.5, y = 47 }, -- Alliance_Wetlands2.route:50
+        { turnin = 98245, title = "Razormaw Needling", npc = "Howin Kindfeather", x = 49.4, y = 42.1, need = { 280103 } }, -- Alliance_Wetlands2.route:51
+        { turnin = 98246, title = "Trying Times", npc = "Howin Kindfeather", x = 49.4, y = 42.1, need = { 280132 } }, -- Alliance_Wetlands2.route:52
+        { turnin = 98240, title = "Crimson Crate Delivery", npc = "Howin Kindfeather", x = 49.4, y = 42.1 }, -- Alliance_Wetlands2.route:53
+        { turnin = 275, title = "Blisters on The Land", npc = "Rethiel the Greenwarden", x = 56.4, y = 40.4 }, -- Alliance_Wetlands2.route:54
+        { accept = 631, title = "The Thandol Span", npc = "Rhag Garmason", x = 49.9, y = 18.2, qlevel = 31 }, -- Alliance_Wetlands2.route:55
+        { turnin = 631, title = "The Thandol Span", npc = "Ebenezer Rustlocke's Corpse", x = 51.3, y = 8 }, -- Alliance_Wetlands2.route:56
+        { accept = 632, title = "The Thandol Span", npc = "Ebenezer Rustlocke's Corpse", x = 51.3, y = 8, qlevel = 31, pre = { 631 } }, -- Alliance_Wetlands2.route:57
+        { turnin = 632, title = "The Thandol Span", npc = "Rhag Garmason", x = 49.9, y = 18.2 }, -- Alliance_Wetlands2.route:58
+        { turnin = 472, title = "Fall of Dun Modr", npc = "Longbraid the Grim", x = 49.8, y = 18.3 }, -- Alliance_Wetlands2.route:59
+        { hearth = "Menethil Harbor" }, -- Alliance_Wetlands2.route:62
+        { turnin = 292, title = "The Eye of Paleth", npc = "Glorin Steelbrow", x = 10.6, y = 60.6 }, -- Alliance_Wetlands2.route:63
+        { accept = 293, title = "Cleansing the Eye", npc = "Glorin Steelbrow", x = 10.6, y = 60.6, qlevel = 30, pre = { 292 } }, -- Alliance_Wetlands2.route:64
+        { fly = "Stormwind", npc = "Shellei Brondir", x = 9.5, y = 59.7 }, -- Alliance_Wetlands2.route:65
+        { turnin = 293, title = "Cleansing the Eye", npc = "Archbishop Benedictus", map = 1453, x = 50.3, y = 45.5 }, -- Alliance_Wetlands2.route:66
+        { accept = 1274, title = "The Missing Diplomat", npc = "Thomas", map = 1453, x = 51.3, y = 47.6, qlevel = 28 }, -- Alliance_Wetlands2.route:67
+        { turnin = 1274, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1 }, -- Alliance_Wetlands2.route:68
+        { accept = 1241, title = "The Missing Diplomat", npc = "Bishop DeLavey", map = 1453, x = 80.2, y = 44.1, qlevel = 28, pre = { 1274 } }, -- Alliance_Wetlands2.route:69
+        { turnin = 1241, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1 }, -- Alliance_Wetlands2.route:70
+        { accept = 1242, title = "The Missing Diplomat", npc = "Jorgen", map = 1453, x = 76.3, y = 85.1, qlevel = 28, pre = { 1241 } }, -- Alliance_Wetlands2.route:71
+        { turnin = 1242, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1 }, -- Alliance_Wetlands2.route:72
+        { accept = 1243, title = "The Missing Diplomat", npc = "Elling Trias", map = 1453, x = 66, y = 74.1, qlevel = 28, pre = { 1242 } }, -- Alliance_Wetlands2.route:73
+        { train = "Stormwind" }, -- Alliance_Wetlands2.route:74
+        { fly = "Darkshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Wetlands2.route:75
     },
 })

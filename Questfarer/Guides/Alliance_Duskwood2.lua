@@ -85,23 +85,28 @@ QF:RegisterGuide({
         { hearth = "Menethil Harbor" }, -- Alliance_Duskwood2.route:82
         { turnin = 1248, title = "The Missing Diplomat", npc = "Mikhail", map = 1437, x = 10.6, y = 60.8 }, -- Alliance_Duskwood2.route:83
         { turnin = 270, title = "The Doomed Fleet", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6 }, -- Alliance_Duskwood2.route:84
-        { accept = 321, title = "Lightforge Iron", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, qlevel = 29, pre = { 270 } }, -- Alliance_Duskwood2.route:85
-        { turnin = 321, title = "Lightforge Iron", npc = "Waterlogged Chest", map = 1437, x = 12.1, y = 64.2 }, -- Alliance_Duskwood2.route:86
-        { accept = 324, title = "The Lost Ingots", npc = "Waterlogged Chest", map = 1437, x = 12.1, y = 64.2, qlevel = 29, pre = { 321 } }, -- Alliance_Duskwood2.route:87
-        { complete = 324, title = "The Lost Ingots", text = "Collect 5 Lightforge Ingots (Bluegill Raider).", map = 1437, x = 11.8, y = 65.4, targets = { "Bluegill Raider" }, area = { 11.8, 65.5, 12.7, 65.3, 11.8, 64.4, 12.6, 64.3, 9.5, 66.7, 9.5, 67.9, 10.2, 70.4, 9.4, 70.1, 9.6, 72.5 }, need = { 2702 } }, -- Alliance_Duskwood2.route:88
-        { turnin = 324, title = "The Lost Ingots", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, need = { 2702 } }, -- Alliance_Duskwood2.route:89
-        { accept = 322, title = "Blessed Arm", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, qlevel = 29, pre = { 324 } }, -- Alliance_Duskwood2.route:90
-        { turnin = 1301, title = "James Hyal", npc = "Vincent Hyal", map = 1437, x = 10.8, y = 60.4 }, -- Alliance_Duskwood2.route:91
-        { accept = 633, title = "The Thandol Span", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2, qlevel = 31, pre = { 632 } }, -- Alliance_Duskwood2.route:92
-        { complete = 633, title = "The Thandol Span", text = "Destroy the cache of explosives.", map = 1417, x = 48.8, y = 88 }, -- Alliance_Duskwood2.route:93
-        { turnin = 633, title = "The Thandol Span", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2 }, -- Alliance_Duskwood2.route:94
-        { accept = 634, title = "Plea To The Alliance", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2, qlevel = 31, pre = { 633 } }, -- Alliance_Duskwood2.route:95
-        { turnin = 634, title = "Plea To The Alliance", npc = "Captain Nials", map = 1417, x = 45.8, y = 47.6 }, -- Alliance_Duskwood2.route:96
-        { turnin = 690, title = "Malin's Request", npc = "Skuerto", map = 1417, x = 46.6, y = 47 }, -- Alliance_Duskwood2.route:97
-        { turnin = 322, title = "Blessed Arm", npc = "Grimand Elmore", map = 1453, x = 59.7, y = 33.8 }, -- Alliance_Duskwood2.route:98
-        { turnin = 336, title = "A Noble Brew", npc = "Lord Baurles K. Wishock", map = 1453, x = 77.9, y = 49 }, -- Alliance_Duskwood2.route:99
-        { note = "Take the boat from Menethil Harbor and stay aboard past Southshore until Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:100
-        { turnin = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", map = 1439, x = 38.3, y = 43, need = { 5952 } }, -- Alliance_Duskwood2.route:101
-        { fly = "Astranaar", npc = "Caylais Moonfeather", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:102
+        { accept = 98208, title = "Bloom of the Heavens", npc = "Sylessa Duskwhisper", map = 1437, x = 7.9, y = 55.8, qlevel = 29 }, -- Alliance_Duskwood2.route:85
+        { accept = 321, title = "Lightforge Iron", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, qlevel = 29, pre = { 270 } }, -- Alliance_Duskwood2.route:86
+        { turnin = 321, title = "Lightforge Iron", npc = "Waterlogged Chest", map = 1437, x = 12.1, y = 64.2 }, -- Alliance_Duskwood2.route:87
+        { complete = 98208, title = "Bloom of the Heavens", text = "Collect Nord'el.", map = 1437, x = 12.1, y = 63.9, need = { 279915 } }, -- Alliance_Duskwood2.route:88
+        { accept = 324, title = "The Lost Ingots", npc = "Waterlogged Chest", map = 1437, x = 12.1, y = 64.2, qlevel = 29, pre = { 321 } }, -- Alliance_Duskwood2.route:89
+        { complete = 324, title = "The Lost Ingots", text = "Collect 5 Lightforge Ingots (Bluegill Raider).", map = 1437, x = 11.8, y = 65.4, targets = { "Bluegill Raider" }, area = { 11.8, 65.5, 12.7, 65.3, 11.8, 64.4, 12.6, 64.3, 9.5, 66.7, 9.5, 67.9, 10.2, 70.4, 9.4, 70.1, 9.6, 72.5 }, need = { 2702 } }, -- Alliance_Duskwood2.route:90
+        { turnin = 324, title = "The Lost Ingots", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, need = { 2702 } }, -- Alliance_Duskwood2.route:91
+        { accept = 322, title = "Blessed Arm", npc = "Glorin Steelbrow", map = 1437, x = 10.6, y = 60.6, qlevel = 29, pre = { 324 } }, -- Alliance_Duskwood2.route:92
+        { turnin = 98208, title = "Bloom of the Heavens", npc = "Sylessa Duskwhisper", map = 1437, x = 7.9, y = 55.8, need = { 279915 } }, -- Alliance_Duskwood2.route:93
+        { accept = 98209, title = "Bloom of the Heavens", npc = "Sylessa Duskwhisper", map = 1437, x = 7.9, y = 55.8, qlevel = 29, pre = { 98208 } }, -- Alliance_Duskwood2.route:94
+        { turnin = 1301, title = "James Hyal", npc = "Vincent Hyal", map = 1437, x = 10.8, y = 60.4 }, -- Alliance_Duskwood2.route:95
+        { accept = 633, title = "The Thandol Span", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2, qlevel = 31, pre = { 632 } }, -- Alliance_Duskwood2.route:96
+        { complete = 633, title = "The Thandol Span", text = "Destroy the cache of explosives.", map = 1417, x = 48.8, y = 88 }, -- Alliance_Duskwood2.route:97
+        { turnin = 633, title = "The Thandol Span", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2 }, -- Alliance_Duskwood2.route:98
+        { accept = 634, title = "Plea To The Alliance", npc = "Rhag Garmason", map = 1437, x = 49.9, y = 18.2, qlevel = 31, pre = { 633 } }, -- Alliance_Duskwood2.route:99
+        { turnin = 634, title = "Plea To The Alliance", npc = "Captain Nials", map = 1417, x = 45.8, y = 47.6 }, -- Alliance_Duskwood2.route:100
+        { turnin = 690, title = "Malin's Request", npc = "Skuerto", map = 1417, x = 46.6, y = 47 }, -- Alliance_Duskwood2.route:101
+        { turnin = 322, title = "Blessed Arm", npc = "Grimand Elmore", map = 1453, x = 59.7, y = 33.8 }, -- Alliance_Duskwood2.route:102
+        { turnin = 336, title = "A Noble Brew", npc = "Lord Baurles K. Wishock", map = 1453, x = 77.9, y = 49 }, -- Alliance_Duskwood2.route:103
+        { note = "Take the boat from Menethil Harbor and stay aboard past Southshore until Auberdine.", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:104
+        { turnin = 98209, title = "Bloom of the Heavens", npc = "Thundris Windweaver", map = 1439, x = 37.4, y = 40.1 }, -- Alliance_Duskwood2.route:105
+        { turnin = 1275, title = "Researching the Corruption", npc = "Gershala Nightwhisper", map = 1439, x = 38.3, y = 43, need = { 5952 } }, -- Alliance_Duskwood2.route:106
+        { fly = "Astranaar", npc = "Caylais Moonfeather", map = 1439, x = 36.3, y = 45.6 }, -- Alliance_Duskwood2.route:107
     },
 })

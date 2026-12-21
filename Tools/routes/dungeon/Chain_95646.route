@@ -1,0 +1,19 @@
+# Dungeon quest chain, written by make_dungeons.py - edit that script, not this file.
+guide Chain: Horrors in the Highland
+file Chain_95646
+faction Alliance
+levels 25 61
+map 1437
+chain excav
+ability Horrors in the Highland
+
+accept 276
+complete 276
+turnin 276
+accept 277
+complete 277
+turnin 277
+accept 275
+complete 275
+turnin 275
+accept 95646

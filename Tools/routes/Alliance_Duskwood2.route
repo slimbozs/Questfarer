@@ -82,12 +82,16 @@ train Stormwind
 hearth Menethil Harbor
 turnin   1248
 turnin   270
+accept   98208
 accept   321
 turnin   321
+complete 98208 @12.1,63.9,1437
 accept   324
 complete 324
 turnin   324
 accept   322
+turnin   98208
+accept   98209
 turnin   1301
 accept   633
 complete 633
@@ -98,5 +102,6 @@ turnin   690
 turnin   322
 turnin   336
 note Take the boat from Menethil Harbor and stay aboard past Southshore until Auberdine. @36.3,45.6,1439
+turnin   98209
 turnin   1275 {via=crosszone}
 fly Astranaar @36.3,45.6,1439 {npc=Caylais Moonfeather}

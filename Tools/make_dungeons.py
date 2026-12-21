@@ -31,6 +31,7 @@ DUNGEONS = [
     ("sfk", "Shadowfang Keep", 209, 22, 30, (1421, 44.8, 67.8)),
     ("stocks", "The Stockade", 717, 23, 30, (1453, 51.0, 67.7)),
     ("bfd", "Blackfathom Deeps", 719, 24, 32, (1440, 14.1, 14.4)),
+    ("excav", "Excavation Site", 16732, 26, 32, (1437, 47.7, 56.3)),
     ("gnomer", "Gnomeregan", 721, 29, 38, (1426, 24.3, 39.8)),
     ("rfk", "Razorfen Kraul", 491, 29, 38, (1413, 42.3, 89.9)),
     ("sm", "Scarlet Monastery", 796, 30, 44, (1420, 83.0, 34.0)),
@@ -50,7 +51,11 @@ DUNGEONS = [
 SORT_ALIAS = {1517: "ulda", 1417: "st", 978: "zf", 1717: "rfk", 133: "gnomer", 25: "brd"}
 # and some dungeons keep their creatures in a second area
 AREA_ALIAS = {1585: "brd"}
-NPC_AREA = {8580: 1477}  # Atal'alarion has no area in the data
+NPC_AREA = {8580: 1477, 260322: 16732, 260326: 16732}  # these have no area in the data
+# bosses without a level or elite rank in the data, levels from a combat log
+BOSS_LEVEL = {260322: 28, 260325: 29, 260326: 31}
+# quests picked up inside that have no giver in the data
+INSIDE = {95795: "Daewyn Songblade", 95809: "Ardin Grassman"}
 ADD = {}
 DROP = {8780, 1192, 1221}  # they only ask for something that also drops there
 
@@ -151,7 +156,7 @@ def build(data):
         for qid in ids:
             if qid not in chains:
                 pre = lead_in(data, qid, alts)
-                guided = (bool(pre) and len(pre) <= CHAIN_MAX and not any(indoors(p) for p in pre)
+                guided = (bool(pre) and qid not in INSIDE and len(pre) <= CHAIN_MAX and not any(indoors(p) for p in pre)
                           and not any(p in alts for p in pre)
                           and all(bg.solo_level(data, data.quest(p)) <= 60 for p in pre))
                 chains[qid] = (pre, guided)
@@ -168,7 +173,9 @@ def build(data):
         bosses = []
         for nid, n in data.npcs.items():
             nid = int(nid)
-            if area_of.get(NPC_AREA.get(nid, n.get("zoneID"))) != key or n.get("rank", 0) < 1 or nid not in drops:
+            if area_of.get(NPC_AREA.get(nid, n.get("zoneID"))) != key or nid not in drops:
+                continue
+            if n.get("rank", 0) < 1 and nid not in BOSS_LEVEL:
                 continue
             loot = sorted(drops[nid], key=lambda i: -(data.items[str(i)].get("itemLevel") or 0))[:BOSS_ITEMS]
             # trash elites drop shared items, a boss has loot of its own,
@@ -177,12 +184,13 @@ def build(data):
                 continue
             if len(loot) < 2 and not n.get("subName") and n.get("rank", 0) < 2:
                 continue
-            bosses.append((n.get("maxLevel") or 0, nid, n["name"], loot))
+            bosses.append((n.get("maxLevel") or BOSS_LEVEL.get(nid, 0), nid, n["name"], loot))
         bosses.sort()
         qs = []
         for qid in quests[key]:
             q = data.quest(qid)
-            qs.append((q.get("questLevel") or 0, qid, q, giver(data, q, area)))
+            g = ("inside", INSIDE[qid], None, None, None) if qid in INSIDE else giver(data, q, area)
+            qs.append((q.get("questLevel") or 0, qid, q, g))
         qs.sort(key=lambda t: (t[0], t[1]))
         # one line for the copies of a quest, e.g. one per race or class
         seen, merged = {}, []

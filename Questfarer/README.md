@@ -260,7 +260,7 @@ Coordinates are on Forever's maps (Elwynn Forest is map ID **1429**, Classic IDs
 - Forever's Shen'dralas (no Horde hub, and the planner never picked it for Alliance).
 - Quests with IDs 78000-85999 (Season of Discovery's era; Forever's database carries them, but they aren't
   confirmed on Forever).
-- Forever's new dungeons (the guides are for solo questing).
+- Forever's new dungeons, apart from Excavation Site in the dungeon journal (the guides are for solo questing).
 
 ## Writing / fixing guides
 
