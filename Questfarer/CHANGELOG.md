@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.14
+
+- Desolace: Reclaimers' Business in Desolace, the first two parts of Reagents for Reclaimers Inc. and the first two
+  parts of The Karnitol Shipwreck are in. They start with Letter to Stormpike, picked up in Hillsbrad.
+- Stranglethorn Vale: Anything of Value is in, done together with Bloodscalp Ears.
+- The trip from Booty Bay to Menethil Harbor now stops in Ironforge to hand in the letter. If you don't have the
+  Ironforge flight path, the guide takes you through Stormwind and the Deeprun Tram.
+
 ## 1.5.13
 
 - Wetlands: The Third Fleet, The Cursed Crew, Lifting the Curse, The Eye of Paleth, Cleansing the Eye, From the
