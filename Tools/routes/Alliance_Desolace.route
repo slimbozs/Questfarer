@@ -11,10 +11,16 @@ next Alliance 37-38 Riverglades
 
 sethearth Nijel's Point @66.3,6.5 {npc=Innkeeper Lyshaerya} || Talk to the innkeeper and choose "Make this inn your home".
 
+turnin   1453 {via=crosszone}
+accept   1454
+accept   1458
 accept   1387
 accept   1437
 getfp Nijel's Point @64.7,10.5 {npc=Baritanas Skyriver}
 accept   94841 {via=crosszone}
+complete 1458 @74.5,13.4
+turnin   1458
+accept   1459
 turnin   1437
 accept   1465
 turnin   1465
@@ -31,6 +37,8 @@ accept   1440
 complete 1440 @55.4,26.5 | Escort Dalinda Malem out of Thunder Axe Fortress. || Stay close and keep her alive until she is out of the fortress.
 turnin   5741
 accept   6027
+turnin   1454
+accept   1455
 accept   6161
 complete 6161 @34.5,23.2
 complete 6027 @28.2,6.7
@@ -41,11 +49,14 @@ accept   5561
 complete 1387 @67.3,77.3
 complete 5561 @50.3,58.2
 complete 5501 @52.5,58.9
+complete 1459 @53.7,56.7 || Scorpashi Lashers are just east of the kodo graveyard.
 turnin   5561
 turnin   5501
 turnin   97284
 turnin   1440
 turnin   1387
+turnin   1455
+turnin   1459
 level 37 @70.1,15.6 | Kill Hatefury Betrayer and Hatefury Hellcaller here until level 37 (the next quests need it).
 accept   261
 accept   6134

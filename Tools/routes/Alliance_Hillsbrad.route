@@ -45,6 +45,7 @@ complete 564 @37.3,83.1,1416
 turnin   510
 turnin   505
 turnin   511
+accept   514 {via=crosszone} || Prospector Stormpike is in Ironforge: you pass through after Stranglethorn Vale.
 turnin   555
 turnin   564
 

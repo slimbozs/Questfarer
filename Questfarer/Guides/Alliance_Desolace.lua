@@ -15,54 +15,65 @@ QF:RegisterGuide({
     next = "Alliance 37-38 Riverglades",
     steps = {
         { sethearth = "Nijel's Point", npc = "Innkeeper Lyshaerya", x = 66.3, y = 6.5, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Desolace.route:12
-        { accept = 1387, title = "Centaur Bounty", npc = "Corporal Melkins", x = 66.7, y = 10.9, qlevel = 31 }, -- Alliance_Desolace.route:14
-        { accept = 1437, title = "Vahlarriel's Search", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8, qlevel = 33 }, -- Alliance_Desolace.route:15
-        { getfp = "Nijel's Point", npc = "Baritanas Skyriver", x = 64.7, y = 10.5 }, -- Alliance_Desolace.route:16
-        { accept = 94841, title = "Lost Shipping Crate", npc = "Lost Shipping Crate", x = 64.6, y = 10.3, qlevel = 38 }, -- Alliance_Desolace.route:17
-        { turnin = 1437, title = "Vahlarriel's Search", npc = "Malem Chest", x = 56.5, y = 17.8 }, -- Alliance_Desolace.route:18
-        { accept = 1465, title = "Vahlarriel's Search", npc = "Malem Chest", x = 56.5, y = 17.8, qlevel = 33, pre = { 1437 } }, -- Alliance_Desolace.route:19
-        { turnin = 1465, title = "Vahlarriel's Search", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8 }, -- Alliance_Desolace.route:20
-        { accept = 1438, title = "Vahlarriel's Search", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8, qlevel = 33, pre = { 1465 } }, -- Alliance_Desolace.route:21
-        { accept = 97284, title = "Vahlarriel's Vengeance", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8, qlevel = 33, pre = { 1465 } }, -- Alliance_Desolace.route:22
-        { turnin = 1438, title = "Vahlarriel's Search", npc = "Dalinda Malem", x = 54.9, y = 26.1, tip = "On the way: \"Vahlarriel's Vengeance\" (Burning Blade Augur, Burning Blade Reaver, Burning Blade Adept)." }, -- Alliance_Desolace.route:23
-        { accept = 1439, title = "Search for Tyranis", npc = "Dalinda Malem", x = 54.9, y = 26.1, qlevel = 33, pre = { 1438 } }, -- Alliance_Desolace.route:24
-        { accept = 5741, title = "Sceptre of Light", npc = "Azore Aldamort", x = 38.9, y = 27.2, tip = "On the way: \"Vahlarriel's Vengeance\" (Burning Blade Augur, Burning Blade Reaver, Burning Blade Adept).", qlevel = 33 }, -- Alliance_Desolace.route:25
-        { complete = 1439, title = "Search for Tyranis", text = "Collect Tyranis' Pendant (Tyranis Malem).", x = 53, y = 29.1, tip = "On the way: \"Vahlarriel's Vengeance\" (Burning Blade Augur, Burning Blade Reaver, Burning Blade Adept).", targets = { "Tyranis Malem" }, need = { 6767 } }, -- Alliance_Desolace.route:26
-        { complete = 5741, title = "Sceptre of Light", text = "Collect Sceptre of Light (Burning Blade Seer).", x = 55.2, y = 30.1, targets = { "Burning Blade Seer" }, need = { 15750 } }, -- Alliance_Desolace.route:27
-        { complete = 97284, title = "Vahlarriel's Vengeance", text = "Kill Burning Blade Augur, Burning Blade Reaver, Burning Blade Adept and Burning Blade Felsworn.", x = 54.7, y = 28.2, targets = { "Burning Blade Augur", "Burning Blade Reaver", "Burning Blade Adept" }, area = { 54.8, 27.8, 55.1, 28.6, 54.5, 27.5, 55.2, 26.9, 55.2, 30.1, 52.5, 28.4, 54, 30.4, 57.6, 26.3, 55.6, 24.8, 54.7, 24.6 } }, -- Alliance_Desolace.route:28
-        { turnin = 1439, title = "Search for Tyranis", npc = "Dalinda Malem", x = 54.9, y = 26.1, need = { 6767 } }, -- Alliance_Desolace.route:29
-        { accept = 1440, title = "Return to Vahlarriel", npc = "Dalinda Malem", x = 54.9, y = 26.1, qlevel = 33, pre = { 1439 } }, -- Alliance_Desolace.route:30
-        { complete = 1440, title = "Return to Vahlarriel", text = "Escort Dalinda Malem out of Thunder Axe Fortress.", x = 55.4, y = 26.5, tip = "Stay close and keep her alive until she is out of the fortress." }, -- Alliance_Desolace.route:31
-        { turnin = 5741, title = "Sceptre of Light", npc = "Azore Aldamort", x = 38.9, y = 27.2, need = { 15750 } }, -- Alliance_Desolace.route:32
-        { accept = 6027, title = "Book of the Ancients", npc = "Azore Aldamort", x = 38.9, y = 27.2, qlevel = 38, pre = { 5741 } }, -- Alliance_Desolace.route:33
-        { accept = 6161, title = "Claim Rackmore's Treasure!", npc = "Rackmore's Log", x = 36.1, y = 30.4, qlevel = 36 }, -- Alliance_Desolace.route:34
-        { complete = 6161, title = "Claim Rackmore's Treasure!", text = "Collect Rackmore's Silver Key (Drysnap Crawler, Drysnap Pincer). Collect Rackmore's Golden Key (Slitherblade Naga, Slitherblade Myrmidon).", x = 34.5, y = 23.2, tip = "Elite nearby, well above you: Deepstrider Searcher (40). Keep an eye out.", ospots = { { 32.8, 29.8 }, { 34.5, 23.2 } }, targets = { "Drysnap Crawler", "Drysnap Pincer", "Slitherblade Naga" }, area = { 34.5, 23.2, 34.6, 22.4, 35.8, 23.8, 35.4, 22, 32.2, 23.4, 34.5, 25.6, 32.1, 21.5, 35.3, 26.6, 38.5, 23.7, 32.2, 19.9 }, need = { 15878, 15881 } }, -- Alliance_Desolace.route:35
-        { complete = 6027, title = "Book of the Ancients", text = "Collect Book of the Ancients (Lord Kragaru).", x = 28.2, y = 6.7, items = { 15766 }, targets = { "Lord Kragaru" }, need = { 15803 } }, -- Alliance_Desolace.route:36
-        { turnin = 6161, title = "Claim Rackmore's Treasure!", npc = "Rackmore's Chest", x = 30, y = 8.7, need = { 15878, 15881 } }, -- Alliance_Desolace.route:37
-        { turnin = 6027, title = "Book of the Ancients", npc = "Azore Aldamort", x = 38.9, y = 27.2, need = { 15803 } }, -- Alliance_Desolace.route:38
-        { accept = 5501, title = "Bone Collector", npc = "Bibbly F'utzbuckle", x = 62.3, y = 39, qlevel = 39 }, -- Alliance_Desolace.route:39
-        { accept = 5561, title = "Kodo Roundup", npc = "Smeed Scrabblescrew", x = 60.9, y = 61.9, qlevel = 34 }, -- Alliance_Desolace.route:40
-        { complete = 1387, title = "Centaur Bounty", text = "Collect 15 Centaur Ears (Magram Guardian, Magram Necromancer).", x = 67.3, y = 77.3, targets = { "Magram Guardian", "Magram Necromancer", "Magram Wrangler" }, area = { 67.2, 77, 67.6, 77.6, 68.6, 77.3, 66.4, 78.4, 67.5, 74.9, 64.9, 78, 70, 77.3, 67.8, 80, 66.4, 80.1, 68.5, 74.6 }, need = { 6067 } }, -- Alliance_Desolace.route:41
-        { complete = 5561, title = "Kodo Roundup", text = "Bring five Tamed Kodos and the Kodo Kombobulator back to Smeed Scrabblescrew at Scrabblescrew's Camp.", x = 50.3, y = 58.2, tip = "On the way: \"Bone Collector\" (Kodo Bone).", items = { 13892 }, targets = { "Aged Kodo", "Dying Kodo" }, area = { 50.3, 58.3, 49.6, 58.3, 50.5, 56.6, 48.5, 56.9, 52.6, 57.5, 48.3, 60.2, 50.8, 61.2, 53.6, 58, 47, 58.9, 46.5, 60.7 } }, -- Alliance_Desolace.route:42
-        { complete = 5501, title = "Bone Collector", text = "Collect 10 Kodo Bones (Kodo Bones).", x = 52.5, y = 58.9, area = { 52.2, 58.6, 53.9, 58.1, 51.1, 60, 52.9, 57.1, 54.4, 60.4, 49.7, 57.1, 48.9, 58.8, 49, 60.1, 54.4, 62.8, 47.4, 57.7 }, need = { 13703 } }, -- Alliance_Desolace.route:43
-        { turnin = 5561, title = "Kodo Roundup", npc = "Smeed Scrabblescrew", x = 60.9, y = 61.9 }, -- Alliance_Desolace.route:44
-        { turnin = 5501, title = "Bone Collector", npc = "Bibbly F'utzbuckle", x = 62.3, y = 39, need = { 13703 } }, -- Alliance_Desolace.route:45
-        { turnin = 97284, title = "Vahlarriel's Vengeance", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8 }, -- Alliance_Desolace.route:46
-        { turnin = 1440, title = "Return to Vahlarriel", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8 }, -- Alliance_Desolace.route:47
-        { turnin = 1387, title = "Centaur Bounty", npc = "Corporal Melkins", x = 66.7, y = 10.9, need = { 6067 } }, -- Alliance_Desolace.route:48
-        { level = 37, text = "Kill Hatefury Betrayer and Hatefury Hellcaller here until level 37 (the next quests need it).", x = 70.1, y = 15.6, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_Desolace.route:49
-        { accept = 261, title = "Down the Scarlet Path", npc = "Brother Anton", x = 66.5, y = 7.9, qlevel = 39 }, -- Alliance_Desolace.route:50
-        { accept = 6134, title = "Ghost-o-plasm Round Up", npc = "Hornizz Brimbuzzle", x = 47.8, y = 61.8, qlevel = 39 }, -- Alliance_Desolace.route:51
-        { complete = { 261, 6134 }, titles = { "Down the Scarlet Path", "Ghost-o-plasm Round Up" }, text = "Kill 30 Undead Ravagers. Collect 8 Ghost-o-plasms (Magrami Spectre).", x = 63.5, y = 90, items = { 15848 }, targets = { "Undead Ravager" }, area = { 63, 90, 63.9, 89, 62.1, 90.7, 63.9, 87.2, 59.7, 90, 65.2, 86.5, 59.6, 88.2, 64.2, 84.6, 64, 81.5 }, need = { 15849 } }, -- Alliance_Desolace.route:52
-        { turnin = 6134, title = "Ghost-o-plasm Round Up", npc = "Hornizz Brimbuzzle", x = 47.8, y = 61.8, need = { 15849 } }, -- Alliance_Desolace.route:53
-        { turnin = 261, title = "Down the Scarlet Path", npc = "Brother Anton", x = 66.5, y = 7.9 }, -- Alliance_Desolace.route:54
-        { fly = "Auberdine", npc = "Baritanas Skyriver", x = 64.7, y = 10.5 }, -- Alliance_Desolace.route:57
-        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Alliance_Desolace.route:58
-        { accept = 1363, title = "Mazen's Behest", npc = "Mazen Mac'Nadir", map = 1453, x = 51.8, y = 74.2, qlevel = 41 }, -- Alliance_Desolace.route:59
-        { turnin = 1363, title = "Mazen's Behest", npc = "Acolyte Dellis", map = 1453, x = 51.4, y = 73.8 }, -- Alliance_Desolace.route:60
-        { train = "Stormwind" }, -- Alliance_Desolace.route:61
-        { turnin = 563, title = "Reassignment", npc = "Major Samuelson", map = 1453, x = 75.8, y = 36.7 }, -- Alliance_Desolace.route:62
-        { fly = "Lakeshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Desolace.route:63
-        { note = "Run to Riverglades." }, -- Alliance_Desolace.route:64
+        { turnin = 1453, title = "Reclaimers' Business in Desolace", npc = "Kreldig Ungor", x = 66.2, y = 9.6 }, -- Alliance_Desolace.route:14
+        { accept = 1454, title = "The Karnitol Shipwreck", npc = "Kreldig Ungor", x = 66.2, y = 9.6, qlevel = 39, pre = { 1453 } }, -- Alliance_Desolace.route:15
+        { accept = 1458, title = "Reagents for Reclaimers Inc.", npc = "Kreldig Ungor", x = 66.2, y = 9.6, qlevel = 33, pre = { 1453 } }, -- Alliance_Desolace.route:16
+        { accept = 1387, title = "Centaur Bounty", npc = "Corporal Melkins", x = 66.7, y = 10.9, qlevel = 31 }, -- Alliance_Desolace.route:17
+        { accept = 1437, title = "Vahlarriel's Search", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8, qlevel = 33 }, -- Alliance_Desolace.route:18
+        { getfp = "Nijel's Point", npc = "Baritanas Skyriver", x = 64.7, y = 10.5 }, -- Alliance_Desolace.route:19
+        { accept = 94841, title = "Lost Shipping Crate", npc = "Lost Shipping Crate", x = 64.6, y = 10.3, qlevel = 38 }, -- Alliance_Desolace.route:20
+        { complete = 1458, title = "Reagents for Reclaimers Inc.", text = "Collect 10 Hatefury Claws (Hatefury Hellcaller, Hatefury Betrayer). Collect 10 Hatefury Horns (Hatefury Hellcaller, Hatefury Betrayer).", x = 74.5, y = 13.4, targets = { "Hatefury Hellcaller", "Hatefury Betrayer", "Hatefury Felsworn" }, area = { 74.5, 13.4, 75, 12.2, 73.7, 12.2, 74.6, 15.7, 72.2, 14.7, 76.7, 14.9, 76, 15.7, 77.6, 15.5, 78.4, 14.1, 72.3, 17 }, need = { 6246, 6247 } }, -- Alliance_Desolace.route:21
+        { turnin = 1458, title = "Reagents for Reclaimers Inc.", npc = "Kreldig Ungor", x = 66.2, y = 9.6, need = { 6246, 6247 } }, -- Alliance_Desolace.route:22
+        { accept = 1459, title = "Reagents for Reclaimers Inc.", npc = "Kreldig Ungor", x = 66.2, y = 9.6, qlevel = 35, pre = { 1458 } }, -- Alliance_Desolace.route:23
+        { turnin = 1437, title = "Vahlarriel's Search", npc = "Malem Chest", x = 56.5, y = 17.8 }, -- Alliance_Desolace.route:24
+        { accept = 1465, title = "Vahlarriel's Search", npc = "Malem Chest", x = 56.5, y = 17.8, qlevel = 33, pre = { 1437 } }, -- Alliance_Desolace.route:25
+        { turnin = 1465, title = "Vahlarriel's Search", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8 }, -- Alliance_Desolace.route:26
+        { accept = 1438, title = "Vahlarriel's Search", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8, qlevel = 33, pre = { 1465 } }, -- Alliance_Desolace.route:27
+        { accept = 97284, title = "Vahlarriel's Vengeance", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8, qlevel = 33, pre = { 1465 } }, -- Alliance_Desolace.route:28
+        { turnin = 1438, title = "Vahlarriel's Search", npc = "Dalinda Malem", x = 54.9, y = 26.1, tip = "On the way: \"Reagents for Reclaimers Inc.\" and \"Vahlarriel's Vengeance\" (Scorpashi Venom, Burning Blade Augur, Burning Blade Reaver)." }, -- Alliance_Desolace.route:29
+        { accept = 1439, title = "Search for Tyranis", npc = "Dalinda Malem", x = 54.9, y = 26.1, qlevel = 33, pre = { 1438 } }, -- Alliance_Desolace.route:30
+        { accept = 5741, title = "Sceptre of Light", npc = "Azore Aldamort", x = 38.9, y = 27.2, tip = "On the way: \"Vahlarriel's Vengeance\" (Burning Blade Augur, Burning Blade Reaver, Burning Blade Adept).", qlevel = 33 }, -- Alliance_Desolace.route:31
+        { complete = 1439, title = "Search for Tyranis", text = "Collect Tyranis' Pendant (Tyranis Malem).", x = 53, y = 29.1, tip = "On the way: \"Vahlarriel's Vengeance\" (Burning Blade Augur, Burning Blade Reaver, Burning Blade Adept).", targets = { "Tyranis Malem" }, need = { 6767 } }, -- Alliance_Desolace.route:32
+        { complete = 5741, title = "Sceptre of Light", text = "Collect Sceptre of Light (Burning Blade Seer).", x = 55.2, y = 30.1, targets = { "Burning Blade Seer" }, need = { 15750 } }, -- Alliance_Desolace.route:33
+        { complete = 97284, title = "Vahlarriel's Vengeance", text = "Kill Burning Blade Augur, Burning Blade Reaver, Burning Blade Adept and Burning Blade Felsworn.", x = 54.7, y = 28.2, targets = { "Burning Blade Augur", "Burning Blade Reaver", "Burning Blade Adept" }, area = { 54.8, 27.8, 55.1, 28.6, 54.5, 27.5, 55.2, 26.9, 55.2, 30.1, 52.5, 28.4, 54, 30.4, 57.6, 26.3, 55.6, 24.8, 54.7, 24.6 } }, -- Alliance_Desolace.route:34
+        { turnin = 1439, title = "Search for Tyranis", npc = "Dalinda Malem", x = 54.9, y = 26.1, need = { 6767 } }, -- Alliance_Desolace.route:35
+        { accept = 1440, title = "Return to Vahlarriel", npc = "Dalinda Malem", x = 54.9, y = 26.1, qlevel = 33, pre = { 1439 } }, -- Alliance_Desolace.route:36
+        { complete = 1440, title = "Return to Vahlarriel", text = "Escort Dalinda Malem out of Thunder Axe Fortress.", x = 55.4, y = 26.5, tip = "Stay close and keep her alive until she is out of the fortress." }, -- Alliance_Desolace.route:37
+        { turnin = 5741, title = "Sceptre of Light", npc = "Azore Aldamort", x = 38.9, y = 27.2, need = { 15750 } }, -- Alliance_Desolace.route:38
+        { accept = 6027, title = "Book of the Ancients", npc = "Azore Aldamort", x = 38.9, y = 27.2, qlevel = 38, pre = { 5741 } }, -- Alliance_Desolace.route:39
+        { turnin = 1454, title = "The Karnitol Shipwreck", npc = "Karnitol's Chest", x = 36.1, y = 30.4 }, -- Alliance_Desolace.route:40
+        { accept = 1455, title = "The Karnitol Shipwreck", npc = "Karnitol's Chest", x = 36.1, y = 30.4, qlevel = 39, pre = { 1454 } }, -- Alliance_Desolace.route:41
+        { accept = 6161, title = "Claim Rackmore's Treasure!", npc = "Rackmore's Log", x = 36.1, y = 30.4, qlevel = 36 }, -- Alliance_Desolace.route:42
+        { complete = 6161, title = "Claim Rackmore's Treasure!", text = "Collect Rackmore's Silver Key (Drysnap Crawler, Drysnap Pincer). Collect Rackmore's Golden Key (Slitherblade Naga, Slitherblade Myrmidon).", x = 34.5, y = 23.2, tip = "Elite nearby, well above you: Deepstrider Searcher (40). Keep an eye out.", ospots = { { 32.8, 29.8 }, { 34.5, 23.2 } }, targets = { "Drysnap Crawler", "Drysnap Pincer", "Slitherblade Naga" }, area = { 34.5, 23.2, 34.6, 22.4, 35.8, 23.8, 35.4, 22, 32.2, 23.4, 34.5, 25.6, 32.1, 21.5, 35.3, 26.6, 38.5, 23.7, 32.2, 19.9 }, need = { 15878, 15881 } }, -- Alliance_Desolace.route:43
+        { complete = 6027, title = "Book of the Ancients", text = "Collect Book of the Ancients (Lord Kragaru).", x = 28.2, y = 6.7, items = { 15766 }, targets = { "Lord Kragaru" }, need = { 15803 } }, -- Alliance_Desolace.route:44
+        { turnin = 6161, title = "Claim Rackmore's Treasure!", npc = "Rackmore's Chest", x = 30, y = 8.7, need = { 15878, 15881 } }, -- Alliance_Desolace.route:45
+        { turnin = 6027, title = "Book of the Ancients", npc = "Azore Aldamort", x = 38.9, y = 27.2, need = { 15803 } }, -- Alliance_Desolace.route:46
+        { accept = 5501, title = "Bone Collector", npc = "Bibbly F'utzbuckle", x = 62.3, y = 39, tip = "On the way: \"Reagents for Reclaimers Inc.\" (Scorpashi Venom, Aged Kodo Hide).", qlevel = 39 }, -- Alliance_Desolace.route:47
+        { accept = 5561, title = "Kodo Roundup", npc = "Smeed Scrabblescrew", x = 60.9, y = 61.9, qlevel = 34 }, -- Alliance_Desolace.route:48
+        { complete = 1387, title = "Centaur Bounty", text = "Collect 15 Centaur Ears (Magram Guardian, Magram Necromancer).", x = 67.3, y = 77.3, targets = { "Magram Guardian", "Magram Necromancer", "Magram Wrangler" }, area = { 67.2, 77, 67.6, 77.6, 68.6, 77.3, 66.4, 78.4, 67.5, 74.9, 64.9, 78, 70, 77.3, 67.8, 80, 66.4, 80.1, 68.5, 74.6 }, need = { 6067 } }, -- Alliance_Desolace.route:49
+        { complete = 5561, title = "Kodo Roundup", text = "Bring five Tamed Kodos and the Kodo Kombobulator back to Smeed Scrabblescrew at Scrabblescrew's Camp.", x = 50.3, y = 58.2, tip = "On the way: \"Reagents for Reclaimers Inc.\" and \"Bone Collector\" (Scorpashi Venom, Aged Kodo Hide, Kodo Bone).", items = { 13892 }, targets = { "Aged Kodo", "Dying Kodo" }, area = { 50.3, 58.3, 49.6, 58.3, 50.5, 56.6, 48.5, 56.9, 52.6, 57.5, 48.3, 60.2, 50.8, 61.2, 53.6, 58, 47, 58.9, 46.5, 60.7 } }, -- Alliance_Desolace.route:50
+        { complete = 5501, title = "Bone Collector", text = "Collect 10 Kodo Bones (Kodo Bones).", x = 52.5, y = 58.9, area = { 52.2, 58.6, 53.9, 58.1, 51.1, 60, 52.9, 57.1, 54.4, 60.4, 49.7, 57.1, 48.9, 58.8, 49, 60.1, 54.4, 62.8, 47.4, 57.7 }, need = { 13703 } }, -- Alliance_Desolace.route:51
+        { complete = 1459, title = "Reagents for Reclaimers Inc.", text = "Collect Scorpashi Venom (Scorpashi Lasher, Scorpashi Snapper). Collect 3 Aged Kodo Hides (Aged Kodo).", x = 53.7, y = 56.7, tip = "Scorpashi Lashers are just east of the kodo graveyard.", ospots = { { 72.8, 32.1 }, { 52.2, 56.7 } }, targets = { "Scorpashi Lasher", "Scorpashi Snapper", "Scorpashi Venomlash" }, area = { 53.6, 56.7, 52, 56.1, 52.2, 60.6, 58.5, 54.4, 48.3, 60.2, 60.8, 54.5, 56, 64.7, 57.1, 48.5, 59.5, 64.2, 64.1, 57.7 }, need = { 6248, 6249 } }, -- Alliance_Desolace.route:52
+        { turnin = 5561, title = "Kodo Roundup", npc = "Smeed Scrabblescrew", x = 60.9, y = 61.9 }, -- Alliance_Desolace.route:53
+        { turnin = 5501, title = "Bone Collector", npc = "Bibbly F'utzbuckle", x = 62.3, y = 39, need = { 13703 } }, -- Alliance_Desolace.route:54
+        { turnin = 97284, title = "Vahlarriel's Vengeance", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8 }, -- Alliance_Desolace.route:55
+        { turnin = 1440, title = "Return to Vahlarriel", npc = "Vahlarriel Demonslayer", x = 66.4, y = 11.8 }, -- Alliance_Desolace.route:56
+        { turnin = 1387, title = "Centaur Bounty", npc = "Corporal Melkins", x = 66.7, y = 10.9, need = { 6067 } }, -- Alliance_Desolace.route:57
+        { turnin = 1455, title = "The Karnitol Shipwreck", npc = "Kreldig Ungor", x = 66.2, y = 9.6 }, -- Alliance_Desolace.route:58
+        { turnin = 1459, title = "Reagents for Reclaimers Inc.", npc = "Kreldig Ungor", x = 66.2, y = 9.6, need = { 6248, 6249 } }, -- Alliance_Desolace.route:59
+        { level = 37, text = "Kill Hatefury Betrayer and Hatefury Hellcaller here until level 37 (the next quests need it).", x = 70.1, y = 15.6, tip = "Rather not grind? A dungeon run with a group, like Gnomeregan or Scarlet Monastery, gets you there too." }, -- Alliance_Desolace.route:60
+        { accept = 261, title = "Down the Scarlet Path", npc = "Brother Anton", x = 66.5, y = 7.9, qlevel = 39 }, -- Alliance_Desolace.route:61
+        { accept = 6134, title = "Ghost-o-plasm Round Up", npc = "Hornizz Brimbuzzle", x = 47.8, y = 61.8, qlevel = 39 }, -- Alliance_Desolace.route:62
+        { complete = { 261, 6134 }, titles = { "Down the Scarlet Path", "Ghost-o-plasm Round Up" }, text = "Kill 30 Undead Ravagers. Collect 8 Ghost-o-plasms (Magrami Spectre).", x = 63.5, y = 90, items = { 15848 }, targets = { "Undead Ravager" }, area = { 63, 90, 63.9, 89, 62.1, 90.7, 63.9, 87.2, 59.7, 90, 65.2, 86.5, 59.6, 88.2, 64.2, 84.6, 64, 81.5 }, need = { 15849 } }, -- Alliance_Desolace.route:63
+        { turnin = 6134, title = "Ghost-o-plasm Round Up", npc = "Hornizz Brimbuzzle", x = 47.8, y = 61.8, need = { 15849 } }, -- Alliance_Desolace.route:64
+        { turnin = 261, title = "Down the Scarlet Path", npc = "Brother Anton", x = 66.5, y = 7.9 }, -- Alliance_Desolace.route:65
+        { fly = "Auberdine", npc = "Baritanas Skyriver", x = 64.7, y = 10.5 }, -- Alliance_Desolace.route:68
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Alliance_Desolace.route:69
+        { accept = 1363, title = "Mazen's Behest", npc = "Mazen Mac'Nadir", map = 1453, x = 51.8, y = 74.2, qlevel = 41 }, -- Alliance_Desolace.route:70
+        { turnin = 1363, title = "Mazen's Behest", npc = "Acolyte Dellis", map = 1453, x = 51.4, y = 73.8 }, -- Alliance_Desolace.route:71
+        { train = "Stormwind" }, -- Alliance_Desolace.route:72
+        { turnin = 563, title = "Reassignment", npc = "Major Samuelson", map = 1453, x = 75.8, y = 36.7 }, -- Alliance_Desolace.route:73
+        { fly = "Lakeshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Desolace.route:74
+        { note = "Run to Riverglades." }, -- Alliance_Desolace.route:75
     },
 })
