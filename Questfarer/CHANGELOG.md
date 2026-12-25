@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.6.0
+
+- Horde 20-60 is a new route, planned the same way as the Alliance one: longer stays in each zone and fewer trips
+  back and forth. It has 50 shared guides instead of 78. It is still in beta, so please report anything odd.
+- Horde: at a quest hub you take every quest, do them in one loop and hand them in together.
+- Horde: quests in elite areas, among packs of mobs far above your level or next to Alliance guards are left out.
+  There is more grinding instead, most of it between 52 and 55.
+- Horde: escort quests are optional steps, and so is The Bait for Lar'korwi. Click Onward and the quest is left out.
+- Horde, all levels: steps say how many to kill or collect, and a "Careful" line warns about dangerous mobs nearby.
+- If you are in the middle of a Horde guide that is gone, Questfarer picks the one that fits your level.
+- Un'Goro Crater (Alliance): Ringo comes last in the loop, so you walk him home when you are going back anyway.
+  Escorting him is optional.
+
 ## 1.5.14
 
 - Desolace: Reclaimers' Business in Desolace, the first two parts of Reagents for Reclaimers Inc. and the first two
