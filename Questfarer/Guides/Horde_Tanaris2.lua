@@ -15,17 +15,30 @@ QF:RegisterGuide({
     next = "Horde 48-49 Un'Goro Crater",
     steps = {
         { accept = 3362, title = "Thistleshrub Valley", npc = "Tran'rek", x = 51.6, y = 26.8, qlevel = 50 }, -- Horde_Tanaris2.route:13
-        { accept = 2605, title = "The Thirsty Goblin", npc = "Marin Noggenfogger", x = 51.8, y = 28.7, qlevel = 49 }, -- Horde_Tanaris2.route:14
-        { accept = 5863, title = "The Dunemaul Compound", npc = "Andi Lynn", x = 52.8, y = 27.4, qlevel = 49 }, -- Horde_Tanaris2.route:15
-        { accept = 82, title = "Noxious Lair Investigation", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 47, pre = { 992 } }, -- Horde_Tanaris2.route:16
-        { complete = { 82, 5863 }, titles = { "Noxious Lair Investigation", "The Dunemaul Compound" }, text = "Collect Centipaar Insect Parts (Centipaar Stinger, Centipaar Wasp). Kill Dunemaul Brute. Kill Dunemaul Enforcer. Kill Gor'marok the Ravager.", x = 37.2, y = 51.1, spots = { { 33, 45.4 }, { 40.5, 53.7 } }, targets = { "Centipaar Stinger", "Centipaar Wasp", "Centipaar Swarmer" }, area = { 38.3, 52.2, 38.4, 52.9, 34.9, 49.3, 40.1, 51.3, 35.1, 48.9, 40.1, 54.3, 33, 50.2, 36.2, 46.8, 33.6, 47.1, 31.7, 51.1 }, need = { 8587 } }, -- Horde_Tanaris2.route:17
-        { complete = { 2605, 3362 }, titles = { "The Thirsty Goblin", "Thistleshrub Valley" }, text = "Collect Laden Dew Gland (Thistleshrub Dew Collector). Kill Gnarled Thistleshrub. Kill Thistleshrub Rootshaper.", x = 29.3, y = 65.7, targets = { "Thistleshrub Dew Collector", "Gnarled Thistleshrub", "Thistleshrub Rootshaper" }, area = { 29.4, 66.3, 29.4, 64.6, 30.3, 66.8, 30.4, 64.6, 29, 67.5, 27.4, 65.6, 29.3, 62.4, 28.1, 70 }, need = { 8428 } }, -- Horde_Tanaris2.route:18
-        { turnin = 2605, title = "The Thirsty Goblin", npc = "Marin Noggenfogger", x = 51.8, y = 28.7, need = { 8428 } }, -- Horde_Tanaris2.route:19
-        { accept = 2606, title = "In Good Taste", npc = "Marin Noggenfogger", x = 51.8, y = 28.7, qlevel = 49, pre = { 2605 } }, -- Horde_Tanaris2.route:20
-        { turnin = 3362, title = "Thistleshrub Valley", npc = "Tran'rek", x = 51.6, y = 26.8 }, -- Horde_Tanaris2.route:21
-        { turnin = 2606, title = "In Good Taste", npc = "Sprinkle", x = 51.1, y = 26.9 }, -- Horde_Tanaris2.route:22
+        { accept = 82, title = "Noxious Lair Investigation", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 47, pre = { 992 } }, -- Horde_Tanaris2.route:14
+        { accept = 2605, title = "The Thirsty Goblin", npc = "Marin Noggenfogger", x = 51.8, y = 28.7, qlevel = 49 }, -- Horde_Tanaris2.route:15
+        { sethearth = "Gadgetzan", npc = "Innkeeper Fizzgrimble", x = 52.5, y = 27.9, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Horde_Tanaris2.route:16
+        { accept = 5863, title = "The Dunemaul Compound", npc = "Andi Lynn", x = 52.8, y = 27.4, qlevel = 49 }, -- Horde_Tanaris2.route:17
+        { turnin = 3520, title = "Screecher Spirits", npc = "Yeh'kinya", x = 67, y = 22.4 }, -- Horde_Tanaris2.route:18
+        { accept = 97530, title = "Dunemaul Dues", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9, qlevel = 47 }, -- Horde_Tanaris2.route:19
+        { complete = { 5863, 97530 }, titles = { "The Dunemaul Compound", "Dunemaul Dues" }, text = "Kill 10 Dunemaul Brutes, 10 Dunemaul Enforcers and Gor'marok the Ravager. Collect Brilliantly Polished Bangle (Dunemaul Brute, Dunemaul Enforcer).", x = 40.1, y = 54.3, targets = { "Dunemaul Brute", "Dunemaul Enforcer", "Gor'marok the Ravager" }, area = { 40.1, 54.3, 39.6, 53.8, 39.1, 55.3, 41.2, 55.2, 40.5, 52.4, 42.5, 54.4, 39.2, 51.9, 42.5, 55.9, 40.2, 58, 39.9, 58 }, need = { 278186 } }, -- Horde_Tanaris2.route:20
+        { complete = { 2605, 3362 }, titles = { "The Thirsty Goblin", "Thistleshrub Valley" }, text = "Collect Laden Dew Gland (Thistleshrub Dew Collector). Kill 8 Gnarled Thistleshrubs and 8 Thistleshrub Rootshapers.", x = 29.3, y = 65.7, targets = { "Thistleshrub Dew Collector", "Gnarled Thistleshrub", "Thistleshrub Rootshaper" }, area = { 29.4, 66.3, 29.4, 64.6, 30.3, 66.8, 30.4, 64.6, 29, 67.5, 27.4, 65.6, 29.3, 62.4, 28.1, 70 }, need = { 8428 } }, -- Horde_Tanaris2.route:21
+        { complete = 82, title = "Noxious Lair Investigation", text = "Collect Centipaar Insect Parts (Centipaar Stinger, Centipaar Wasp).", x = 33, y = 45.4, targets = { "Centipaar Stinger", "Centipaar Wasp", "Centipaar Swarmer" }, area = { 33.3, 45.6, 32.4, 45.3, 33, 44.7, 32.5, 44.5, 35.1, 45.8, 35.1, 44.4, 34.2, 47.5, 31.9, 47.9, 35, 47.9, 33.7, 42 }, need = { 8587 } }, -- Horde_Tanaris2.route:22
         { turnin = 82, title = "Noxious Lair Investigation", npc = "Alchemist Pestlezugg", x = 50.9, y = 27, need = { 8587 } }, -- Horde_Tanaris2.route:23
-        { turnin = 5863, title = "The Dunemaul Compound", npc = "Andi Lynn", x = 52.8, y = 27.4 }, -- Horde_Tanaris2.route:24
-        { note = "Run to Un'Goro Crater." }, -- Horde_Tanaris2.route:27
+        { accept = 10, title = "The Scrimshank Redemption", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 48, pre = { 82 } }, -- Horde_Tanaris2.route:24
+        { turnin = 2605, title = "The Thirsty Goblin", npc = "Marin Noggenfogger", x = 51.8, y = 28.7, need = { 8428 } }, -- Horde_Tanaris2.route:25
+        { accept = 2606, title = "In Good Taste", npc = "Marin Noggenfogger", x = 51.8, y = 28.7, qlevel = 49, pre = { 2605 } }, -- Horde_Tanaris2.route:26
+        { complete = 10, title = "The Scrimshank Redemption", text = "Collect Scrimshank's Surveying Gear.", x = 56, y = 71.2, need = { 8593 } }, -- Horde_Tanaris2.route:27
+        { turnin = 10, title = "The Scrimshank Redemption", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, need = { 8593 } }, -- Horde_Tanaris2.route:28
+        { accept = 110, title = "Insect Part Analysis", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5, qlevel = 48, pre = { 10 } }, -- Horde_Tanaris2.route:29
+        { turnin = 110, title = "Insect Part Analysis", npc = "Alchemist Pestlezugg", x = 50.9, y = 27 }, -- Horde_Tanaris2.route:30
+        { accept = 113, title = "Insect Part Analysis", npc = "Alchemist Pestlezugg", x = 50.9, y = 27, qlevel = 48, pre = { 110 } }, -- Horde_Tanaris2.route:31
+        { turnin = 113, title = "Insect Part Analysis", npc = "Senior Surveyor Fizzledowser", x = 50.2, y = 27.5 }, -- Horde_Tanaris2.route:32
+        { turnin = 2606, title = "In Good Taste", npc = "Sprinkle", x = 51.1, y = 26.9 }, -- Horde_Tanaris2.route:33
+        { turnin = 3362, title = "Thistleshrub Valley", npc = "Tran'rek", x = 51.6, y = 26.8 }, -- Horde_Tanaris2.route:34
+        { turnin = 2741, title = "The Super Egg-O-Matic", npc = "Egg-O-Matic", x = 52.4, y = 27, need = { 8564 } }, -- Horde_Tanaris2.route:35
+        { turnin = 5863, title = "The Dunemaul Compound", npc = "Andi Lynn", x = 52.8, y = 27.4 }, -- Horde_Tanaris2.route:36
+        { turnin = 97530, title = "Dunemaul Dues", npc = "Security Chief Bilgewhizzle", x = 67.1, y = 23.9, need = { 278186 } }, -- Horde_Tanaris2.route:37
+        { note = "Run to Un'Goro Crater." }, -- Horde_Tanaris2.route:40
     },
 })

@@ -12,27 +12,25 @@ QF:RegisterGuide({
     minLevel = 48,
     maxLevel = 50,
     map = 1448,
-    next = "Horde 49 Blasted Lands",
+    next = "Horde 50 Stranglethorn Vale (part 7)",
     steps = {
-        { accept = 8460, title = "Timbermaw Ally", npc = "Grazle", x = 50.9, y = 85, qlevel = 48 }, -- Horde_Felwood.route:13
-        { accept = 86612, title = "Stag Lord's Bauble", npc = "Statue of Malorne", x = 42, y = 47.4, qlevel = 55 }, -- Horde_Felwood.route:14
-        { getfp = "Bloodvenom Post", npc = "Brakkar", x = 34.4, y = 54 }, -- Horde_Felwood.route:15
-        { accept = 5202, title = "A Strange Red Key", text = "Loot the Blood Red Key (Jaedenar Enforcer, Jaedenar Darkweaver) and use it to start the quest", x = 38.5, y = 47.9, qlevel = 55, items = { 13140 } }, -- Horde_Felwood.route:16
-        { accept = 6162, title = "A Husband's Last Battle", npc = "Dreka'Sur", x = 34.8, y = 52.7, qlevel = 51 }, -- Horde_Felwood.route:17
-        { turnin = 86612, title = "Stag Lord's Bauble", npc = "Winna Hazzard", x = 34.2, y = 52.3 }, -- Horde_Felwood.route:18
-        { accept = 4505, title = "Well of Corruption", npc = "Winna Hazzard", x = 34.2, y = 52.3, qlevel = 54 }, -- Horde_Felwood.route:19
-        { turnin = 5202, title = "A Strange Red Key", npc = "Captured Arko'narin", x = 36.2, y = 55.5 }, -- Horde_Felwood.route:20
-        { complete = 4505, title = "Well of Corruption", text = "Collect Filled Flasket (Corrupted Moonwell Spell Focus (DND)).", x = 32.3, y = 66.6, items = { 12566 }, need = { 12567 } }, -- Horde_Felwood.route:21
-        { turnin = 4505, title = "Well of Corruption", npc = "Winna Hazzard", x = 34.2, y = 52.3, need = { 12567 } }, -- Horde_Felwood.route:22
-        { accept = 4506, title = "Corrupted Sabers", npc = "Winna Hazzard", x = 34.2, y = 52.3, qlevel = 54, pre = { 4505 } }, -- Horde_Felwood.route:23
-        { complete = 4506, title = "Corrupted Sabers", text = "Return the corrupted cat to Winna Hazzard.", x = 34.3, y = 52.3, items = { 12565 } }, -- Horde_Felwood.route:24
-        { turnin = 4506, title = "Corrupted Sabers", npc = "Winna Hazzard", x = 34.2, y = 52.3 }, -- Horde_Felwood.route:25
-        { complete = { 6162, 8460 }, titles = { "A Husband's Last Battle", "Timbermaw Ally" }, text = "Collect Overlord Ror's Claw (Overlord Ror). Kill Deadwood Warrior. Kill Deadwood Pathfinder. Kill Deadwood Gardener.", x = 48.1, y = 91, spots = { { 48.2, 94.3 }, { 48.1, 91.2 } }, targets = { "Overlord Ror", "Deadwood Warrior", "Deadwood Pathfinder" }, area = { 48.3, 90.9, 48.4, 89.8, 48.7, 92.6, 46.6, 92, 47.4, 92.6, 46.2, 90 }, need = { 15879 } }, -- Horde_Felwood.route:26
-        { turnin = 8460, title = "Timbermaw Ally", npc = "Grazle", x = 50.9, y = 85 }, -- Horde_Felwood.route:27
-        { turnin = 6162, title = "A Husband's Last Battle", npc = "Dreka'Sur", x = 34.8, y = 52.7, need = { 15879 } }, -- Horde_Felwood.route:28
-        { hearth = "Revantusk Village" }, -- Horde_Felwood.route:31
-        { complete = 836, title = "Rescue OOX-09/HL!", text = "Escort OOX-09/HL to the shoreline beyond Overlook Cliff.", map = 1425, x = 79.1, y = 61.4 }, -- Horde_Felwood.route:32
-        { fly = "Stonard", npc = "Gorkas", map = 1425, x = 81.7, y = 81.8 }, -- Horde_Felwood.route:33
-        { note = "Run to Blasted Lands." }, -- Horde_Felwood.route:34
+        { accept = 86612, title = "Stag Lord's Bauble", npc = "Statue of Malorne", x = 42, y = 47.4, qlevel = 55 }, -- Horde_Felwood.route:12
+        { accept = 6162, title = "A Husband's Last Battle", npc = "Dreka'Sur", x = 34.8, y = 52.7, tip = "Careful: The straight way here passes mobs well above your level near 40,49: Jaedenar Legionnaire (55). Go around them.", qlevel = 51 }, -- Horde_Felwood.route:13
+        { turnin = 86612, title = "Stag Lord's Bauble", npc = "Winna Hazzard", x = 34.2, y = 52.3 }, -- Horde_Felwood.route:14
+        { accept = 4505, title = "Well of Corruption", npc = "Winna Hazzard", x = 34.2, y = 52.3, qlevel = 54 }, -- Horde_Felwood.route:15
+        { complete = 4505, title = "Well of Corruption", text = "Collect Filled Flasket (Corrupted Moonwell Spell Focus (DND).", x = 32.3, y = 66.6, items = { 12566 }, need = { 12567 } }, -- Horde_Felwood.route:16
+        { accept = 8460, title = "Timbermaw Ally", npc = "Grazle", x = 50.9, y = 85, qlevel = 48 }, -- Horde_Felwood.route:17
+        { complete = { 6162, 8460 }, titles = { "A Husband's Last Battle", "Timbermaw Ally" }, text = "Collect Overlord Ror's Claw (Overlord Ror). Kill 6 Deadwood Warriors, 6 Deadwood Pathfinders and 6 Deadwood Gardeners.", x = 48.1, y = 91, spots = { { 48.2, 94.3 }, { 48.1, 91.2 } }, targets = { "Overlord Ror", "Deadwood Warrior", "Deadwood Pathfinder" }, area = { 48.3, 90.9, 48.4, 89.8, 48.7, 92.6, 46.6, 92, 47.4, 92.6, 46.2, 90 }, need = { 15879 } }, -- Horde_Felwood.route:18
+        { turnin = 8460, title = "Timbermaw Ally", npc = "Grazle", x = 50.9, y = 85 }, -- Horde_Felwood.route:19
+        { turnin = 6162, title = "A Husband's Last Battle", npc = "Dreka'Sur", x = 34.8, y = 52.7, tip = "Careful: The straight way here passes mobs well above your level near 37,56: Jaedenar Legionnaire (55). Go around them.", need = { 15879 } }, -- Horde_Felwood.route:20
+        { turnin = 4505, title = "Well of Corruption", npc = "Winna Hazzard", x = 34.2, y = 52.3, need = { 12567 } }, -- Horde_Felwood.route:21
+        { accept = 4506, title = "Corrupted Sabers", npc = "Winna Hazzard", x = 34.2, y = 52.3, qlevel = 54, pre = { 4505 } }, -- Horde_Felwood.route:22
+        { complete = 4506, title = "Corrupted Sabers", text = "Return the corrupted cat to Winna Hazzard.", x = 34.3, y = 52.3, items = { 12565 } }, -- Horde_Felwood.route:23
+        { turnin = 4506, title = "Corrupted Sabers", npc = "Winna Hazzard", x = 34.2, y = 52.3 }, -- Horde_Felwood.route:24
+        { getfp = "Bloodvenom Post", npc = "Brakkar", x = 34.4, y = 54 }, -- Horde_Felwood.route:25
+        { fly = "Orgrimmar", npc = "Brakkar", x = 34.4, y = 54 }, -- Horde_Felwood.route:28
+        { train = "Orgrimmar" }, -- Horde_Felwood.route:29
+        { note = "Run to Durotar." }, -- Horde_Felwood.route:30
+        { note = "Take the zeppelin from Orgrimmar to Grom'gol (the zeppelin tower outside Orgrimmar's front gate)." }, -- Horde_Felwood.route:31
     },
 })

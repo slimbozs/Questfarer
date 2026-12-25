@@ -282,7 +282,7 @@ DANGER_PACK = 3
 CRITTER_FACTIONS = {31, 188}
 # Forever's named elites walk a long path and show up as dozens of spawns, but there's only one of each.
 # The Silithus dukes only show up when someone summons them
-LONE_MOBS = {263380, 263315, 257059, 256899, 251488, 264867, 249051, 267439, 267182,
+LONE_MOBS = {275080, 263380, 263315, 257059, 256899, 251488, 264867, 249051, 267439, 267182,
              15206, 15207, 15208, 15220}
 # object objectives that already read as an order ("Check First Cage")
 ORDER_VERBS = {"Check", "Read", "View", "Destroy", "Extinguish", "Search", "Open", "Light", "Burn", "Examine",
@@ -888,7 +888,7 @@ class Compiler:
                     if path:
                         r["patrol"] = path
                 self.add_helpers(r, guide)
-                if "x" in r and not r.get("class") and guide["faction"] == "Alliance" and not guide.get("side"):
+                if "x" in r and not r.get("class") and not guide.get("side"):
                     self.careful_tip(r, guide, prev)
                 if "x" in r:
                     prev = (r.get("map") or guide["map"], r["x"], r["y"])
@@ -1418,7 +1418,7 @@ class Compiler:
             out["titles"] = titles
         else:
             out["title"] = titles[0]
-        if st["text"] or guide["faction"] != "Alliance" or guide.get("side"):
+        if st["text"] or guide.get("side"):
             out["text"] = st["text"] or (". ".join(parts) + "." if parts else None)
         else:
             texts = [self.objective_text(self.d.quest(q), mp, at) for q in qids]

@@ -8,7 +8,7 @@ file Horde_Barrens
 faction Horde
 levels 13 22
 map 1413
-next Horde 21-23 Hillsbrad Foothills
+next Horde 21-24 Hillsbrad Foothills
 
 accept   844
 accept   869
@@ -45,6 +45,7 @@ accept   887
 accept   97253
 getfp Ratchet @63.1,37.2 {npc=Bragok}
 accept   894
+accept   1483 {via=crosszone}
 fly Ratchet @51.5,30.3 {npc=Devrak}
 complete 848 @47.9,36.4
 complete 4921 @49.3,50.3
@@ -167,8 +168,10 @@ turnin   876
 turnin   95774
 
 # On to Hillsbrad Foothills (the best zone from here)
+accept   1060 {via=crosszone}
 fly Orgrimmar @51.5,30.3 {npc=Devrak}
 train Orgrimmar
 note Run to Durotar.
 note Take the zeppelin from Orgrimmar to Undercity (the zeppelin tower outside Orgrimmar's front gate).
+getfp Undercity @63.3,48.6,1458 {npc=Michael Garrett;unknown=Undercity}
 note Run to Hillsbrad Foothills, through Silverpine Forest.

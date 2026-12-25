@@ -206,8 +206,8 @@ Human start zones, and a Tauren never in Durotar.
 - Skyborne (Alliance) 1-12 Zephras Isle (class quests, training in the island's three camps, the Shen'dar Village
   hearthstone), then the zeppelin to Dalaran, the Skyborne portal to Stormwind and the shared Alliance guides from
   Dun Morogh (11-14).
-- Skyborne (Horde) 1-13 Zephras Isle, then the airship to Skywatcher Plateau in Mulgore, Thrall in Orgrimmar and
-  the shared Horde guides from Tirisfal Glades (11-14).
+- Skyborne (Horde) 1-13 Zephras Isle, then the airship to Skywatcher Plateau in Mulgore, Durotar 13-15 and the
+  shared Horde guides from The Barrens (14-21).
 
 **Orc & Troll** (both races start in the Valley of Trials on Forever):
 - Orc & Troll 1-6 Valley of Trials and 6-12 Durotar (class letters, training in the Valley, Razor Hill and
@@ -216,25 +216,21 @@ Human start zones, and a Tauren never in Durotar.
 **Tauren:**
 - Tauren 1-6 Camp Narache and 6-12 Mulgore (class letters, training in Camp Narache, Bloodhoof Village and Thunder
   Bluff, the Bloodhoof hearthstone and the Thunder Bluff flight path)
-- Tauren 12-22: The Barrens (two parts, with a short grind to 22 at the end so the shared quests fit), then the
-  shared Horde guides from Hillsbrad Foothills (21-23).
+- Tauren 12-15 Durotar, then the shared Horde guides from The Barrens (14-21).
 
 **Undead** (including Forever's Undead paladins):
 - Undead 1-6 Deathknell and 6-13 Tirisfal Glades (class letters, training in Deathknell, Brill and Undercity, the
   Brill hearthstone and the Undercity flight path)
-- Undead 13-22: Silverpine Forest 13-14 and The Barrens 15-22 (a short grind to 22 at the end), then the shared
-  Horde guides from Hillsbrad Foothills (21-23).
+- Undead 13-15 Silverpine Forest, then the shared Horde guides from The Barrens (14-21).
 
 **Horde shared:**
-- Horde 11-60 (every Horde race from here on, 78 guides), with the zeppelins between Orgrimmar, Undercity and
-  Grom'gol and the boats from Ratchet and Steamwheedle Port:
-  - 11-29: Tirisfal Glades, Silverpine Forest, The Barrens, Hillsbrad Foothills, Ashenvale, Stonetalon
-    Mountains and Mulgore.
-  - 29-46: Thousand Needles, Stranglethorn Vale (several parts), Desolace, Arathi Highlands, Dustwallow Marsh,
-    Forever's Riverglades, Badlands, Feralas, Swamp of Sorrows and Tanaris.
-  - 46-60: Azshara, Searing Gorge, Blasted Lands, The Hinterlands, Felwood, Un'Goro Crater, Silithus,
-    Winterspring, Western and Eastern Plaguelands and Forever's Mount Hyjal (five parts from about 54); the last
-    level is ground in Silithus.
+- Horde 11-60 (50 guides; Orc & Troll start with Tirisfal Glades, the other races join in The Barrens), with the
+  zeppelins between Orgrimmar, Undercity and Grom'gol and the boat between Booty Bay and Ratchet:
+  - 11-29: Tirisfal Glades, The Barrens, Hillsbrad Foothills, Stonetalon Mountains and Ashenvale.
+  - 29-46: Thousand Needles, Desolace, Stranglethorn Vale (several parts), Arathi Highlands, Dustwallow Marsh,
+    Badlands, Forever's Riverglades, Swamp of Sorrows, Feralas, Tanaris and The Hinterlands.
+  - 46-60: Azshara, Searing Gorge, Un'Goro Crater, Felwood, Blasted Lands, Eastern and Western Plaguelands,
+    Forever's Mount Hyjal, Winterspring and Silithus; the last level is ground in Eastern Plaguelands.
 
 Quests only come once their monsters are at most **one level above you** below level 29 and at most **two
 levels above you** from level 29 on (a relaxed pace: easier fights, a bit more travel and short grind steps

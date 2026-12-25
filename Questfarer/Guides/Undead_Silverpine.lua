@@ -20,7 +20,7 @@ QF:RegisterGuide({
         { complete = 435, title = "Escorting Erland", text = "Erland must reach Rane Yorick.", x = 54.4, y = 13.4 }, -- Undead_Silverpine.route:14
         { turnin = 435, title = "Escorting Erland", npc = "Rane Yorick", x = 53.5, y = 13.4 }, -- Undead_Silverpine.route:15
         { accept = 449, title = "The Deathstalkers' Report", npc = "Rane Yorick", x = 53.5, y = 13.4, qlevel = 11, pre = { 435 } }, -- Undead_Silverpine.route:16
-        { complete = 429, title = "Wild Hearts", text = "Collect Discolored Worg Heart (Mottled Worg, Worg).", x = 57.1, y = 10.2, targets = { "Mottled Worg", "Worg", "Gorefang" }, area = { 57, 10.1, 57.9, 9.9, 58.9, 10.5, 56.4, 8, 55.3, 12.7, 58.5, 6.8, 54.5, 12.8, 57.9, 14.1, 61, 9, 61.2, 11.9 }, need = { 3164 } }, -- Undead_Silverpine.route:17
+        { complete = 429, title = "Wild Hearts", text = "Collect 6 Discolored Worg Hearts (Mottled Worg, Worg).", x = 57.1, y = 10.2, targets = { "Mottled Worg", "Worg", "Gorefang" }, area = { 57, 10.1, 57.9, 9.9, 58.9, 10.5, 56.4, 8, 55.3, 12.7, 58.5, 6.8, 54.5, 12.8, 57.9, 14.1, 61, 9, 61.2, 11.9 }, need = { 3164 } }, -- Undead_Silverpine.route:17
         { accept = 421, title = "Prove Your Worth", npc = "Dalar Dawnweaver", x = 44.2, y = 39.8, qlevel = 10 }, -- Undead_Silverpine.route:18
         { turnin = 449, title = "The Deathstalkers' Report", npc = "High Executor Hadrec", x = 43.4, y = 40.9 }, -- Undead_Silverpine.route:19
         { turnin = 429, title = "Wild Hearts", npc = "Apothecary Renferrel", x = 42.8, y = 40.9, need = { 3164 } }, -- Undead_Silverpine.route:20
@@ -32,7 +32,7 @@ QF:RegisterGuide({
         { accept = 6321, title = "Supplying the Sepulcher", npc = "Deathguard Podrig", x = 43.4, y = 41.7, qlevel = 10 }, -- Undead_Silverpine.route:26
         { turnin = 6321, title = "Supplying the Sepulcher", npc = "Karos Razok", x = 45.6, y = 42.6 }, -- Undead_Silverpine.route:27
         { getfp = "The Sepulcher", npc = "Karos Razok", x = 45.6, y = 42.6 }, -- Undead_Silverpine.route:28
-        { complete = 421, title = "Prove Your Worth", text = "Kill Moonrage Whitescalp.", x = 49, y = 36.3, tip = "Elite nearby, well above you: Son of Arugal (25). Keep an eye out.", targets = { "Moonrage Whitescalp" }, area = { 48.9, 36.7, 49.4, 34.9, 50.2, 39.2, 49.1, 39.6, 52.9, 38, 49.8, 40.5, 48.5, 31.8, 52.2, 41.8, 54.1, 41.4, 51.5, 43.1 } }, -- Undead_Silverpine.route:29
+        { complete = 421, title = "Prove Your Worth", text = "Kill 5 Moonrage Whitescalps.", x = 49, y = 36.3, tip = "Elite nearby, well above you: Son of Arugal (25). Keep an eye out.", targets = { "Moonrage Whitescalp" }, area = { 48.9, 36.7, 49.4, 34.9, 50.2, 39.2, 49.1, 39.6, 52.9, 38, 49.8, 40.5, 48.5, 31.8, 52.2, 41.8, 54.1, 41.4, 51.5, 43.1 } }, -- Undead_Silverpine.route:29
         { turnin = 421, title = "Prove Your Worth", npc = "Dalar Dawnweaver", x = 44.2, y = 39.8 }, -- Undead_Silverpine.route:30
         { accept = 422, title = "Arugal's Folly", npc = "Dalar Dawnweaver", x = 44.2, y = 39.8, qlevel = 11, pre = { 421 } }, -- Undead_Silverpine.route:31
         { complete = 422, title = "Arugal's Folly", text = "Collect Remedy of Arugal (Dusty Spellbooks).", x = 52.8, y = 28.6, need = { 3155 } }, -- Undead_Silverpine.route:32
@@ -40,13 +40,13 @@ QF:RegisterGuide({
         { turnin = 428, title = "Lost Deathstalkers", npc = "Rane Yorick", x = 53.5, y = 13.4 }, -- Undead_Silverpine.route:34
         { turnin = 430, title = "Return to Quinn", npc = "Quinn Yorick", x = 53.4, y = 12.6 }, -- Undead_Silverpine.route:35
         { accept = 91920, title = "Wild Eyes", npc = "Quinn Yorick", x = 53.4, y = 12.6, qlevel = 11, pre = { 430 } }, -- Undead_Silverpine.route:36
-        { complete = 91920, title = "Wild Eyes", text = "Collect Murloc Eye (Vile Fin Shredder, Vile Fin Tidecaller).", x = 56.7, y = 26.1, targets = { "Vile Fin Shredder", "Vile Fin Tidecaller" }, area = { 56.5, 25.9, 56.1, 27.7, 57.9, 24.6, 57, 23.8, 57.6, 22.5, 57.1, 22, 56.9, 19.3, 58.5, 18.4, 58.6, 17.4, 60.1, 16.6 }, need = { 730 } }, -- Undead_Silverpine.route:37
+        { complete = 91920, title = "Wild Eyes", text = "Collect 3 Murloc Eyes (Vile Fin Shredder, Vile Fin Tidecaller).", x = 56.7, y = 26.1, targets = { "Vile Fin Shredder", "Vile Fin Tidecaller" }, area = { 56.5, 25.9, 56.1, 27.7, 57.9, 24.6, 57, 23.8, 57.6, 22.5, 57.1, 22, 56.9, 19.3, 58.5, 18.4, 58.6, 17.4, 60.1, 16.6 }, need = { 730 } }, -- Undead_Silverpine.route:37
         { turnin = 422, title = "Arugal's Folly", npc = "Dalar Dawnweaver", x = 44.2, y = 39.8, need = { 3155 } }, -- Undead_Silverpine.route:38
         { turnin = 437, title = "The Dead Fields", npc = "High Executor Hadrec", x = 43.4, y = 40.9, need = { 3622 } }, -- Undead_Silverpine.route:39
         { turnin = 91920, title = "Wild Eyes", npc = "Apothecary Renferrel", x = 42.8, y = 40.9, need = { 730 } }, -- Undead_Silverpine.route:40
         { accept = 91921, title = "Return to Quinn (Again)", npc = "Apothecary Renferrel", x = 42.8, y = 40.9, qlevel = 11, pre = { 91920 } }, -- Undead_Silverpine.route:41
         { accept = 423, title = "Arugal's Folly", npc = "Dalar Dawnweaver", x = 44.2, y = 39.8, qlevel = 14, pre = { 422 } }, -- Undead_Silverpine.route:42
-        { complete = 423, title = "Arugal's Folly", text = "Collect Glutton Shackle (Moonrage Glutton). Collect Darksoul Shackle (Moonrage Darksoul).", x = 43.2, y = 30, targets = { "Moonrage Glutton", "Moonrage Darksoul" }, area = { 43.5, 29.1, 43.7, 30.8, 42.1, 29.4, 41.2, 30.2, 45.5, 29.2, 42.9, 32.7, 45.3, 27.3, 39.7, 30.3, 39.6, 27.8, 40.2, 26.9 }, need = { 3156, 3157 } }, -- Undead_Silverpine.route:43
+        { complete = 423, title = "Arugal's Folly", text = "Collect 6 Glutton Shackles (Moonrage Glutton). Collect 3 Darksoul Shackles (Moonrage Darksoul).", x = 43.2, y = 30, targets = { "Moonrage Glutton", "Moonrage Darksoul" }, area = { 43.5, 29.1, 43.7, 30.8, 42.1, 29.4, 41.2, 30.2, 45.5, 29.2, 42.9, 32.7, 45.3, 27.3, 39.7, 30.3, 39.6, 27.8, 40.2, 26.9 }, need = { 3156, 3157 } }, -- Undead_Silverpine.route:43
         { turnin = 423, title = "Arugal's Folly", npc = "Dalar Dawnweaver", x = 44.2, y = 39.8, need = { 3156, 3157 } }, -- Undead_Silverpine.route:44
         { accept = 424, title = "Arugal's Folly", npc = "Dalar Dawnweaver", x = 44.2, y = 39.8, qlevel = 15, pre = { 423 } }, -- Undead_Silverpine.route:45
         { complete = 424, title = "Arugal's Folly", text = "Collect Head of Grimson (Grimson the Pale).", x = 58.6, y = 44.9, targets = { "Grimson the Pale" }, need = { 3634 } }, -- Undead_Silverpine.route:46

@@ -12,22 +12,21 @@ next Alliance 51-52 Burning Steppes
 accept   4285
 accept   92020 {via=crosszone}
 accept   4492
-complete 4492 @43.7,8.3
 accept   4141
-turnin   4492
-accept   4491
+complete 4285 @56.5,12.5
+accept   4244 {via=crosszone}
+complete 4141 @66.9,30.1
 accept   4291
 accept   87492
 complete 4291 @67.7,60.7
 complete 87492 @66.3,75.2
 turnin   87492
 turnin   4291
-complete 4141 @66.9,30.1
-accept   4244 {via=crosszone}
-complete 4285 @56.5,12.5
-turnin   4141
+turnin   4492
+accept   4491 {optional=1} || Escort quest: walk Ringo back to Marshal's Refuge. Optional: don't want to escort? Click Onward and the quest is left out.
 complete 4491 @43.7,8.3
 turnin   4491
+turnin   4141
 turnin   4285
 
 # On to Burning Steppes (the best zone from here)
