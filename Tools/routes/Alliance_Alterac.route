@@ -1,0 +1,24 @@
+# Alliance 41 Alterac Mountains
+# Order from recorded play (2026-12-27): Crushridge ogres, then the Syndicate from east to west.
+# Left out: Preserving Knowledge (starts from a rare drop, its book lies among elite ogres), The Perenolde Tiara,
+# The Ensorcelled Parchment.
+guide Alliance 41 Alterac Mountains
+file Alliance_Alterac
+faction Alliance
+levels 40 43
+map 1416
+next Alliance 41-42 Arathi Highlands
+
+turnin   1052
+accept   500
+turnin   525
+accept   537
+accept   512
+complete 500 @51.0,39.5
+complete 512, 537 @53.2,20.9 | Loot 7 Alterac Signet Rings from the Syndicate and kill 4 Argus Shadow Mages on the way west. Then kill Nagaz in Dandred's Fold and loot his head. || Nagaz is at 39.2, 14.3, next to Lord Aliden Perenolde (41).
+turnin   500
+turnin   537
+turnin   512
+
+# On to Arathi Highlands
+note Run to Arathi Highlands.

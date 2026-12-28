@@ -10,48 +10,111 @@ QF:RegisterGuide({
     name = "Alliance 37-38 Riverglades",
     faction = "Alliance",
     minLevel = 36,
-    maxLevel = 39,
+    maxLevel = 40,
     map = 2548,
     next = "Alliance 38-40 Stranglethorn Vale (part 3)",
     steps = {
-        { accept = 95147, title = "The Lost Scout", npc = "Scout Bolain", x = 23.7, y = 67.8, qlevel = 37 }, -- Alliance_Riverglades.route:13
-        { accept = 94678, title = "Gnoll Infestation", npc = "Cedric Dalton", x = 39.6, y = 74.7, tip = "Careful: The straight way here passes mobs well above your level near 30,71: Cinderscale Warrior (42). Go around them.", qlevel = 38 }, -- Alliance_Riverglades.route:14
-        { turnin = 95147, title = "The Lost Scout", npc = "Cedric Dalton", x = 39.6, y = 74.7 }, -- Alliance_Riverglades.route:15
-        { accept = 95148, title = "Southern Watch Gnoll Report", npc = "Cedric Dalton", x = 39.6, y = 74.7, qlevel = 37, pre = { 95147 } }, -- Alliance_Riverglades.route:16
-        { accept = 94999, title = "Eyes for the Watchman", npc = "Eleanor Holmsby", x = 43.4, y = 82.4, qlevel = 36 }, -- Alliance_Riverglades.route:17
-        { turnin = 94999, title = "Eyes for the Watchman", npc = "Watcher Fredericks", x = 36.4, y = 75.8 }, -- Alliance_Riverglades.route:18
-        { complete = 94678, title = "Gnoll Infestation", text = "Kill 8 Redridge Mystics, 8 Redridge Trappers and 6 Redridge Brutes.", x = 30.7, y = 59.3, targets = { "Redridge Mystic", "Redridge Trapper", "Redridge Brute" }, area = { 30.7, 59.4, 30, 59.2, 30.9, 60.2, 29.4, 60, 30.3, 57.4, 32.7, 59.6, 29.3, 57.5, 32.7, 60.5, 27.4, 59.5, 31.2, 62.7 } }, -- Alliance_Riverglades.route:19
-        { turnin = 94678, title = "Gnoll Infestation", npc = "Cedric Dalton", x = 39.6, y = 74.7 }, -- Alliance_Riverglades.route:20
-        { getfp = "Farholde Keep", npc = "Gretchen Mayberry", x = 60.6, y = 81.5 }, -- Alliance_Riverglades.route:21
-        { accept = 95603, title = "Bats in the Belfry", npc = "Sister Rowland", x = 61.8, y = 83.1, qlevel = 38 }, -- Alliance_Riverglades.route:22
-        { complete = 95603, title = "Bats in the Belfry", text = "Kill 5 Roosting Duskbats.", x = 61.2, y = 84.8, tip = "Elite nearby, well above you: Donald Armstrong (53), Abbot Schuncke (53). Keep an eye out.", targets = { "Roosting Duskbat" }, area = { 61.6, 84.8, 60.5, 85.3 } }, -- Alliance_Riverglades.route:23
-        { turnin = 95603, title = "Bats in the Belfry", npc = "Sister Rowland", x = 61.8, y = 83.1 }, -- Alliance_Riverglades.route:24
-        { accept = 94881, title = "Curious Trinkets", npc = "Ashe Amberhall", x = 66.8, y = 81.1, qlevel = 38 }, -- Alliance_Riverglades.route:25
-        { accept = 94877, title = "Saving Sunnyglade", npc = "Demar Brant", x = 66.7, y = 81, qlevel = 40 }, -- Alliance_Riverglades.route:26
-        { turnin = 95148, title = "Southern Watch Gnoll Report", npc = "Demar Brant", x = 66.7, y = 81 }, -- Alliance_Riverglades.route:27
-        { accept = 95983, title = "A Feast for Buzzards", npc = "Picked Carcass", x = 61.6, y = 58.8, qlevel = 38 }, -- Alliance_Riverglades.route:28
-        { accept = 94924, title = "Hunting the Hunters", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39 }, -- Alliance_Riverglades.route:29
-        { accept = 94925, title = "A Fur Trade", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39 }, -- Alliance_Riverglades.route:30
-        { turnin = 95983, title = "A Feast for Buzzards", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades.route:31
-        { accept = 95984, title = "Song of the Strider", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39, pre = { 95983 } }, -- Alliance_Riverglades.route:32
-        { complete = 94881, title = "Curious Trinkets", text = "Collect 25 Twilight Charms (Twilight Neophyte, Twilight Shadowmancer).", x = 47, y = 48.2, tip = "You pass objectives of 4 of your quests on the way. Do them as you go.", targets = { "Twilight Neophyte", "Twilight Shadowmancer" }, area = { 47.1, 48.2, 47.8, 47.8, 47, 47.3, 47.7, 47, 47.1, 50, 47.8, 50, 44.6, 48.7, 44.5, 47.4, 50.1, 48.4, 46.4, 45 }, need = { 266425 } }, -- Alliance_Riverglades.route:33
-        { complete = { 94924, 94925, 95984 }, titles = { "Hunting the Hunters", "A Fur Trade", "Song of the Strider" }, text = "Kill 12 Rog'mar Poachers. Collect 8 Prized Lion Hides (Wildplains Patriarch, Wildplains Huntress). Collect Intact Tallstrider Beak (Roving Tallstrider).", x = 56.7, y = 56.8, tip = "On the way: \"Saving Sunnyglade\" (Twilight Shadowmancer, Twilight Neophyte, Twilight Raider).", targets = { "Rog'mar Poacher", "Wildplains Patriarch", "Wildplains Huntress" }, area = { 56.7, 56.6, 56.4, 57.7, 57.6, 57.2, 57.6, 58, 56, 54.9, 54.7, 56.1, 54.6, 57.7, 58.2, 54.8, 54.9, 54.5, 57.5, 60 }, need = { 266888, 271778 } }, -- Alliance_Riverglades.route:34
-        { turnin = 94924, title = "Hunting the Hunters", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades.route:35
-        { turnin = 94925, title = "A Fur Trade", npc = "Watcher Cornelius", x = 59.5, y = 64, need = { 266888 } }, -- Alliance_Riverglades.route:36
-        { turnin = 95984, title = "Song of the Strider", npc = "Watcher Cornelius", x = 59.5, y = 64, need = { 271778 } }, -- Alliance_Riverglades.route:37
-        { turnin = 94881, title = "Curious Trinkets", npc = "Ashe Amberhall", x = 66.8, y = 81.1, need = { 266425 } }, -- Alliance_Riverglades.route:38
-        { level = 38, text = "Kill Sand Crawler and Farholde Laborer here until level 38 (the next quests need it).", x = 67.3, y = 81.8, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Riverglades.route:39
-        { accept = 94885, title = "Field Marshal's Log", text = "Loot the Field Marshal's Log (Twilight Shadowmancer, Twilight Neophyte) and use it to start the quest", x = 51.2, y = 57.2, tip = "On the way: \"Saving Sunnyglade\" (Twilight Neophyte, Twilight Raider).", qlevel = 40, items = { 266427 } }, -- Alliance_Riverglades.route:40
-        { complete = { 94877, 94885 }, titles = { "Saving Sunnyglade", "Field Marshal's Log" }, text = "Kill 8 Twilight Raiders, 8 Twilight Shadowmancers and 8 Twilight Neophytes. Collect Field Marshal's Log (Twilight Raider, Twilight Neophyte).", x = 44.3, y = 47.2, targets = { "Twilight Raider", "Twilight Shadowmancer", "Twilight Neophyte" }, area = { 44.3, 47.2, 44.6, 47.6, 45.1, 47.8, 45.6, 46.9, 42.3, 47.5, 42.3, 48.5, 44.3, 44.6, 42.4, 44.8, 46.4, 45, 44.2, 50.3 }, need = { 266427 } }, -- Alliance_Riverglades.route:41
-        { turnin = 94877, title = "Saving Sunnyglade", npc = "Demar Brant", x = 66.7, y = 81 }, -- Alliance_Riverglades.route:42
-        { accept = 95329, title = "Out in the Field", npc = "Demar Brant", x = 66.7, y = 81, qlevel = 38, pre = { 94877 } }, -- Alliance_Riverglades.route:43
-        { turnin = 94885, title = "Field Marshal's Log", npc = "Demar Brant", x = 66.7, y = 81, need = { 266427 } }, -- Alliance_Riverglades.route:44
-        { accept = 96081, title = "Wound Dressings", npc = "Brother Lowley", x = 65.5, y = 79, qlevel = 40, pre = { 94877 } }, -- Alliance_Riverglades.route:45
-        { turnin = 95329, title = "Out in the Field", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades.route:46
-        { fly = "Darkshire", npc = "Gretchen Mayberry", x = 60.6, y = 81.5 }, -- Alliance_Riverglades.route:49
-        { accept = 98, title = "The Legend of Stalvan", npc = "Commander Althea Ebonlocke", map = 1431, x = 73.5, y = 46.8, qlevel = 35, pre = { 97 } }, -- Alliance_Riverglades.route:50
-        { complete = 98, title = "The Legend of Stalvan", text = "Collect Mistmantle Family Ring (Stalvan Mistmantle).", map = 1431, x = 77.3, y = 36.2, targets = { "Stalvan Mistmantle" }, need = { 3629 } }, -- Alliance_Riverglades.route:51
-        { turnin = 98, title = "The Legend of Stalvan", npc = "Madame Eva", map = 1431, x = 75.8, y = 45.3, need = { 3629 } }, -- Alliance_Riverglades.route:52
-        { note = "Run to Stranglethorn Vale." }, -- Alliance_Riverglades.route:53
+        { getfp = "Farholde Keep", npc = "Gretchen Mayberry", x = 60.6, y = 81.5 }, -- Alliance_Riverglades.route:12
+        { accept = 95603, title = "Bats in the Belfry", npc = "Sister Rowland", x = 61.8, y = 83.1, qlevel = 38 }, -- Alliance_Riverglades.route:13
+        { complete = 95603, title = "Bats in the Belfry", text = "Kill 5 Roosting Duskbats.", x = 61.2, y = 84.8, tip = "Elite nearby, well above you: Donald Armstrong (53), Abbot Schuncke (53). Keep an eye out.", targets = { "Roosting Duskbat" }, area = { 61.6, 84.8, 60.5, 85.3 } }, -- Alliance_Riverglades.route:14
+        { turnin = 95603, title = "Bats in the Belfry", npc = "Sister Rowland", x = 61.8, y = 83.1 }, -- Alliance_Riverglades.route:15
+        { accept = 95943, title = "Foreman's Plight", npc = "Bertrand Ironbrow", x = 63.4, y = 80.6, qlevel = 38 }, -- Alliance_Riverglades.route:16
+        { accept = 95330, title = "Love Thy Neighbor", npc = "Cassandra Wheeler", x = 64.7, y = 82.9, qlevel = 37 }, -- Alliance_Riverglades.route:17
+        { accept = 94881, title = "Curious Trinkets", npc = "Ashe Amberhall", x = 66.8, y = 81.1, qlevel = 38 }, -- Alliance_Riverglades.route:18
+        { accept = 94879, title = "Scraps of Knowledge", npc = "Ashe Amberhall", x = 66.8, y = 81.1, qlevel = 40 }, -- Alliance_Riverglades.route:19
+        { accept = 94613, title = "My Kingdom for a Horse", npc = "Demar Brant", x = 66.7, y = 81, qlevel = 38 }, -- Alliance_Riverglades.route:20
+        { accept = 94877, title = "Saving Sunnyglade", npc = "Demar Brant", x = 66.7, y = 81, qlevel = 40 }, -- Alliance_Riverglades.route:21
+        { accept = 95156, title = "Stuff 'Em and Stick 'Em", npc = "Ember Bladewhisper", x = 66.2, y = 79.6, qlevel = 37 }, -- Alliance_Riverglades.route:22
+        { turnin = 94613, title = "My Kingdom for a Horse", npc = "Benjy Wheeler", x = 54.9, y = 73 }, -- Alliance_Riverglades.route:25
+        { accept = 94615, title = "Foal Play", npc = "Benjy Wheeler", x = 54.9, y = 73, qlevel = 38, pre = { 94613 } }, -- Alliance_Riverglades.route:26
+        { accept = 94614, title = "Freshwater Fiends", npc = "Benjy Wheeler", x = 54.9, y = 73, qlevel = 38 }, -- Alliance_Riverglades.route:27
+        { complete = 94615, title = "Foal Play", text = "Collect Pawprint Tracing.", x = 54.6, y = 78.1, need = { 267223 } }, -- Alliance_Riverglades.route:28
+        { complete = 95156, title = "Stuff 'Em and Stick 'Em", text = "Collect 3 Bundles of Hay.", x = 54.8, y = 76.6, need = { 268536 } }, -- Alliance_Riverglades.route:29
+        { turnin = 94615, title = "Foal Play", npc = "Benjy Wheeler", x = 54.9, y = 73, need = { 267223 } }, -- Alliance_Riverglades.route:30
+        { accept = 94617, title = "Coyote Huntin'", npc = "Benjy Wheeler", x = 54.9, y = 73, qlevel = 38, pre = { 94615 } }, -- Alliance_Riverglades.route:31
+        { accept = 94618, title = "Wheeler's Fleeing Steeds", npc = "Benjy Wheeler", x = 54.9, y = 73, qlevel = 38, pre = { 94615 } }, -- Alliance_Riverglades.route:32
+        { complete = 94617, title = "Coyote Huntin'", text = "Collect Sootfur's Pelt (Sootfur).", x = 54.5, y = 85, tip = "On the way: \"Freshwater Fiends\" (Mudfin Oracle, Mudfin Warrior).", targets = { "Sootfur" }, area = { 54.6, 85.1, 54.6, 84.5, 55.3, 84.9, 55.2, 85.4, 52.5, 82.7, 54.6, 88.4, 55.5, 88.3 }, need = { 265738 } }, -- Alliance_Riverglades.route:33
+        { turnin = 94617, title = "Coyote Huntin'", npc = "Benjy Wheeler", x = 54.9, y = 73, tip = "On the way: \"Freshwater Fiends\" (Mudfin Oracle, Mudfin Warrior).", need = { 265738 } }, -- Alliance_Riverglades.route:34
+        { turnin = 94618, title = "Wheeler's Fleeing Steeds", npc = "Lost Horse", x = 53.7, y = 66.4 }, -- Alliance_Riverglades.route:35
+        { accept = 94992, title = "Rescue Roundup", npc = "Lost Horse", x = 53.8, y = 66.5, tip = "Escort quest: lead the horse back to Wheeler's Grange. Optional: don't want to escort? Click Onward and the quest is left out.", qlevel = 38, pre = { 94618 }, optional = { 94992 } }, -- Alliance_Riverglades.route:36
+        { turnin = 94992, title = "Rescue Roundup", npc = "Benjy Wheeler", x = 54.9, y = 73, optional = { 94992 } }, -- Alliance_Riverglades.route:37
+        { level = 38, text = "Kill Coyote Prowlers here until level 38 (the next quests need it).", x = 54.5, y = 67.5, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Riverglades.route:40
+        { complete = 95943, title = "Foreman's Plight", text = "Collect Foreman's Crate.", x = 51.1, y = 57.3, tip = "On the way: \"Saving Sunnyglade\" and \"Curious Trinkets\" (Twilight Neophyte, Twilight Raider, Twilight Charm).", need = { 271620 } }, -- Alliance_Riverglades.route:41
+        { accept = 94829, title = "What We Lost", npc = "Farmer Elbrim", x = 52.8, y = 42.4, tip = "On the way: \"Saving Sunnyglade\" and \"Curious Trinkets\" (Twilight Shadowmancer, Twilight Neophyte, Twilight Raider).", qlevel = 40 }, -- Alliance_Riverglades.route:42
+        { complete = 94829, title = "What We Lost", text = "Collect 5 Farmers' Mementos from Twilight Raiders and place them on the graves west of Elbrim's Farm.", x = 48.3, y = 44.8, tip = "On the way: \"Saving Sunnyglade\" and \"Curious Trinkets\" (Twilight Shadowmancer, Twilight Neophyte, Twilight Raider)." }, -- Alliance_Riverglades.route:43
+        { turnin = 94829, title = "What We Lost", npc = "Farmer Elbrim", x = 52.8, y = 42.4, tip = "On the way: \"Saving Sunnyglade\" and \"Curious Trinkets\" (Twilight Shadowmancer, Twilight Neophyte, Twilight Raider)." }, -- Alliance_Riverglades.route:44
+        { accept = 94858, title = "All That's Left", npc = "Farmer Elbrim", x = 52.8, y = 42.4, qlevel = 40, pre = { 94829 } }, -- Alliance_Riverglades.route:45
+        { complete = 94858, title = "All That's Left", text = "Collect Discarded Doll. Collect Damaged Locket (Converted Farmer).", x = 53.6, y = 44.9, tip = "These mobs are level 41, a few above you at this point. Pull one at a time and rest between fights.", targets = { "Converted Farmer" }, area = { 53.5, 45, 53.1, 45.6 }, need = { 266251, 266252 } }, -- Alliance_Riverglades.route:46
+        { turnin = 94858, title = "All That's Left", npc = "Farmer Elbrim", x = 52.8, y = 42.4, need = { 266251, 266252 } }, -- Alliance_Riverglades.route:47
+        { complete = { 94877, 94881, 94879 }, titles = { "Saving Sunnyglade", "Curious Trinkets", "Scraps of Knowledge" }, text = "Kill 8 Twilight Raiders, 8 Twilight Shadowmancers and 8 Twilight Neophytes. Collect 25 Twilight Charms (Twilight Neophyte, Twilight Shadowmancer). Collect 5 Twilight Pages.", x = 48.3, y = 46.5, targets = { "Twilight Raider", "Twilight Shadowmancer", "Twilight Neophyte" }, area = { 48.4, 46.7, 47.3, 46.4, 48.5, 47.6, 48.6, 45, 50, 47, 46.7, 47.8, 47.1, 44.6, 50.3, 47.7, 50.1, 44.9, 47.8, 50 }, need = { 266425, 266424 } }, -- Alliance_Riverglades.route:48
+        { accept = 94885, title = "Field Marshal's Log", text = "Loot the Field Marshal's Log (Twilight Shadowmancer, Twilight Neophyte) and use it to start the quest", x = 48.8, y = 46.8, qlevel = 40, items = { 266427 } }, -- Alliance_Riverglades.route:49
+        { accept = 95642, title = "Abominable Magics", npc = "Apprentice Claire", x = 47.7, y = 47.3, qlevel = 40 }, -- Alliance_Riverglades.route:50
+        { accept = 95643, title = "Indiscriminate Purge", npc = "Apprentice Claire", x = 47.7, y = 47.3, qlevel = 40 }, -- Alliance_Riverglades.route:51
+        { accept = 94961, title = "Biting the Hand", npc = "Fuzzle", x = 47.3, y = 51.4, qlevel = 40 }, -- Alliance_Riverglades.route:52
+        { complete = { 95642, 95643, 94961 }, titles = { "Abominable Magics", "Indiscriminate Purge", "Biting the Hand" }, text = "Absorb 25 samples into the Crystal Catalyst from Twilight's Hammer cultists and Twilight Ritual Circles in the cave underneath Sunnyglade for Apprentice Claire. Kill 5 Empowered Brutes and 5 Twilight Ritualists. Collect 20 Twilight Finger Bones (Twilight Raider, Twilight Neophyte).", x = 47.6, y = 50.4, tip = "These mobs are level 41, a few above you at this point. Pull one at a time and rest between fights.", items = { 269990 }, targets = { "Empowered Brute", "Twilight Ritualist", "Twilight Raider" }, area = { 47.4, 50.5, 47.5, 50, 47.7, 49.5, 47.3, 49.4, 46.8, 52.6, 50, 50.3, 50, 49.8, 48, 53.1, 45, 51.2, 44.9, 49.5 }, need = { 267073 } }, -- Alliance_Riverglades.route:53
+        { turnin = 94961, title = "Biting the Hand", npc = "Fuzzle", x = 47.3, y = 51.4, need = { 267073 } }, -- Alliance_Riverglades.route:54
+        { turnin = 95642, title = "Abominable Magics", npc = "Apprentice Claire", x = 47.7, y = 47.3 }, -- Alliance_Riverglades.route:55
+        { turnin = 95643, title = "Indiscriminate Purge", npc = "Apprentice Claire", x = 47.7, y = 47.3 }, -- Alliance_Riverglades.route:56
+        { accept = 95562, title = "Cut Off the Heads", npc = "Apprentice Claire", x = 47.7, y = 47.3, qlevel = 41, preall = { 95642, 95643 }, optional = { 95562 }, elite = true }, -- Alliance_Riverglades.route:57
+        { complete = 95562, title = "Cut Off the Heads", text = "Collect Chogg's Head (Chogg'Zac). Collect Zac's Head (Chogg'Zac).", x = 44.9, y = 51.1, tip = "These mobs are level 41, a few above you at this point. Pull one at a time and rest between fights.", optional = { 95562 }, elite = true, targets = { "Chogg'Zac" }, area = { 45, 51.2, 45.1, 50.4, 47.9, 51, 47.5, 49.1, 48.1, 48.9, 46, 47.1 }, need = { 265750, 265751 } }, -- Alliance_Riverglades.route:58
+        { turnin = 95562, title = "Cut Off the Heads", npc = "Apprentice Claire", x = 47.7, y = 47.3, optional = { 95562 }, need = { 265750, 265751 } }, -- Alliance_Riverglades.route:59
+        { accept = 94884, title = "An Unsettling Discovery", npc = "Apprentice Claire", x = 47.7, y = 47.3, qlevel = 41, pre = { 95562 }, optional = { 94884 } }, -- Alliance_Riverglades.route:60
+        { accept = 94963, title = "Biting the Hand", npc = "Fuzzle", x = 47.3, y = 51.4, tip = "Escort quest: lead Fuzzle out of Sunnyglade to his treasure and keep the cultists off him. Optional: don't want to escort? Click Onward and the quest is left out.", qlevel = 40, pre = { 94961 }, optional = { 94963 } }, -- Alliance_Riverglades.route:61
+        { turnin = 94963, title = "Biting the Hand", npc = "Fuzzle's Treasure", x = 41.6, y = 47.7, optional = { 94963 } }, -- Alliance_Riverglades.route:62
+        { turnin = 95330, title = "Love Thy Neighbor", npc = "Halligan Turner", x = 41.2, y = 62.9, tip = "On the way: \"Freshwater Fiends\" (Mudfin Oracle, Mudfin Warrior)." }, -- Alliance_Riverglades.route:65
+        { accept = 94842, title = "Unsavory Plant Food", npc = "Halligan Turner", x = 41.2, y = 62.9, qlevel = 38 }, -- Alliance_Riverglades.route:66
+        { complete = 94614, title = "Freshwater Fiends", text = "Kill 8 Mudfin Warriors and 8 Mudfin Oracles.", x = 44.3, y = 57.8, tip = "Elite nearby, well above you: Mad Marrius (41). Keep an eye out. On the way: \"Unsavory Plant Food\" (Jumbo Crawfish Shell, Mudfin Murloc Head).", targets = { "Mudfin Warrior", "Mudfin Oracle" }, area = { 44.4, 57.8, 43.9, 57.5, 45.1, 57.8, 45.6, 57.3, 42.2, 57.6, 44.4, 60, 45.4, 60.1, 44.2, 54.8, 42.4, 60.4, 43.5, 62.5 } }, -- Alliance_Riverglades.route:67
+        { accept = 94857, title = "If a Tree Falls, and No One Hears...", npc = "Curly", x = 46.1, y = 71, tip = "On the way: \"Unsavory Plant Food\" (Jumbo Crawfish Shell, Mudfin Murloc Head).", qlevel = 39 }, -- Alliance_Riverglades.route:68
+        { accept = 94923, title = "Hats Off", npc = "Robbie Holmsby", x = 43.3, y = 82.7, tip = "On the way: \"Unsavory Plant Food\" (Jumbo Crawfish Shell).", qlevel = 38 }, -- Alliance_Riverglades.route:69
+        { accept = 94999, title = "Eyes for the Watchman", npc = "Eleanor Holmsby", x = 43.4, y = 82.4, qlevel = 36 }, -- Alliance_Riverglades.route:70
+        { complete = 94923, title = "Hats Off", text = "Collect Robbie's Hat.", x = 49.2, y = 78.7, tip = "On the way: \"Unsavory Plant Food\" (Jumbo Crawfish Shell, Mudfin Murloc Head).", need = { 266884 } }, -- Alliance_Riverglades.route:71
+        { complete = 94842, title = "Unsavory Plant Food", text = "Collect 4 Jumbo Crawfish Shells (Jumbo Crawfish). Collect Fresh Manure. Collect 8 Mudfin Murloc Heads (Mudfin Oracle, Mudfin Warrior).", x = 45.9, y = 80.8, targets = { "Mudfin Oracle", "Mudfin Warrior", "Murloc Tideskimmer" }, area = { 46.6, 79.7, 47.3, 81.5, 47.7, 80.8, 47.6, 79.3, 46.9, 83.3, 47.4, 77.4, 49.6, 82.5, 50.1, 80.7, 48.5, 77.5, 50.4, 79.8 }, need = { 266157, 266156, 267266 } }, -- Alliance_Riverglades.route:72
+        { turnin = 94923, title = "Hats Off", npc = "Robbie Holmsby", x = 43.3, y = 82.7, need = { 266884 } }, -- Alliance_Riverglades.route:73
+        { turnin = 94999, title = "Eyes for the Watchman", npc = "Watcher Fredericks", x = 36.4, y = 75.8 }, -- Alliance_Riverglades.route:74
+        { accept = 95147, title = "The Lost Scout", npc = "Scout Bolain", x = 23.7, y = 67.8, qlevel = 37 }, -- Alliance_Riverglades.route:75
+        { accept = 94678, title = "Gnoll Infestation", npc = "Cedric Dalton", x = 39.6, y = 74.7, qlevel = 38 }, -- Alliance_Riverglades.route:76
+        { turnin = 95147, title = "The Lost Scout", npc = "Cedric Dalton", x = 39.6, y = 74.7 }, -- Alliance_Riverglades.route:77
+        { accept = 95148, title = "Southern Watch Gnoll Report", npc = "Cedric Dalton", x = 39.6, y = 74.7, qlevel = 37, pre = { 95147 } }, -- Alliance_Riverglades.route:78
+        { complete = 94678, title = "Gnoll Infestation", text = "Kill 8 Redridge Mystics, 8 Redridge Trappers and 6 Redridge Brutes.", x = 30.7, y = 59.3, targets = { "Redridge Mystic", "Redridge Trapper", "Redridge Brute" }, area = { 30.7, 59.4, 30, 59.2, 30.9, 60.2, 29.4, 60, 30.3, 57.4, 32.7, 59.6, 29.3, 57.5, 32.7, 60.5, 27.4, 59.5, 31.2, 62.7 } }, -- Alliance_Riverglades.route:79
+        { turnin = 94678, title = "Gnoll Infestation", npc = "Cedric Dalton", x = 39.6, y = 74.7 }, -- Alliance_Riverglades.route:80
+        { turnin = 94842, title = "Unsavory Plant Food", npc = "Halligan Turner", x = 41.2, y = 62.9, need = { 266157, 266156, 267266 } }, -- Alliance_Riverglades.route:81
+        { accept = 94843, title = "From Seed to Sprout", npc = "Halligan Turner", x = 41.2, y = 62.9, qlevel = 38, pre = { 94842 } }, -- Alliance_Riverglades.route:82
+        { complete = 94843, title = "From Seed to Sprout", text = "Plant 5 saplings around the lumber camp with Halligan Turner's tree sprouting kit.", x = 39.5, y = 59.5, items = { 266161 } }, -- Alliance_Riverglades.route:83
+        { turnin = 94843, title = "From Seed to Sprout", npc = "Halligan Turner", x = 41.2, y = 62.9 }, -- Alliance_Riverglades.route:84
+        { turnin = 94857, title = "If a Tree Falls, and No One Hears...", npc = "Hurley", x = 41.4, y = 64.5 }, -- Alliance_Riverglades.route:85
+        { accept = 94861, title = "Helping Hands", npc = "Hurley", x = 41.4, y = 64.5, tip = "Escort quest: go with Hurley to save Curly. Optional: don't want to escort? Click Onward and the quest is left out.", qlevel = 39, pre = { 94857 }, optional = { 94861 } }, -- Alliance_Riverglades.route:86
+        { turnin = 94861, title = "Helping Hands", npc = "Halligan Turner", x = 41.2, y = 62.9, optional = { 94861 } }, -- Alliance_Riverglades.route:87
+        { turnin = 94614, title = "Freshwater Fiends", npc = "Benjy Wheeler", x = 54.9, y = 73 }, -- Alliance_Riverglades.route:90
+        { turnin = 95943, title = "Foreman's Plight", npc = "Bertrand Ironbrow", x = 63.4, y = 80.6, need = { 271620 } }, -- Alliance_Riverglades.route:91
+        { turnin = 94884, title = "An Unsettling Discovery", npc = "Ashe Amberhall", x = 66.8, y = 81.1, optional = { 94884 } }, -- Alliance_Riverglades.route:92
+        { turnin = 94881, title = "Curious Trinkets", npc = "Ashe Amberhall", x = 66.8, y = 81.1, need = { 266425 } }, -- Alliance_Riverglades.route:93
+        { turnin = 94879, title = "Scraps of Knowledge", npc = "Ashe Amberhall", x = 66.8, y = 81.1, need = { 266424 } }, -- Alliance_Riverglades.route:94
+        { turnin = 94885, title = "Field Marshal's Log", npc = "Demar Brant", x = 66.7, y = 81, need = { 266427 } }, -- Alliance_Riverglades.route:95
+        { turnin = 94877, title = "Saving Sunnyglade", npc = "Demar Brant", x = 66.7, y = 81 }, -- Alliance_Riverglades.route:96
+        { turnin = 95148, title = "Southern Watch Gnoll Report", npc = "Demar Brant", x = 66.7, y = 81 }, -- Alliance_Riverglades.route:97
+        { turnin = 95156, title = "Stuff 'Em and Stick 'Em", npc = "Ember Bladewhisper", x = 66.2, y = 79.6, need = { 268536 } }, -- Alliance_Riverglades.route:98
+        { accept = 95329, title = "Out in the Field", npc = "Demar Brant", x = 66.7, y = 81, qlevel = 38, pre = { 94877 } }, -- Alliance_Riverglades.route:99
+        { accept = 96081, title = "Wound Dressings", npc = "Brother Lowley", x = 65.5, y = 79, qlevel = 40, pre = { 94877 } }, -- Alliance_Riverglades.route:100
+        { accept = 95561, title = "Apple of My Eye", npc = "Tessa Dawnbright", x = 63.9, y = 82.2, qlevel = 38, pre = { 94877 } }, -- Alliance_Riverglades.route:101
+        { complete = 95561, title = "Apple of My Eye", text = "Collect 6 Fresh Apples.", x = 61.8, y = 84.4, tip = "Elite nearby, well above you: Thaddeus Brillyard (53), Donald Armstrong (53). Keep an eye out.", need = { 271431 } }, -- Alliance_Riverglades.route:102
+        { turnin = 95561, title = "Apple of My Eye", npc = "Tessa Dawnbright", x = 63.9, y = 82.2, need = { 271431 } }, -- Alliance_Riverglades.route:103
+        { accept = 95913, title = "Fit for a Princess", npc = "Tessa Dawnbright", x = 63.9, y = 82.2, qlevel = 38, pre = { 95561 } }, -- Alliance_Riverglades.route:104
+        { complete = 95913, title = "Fit for a Princess", text = "Collect 3 Coyote Pelts (Plains Coyote).", x = 54, y = 84.5, targets = { "Plains Coyote" }, area = { 54, 84.2, 54.6, 85.6, 55.1, 85, 55.3, 84.5, 52.1, 83.3, 54.1, 82.3, 55.3, 81.9, 52.4, 82, 54.9, 87.7, 55.5, 88.1 }, need = { 271432 } }, -- Alliance_Riverglades.route:105
+        { turnin = 95329, title = "Out in the Field", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades.route:108
+        { accept = 95983, title = "A Feast for Buzzards", npc = "Picked Carcass", x = 61.6, y = 58.8, qlevel = 38 }, -- Alliance_Riverglades.route:109
+        { accept = 94924, title = "Hunting the Hunters", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39 }, -- Alliance_Riverglades.route:110
+        { accept = 94925, title = "A Fur Trade", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39 }, -- Alliance_Riverglades.route:111
+        { turnin = 95983, title = "A Feast for Buzzards", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades.route:112
+        { accept = 95984, title = "Song of the Strider", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39, pre = { 95983 } }, -- Alliance_Riverglades.route:113
+        { complete = { 94924, 94925, 95984 }, titles = { "Hunting the Hunters", "A Fur Trade", "Song of the Strider" }, text = "Kill 12 Rog'mar Poachers. Collect 8 Prized Lion Hides (Wildplains Patriarch, Wildplains Huntress). Collect Intact Tallstrider Beak (Roving Tallstrider).", x = 56.7, y = 56.8, targets = { "Rog'mar Poacher", "Wildplains Patriarch", "Wildplains Huntress" }, area = { 56.7, 56.6, 56.4, 57.7, 57.6, 57.2, 57.6, 58, 56, 54.9, 54.7, 56.1, 54.6, 57.7, 58.2, 54.8, 54.9, 54.5, 57.5, 60 }, need = { 266888, 271778 } }, -- Alliance_Riverglades.route:114
+        { turnin = 94924, title = "Hunting the Hunters", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades.route:115
+        { turnin = 94925, title = "A Fur Trade", npc = "Watcher Cornelius", x = 59.5, y = 64, need = { 266888 } }, -- Alliance_Riverglades.route:116
+        { turnin = 95984, title = "Song of the Strider", npc = "Watcher Cornelius", x = 59.5, y = 64, need = { 271778 } }, -- Alliance_Riverglades.route:117
+        { turnin = 95913, title = "Fit for a Princess", npc = "Tessa Dawnbright", x = 63.9, y = 82.2, need = { 271432 } }, -- Alliance_Riverglades.route:118
+        { fly = "Darkshire", npc = "Gretchen Mayberry", x = 60.6, y = 81.5 }, -- Alliance_Riverglades.route:121
+        { accept = 98, title = "The Legend of Stalvan", npc = "Commander Althea Ebonlocke", map = 1431, x = 73.5, y = 46.8, qlevel = 35, pre = { 97 } }, -- Alliance_Riverglades.route:122
+        { complete = 98, title = "The Legend of Stalvan", text = "Collect Mistmantle Family Ring (Stalvan Mistmantle).", map = 1431, x = 77.3, y = 36.2, targets = { "Stalvan Mistmantle" }, need = { 3629 } }, -- Alliance_Riverglades.route:123
+        { turnin = 98, title = "The Legend of Stalvan", npc = "Madame Eva", map = 1431, x = 75.8, y = 45.3, need = { 3629 } }, -- Alliance_Riverglades.route:124
+        { note = "Run to Stranglethorn Vale." }, -- Alliance_Riverglades.route:125
     },
 })

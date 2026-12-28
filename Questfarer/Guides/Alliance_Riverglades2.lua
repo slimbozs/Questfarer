@@ -14,59 +14,52 @@ QF:RegisterGuide({
     map = 2548,
     next = "Alliance 43-44 Tanaris",
     steps = {
-        { accept = 95330, title = "Love Thy Neighbor", npc = "Cassandra Wheeler", x = 64.7, y = 82.9, qlevel = 37 }, -- Alliance_Riverglades2.route:13
-        { accept = 94613, title = "My Kingdom for a Horse", npc = "Demar Brant", x = 66.7, y = 81, qlevel = 38 }, -- Alliance_Riverglades2.route:14
-        { turnin = 95315, title = "The Riverglades Report", npc = "Demar Brant", x = 66.7, y = 81 }, -- Alliance_Riverglades2.route:15
-        { turnin = 96081, title = "Wound Dressings", npc = "Brother Lowley", x = 65.5, y = 79, need = { 4338 } }, -- Alliance_Riverglades2.route:16
-        { accept = 96082, title = "Doctor's Orderly", npc = "Brother Lowley", x = 65.5, y = 79, qlevel = 40, pre = { 96081 } }, -- Alliance_Riverglades2.route:17
-        { complete = 96082, title = "Doctor's Orderly", text = "Kill 3 Wounded Soldiers.", x = 65.6, y = 79.4, items = { 272126 }, targets = { "Wounded Soldier" } }, -- Alliance_Riverglades2.route:18
-        { turnin = 96082, title = "Doctor's Orderly", npc = "Brother Lowley", x = 65.5, y = 79 }, -- Alliance_Riverglades2.route:19
-        { accept = 94928, title = "A Few Furs for Friz", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39, pre = { 94925 } }, -- Alliance_Riverglades2.route:20
-        { accept = 95064, title = "Preventative Measures", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39, pre = { 94924 } }, -- Alliance_Riverglades2.route:21
-        { accept = 96125, title = "In Need of Relief", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 43, preall = { 94924, 94925 } }, -- Alliance_Riverglades2.route:22
-        { accept = 95219, title = "From Port to Port", npc = "Friz Frazzlespark", x = 77.1, y = 52.9, qlevel = 41 }, -- Alliance_Riverglades2.route:23
-        { turnin = 94841, title = "Lost Shipping Crate", npc = "Friz Frazzlespark", x = 77.1, y = 52.9 }, -- Alliance_Riverglades2.route:24
-        { accept = 95254, title = "WANTED: Trapclaw", npc = "WANTED!", x = 78.5, y = 53.9, qlevel = 42 }, -- Alliance_Riverglades2.route:25
-        { accept = 95121, title = "A Taste of the Sea", npc = "Fimbo Greasemitz", x = 79, y = 54.2, qlevel = 40 }, -- Alliance_Riverglades2.route:26
-        { complete = { 95121, 95254 }, titles = { "A Taste of the Sea", "WANTED: Trapclaw" }, text = "Collect Saltwater Murloc Eye (Murloc Tideskimmer, Murloc Warrior). Collect Sand Crawler Meat (Shore Crawler, Sand Crawler). Collect Trapclaw's Pincer (Trapclaw).", x = 81, y = 52.6, spots = { { 73.8, 62.9 }, { 82.6, 52.2 } }, targets = { "Murloc Tideskimmer", "Murloc Warrior", "Murloc Oracle" }, area = { 81.2, 52.4, 80.9, 53.1, 79.7, 52.9, 79.7, 51.9, 82.5, 52.2, 82.7, 53, 80.8, 49.8, 79.5, 50, 81.5, 55.6, 82.6, 49.7 }, need = { 268344, 268345, 268586 } }, -- Alliance_Riverglades2.route:27
-        { turnin = 96125, title = "In Need of Relief", npc = "Dunston Willis", x = 68.6, y = 12.7 }, -- Alliance_Riverglades2.route:28
-        { accept = 96126, title = "An Ogre's Captive", npc = "Dunston Willis", x = 68.6, y = 12.7, qlevel = 44, pre = { 96125 } }, -- Alliance_Riverglades2.route:29
-        { complete = 96126, title = "An Ogre's Captive", text = "Collect Gronok's Key (Gronok the Butcher).", x = 67.4, y = 15.2, area = { 67.2, 15.3, 67.8, 15.3, 67.8, 14, 67.2, 18.5, 67.7, 18.5, 67.7, 20.4, 66.5, 20.5 }, need = { 272190 } }, -- Alliance_Riverglades2.route:30
-        { turnin = 96126, title = "An Ogre's Captive", npc = "Dunston Willis", x = 68.6, y = 12.7, need = { 272190 } }, -- Alliance_Riverglades2.route:31
-        { accept = 94927, title = "Dunston Checks Out", npc = "Dunston Willis", x = 68.6, y = 12.7, qlevel = 44, pre = { 96126 } }, -- Alliance_Riverglades2.route:32
-        { turnin = 95121, title = "A Taste of the Sea", npc = "Fimbo Greasemitz", x = 79, y = 54.2, need = { 268344, 268345 } }, -- Alliance_Riverglades2.route:33
-        { turnin = 95254, title = "WANTED: Trapclaw", npc = "Fimbo Greasemitz", x = 79, y = 54.2, need = { 268586 } }, -- Alliance_Riverglades2.route:34
-        { turnin = 94928, title = "A Few Furs for Friz", npc = "Friz Frazzlespark", x = 77.1, y = 52.9 }, -- Alliance_Riverglades2.route:35
-        { accept = 95288, title = "Smuggler's Paradise", npc = "Friz Frazzlespark", x = 77.1, y = 52.9, qlevel = 43 }, -- Alliance_Riverglades2.route:36
-        { complete = 95288, title = "Smuggler's Paradise", text = "Collect 8 Smuggled Goods (Eastsea Buccaneer, Eastsea Musketeer).", x = 87.3, y = 39.6, targets = { "Eastsea Buccaneer", "Eastsea Musketeer" }, area = { 87.2, 39.8, 87.7, 39.7, 87.2, 40.1, 87.7, 40.2, 87.5, 37.5, 88.1, 37.4, 84.7, 40.1, 84.8, 38.7, 90, 39.6, 90, 40.1 }, need = { 268796 } }, -- Alliance_Riverglades2.route:37
-        { turnin = 95288, title = "Smuggler's Paradise", npc = "Friz Frazzlespark", x = 77.1, y = 52.9, need = { 268796 } }, -- Alliance_Riverglades2.route:38
-        { complete = 95064, title = "Preventative Measures", text = "Kill 12 Rog'mar Trainees.", x = 59.2, y = 38.6, targets = { "Rog'mar Trainee" }, area = { 59.2, 38.6, 60.5, 38.1, 58.7, 37.3, 60.2, 37.4, 58.3, 40.4, 60.1, 40.4, 57, 38.4, 57.4, 40.4, 57.3, 36.5, 62.5, 38 } }, -- Alliance_Riverglades2.route:39
-        { accept = 94614, title = "Freshwater Fiends", npc = "Benjy Wheeler", x = 54.9, y = 73, qlevel = 38 }, -- Alliance_Riverglades2.route:40
-        { turnin = 94613, title = "My Kingdom for a Horse", npc = "Benjy Wheeler", x = 54.9, y = 73 }, -- Alliance_Riverglades2.route:41
-        { accept = 94857, title = "If a Tree Falls, and No One Hears...", npc = "Curly", x = 46.1, y = 71, tip = "On the way: \"Freshwater Fiends\" (Mudfin Oracle, Mudfin Warrior).", qlevel = 39 }, -- Alliance_Riverglades2.route:42
-        { accept = 94842, title = "Unsavory Plant Food", npc = "Halligan Turner", x = 41.2, y = 62.9, tip = "On the way: \"Freshwater Fiends\" (Mudfin Oracle, Mudfin Warrior).", qlevel = 38 }, -- Alliance_Riverglades2.route:43
-        { turnin = 95330, title = "Love Thy Neighbor", npc = "Halligan Turner", x = 41.2, y = 62.9 }, -- Alliance_Riverglades2.route:44
-        { complete = { 94614, 94842 }, titles = { "Freshwater Fiends", "Unsavory Plant Food" }, text = "Kill 8 Mudfin Warriors and 8 Mudfin Oracles. Collect 4 Jumbo Crawfish Shells (Jumbo Crawfish). Collect Fresh Manure. Collect 8 Mudfin Murloc Heads (Mudfin Oracle, Mudfin Warrior).", x = 44.1, y = 59.1, targets = { "Mudfin Warrior", "Mudfin Oracle", "Murloc Tideskimmer" }, area = { 44, 59.4, 44.4, 60, 45.2, 59.4, 45.1, 60.2, 42.5, 59.2, 43.9, 57.5, 42.4, 60.4, 45.6, 57.3, 43.6, 62.5, 47.6, 58 }, need = { 266157, 266156, 267266 } }, -- Alliance_Riverglades2.route:45
-        { accept = 94961, title = "Biting the Hand", npc = "Fuzzle", x = 47.3, y = 51.4, qlevel = 40 }, -- Alliance_Riverglades2.route:46
-        { accept = 95643, title = "Indiscriminate Purge", npc = "Apprentice Claire", x = 47.7, y = 47.3, qlevel = 40 }, -- Alliance_Riverglades2.route:47
-        { complete = { 95643, 94961 }, titles = { "Indiscriminate Purge", "Biting the Hand" }, text = "Kill 5 Empowered Brutes and 5 Twilight Ritualists. Collect 20 Twilight Finger Bones (Twilight Raider, Twilight Neophyte).", x = 46.7, y = 48, targets = { "Empowered Brute", "Twilight Ritualist", "Twilight Raider" }, area = { 46.5, 48, 46.9, 47.3, 47.7, 48, 47.8, 47.5, 44.9, 48.2, 47.3, 50, 47.5, 50, 44.5, 47.4, 46.4, 45, 50.1, 48.4 }, need = { 267073 } }, -- Alliance_Riverglades2.route:48
-        { turnin = 94961, title = "Biting the Hand", npc = "Fuzzle", x = 47.3, y = 51.4, need = { 267073 } }, -- Alliance_Riverglades2.route:49
-        { accept = 94963, title = "Biting the Hand", npc = "Fuzzle", x = 47.3, y = 51.4, qlevel = 40, pre = { 94961 } }, -- Alliance_Riverglades2.route:50
-        { turnin = 95643, title = "Indiscriminate Purge", npc = "Apprentice Claire", x = 47.7, y = 47.3 }, -- Alliance_Riverglades2.route:51
-        { complete = 94963, title = "Biting the Hand", text = "Lead Fuzzle out of Sunnyglade to his treasure and keep the cultists off him.", x = 47.3, y = 51.4 }, -- Alliance_Riverglades2.route:52
-        { turnin = 94963, title = "Biting the Hand", npc = "Fuzzle's Treasure", x = 41.6, y = 47.7 }, -- Alliance_Riverglades2.route:53
-        { turnin = 94842, title = "Unsavory Plant Food", npc = "Halligan Turner", x = 41.2, y = 62.9, need = { 266157, 266156, 267266 } }, -- Alliance_Riverglades2.route:54
-        { turnin = 94857, title = "If a Tree Falls, and No One Hears...", npc = "Hurley", x = 41.4, y = 64.5 }, -- Alliance_Riverglades2.route:55
-        { turnin = 94614, title = "Freshwater Fiends", npc = "Benjy Wheeler", x = 54.9, y = 73 }, -- Alliance_Riverglades2.route:56
-        { turnin = 95064, title = "Preventative Measures", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades2.route:57
-        { turnin = 94927, title = "Dunston Checks Out", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades2.route:58
-        { level = 43, text = "Kill Wildplains Patriarch and Wildplains Huntress here until level 43 (the next quests need it).", x = 58.9, y = 60.3, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Riverglades2.route:59
-        { accept = 94679, title = "Snargl's Snout", npc = "Cedric Dalton", x = 39.6, y = 74.7, qlevel = 40, optional = { 94679 }, elite = true }, -- Alliance_Riverglades2.route:60
-        { accept = 95792, title = "Clear 'em Out", npc = "Gelinda Coppergleam", x = 30.2, y = 69.1, qlevel = 42 }, -- Alliance_Riverglades2.route:61
-        { complete = 94679, title = "Snargl's Snout", text = "Collect Snargl's Snout (Snargl).", x = 17.3, y = 70.8, tip = "On the way: \"Clear 'em Out\" (Cinderscale Whelp, Cinderscale Warrior).", optional = { 94679 }, elite = true, targets = { "Snargl" }, area = { 16.8, 70.4, 17.6, 71.4, 16.7, 72.5, 17.5, 68.9, 18.8, 68.4, 20.7, 67.2 }, need = { 265357 } }, -- Alliance_Riverglades2.route:62
-        { complete = 95792, title = "Clear 'em Out", text = "Kill 8 Cinderscale Whelps and 4 Cinderscale Warriors.", x = 30.1, y = 73.2, targets = { "Cinderscale Whelp", "Cinderscale Warrior" }, area = { 30, 73.2, 30.1, 73, 30, 72.4, 29.3, 72.4, 30.1, 75, 29.3, 75.4, 30.2, 69.8, 29.6, 68.1, 31.8, 66.7 } }, -- Alliance_Riverglades2.route:63
-        { turnin = 95792, title = "Clear 'em Out", npc = "Gelinda Coppergleam", x = 30.2, y = 69.1 }, -- Alliance_Riverglades2.route:64
-        { turnin = 94679, title = "Snargl's Snout", npc = "Cedric Dalton", x = 39.6, y = 74.7, optional = { 94679 }, need = { 265357 } }, -- Alliance_Riverglades2.route:65
-        { note = "Take the boat from Powderfuse Port to Steamwheedle Port." }, -- Alliance_Riverglades2.route:68
+        { turnin = 95315, title = "The Riverglades Report", npc = "Demar Brant", x = 66.7, y = 81 }, -- Alliance_Riverglades2.route:13
+        { turnin = 96081, title = "Wound Dressings", npc = "Brother Lowley", x = 65.5, y = 79, need = { 4338 } }, -- Alliance_Riverglades2.route:14
+        { accept = 96082, title = "Doctor's Orderly", npc = "Brother Lowley", x = 65.5, y = 79, qlevel = 40, pre = { 96081 } }, -- Alliance_Riverglades2.route:15
+        { complete = 96082, title = "Doctor's Orderly", text = "Kill 3 Wounded Soldiers.", x = 65.6, y = 79.4, items = { 272126 }, targets = { "Wounded Soldier" } }, -- Alliance_Riverglades2.route:16
+        { turnin = 96082, title = "Doctor's Orderly", npc = "Brother Lowley", x = 65.5, y = 79 }, -- Alliance_Riverglades2.route:17
+        { accept = 96083, title = "Clerical Quarantine", npc = "Brother Lowley", x = 65.5, y = 79, qlevel = 40, pre = { 96082 } }, -- Alliance_Riverglades2.route:18
+        { turnin = 96083, title = "Clerical Quarantine", npc = "Sister Rowland", x = 61.8, y = 83.1 }, -- Alliance_Riverglades2.route:19
+        { accept = 96084, title = "Something's in the Water", npc = "Sister Rowland", x = 61.8, y = 83.1, qlevel = 40, pre = { 96083 } }, -- Alliance_Riverglades2.route:20
+        { accept = 96009, title = "High Stakes", npc = "Bertrand Ironbrow", x = 63.4, y = 80.6, qlevel = 38, pre = { 95943 } }, -- Alliance_Riverglades2.route:21
+        { accept = 94928, title = "A Few Furs for Friz", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39, pre = { 94925 } }, -- Alliance_Riverglades2.route:22
+        { accept = 95064, title = "Preventative Measures", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 39, pre = { 94924 } }, -- Alliance_Riverglades2.route:23
+        { accept = 96125, title = "In Need of Relief", npc = "Watcher Cornelius", x = 59.5, y = 64, qlevel = 43, preall = { 94924, 94925 } }, -- Alliance_Riverglades2.route:24
+        { accept = 95219, title = "From Port to Port", npc = "Friz Frazzlespark", x = 77.1, y = 52.9, qlevel = 41 }, -- Alliance_Riverglades2.route:25
+        { turnin = 94841, title = "Lost Shipping Crate", npc = "Friz Frazzlespark", x = 77.1, y = 52.9 }, -- Alliance_Riverglades2.route:26
+        { accept = 95254, title = "WANTED: Trapclaw", npc = "WANTED!", x = 78.5, y = 53.9, qlevel = 42 }, -- Alliance_Riverglades2.route:27
+        { accept = 95121, title = "A Taste of the Sea", npc = "Fimbo Greasemitz", x = 79, y = 54.2, qlevel = 40 }, -- Alliance_Riverglades2.route:28
+        { complete = { 95121, 95254 }, titles = { "A Taste of the Sea", "WANTED: Trapclaw" }, text = "Collect Saltwater Murloc Eye (Murloc Tideskimmer, Murloc Warrior). Collect Sand Crawler Meat (Shore Crawler, Sand Crawler). Collect Trapclaw's Pincer (Trapclaw).", x = 81, y = 52.6, spots = { { 73.8, 62.9 }, { 82.6, 52.2 } }, targets = { "Murloc Tideskimmer", "Murloc Warrior", "Murloc Oracle" }, area = { 81.2, 52.4, 80.9, 53.1, 79.7, 52.9, 79.7, 51.9, 82.5, 52.2, 82.7, 53, 80.8, 49.8, 79.5, 50, 81.5, 55.6, 82.6, 49.7 }, need = { 268344, 268345, 268586 } }, -- Alliance_Riverglades2.route:29
+        { turnin = 96125, title = "In Need of Relief", npc = "Dunston Willis", x = 68.6, y = 12.7 }, -- Alliance_Riverglades2.route:30
+        { accept = 96126, title = "An Ogre's Captive", npc = "Dunston Willis", x = 68.6, y = 12.7, qlevel = 44, pre = { 96125 } }, -- Alliance_Riverglades2.route:31
+        { complete = 96126, title = "An Ogre's Captive", text = "Collect Gronok's Key (Gronok the Butcher).", x = 67.4, y = 15.2, area = { 67.2, 15.3, 67.8, 15.3, 67.8, 14, 67.2, 18.5, 67.7, 18.5, 67.7, 20.4, 66.5, 20.5 }, need = { 272190 } }, -- Alliance_Riverglades2.route:32
+        { turnin = 96126, title = "An Ogre's Captive", npc = "Dunston Willis", x = 68.6, y = 12.7, need = { 272190 } }, -- Alliance_Riverglades2.route:33
+        { accept = 94927, title = "Dunston Checks Out", npc = "Dunston Willis", x = 68.6, y = 12.7, qlevel = 44, pre = { 96126 } }, -- Alliance_Riverglades2.route:34
+        { turnin = 95121, title = "A Taste of the Sea", npc = "Fimbo Greasemitz", x = 79, y = 54.2, need = { 268344, 268345 } }, -- Alliance_Riverglades2.route:35
+        { turnin = 95254, title = "WANTED: Trapclaw", npc = "Fimbo Greasemitz", x = 79, y = 54.2, need = { 268586 } }, -- Alliance_Riverglades2.route:36
+        { turnin = 94928, title = "A Few Furs for Friz", npc = "Friz Frazzlespark", x = 77.1, y = 52.9 }, -- Alliance_Riverglades2.route:37
+        { accept = 95288, title = "Smuggler's Paradise", npc = "Friz Frazzlespark", x = 77.1, y = 52.9, qlevel = 43 }, -- Alliance_Riverglades2.route:38
+        { complete = 95288, title = "Smuggler's Paradise", text = "Collect 8 Smuggled Goods (Eastsea Buccaneer, Eastsea Musketeer).", x = 87.3, y = 39.6, targets = { "Eastsea Buccaneer", "Eastsea Musketeer" }, area = { 87.2, 39.8, 87.7, 39.7, 87.2, 40.1, 87.7, 40.2, 87.5, 37.5, 88.1, 37.4, 84.7, 40.1, 84.8, 38.7, 90, 39.6, 90, 40.1 }, need = { 268796 } }, -- Alliance_Riverglades2.route:39
+        { turnin = 95288, title = "Smuggler's Paradise", npc = "Friz Frazzlespark", x = 77.1, y = 52.9, need = { 268796 } }, -- Alliance_Riverglades2.route:40
+        { complete = 95064, title = "Preventative Measures", text = "Kill 12 Rog'mar Trainees.", x = 59.2, y = 38.6, targets = { "Rog'mar Trainee" }, area = { 59.2, 38.6, 60.5, 38.1, 58.7, 37.3, 60.2, 37.4, 58.3, 40.4, 60.1, 40.4, 57, 38.4, 57.4, 40.4, 57.3, 36.5, 62.5, 38 } }, -- Alliance_Riverglades2.route:41
+        { turnin = 95064, title = "Preventative Measures", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades2.route:42
+        { turnin = 94927, title = "Dunston Checks Out", npc = "Watcher Cornelius", x = 59.5, y = 64 }, -- Alliance_Riverglades2.route:43
+        { complete = 96084, title = "Something's in the Water", text = "Collect Filled Freshwater Phial.", x = 62, y = 56.4, items = { 281229 }, need = { 281228 } }, -- Alliance_Riverglades2.route:44
+        { level = 43, text = "Kill Wildplains Patriarch and Wildplains Huntress here until level 43 (the next quests need it).", x = 58.9, y = 60.3, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Riverglades2.route:45
+        { accept = 94931, title = "Stolen Saws", npc = "Halligan Turner", x = 41.2, y = 62.9, qlevel = 38 }, -- Alliance_Riverglades2.route:46
+        { complete = 96009, title = "High Stakes", text = "Collect 10 Wood Bundles.", x = 41, y = 63.2, need = { 271877 } }, -- Alliance_Riverglades2.route:47
+        { accept = 94679, title = "Snargl's Snout", npc = "Cedric Dalton", x = 39.6, y = 74.7, qlevel = 40, optional = { 94679 }, elite = true }, -- Alliance_Riverglades2.route:48
+        { accept = 95792, title = "Clear 'em Out", npc = "Gelinda Coppergleam", x = 30.2, y = 69.1, qlevel = 42 }, -- Alliance_Riverglades2.route:49
+        { accept = 95934, title = "Proof of Profit", npc = "Gelinda Coppergleam", x = 30.2, y = 69.1, qlevel = 42 }, -- Alliance_Riverglades2.route:50
+        { complete = { 94679, 94931 }, titles = { "Snargl's Snout", "Stolen Saws" }, text = "Collect Snargl's Snout (Snargl). Collect 8 Saw Blades.", x = 17.3, y = 70.8, tip = "On the way: \"Clear 'em Out\" (Cinderscale Whelp, Cinderscale Warrior).", optional = { 94679 }, elite = true, targets = { "Snargl" }, area = { 16.8, 70.4, 17.6, 71.4, 16.7, 72.5, 17.5, 68.9, 18.8, 68.4, 20.7, 67.2 }, need = { 265357, 266897 } }, -- Alliance_Riverglades2.route:51
+        { complete = { 95792, 95934 }, titles = { "Clear 'em Out", "Proof of Profit" }, text = "Kill 8 Cinderscale Whelps and 4 Cinderscale Warriors. Collect Cubic Draconia.", x = 30.1, y = 73.2, targets = { "Cinderscale Whelp", "Cinderscale Warrior" }, area = { 30, 73.2, 30.1, 73, 30, 72.4, 29.3, 72.4, 30.1, 75, 29.3, 75.4, 30.2, 69.8, 29.6, 68.1, 31.8, 66.7 }, need = { 271611 } }, -- Alliance_Riverglades2.route:52
+        { turnin = 95792, title = "Clear 'em Out", npc = "Gelinda Coppergleam", x = 30.2, y = 69.1 }, -- Alliance_Riverglades2.route:53
+        { turnin = 95934, title = "Proof of Profit", npc = "Gelinda Coppergleam", x = 30.2, y = 69.1, need = { 271611 } }, -- Alliance_Riverglades2.route:54
+        { turnin = 94679, title = "Snargl's Snout", npc = "Cedric Dalton", x = 39.6, y = 74.7, optional = { 94679 }, need = { 265357 } }, -- Alliance_Riverglades2.route:55
+        { turnin = 94931, title = "Stolen Saws", npc = "Halligan Turner", x = 41.2, y = 62.9, need = { 266897 } }, -- Alliance_Riverglades2.route:56
+        { turnin = 96009, title = "High Stakes", npc = "Bertrand Ironbrow", x = 63.4, y = 80.6, need = { 271877 } }, -- Alliance_Riverglades2.route:57
+        { turnin = 96084, title = "Something's in the Water", npc = "Sister Rowland", x = 61.8, y = 83.1, need = { 281228 } }, -- Alliance_Riverglades2.route:58
+        { note = "Take the boat from Powderfuse Port to Steamwheedle Port." }, -- Alliance_Riverglades2.route:61
     },
 })

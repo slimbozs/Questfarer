@@ -7,7 +7,7 @@ file Alliance_Badlands2
 faction Alliance
 levels 39 42
 map 1418
-next Alliance 41-42 Arathi Highlands
+next Alliance 41 Alterac Mountains
 
 turnin   1106 {via=crosszone}
 accept   1108
@@ -38,5 +38,7 @@ level 41 @41.4,51.0 | Kill Ridge Huntress and Ridge Stalker here until level 41 
 complete 732 @12.6,75.5
 turnin   732
 
-# On to Arathi Highlands (the best zone from here)
-note Run to Arathi Highlands, through Loch Modan, Wetlands.
+# On to Alterac Mountains, by way of Southshore
+note Run to Thelsamar in Loch Modan. @33.9,51.0,1432
+getfp Thelsamar @33.9,51.0,1432 {npc=Thorgrum Borrelson;unknown=Thelsamar}
+fly Southshore @33.9,51.0,1432 {npc=Thorgrum Borrelson}

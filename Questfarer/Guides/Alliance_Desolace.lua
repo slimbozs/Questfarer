@@ -12,7 +12,7 @@ QF:RegisterGuide({
     minLevel = 35,
     maxLevel = 38,
     map = 1443,
-    next = "Alliance 37-38 Riverglades",
+    next = "Alliance 37 Swamp of Sorrows",
     steps = {
         { sethearth = "Nijel's Point", npc = "Innkeeper Lyshaerya", x = 66.3, y = 6.5, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_Desolace.route:12
         { turnin = 1453, title = "Reclaimers' Business in Desolace", npc = "Kreldig Ungor", x = 66.2, y = 9.6 }, -- Alliance_Desolace.route:14
@@ -67,13 +67,14 @@ QF:RegisterGuide({
         { complete = { 261, 6134 }, titles = { "Down the Scarlet Path", "Ghost-o-plasm Round Up" }, text = "Kill 30 Undead Ravagers. Collect 8 Ghost-o-plasms (Magrami Spectre).", x = 63.5, y = 90, items = { 15848 }, targets = { "Undead Ravager" }, area = { 63, 90, 63.9, 89, 62.1, 90.7, 63.9, 87.2, 59.7, 90, 65.2, 86.5, 59.6, 88.2, 64.2, 84.6, 64, 81.5 }, need = { 15849 } }, -- Alliance_Desolace.route:63
         { turnin = 6134, title = "Ghost-o-plasm Round Up", npc = "Hornizz Brimbuzzle", x = 47.8, y = 61.8, need = { 15849 } }, -- Alliance_Desolace.route:64
         { turnin = 261, title = "Down the Scarlet Path", npc = "Brother Anton", x = 66.5, y = 7.9 }, -- Alliance_Desolace.route:65
-        { fly = "Auberdine", npc = "Baritanas Skyriver", x = 64.7, y = 10.5 }, -- Alliance_Desolace.route:68
-        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Alliance_Desolace.route:69
-        { accept = 1363, title = "Mazen's Behest", npc = "Mazen Mac'Nadir", map = 1453, x = 51.8, y = 74.2, qlevel = 41 }, -- Alliance_Desolace.route:70
-        { turnin = 1363, title = "Mazen's Behest", npc = "Acolyte Dellis", map = 1453, x = 51.4, y = 73.8 }, -- Alliance_Desolace.route:71
-        { train = "Stormwind" }, -- Alliance_Desolace.route:72
-        { turnin = 563, title = "Reassignment", npc = "Major Samuelson", map = 1453, x = 75.8, y = 36.7 }, -- Alliance_Desolace.route:73
-        { fly = "Lakeshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Desolace.route:74
-        { note = "Run to Riverglades." }, -- Alliance_Desolace.route:75
+        { accept = 1052, title = "Down the Scarlet Path", npc = "Brother Anton", x = 66.5, y = 7.9, tip = "Raleigh the Devout is in Southshore: you hand this in at level 41.", qlevel = 40, pre = { 261 } }, -- Alliance_Desolace.route:66
+        { fly = "Auberdine", npc = "Baritanas Skyriver", x = 64.7, y = 10.5 }, -- Alliance_Desolace.route:69
+        { note = "Take the boat from Auberdine to Stormwind Harbor.", map = 1453, x = 22.4, y = 57.1 }, -- Alliance_Desolace.route:70
+        { accept = 1363, title = "Mazen's Behest", npc = "Mazen Mac'Nadir", map = 1453, x = 51.8, y = 74.2, qlevel = 41 }, -- Alliance_Desolace.route:71
+        { turnin = 1363, title = "Mazen's Behest", npc = "Acolyte Dellis", map = 1453, x = 51.4, y = 73.8 }, -- Alliance_Desolace.route:72
+        { train = "Stormwind" }, -- Alliance_Desolace.route:73
+        { turnin = 563, title = "Reassignment", npc = "Major Samuelson", map = 1453, x = 75.8, y = 36.7 }, -- Alliance_Desolace.route:74
+        { fly = "Darkshire", npc = "Dungar Longdrink", map = 1453, x = 71.3, y = 72.2 }, -- Alliance_Desolace.route:75
+        { note = "Run to Swamp of Sorrows, through Deadwind Pass." }, -- Alliance_Desolace.route:76
     },
 })

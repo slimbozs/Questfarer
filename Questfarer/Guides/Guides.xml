@@ -89,9 +89,11 @@
     <Script file="Alliance_STV2.lua"/>
     <Script file="Alliance_Dustwallow.lua"/>
     <Script file="Alliance_Desolace.lua"/>
+    <Script file="Alliance_Swamp.lua"/>
     <Script file="Alliance_Riverglades.lua"/>
     <Script file="Alliance_STV3.lua"/>
     <Script file="Alliance_Badlands2.lua"/>
+    <Script file="Alliance_Alterac.lua"/>
     <Script file="Alliance_Arathi.lua"/>
     <Script file="Alliance_Riverglades2.lua"/>
     <Script file="Alliance_Tanaris.lua"/>

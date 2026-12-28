@@ -45,5 +45,6 @@ fly Ironforge @27.5,77.8 {npc=Gyll;known=Ironforge}
 getfp Ironforge @55.5,47.7,1455 {npc=Gryth Thurden;unknown=Ironforge}
 accept   1453 {via=crosszone}
 turnin   514 {via=crosszone}
+accept   525 {via=crosszone} || Magistrate Maleb is in Southshore: you hand this in at level 41.
 fly Menethil Harbor @55.5,47.7,1455 {npc=Gryth Thurden}
 note Take the boat from Menethil Harbor to Theramore. @67.5,51.3,1445

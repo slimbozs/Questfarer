@@ -12,7 +12,7 @@ QF:RegisterGuide({
     minLevel = 39,
     maxLevel = 42,
     map = 1418,
-    next = "Alliance 41-42 Arathi Highlands",
+    next = "Alliance 41 Alterac Mountains",
     steps = {
         { turnin = 1106, title = "Martek the Exiled", npc = "Martek the Exiled", x = 42.2, y = 52.7 }, -- Alliance_Badlands2.route:12
         { accept = 1108, title = "Indurium", npc = "Martek the Exiled", x = 42.2, y = 52.7, qlevel = 39, pre = { 1106 } }, -- Alliance_Badlands2.route:13
@@ -42,6 +42,8 @@ QF:RegisterGuide({
         { level = 41, text = "Kill Ridge Huntress and Ridge Stalker here until level 41 (the next quests need it).", x = 41.4, y = 51, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Badlands2.route:37
         { complete = 732, title = "Tremors of the Earth", text = "Collect Sign of the Earth (Boss Tho'grun).", x = 12.6, y = 75.5, targets = { "Boss Tho'grun" }, need = { 4640 } }, -- Alliance_Badlands2.route:38
         { turnin = 732, title = "Tremors of the Earth", npc = "Garek", x = 61.9, y = 54.3, need = { 4640 } }, -- Alliance_Badlands2.route:39
-        { note = "Run to Arathi Highlands, through Loch Modan, Wetlands." }, -- Alliance_Badlands2.route:42
+        { note = "Run to Thelsamar in Loch Modan.", map = 1432, x = 33.9, y = 51 }, -- Alliance_Badlands2.route:42
+        { getfp = "Thelsamar", npc = "Thorgrum Borrelson", map = 1432, x = 33.9, y = 51, ifunknown = "Thelsamar" }, -- Alliance_Badlands2.route:43
+        { fly = "Southshore", npc = "Thorgrum Borrelson", map = 1432, x = 33.9, y = 51 }, -- Alliance_Badlands2.route:44
     },
 })

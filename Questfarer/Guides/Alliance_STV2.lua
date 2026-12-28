@@ -48,7 +48,8 @@ QF:RegisterGuide({
         { getfp = "Ironforge", npc = "Gryth Thurden", map = 1455, x = 55.5, y = 47.7, ifunknown = "Ironforge" }, -- Alliance_STV2.route:45
         { accept = 1453, title = "Reclaimers' Business in Desolace", npc = "Roetten Stonehammer", map = 1455, x = 70, y = 21.3, qlevel = 33, patrol = { 68.5, 22.2, 67.8, 21.2, 67.1, 20.2, 67.3, 19.2, 67.6, 18.1, 67.9, 17.5, 67.2, 21.2, 69.5, 22, 70, 21.3 } }, -- Alliance_STV2.route:46
         { turnin = 514, title = "Letter to Stormpike", npc = "Prospector Stormpike", map = 1455, x = 74.6, y = 11.7 }, -- Alliance_STV2.route:47
-        { fly = "Menethil Harbor", npc = "Gryth Thurden", map = 1455, x = 55.5, y = 47.7 }, -- Alliance_STV2.route:48
-        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_STV2.route:49
+        { accept = 525, title = "Further Mysteries", npc = "Prospector Stormpike", map = 1455, x = 74.6, y = 11.7, tip = "Magistrate Maleb is in Southshore: you hand this in at level 41.", qlevel = 34, pre = { 514 } }, -- Alliance_STV2.route:48
+        { fly = "Menethil Harbor", npc = "Gryth Thurden", map = 1455, x = 55.5, y = 47.7 }, -- Alliance_STV2.route:49
+        { note = "Take the boat from Menethil Harbor to Theramore.", map = 1445, x = 67.5, y = 51.3 }, -- Alliance_STV2.route:50
     },
 })
