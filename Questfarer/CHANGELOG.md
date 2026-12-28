@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.6.1
+
+- Riverglades (Alliance, 37-38) is now one full loop: Farholde Keep, Wheeler's Grange, Sunnyglade, the logging camp and
+  Southern Watch. More than 20 quests are new here or moved up from part 2.
+- Swamp of Sorrows (Alliance, 37) is new, between Desolace and Riverglades.
+- Alterac Mountains (Alliance, 41) is new, before Arathi Highlands: Crushridge Bounty, Dark Council and Noble Deaths.
+- Riverglades part 2 (Alliance, 42-43): Stolen Saws, Proof of Profit, High Stakes and Something's in the Water are in.
+- Escort quests in these guides are optional steps, and so are Cut Off the Heads (elite) and Noboru the Cudgel. Click
+  Onward and the quest is left out.
+- Field Marshal's Log: the step points to the right place.
+
 ## 1.6.0
 
 - Horde 20-60 is a new route, planned the same way as the Alliance one: longer stays in each zone and fewer trips
