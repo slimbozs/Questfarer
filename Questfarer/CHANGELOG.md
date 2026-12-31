@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.6.2
+
+- Badlands (Alliance, 40-41) now goes by way of Ironforge and Loch Modan. New quests: Ironband Wants You!, Find Agmond,
+  Murdaloc, Badlands Reagent Run and A Sign of Hope. The ogres and big elementals in the southwest are one trip.
+- Badlands: Pearl Diving, the chain to This Is Going to Be Hard and the last part of Study of the Elements: Rock are
+  optional steps. The guide lists the items they need while you are in Ironforge.
+- Stranglethorn Vale (Alliance): Magical Analysis, Ansirem's Key, "Pretty Boy" Duncan and The Curse of the Tides are
+  in, with a stop in Dalaran from Alterac Mountains. So is the next part of Sunken Treasure.
+- Partial Mystical Notes and Torn Mystical Scroll are optional steps, as they start from drops.
+
 ## 1.6.1
 
 - Riverglades (Alliance, 37-38) is now one full loop: Farholde Keep, Wheeler's Grange, Sunnyglade, the logging camp and
