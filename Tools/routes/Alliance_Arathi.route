@@ -37,6 +37,7 @@ turnin   666
 turnin   664
 accept   668
 turnin   668
+accept   669
 complete 693 @54.8,81.9
 turnin   682
 turnin   693
@@ -52,4 +53,10 @@ turnin   696
 
 # On to Riverglades (the best zone from here)
 hearth Booty Bay
+turnin   669
+turnin   603
+accept   610
+complete 610 @27.4,69.1,1434
+turnin   610
+accept   611
 fly Farholde Keep @27.5,77.8,1434 {npc=Gyll}

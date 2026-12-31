@@ -42,30 +42,32 @@ QF:RegisterGuide({
         { sethearth = "Booty Bay", npc = "Innkeeper Skindle", x = 27, y = 77.3, tip = "Talk to the innkeeper and choose \"Make this inn your home\"." }, -- Alliance_STV3.route:37
         { turnin = 97048, title = "Returning to Port", npc = "Captain Aransas", x = 27.7, y = 76.7 }, -- Alliance_STV3.route:38
         { turnin = 601, title = "Water Elementals", npc = "Baron Revilgaz", x = 27.2, y = 76.9, need = { 3923 } }, -- Alliance_STV3.route:39
-        { level = 39, text = "Kill Bloodsail Mage and Bloodsail Raider here until level 39 (the next quests need it).", x = 28.1, y = 70.3, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_STV3.route:40
-        { accept = 595, title = "The Bloodsail Buccaneers", npc = "First Mate Crazz", x = 28.1, y = 76.2, qlevel = 41 }, -- Alliance_STV3.route:41
-        { turnin = 595, title = "The Bloodsail Buccaneers", npc = "Bloodsail Correspondence", x = 27.3, y = 69.5 }, -- Alliance_STV3.route:42
-        { accept = 597, title = "The Bloodsail Buccaneers", npc = "Bloodsail Correspondence", x = 27.3, y = 69.5, qlevel = 41, pre = { 595 } }, -- Alliance_STV3.route:43
-        { turnin = 597, title = "The Bloodsail Buccaneers", npc = "First Mate Crazz", x = 28.1, y = 76.2 }, -- Alliance_STV3.route:44
-        { accept = 599, title = "The Bloodsail Buccaneers", npc = "First Mate Crazz", x = 28.1, y = 76.2, qlevel = 41, pre = { 597 } }, -- Alliance_STV3.route:45
-        { accept = 587, title = "Up to Snuff", npc = "Deeg", x = 26.9, y = 77.3, qlevel = 41, pre = { 597 } }, -- Alliance_STV3.route:46
-        { turnin = 599, title = "The Bloodsail Buccaneers", npc = "Fleet Master Seahorn", x = 27.2, y = 77 }, -- Alliance_STV3.route:47
-        { accept = 606, title = "Scaring Shaky", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 41 }, -- Alliance_STV3.route:48
-        { complete = { 606, 587 }, titles = { "Scaring Shaky", "Up to Snuff" }, text = "Collect 5 Mistvale Giblets (Elder Mistvale Gorilla). Collect Snuff (Bloodsail Sea Dog, Bloodsail Elder Magus).", x = 32.2, y = 59.8, spots = { { 33.3, 65.5 }, { 32, 55 } }, targets = { "Elder Mistvale Gorilla", "Bloodsail Sea Dog", "Bloodsail Elder Magus" }, area = { 32, 59.8, 31.4, 60.7, 33.6, 62.2, 32.8, 56.5, 34.4, 62.5, 32, 56.1, 32.1, 54.6, 31.4, 65.4, 32.6, 65.5, 31.9, 67.6 }, need = { 3919, 3910 } }, -- Alliance_STV3.route:49
-        { turnin = 606, title = "Scaring Shaky", npc = "\"Shaky\" Phillipe", x = 26.9, y = 73.6, need = { 3919 } }, -- Alliance_STV3.route:50
-        { accept = 607, title = "Return to MacKinley", npc = "\"Shaky\" Phillipe", x = 26.9, y = 73.6, qlevel = 41, pre = { 606 } }, -- Alliance_STV3.route:51
-        { turnin = 607, title = "Return to MacKinley", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1 }, -- Alliance_STV3.route:52
-        { turnin = 587, title = "Up to Snuff", npc = "Deeg", x = 26.9, y = 77.3, need = { 3910 } }, -- Alliance_STV3.route:53
-        { level = 40, text = "Kill Bloodsail Mage and Bloodsail Raider here until level 40 (the next quests need it).", x = 28.1, y = 70.3, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_STV3.route:54
-        { accept = 209, title = "Skullsplitter Tusks", npc = "Kebok", x = 27, y = 77.1, qlevel = 42, pre = { 189 } }, -- Alliance_STV3.route:55
-        { accept = 2864, title = "Tran'rek", npc = "Krazek", x = 26.9, y = 77.2, qlevel = 45 }, -- Alliance_STV3.route:56
-        { accept = 2872, title = "Stoley's Debt", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 45 }, -- Alliance_STV3.route:59
-        { accept = 576, title = "Keep An Eye Out", npc = "Dizzy One-Eye", x = 28.6, y = 75.9, qlevel = 42, pre = { 597 } }, -- Alliance_STV3.route:60
-        { complete = 209, title = "Skullsplitter Tusks", text = "Collect 18 Skullsplitter Tusks (Skullsplitter Warrior, Skullsplitter Axe Thrower).", x = 46.4, y = 40.3, targets = { "Skullsplitter Warrior", "Skullsplitter Axe Thrower", "Skullsplitter Mystic" }, area = { 46.6, 40.4, 46.9, 39.7, 47.8, 40.1, 47.5, 39.3, 45, 41.6, 44.3, 39.7, 46.2, 42.6, 47.7, 42.5, 44.4, 42.7, 48.8, 37.5 }, need = { 1524 } }, -- Alliance_STV3.route:61
-        { complete = 576, title = "Keep An Eye Out", text = "Collect Dizzy's Eye (Bloodsail Deckhand, Bloodsail Warlock).", x = 30.9, y = 89, tip = "Careful: Mobs well above your level stand close to this spot: Bloodsail Sea Dog (45). Come in from the quiet side and pull one at a time.", targets = { "Bloodsail Deckhand", "Bloodsail Warlock", "Bloodsail Swashbuckler" }, area = { 30.7, 89.5, 30.7, 90, 30, 88, 29.7, 87.5, 32.9, 88.3, 33.5, 86.5, 26.9, 83.8, 28.2, 82.4, 27.6, 82.5, 27.3, 82.5 }, need = { 3897 } }, -- Alliance_STV3.route:62
-        { turnin = 576, title = "Keep An Eye Out", npc = "Dizzy One-Eye", x = 28.6, y = 75.9, need = { 3897 } }, -- Alliance_STV3.route:63
-        { turnin = 209, title = "Skullsplitter Tusks", npc = "Kebok", x = 27, y = 77.1, need = { 1524 } }, -- Alliance_STV3.route:64
-        { fly = "Farholde Keep", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV3.route:65
-        { note = "Run to Badlands." }, -- Alliance_STV3.route:66
+        { accept = 602, title = "Magical Analysis", npc = "Baron Revilgaz", x = 27.2, y = 76.9, tip = "The archmage is in Dalaran: you hand this in at level 41, from Alterac Mountains.", qlevel = 37, pre = { 601 } }, -- Alliance_STV3.route:40
+        { level = 39, text = "Kill Bloodsail Mage and Bloodsail Raider here until level 39 (the next quests need it).", x = 28.1, y = 70.3, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_STV3.route:41
+        { accept = 595, title = "The Bloodsail Buccaneers", npc = "First Mate Crazz", x = 28.1, y = 76.2, qlevel = 41 }, -- Alliance_STV3.route:42
+        { turnin = 595, title = "The Bloodsail Buccaneers", npc = "Bloodsail Correspondence", x = 27.3, y = 69.5 }, -- Alliance_STV3.route:43
+        { accept = 597, title = "The Bloodsail Buccaneers", npc = "Bloodsail Correspondence", x = 27.3, y = 69.5, qlevel = 41, pre = { 595 } }, -- Alliance_STV3.route:44
+        { turnin = 597, title = "The Bloodsail Buccaneers", npc = "First Mate Crazz", x = 28.1, y = 76.2 }, -- Alliance_STV3.route:45
+        { accept = 599, title = "The Bloodsail Buccaneers", npc = "First Mate Crazz", x = 28.1, y = 76.2, qlevel = 41, pre = { 597 } }, -- Alliance_STV3.route:46
+        { accept = 587, title = "Up to Snuff", npc = "Deeg", x = 26.9, y = 77.3, qlevel = 41, pre = { 597 } }, -- Alliance_STV3.route:47
+        { turnin = 599, title = "The Bloodsail Buccaneers", npc = "Fleet Master Seahorn", x = 27.2, y = 77 }, -- Alliance_STV3.route:48
+        { accept = 606, title = "Scaring Shaky", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 41 }, -- Alliance_STV3.route:49
+        { complete = { 606, 587 }, titles = { "Scaring Shaky", "Up to Snuff" }, text = "Collect 5 Mistvale Giblets (Elder Mistvale Gorilla). Collect Snuff (Bloodsail Sea Dog, Bloodsail Elder Magus).", x = 32.2, y = 59.8, spots = { { 33.3, 65.5 }, { 32, 55 } }, targets = { "Elder Mistvale Gorilla", "Bloodsail Sea Dog", "Bloodsail Elder Magus" }, area = { 32, 59.8, 31.4, 60.7, 33.6, 62.2, 32.8, 56.5, 34.4, 62.5, 32, 56.1, 32.1, 54.6, 31.4, 65.4, 32.6, 65.5, 31.9, 67.6 }, need = { 3919, 3910 } }, -- Alliance_STV3.route:50
+        { turnin = 606, title = "Scaring Shaky", npc = "\"Shaky\" Phillipe", x = 26.9, y = 73.6, need = { 3919 } }, -- Alliance_STV3.route:51
+        { accept = 607, title = "Return to MacKinley", npc = "\"Shaky\" Phillipe", x = 26.9, y = 73.6, qlevel = 41, pre = { 606 } }, -- Alliance_STV3.route:52
+        { turnin = 607, title = "Return to MacKinley", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1 }, -- Alliance_STV3.route:53
+        { turnin = 587, title = "Up to Snuff", npc = "Deeg", x = 26.9, y = 77.3, need = { 3910 } }, -- Alliance_STV3.route:54
+        { level = 40, text = "Kill Bloodsail Mage and Bloodsail Raider here until level 40 (the next quests need it).", x = 28.1, y = 70.3, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_STV3.route:55
+        { accept = 209, title = "Skullsplitter Tusks", npc = "Kebok", x = 27, y = 77.1, qlevel = 42, pre = { 189 } }, -- Alliance_STV3.route:56
+        { accept = 2864, title = "Tran'rek", npc = "Krazek", x = 26.9, y = 77.2, qlevel = 45 }, -- Alliance_STV3.route:57
+        { accept = 2872, title = "Stoley's Debt", npc = "\"Sea Wolf\" MacKinley", x = 27.8, y = 77.1, qlevel = 45 }, -- Alliance_STV3.route:60
+        { accept = 576, title = "Keep An Eye Out", npc = "Dizzy One-Eye", x = 28.6, y = 75.9, qlevel = 42, pre = { 597 } }, -- Alliance_STV3.route:61
+        { complete = 209, title = "Skullsplitter Tusks", text = "Collect 18 Skullsplitter Tusks (Skullsplitter Warrior, Skullsplitter Axe Thrower).", x = 46.4, y = 40.3, targets = { "Skullsplitter Warrior", "Skullsplitter Axe Thrower", "Skullsplitter Mystic" }, area = { 46.6, 40.4, 46.9, 39.7, 47.8, 40.1, 47.5, 39.3, 45, 41.6, 44.3, 39.7, 46.2, 42.6, 47.7, 42.5, 44.4, 42.7, 48.8, 37.5 }, need = { 1524 } }, -- Alliance_STV3.route:62
+        { accept = 95384, title = "Partial Mystical Notes", text = "Loot Partial Mystical Notes from a Skullsplitter Mystic, then use it to start the quest.", x = 46.4, y = 39.9, tip = "Didn't drop while you got the tusks? Click Onward, nothing else depends on it.", qlevel = 40, optional = { 95384 } }, -- Alliance_STV3.route:63
+        { complete = 576, title = "Keep An Eye Out", text = "Collect Dizzy's Eye (Bloodsail Deckhand, Bloodsail Warlock).", x = 30.9, y = 89, tip = "Careful: Mobs well above your level stand close to this spot: Bloodsail Sea Dog (45). Come in from the quiet side and pull one at a time.", targets = { "Bloodsail Deckhand", "Bloodsail Warlock", "Bloodsail Swashbuckler" }, area = { 30.7, 89.5, 30.7, 90, 30, 88, 29.7, 87.5, 32.9, 88.3, 33.5, 86.5, 26.9, 83.8, 28.2, 82.4, 27.6, 82.5, 27.3, 82.5 }, need = { 3897 } }, -- Alliance_STV3.route:64
+        { turnin = 576, title = "Keep An Eye Out", npc = "Dizzy One-Eye", x = 28.6, y = 75.9, need = { 3897 } }, -- Alliance_STV3.route:65
+        { turnin = 95384, title = "Partial Mystical Notes", npc = "Dudd Fizzlescroll", x = 28.3, y = 76.3, optional = { 95384 }, need = { 213127 } }, -- Alliance_STV3.route:66
+        { turnin = 209, title = "Skullsplitter Tusks", npc = "Kebok", x = 27, y = 77.1, need = { 1524 } }, -- Alliance_STV3.route:67
+        { fly = "Ironforge", npc = "Gyll", x = 27.5, y = 77.8 }, -- Alliance_STV3.route:68
     },
 })

@@ -42,19 +42,26 @@ QF:RegisterGuide({
         { turnin = 664, title = "Drowned Sorrows", npc = "Captain Steelgut", x = 34, y = 80.8 }, -- Alliance_Arathi.route:37
         { accept = 668, title = "Sunken Treasure", npc = "Doctor Draxlegauge", x = 33.9, y = 80.5, qlevel = 40, pre = { 666 } }, -- Alliance_Arathi.route:38
         { turnin = 668, title = "Sunken Treasure", npc = "Shakes O'Breen", x = 32.3, y = 81.4 }, -- Alliance_Arathi.route:39
-        { complete = 693, title = "Wand over Fist", text = "Collect Trelane's Wand of Invocation (Kor'gresh Coldrage).", x = 54.8, y = 81.9, targets = { "Kor'gresh Coldrage" }, need = { 4525 } }, -- Alliance_Arathi.route:40
-        { turnin = 682, title = "Stromgarde Badges", npc = "Captain Nials", x = 45.8, y = 47.6, optional = { 682 }, need = { 4506 } }, -- Alliance_Arathi.route:41
-        { turnin = 693, title = "Wand over Fist", npc = "Skuerto", x = 46.6, y = 47, need = { 4525 } }, -- Alliance_Arathi.route:42
-        { level = 42, text = "Kill Thundering Exile here until level 42 (the next quests need it).", x = 50.4, y = 50.8, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Arathi.route:43
-        { accept = 694, title = "Trelane's Defenses", npc = "Skuerto", x = 46.6, y = 47, qlevel = 39, pre = { 693 }, optional = { 694 }, elite = true }, -- Alliance_Arathi.route:44
-        { complete = 694, title = "Trelane's Defenses", text = "Collect Azure Agate (Boulderfist Shaman).", x = 20, y = 67.4, optional = { 694 }, elite = true, targets = { "Boulderfist Shaman" }, area = { 20, 67.5, 20.5, 66.7, 18.7, 66.5, 20.2, 69.1, 19.5, 64.6 }, need = { 4527 } }, -- Alliance_Arathi.route:45
-        { turnin = 694, title = "Trelane's Defenses", npc = "Apprentice Kryten", x = 46.2, y = 47.8, optional = { 694 }, need = { 4527 } }, -- Alliance_Arathi.route:46
-        { accept = 695, title = "An Apprentice's Enchantment", npc = "Apprentice Kryten", x = 46.2, y = 47.8, qlevel = 39, pre = { 694 }, optional = { 695 } }, -- Alliance_Arathi.route:47
-        { turnin = 695, title = "An Apprentice's Enchantment", npc = "Skuerto", x = 46.6, y = 47, optional = { 695 } }, -- Alliance_Arathi.route:48
-        { accept = 696, title = "Attack on the Tower", npc = "Skuerto", x = 46.6, y = 47, qlevel = 39, pre = { 695 }, optional = { 696 } }, -- Alliance_Arathi.route:49
-        { complete = 696, title = "Attack on the Tower", text = "Collect Trelane's Phylactery (Trelane's Footlocker). Collect Trelane's Orb (Trelane's Chest). Collect Trelane's Ember Agate (Trelane's Lockbox).", x = 18.1, y = 68.4, optional = { 696 }, items = { 4529 }, need = { 4530, 4531, 4532 } }, -- Alliance_Arathi.route:50
-        { turnin = 696, title = "Attack on the Tower", npc = "Skuerto", x = 46.6, y = 47, optional = { 696 }, need = { 4530, 4531, 4532 } }, -- Alliance_Arathi.route:51
-        { hearth = "Booty Bay" }, -- Alliance_Arathi.route:54
-        { fly = "Farholde Keep", npc = "Gyll", map = 1434, x = 27.5, y = 77.8 }, -- Alliance_Arathi.route:55
+        { accept = 669, title = "Sunken Treasure", npc = "Shakes O'Breen", x = 32.3, y = 81.4, qlevel = 40, pre = { 668 } }, -- Alliance_Arathi.route:40
+        { complete = 693, title = "Wand over Fist", text = "Collect Trelane's Wand of Invocation (Kor'gresh Coldrage).", x = 54.8, y = 81.9, targets = { "Kor'gresh Coldrage" }, need = { 4525 } }, -- Alliance_Arathi.route:41
+        { turnin = 682, title = "Stromgarde Badges", npc = "Captain Nials", x = 45.8, y = 47.6, optional = { 682 }, need = { 4506 } }, -- Alliance_Arathi.route:42
+        { turnin = 693, title = "Wand over Fist", npc = "Skuerto", x = 46.6, y = 47, need = { 4525 } }, -- Alliance_Arathi.route:43
+        { level = 42, text = "Kill Thundering Exile here until level 42 (the next quests need it).", x = 50.4, y = 50.8, tip = "Rather not grind? A dungeon run with a group, like Scarlet Monastery or Razorfen Downs, gets you there too." }, -- Alliance_Arathi.route:44
+        { accept = 694, title = "Trelane's Defenses", npc = "Skuerto", x = 46.6, y = 47, qlevel = 39, pre = { 693 }, optional = { 694 }, elite = true }, -- Alliance_Arathi.route:45
+        { complete = 694, title = "Trelane's Defenses", text = "Collect Azure Agate (Boulderfist Shaman).", x = 20, y = 67.4, optional = { 694 }, elite = true, targets = { "Boulderfist Shaman" }, area = { 20, 67.5, 20.5, 66.7, 18.7, 66.5, 20.2, 69.1, 19.5, 64.6 }, need = { 4527 } }, -- Alliance_Arathi.route:46
+        { turnin = 694, title = "Trelane's Defenses", npc = "Apprentice Kryten", x = 46.2, y = 47.8, optional = { 694 }, need = { 4527 } }, -- Alliance_Arathi.route:47
+        { accept = 695, title = "An Apprentice's Enchantment", npc = "Apprentice Kryten", x = 46.2, y = 47.8, qlevel = 39, pre = { 694 }, optional = { 695 } }, -- Alliance_Arathi.route:48
+        { turnin = 695, title = "An Apprentice's Enchantment", npc = "Skuerto", x = 46.6, y = 47, optional = { 695 } }, -- Alliance_Arathi.route:49
+        { accept = 696, title = "Attack on the Tower", npc = "Skuerto", x = 46.6, y = 47, qlevel = 39, pre = { 695 }, optional = { 696 } }, -- Alliance_Arathi.route:50
+        { complete = 696, title = "Attack on the Tower", text = "Collect Trelane's Phylactery (Trelane's Footlocker). Collect Trelane's Orb (Trelane's Chest). Collect Trelane's Ember Agate (Trelane's Lockbox).", x = 18.1, y = 68.4, optional = { 696 }, items = { 4529 }, need = { 4530, 4531, 4532 } }, -- Alliance_Arathi.route:51
+        { turnin = 696, title = "Attack on the Tower", npc = "Skuerto", x = 46.6, y = 47, optional = { 696 }, need = { 4530, 4531, 4532 } }, -- Alliance_Arathi.route:52
+        { hearth = "Booty Bay" }, -- Alliance_Arathi.route:55
+        { turnin = 669, title = "Sunken Treasure", npc = "Fleet Master Seahorn", map = 1434, x = 27.2, y = 77 }, -- Alliance_Arathi.route:56
+        { turnin = 603, title = "Ansirem's Key", npc = "Catelyn the Blade", map = 1434, x = 27.3, y = 77.5 }, -- Alliance_Arathi.route:57
+        { accept = 610, title = "\"Pretty Boy\" Duncan", npc = "Catelyn the Blade", map = 1434, x = 27.3, y = 77.5, qlevel = 39, pre = { 603 } }, -- Alliance_Arathi.route:58
+        { complete = 610, title = "\"Pretty Boy\" Duncan", text = "Collect Catelyn's Blade (\"Pretty Boy\" Duncan).", map = 1434, x = 27.4, y = 69.1, targets = { "\"Pretty Boy\" Duncan" }, need = { 4027 } }, -- Alliance_Arathi.route:59
+        { turnin = 610, title = "\"Pretty Boy\" Duncan", npc = "Catelyn the Blade", map = 1434, x = 27.3, y = 77.5, need = { 4027 } }, -- Alliance_Arathi.route:60
+        { accept = 611, title = "The Curse of the Tides", npc = "Catelyn the Blade", map = 1434, x = 27.3, y = 77.5, qlevel = 40, pre = { 610 } }, -- Alliance_Arathi.route:61
+        { fly = "Farholde Keep", npc = "Gyll", map = 1434, x = 27.5, y = 77.8 }, -- Alliance_Arathi.route:62
     },
 })

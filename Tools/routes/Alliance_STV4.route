@@ -21,17 +21,20 @@ complete 617 @26.3,62.3
 complete 621, 609 @34.8,51.4
 complete 348 @35.0,60.9
 complete 604 @27.5,82.7
+accept   95385 @29.6,81.8 {optional=1} | Loot Torn Mystical Scroll from a Bloodsail Warlock, then use it to start the quest. || Didn't drop while you killed the pirates? Click Onward, nothing else depends on it.
 accept   628
 turnin   609
 accept   613
 turnin   348
 turnin   621
 turnin   604
+turnin   95385
 turnin   617
 accept   7810 @30.5,47.9
 turnin   7810
 complete 196, 600 @36.0,42.3
 complete 628 @33.4,32.5
+complete 611 @24.9,23.6 | Use Catelyn's Blade at the Altar of the Tides, kill Gazban and loot the Stone of the Tides.
 turnin   196
 accept   193
 accept   197
@@ -55,6 +58,7 @@ turnin   208
 hearth Booty Bay
 turnin   613
 turnin   628
+turnin   611
 turnin   600
 accept   608
 complete 608 @29.9,89.5

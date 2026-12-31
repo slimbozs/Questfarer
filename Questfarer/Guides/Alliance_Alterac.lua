@@ -21,9 +21,11 @@ QF:RegisterGuide({
         { accept = 512, title = "Noble Deaths", npc = "Magistrate Henry Maleb", map = 1424, x = 48.1, y = 59.1, qlevel = 36, pre = { 510 } }, -- Alliance_Alterac.route:16
         { complete = 500, title = "Crushridge Bounty", text = "Collect 9 Dirty Knucklebones (Crushridge Ogre, Crushridge Brute).", x = 51, y = 39.5, targets = { "Crushridge Ogre", "Crushridge Brute", "Crushridge Mauler" }, area = { 51.1, 40.3, 51.2, 38.3, 49.9, 38.2, 49.9, 42.1, 51.4, 36.5, 52.6, 42.1, 48.9, 36.9, 48.9, 43.2, 53.6, 36, 51, 35 }, need = { 2843 } }, -- Alliance_Alterac.route:17
         { complete = { 512, 537 }, titles = { "Noble Deaths", "Dark Council" }, text = "Loot 7 Alterac Signet Rings from the Syndicate and kill 4 Argus Shadow Mages on the way west. Then kill Nagaz in Dandred's Fold and loot his head.", x = 53.2, y = 20.9, tip = "Nagaz is at 39.2, 14.3, next to Lord Aliden Perenolde (41).", spots = { { 57.3, 28.7 }, { 53.3, 20.7 } }, targets = { "Syndicate Sentry", "Syndicate Saboteur", "Syndicate Assassin" }, area = { 53.3, 20.7, 53.8, 19.9, 52.8, 23.2, 53, 25.4, 48.4, 17.8, 55.5, 26.4, 47.8, 17.4, 47.4, 17.4, 46.3, 20.4, 46.9, 18 }, need = { 3505, 3672 } }, -- Alliance_Alterac.route:18
-        { turnin = 500, title = "Crushridge Bounty", npc = "Marshal Redpath", map = 1424, x = 49.5, y = 58.7, need = { 2843 } }, -- Alliance_Alterac.route:19
-        { turnin = 537, title = "Dark Council", npc = "Magistrate Henry Maleb", map = 1424, x = 48.1, y = 59.1, need = { 3672 } }, -- Alliance_Alterac.route:20
-        { turnin = 512, title = "Noble Deaths", npc = "Magistrate Henry Maleb", map = 1424, x = 48.1, y = 59.1, need = { 3505 } }, -- Alliance_Alterac.route:21
-        { note = "Run to Arathi Highlands." }, -- Alliance_Alterac.route:24
+        { turnin = 602, title = "Magical Analysis", npc = "Archmage Ansirem Runeweaver", x = 14.3, y = 59.8 }, -- Alliance_Alterac.route:19
+        { accept = 603, title = "Ansirem's Key", npc = "Archmage Ansirem Runeweaver", x = 14.3, y = 59.8, qlevel = 37, pre = { 602 } }, -- Alliance_Alterac.route:20
+        { turnin = 500, title = "Crushridge Bounty", npc = "Marshal Redpath", map = 1424, x = 49.5, y = 58.7, need = { 2843 } }, -- Alliance_Alterac.route:21
+        { turnin = 537, title = "Dark Council", npc = "Magistrate Henry Maleb", map = 1424, x = 48.1, y = 59.1, need = { 3672 } }, -- Alliance_Alterac.route:22
+        { turnin = 512, title = "Noble Deaths", npc = "Magistrate Henry Maleb", map = 1424, x = 48.1, y = 59.1, need = { 3505 } }, -- Alliance_Alterac.route:23
+        { note = "Run to Arathi Highlands." }, -- Alliance_Alterac.route:26
     },
 })
